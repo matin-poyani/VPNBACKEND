@@ -26,14 +26,15 @@ namespace VpnBackend.Services
         private readonly string _subUrl;
 
         private const int MaxMessageLength = 3800;
-        private const int ShowcaseCount    = 25;
         private const int MaxRetryAttempts = 3;
+        private const string ConfigMessageFormatVersion = "config-v2";
         private const string MessageStateFile = ".telegram-message-ids.json";
 
         private sealed class TelegramMessageState
         {
             public string ChatId { get; set; } = "";
             public List<int> MessageIds { get; set; } = new();
+            public Dictionary<string, int> ConfigMessageIds { get; set; } = new(StringComparer.Ordinal);
         }
 
         public TelegramNotifier()
@@ -44,7 +45,7 @@ namespace VpnBackend.Services
         {
             _chatId  = TelegramConfig.NormalizeChatTarget(chatId)?.Trim() ?? "";
             _channel = channel?.Trim() ?? "";
-            _subUrl  = subUrl?.Trim()  ?? "";
+            _subUrl  = subUrl?.Trim() ?? "";
 
             if (!string.IsNullOrWhiteSpace(botToken) && !string.IsNullOrWhiteSpace(_chatId))
                 _bot = new TelegramBotClient(botToken.Trim(), SharedHttp);
@@ -93,9 +94,11 @@ namespace VpnBackend.Services
         }
 
         public async Task<bool> PublishAsync(
-            List<VpnNode> healthyNodes, int totalSources, int totalNodes, CancellationToken ct = default)
+            List<VpnNode> nodes,
+            CancellationToken ct = default,
+            bool includeHealthStatus = false)
         {
-            if (!IsConfigured || healthyNodes is null)
+            if (!IsConfigured || nodes is null)
             {
                 Console.WriteLine("[Telegram] تنظیمات انتشار معتبر نیست.");
                 return false;
@@ -108,134 +111,120 @@ namespace VpnBackend.Services
                 return false;
             }
 
-            if (!await DeletePreviouslyPublishedAsync(resolvedChatId, ct))
-                return false;
-
-            if (healthyNodes.Count == 0)
+            var messageState = await LoadMessageStateAsync(resolvedChatId);
+            if (messageState is null)
             {
-                Console.WriteLine("[Telegram] هیچ سرور سالمی نیست؛ پیام‌های قبلی حذف شدند.");
+                Console.WriteLine("[Telegram] ✗ فایل شناسهٔ پیام‌ها خراب یا ناخواناست؛ برای جلوگیری از ارسال تکراری انتشار متوقف شد.");
+                return false;
+            }
+
+            if (!string.Equals(messageState.ChatId, resolvedChatId, StringComparison.Ordinal))
+            {
+                Console.WriteLine("[Telegram] ✗ شناسهٔ کانال با وضعیت پیام‌های ذخیره‌شده فرق دارد؛ انتشار متوقف شد.");
+                return false;
+            }
+
+            messageState.MessageIds ??= new List<int>();
+            messageState.ConfigMessageIds ??= new Dictionary<string, int>(StringComparer.Ordinal);
+
+            // Replace the previous run's summary and documents; config posts are reconciled separately.
+            foreach (var messageId in messageState.MessageIds.ToList())
+            {
+                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, ct))
+                    return false;
+
+                messageState.MessageIds.Remove(messageId);
+                if (!await SaveMessageStateAsync(messageState))
+                    return false;
+            }
+
+            var ordered = nodes
+                .GroupBy(node => node.GetDeduplicationKey(), StringComparer.Ordinal)
+                .Select(group => group.First())
+                .OrderByDescending(node => node.IsAlive)
+                .ThenBy(node => node.PingMs)
+                .ToList();
+
+            foreach (var node in ordered)
+            {
+                var key = GetMessageStateKey(node, includeHealthStatus);
+                if (messageState.ConfigMessageIds.ContainsKey(key))
+                    continue;
+
+                if (!await SendConfigAsync(node, key, resolvedChatId, messageState, ct, includeHealthStatus))
+                    return false;
+            }
+
+            var currentKeys = ordered
+                .Select(node => GetMessageStateKey(node, includeHealthStatus))
+                .ToHashSet(StringComparer.Ordinal);
+            foreach (var (key, messageId) in messageState.ConfigMessageIds.ToList())
+            {
+                if (currentKeys.Contains(key))
+                    continue;
+
+                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, ct))
+                    return false;
+
+                messageState.ConfigMessageIds.Remove(key);
+                if (!await SaveMessageStateAsync(messageState))
+                    return false;
+            }
+
+            if (ordered.Count == 0)
+            {
+                Console.WriteLine("[Telegram] ✓ پیام‌های سرورهای قبلی حذف شدند؛ سرور سالمی برای انتشار وجود ندارد.");
                 return true;
             }
 
-            var ordered = healthyNodes
-                .GroupBy(node => node.GetDeduplicationKey(), StringComparer.Ordinal)
-                .Select(group => group.First())
-                .OrderBy(node => node.PingMs)
-                .ToList();
-            var messageState = new TelegramMessageState { ChatId = resolvedChatId };
-            if (!await SendTrackedAsync(() => _bot!.SendMessage(
-                    chatId: resolvedChatId,
-                    text: BuildPost(ordered, totalSources, totalNodes),
-                    parseMode: ParseMode.Html,
-                    linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
-                    replyMarkup: BuildButtons(),
-                    cancellationToken: ct), "پست اصلی", resolvedChatId, messageState, ct))
+            var summary = BuildPost(ordered);
+            if (!await SendTrackedAsync(
+                    () => _bot!.SendMessage(
+                        chatId: resolvedChatId,
+                        text: summary,
+                        parseMode: ParseMode.Html,
+                        linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
+                        replyMarkup: BuildButtons(),
+                        cancellationToken: ct),
+                    "پست خلاصه", resolvedChatId, messageState, ct))
                 return false;
 
             await Task.Delay(2000, ct);
-
-            // ارسال کامل همه سرورهای سالم به‌صورت لیست نام + لوکیشن + پینگ
-            var fullListChunks = BuildServerListChunks(ordered);
-            for (var i = 0; i < fullListChunks.Count; i++)
-            {
-                var chunk = fullListChunks[i];
-                if (!await SendTrackedAsync(() => _bot!.SendMessage(
-                    chatId: resolvedChatId,
-                    text: $"<b>📍 سرورهای سالم ({i + 1}/{fullListChunks.Count})</b>\n\n{chunk}",
-                    parseMode: ParseMode.Html,
-                    linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
-                    cancellationToken: ct),
-                    $"لیست سرورها {i + 1}/{fullListChunks.Count}",
+            if (!await SendFileAsync(
+                    "my-sub.txt",
+                    $"📥 فایل سابسکریپشن ({ordered.Count} سرور)\n{EscapeHtml(_channel)}",
                     resolvedChatId, messageState, ct))
-                    return false;
-
-                await Task.Delay(1500, ct);
-            }
-
-            if (!await SendFileAsync("my-sub.txt",
-                    $"📥 فایل سابسکریپشن ({ordered.Count} سرور)\n{EscapeHtml(_channel)}", resolvedChatId, messageState, ct))
                 return false;
 
-            await Task.Delay(2000, ct);
+            await Task.Delay(1500, ct);
+            if (!await SendFileAsync(
+                    "valid-servers.txt",
+                    $"📄 لیست کامل کانفیگ‌های سالم\n{EscapeHtml(_channel)}",
+                    resolvedChatId, messageState, ct))
+                return false;
 
-            return await SendFileAsync("valid-servers.txt",
-                $"📄 لیست کامل کانفیگ‌های سالم\n{EscapeHtml(_channel)}", resolvedChatId, messageState, ct);
+            Console.WriteLine($"[Telegram] ✓ همگام‌سازی کامل شد؛ کانفیگ‌های سالم: {ordered.Count}");
+            return true;
         }
 
-        private string BuildPost(List<VpnNode> nodes, int totalSources, int totalNodes)
+        private string BuildPost(List<VpnNode> nodes)
         {
-            var tehran = DateTime.UtcNow.AddMinutes(210);
-            var sb = new StringBuilder();
+            var localTime = DateTime.UtcNow.AddMinutes(210);
+            var protocols = nodes
+                .GroupBy(node => node.Protocol)
+                .OrderByDescending(group => group.Count())
+                .Select(group => $"{group.Key} ({group.Count()})");
 
-            sb.AppendLine("⚡️ <b>کانفیگ‌های تست‌شده و سالم</b>");
-            sb.AppendLine($"🕒 {tehran:yyyy/MM/dd HH:mm} (تهران)");
-            sb.AppendLine();
-            sb.AppendLine($"✅ سالم: <b>{nodes.Count}</b> / {totalNodes} کانفیگ ({totalSources} منبع)");
-            sb.AppendLine($"🚀 بهترین پینگ: <b>{nodes[0].PingMs}ms</b>");
-
-            var protocols = nodes.GroupBy(n => n.Protocol)
-                                 .OrderByDescending(g => g.Count())
-                                 .Select(g => $"{g.Key} ({g.Count()})");
-            sb.AppendLine($"🔐 {EscapeHtml(string.Join(" · ", protocols))}");
-
-            sb.AppendLine();
-            sb.AppendLine("🔗 <b>سابسکریپشن (خودکار آپدیت):</b>");
-            sb.AppendLine($"<pre>{EscapeHtml(_subUrl)}</pre>");
-
-            sb.AppendLine($"👇 <b>{Math.Min(ShowcaseCount, nodes.Count)} نمونه (برای کپی ضربه بزنید):</b>");
-            sb.Append("<blockquote expandable>");
-
-            int budget = MaxMessageLength - sb.Length - 300;
-            int count = 0;
-
-            foreach (var node in nodes.Take(ShowcaseCount))
-            {
-                var displayName = node.BuildTelegramLabel(_channel);
-                var line = $"<b>{EscapeHtml(displayName)}</b>\n<code>{EscapeHtml(Truncate(node.OriginalLink, 1200))}</code>\n\n";
-                if (line.Length > budget) break;
-
-                sb.Append(line);
-                budget -= line.Length;
-                count++;
-            }
-
-            sb.AppendLine("</blockquote>");
-            sb.AppendLine();
-            sb.AppendLine("💡 روی کانفیگ‌ها بزنید تا کپی شود، سپس توی V2rayNG یا Streisand وارد کنید.");
-            sb.Append($"\n📢 {EscapeHtml(_channel)}");
-
-            Console.WriteLine($"[Telegram] پست آماده: {count} نمونه");
-            return sb.ToString();
-        }
-
-        private List<string> BuildServerListChunks(List<VpnNode> nodes)
-        {
-            var lines = new List<string>();
-            for (var i = 0; i < nodes.Count; i++)
-            {
-                var node = nodes[i];
-                var label = node.BuildTelegramLabel(_channel);
-                lines.Add($"<b>{i + 1}. {EscapeHtml(label)}</b> · {EscapeHtml(node.Protocol)}");
-            }
-
-            var chunks = new List<string>();
-            var current = new StringBuilder();
-
-            foreach (var line in lines)
-            {
-                if (current.Length > 0 && current.Length + line.Length > MaxMessageLength - 120)
-                {
-                    chunks.Add(current.ToString());
-                    current.Clear();
-                }
-
-                current.AppendLine(line);
-            }
-
-            if (current.Length > 0)
-                chunks.Add(current.ToString());
-
-            return chunks;
+            var bestPing = nodes.Min(node => node.PingMs);
+            return
+                $"⚡️ <b>کانفیگ‌های تست‌شده و سالم</b>\n" +
+                $"🕒 {localTime:yyyy/MM/dd HH:mm} (تهران)\n\n" +
+                $"✅ سرور سالم: <b>{nodes.Count}</b>\n" +
+                $"🚀 بهترین پینگ: <b>{bestPing}ms</b>\n" +
+                $"🔐 {EscapeHtml(string.Join(" · ", protocols))}\n\n" +
+                $"🔗 <b>سابسکریپشن (خودکار آپدیت):</b>\n" +
+                $"<pre>{EscapeHtml(_subUrl)}</pre>\n" +
+                $"📢 {EscapeHtml(_channel)}";
         }
 
         private InlineKeyboardMarkup BuildButtons()
@@ -246,9 +235,83 @@ namespace VpnBackend.Services
             return new InlineKeyboardMarkup(new[]
             {
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
-                new[] { InlineKeyboardButton.WithUrl("🤖 ربات", TelegramConfig.BotLink),
-                        InlineKeyboardButton.WithUrl("↗️ اشتراک", $"https://t.me/share/url?url=https://t.me/{handle}&text={text}") }
+                new[]
+                {
+                    InlineKeyboardButton.WithUrl("🤖 ربات", TelegramConfig.BotLink),
+                    InlineKeyboardButton.WithUrl("↗️ اشتراک", $"https://t.me/share/url?url=https://t.me/{handle}&text={text}")
+                }
             });
+        }
+
+        private static string GetMessageStateKey(VpnNode node, bool includeHealthStatus) =>
+            includeHealthStatus
+                ? $"{ConfigMessageFormatVersion}|{node.GetDeduplicationKey()}|{(node.IsAlive ? "healthy" : "unhealthy")}"
+                : $"{ConfigMessageFormatVersion}|{node.GetDeduplicationKey()}";
+
+        private async Task<bool> SendConfigAsync(
+            VpnNode node,
+            string key,
+            string resolvedChatId,
+            TelegramMessageState messageState,
+            CancellationToken ct,
+            bool includeHealthStatus)
+        {
+            var label = EscapeHtml(node.BuildTelegramLabel(_channel));
+            var link = EscapeHtml(node.OriginalLink);
+            var status = includeHealthStatus ? $" · {(node.IsAlive ? "✅ سالم" : "❌ ناموفق")}" : "";
+            var text = $"<b>{label}{status}</b>\n<code>{link}</code>";
+            if (text.Length > MaxMessageLength)
+            {
+                Console.WriteLine($"[Telegram] ✗ طول پیام کانفیگ از حد مجاز بیشتر است؛ ارسال نشد: {node.Protocol} {node.Address}:{node.Port}");
+                return false;
+            }
+
+            var attempt = 0;
+            while (attempt < MaxRetryAttempts)
+            {
+                try
+                {
+                    var message = await _bot!.SendMessage(
+                        chatId: resolvedChatId,
+                        text: text,
+                        parseMode: ParseMode.Html,
+                        linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
+                        cancellationToken: ct);
+
+                    messageState.ConfigMessageIds[key] = message.MessageId;
+                    if (!await SaveMessageStateAsync(messageState))
+                    {
+                        try { await _bot.DeleteMessage(resolvedChatId, message.MessageId, ct); }
+                        catch { }
+
+                        messageState.ConfigMessageIds.Remove(key);
+                        Console.WriteLine("[Telegram] ✗ ذخیرهٔ شناسهٔ کانفیگ ناموفق بود؛ ارسال متوقف شد.");
+                        return false;
+                    }
+
+                    Console.WriteLine($"[Telegram] ✓ کانفیگ جدید ارسال شد: {node.Protocol} {node.Address}:{node.Port}");
+                    return true;
+                }
+                catch (ApiRequestException ex) when (ex.ErrorCode == 429)
+                {
+                    var wait = ex.Parameters?.RetryAfter ?? 5;
+                    Console.WriteLine($"[Telegram] محدودیت نرخ؛ {wait}s صبر...");
+                    await Task.Delay(TimeSpan.FromSeconds(wait + 1), ct);
+                    attempt++;
+                }
+                catch (ApiRequestException ex)
+                {
+                    Console.WriteLine($"[Telegram] ✗ ارسال کانفیگ ناموفق بود (API {ex.ErrorCode}): {node.Protocol} {node.Address}:{node.Port}");
+                    return false;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"[Telegram] ✗ ارسال کانفیگ ناموفق/نامشخص بود ({ex.Message})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
+                    return false;
+                }
+            }
+
+            return false;
         }
 
         private async Task<bool> SendFileAsync(
@@ -272,45 +335,6 @@ namespace VpnBackend.Services
             }, $"فایل {Path.GetFileName(path)}", resolvedChatId, messageState, ct);
         }
 
-        private async Task<bool> DeletePreviouslyPublishedAsync(string resolvedChatId, CancellationToken ct)
-        {
-            var messageState = await LoadMessageStateAsync(resolvedChatId);
-            if (messageState is null)
-            {
-                Console.WriteLine("[Telegram] ✗ فایل شناسهٔ پیام‌ها خراب یا ناخواناست؛ برای جلوگیری از تکرار انتشار متوقف شد.");
-                return false;
-            }
-
-            if (!string.Equals(messageState.ChatId, resolvedChatId, StringComparison.Ordinal))
-            {
-                Console.WriteLine("[Telegram] ✗ شناسهٔ کانال با وضعیت پیام‌های ذخیره‌شده فرق دارد؛ ابتدا وضعیت کانال را جداگانه تنظیم کنید.");
-                return false;
-            }
-
-            foreach (var messageId in messageState.MessageIds.ToList())
-            {
-                try
-                {
-                    await _bot!.DeleteMessage(resolvedChatId, messageId, ct);
-                }
-                catch (ApiRequestException ex) when (
-                    ex.ErrorCode == 400 && ex.Message.Contains("message to delete not found", StringComparison.OrdinalIgnoreCase))
-                {
-                }
-                catch (Exception ex)
-                {
-                    Console.WriteLine($"[Telegram] ✗ حذف پیام {messageId} ناموفق بود ({ex.Message})؛ انتشار جدید متوقف شد.");
-                    return false;
-                }
-
-                messageState.MessageIds.Remove(messageId);
-                if (!await SaveMessageStateAsync(messageState))
-                    return false;
-            }
-
-            return true;
-        }
-
         private async Task<bool> SendTrackedAsync(
             Func<Task<Message>> action,
             string label,
@@ -327,15 +351,11 @@ namespace VpnBackend.Services
                     messageState.MessageIds.Add(message.MessageId);
                     if (!await SaveMessageStateAsync(messageState))
                     {
-                        try
-                        {
-                            await _bot!.DeleteMessage(resolvedChatId, message.MessageId, ct);
-                        }
-                        catch
-                        {
-                        }
+                        try { await _bot!.DeleteMessage(resolvedChatId, message.MessageId, ct); }
+                        catch { }
 
-                        Console.WriteLine("[Telegram] ✗ ذخیرهٔ شناسهٔ پیام ناموفق بود؛ انتشار بعدی متوقف شد.");
+                        messageState.MessageIds.Remove(message.MessageId);
+                        Console.WriteLine($"[Telegram] ✗ ذخیرهٔ شناسهٔ {label} ناموفق بود؛ انتشار متوقف شد.");
                         return false;
                     }
 
@@ -351,17 +371,36 @@ namespace VpnBackend.Services
                 }
                 catch (ApiRequestException ex)
                 {
-                    Console.WriteLine($"[Telegram] ✗ API ({label}): {ex.ErrorCode}");
+                    Console.WriteLine($"[Telegram] ✗ ارسال {label} ناموفق بود (API {ex.ErrorCode}).");
                     return false;
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"[Telegram] ✗ {label} ناموفق/نامشخص بود ({ex.Message})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
+                    Console.WriteLine($"[Telegram] ✗ ارسال {label} ناموفق/نامشخص بود ({ex.Message})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
                     return false;
                 }
             }
 
             return false;
+        }
+
+        private async Task<bool> DeleteMessageIfPresentAsync(string resolvedChatId, int messageId, CancellationToken ct)
+        {
+            try
+            {
+                await _bot!.DeleteMessage(resolvedChatId, messageId, ct);
+                return true;
+            }
+            catch (ApiRequestException ex) when (
+                ex.ErrorCode == 400 && ex.Message.Contains("message to delete not found", StringComparison.OrdinalIgnoreCase))
+            {
+                return true;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"[Telegram] ✗ حذف پیام {messageId} ناموفق بود ({ex.Message})؛ همگام‌سازی متوقف شد.");
+                return false;
+            }
         }
 
         private static async Task<TelegramMessageState?> LoadMessageStateAsync(string resolvedChatId)
@@ -443,9 +482,6 @@ namespace VpnBackend.Services
 
             return candidate;
         }
-
-        private static string Truncate(string? s, int max) =>
-            string.IsNullOrEmpty(s) ? "" : (s.Length <= max ? s : s[..max] + "...");
 
         private static string EscapeHtml(string? input) =>
             string.IsNullOrEmpty(input) ? "" :

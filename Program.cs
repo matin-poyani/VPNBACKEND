@@ -8,6 +8,11 @@ using VpnBackend.Services;
 
 var channelHandle = TelegramConfig.ChannelHandle;
 var arguments = args ?? Array.Empty<string>();
+var publishAllTested = arguments.Contains("--publish-all-tested", StringComparer.OrdinalIgnoreCase) ||
+    string.Equals(
+        Environment.GetEnvironmentVariable("PUBLISH_ALL_TESTED_CONFIGS"),
+        "true",
+        StringComparison.OrdinalIgnoreCase);
 
 ConfigureProxyEnvironment();
 
@@ -22,15 +27,14 @@ Console.WriteLine("╔═══════════════════�
 Console.WriteLine("║   VPN Subscription Updater Started     ║");
 Console.WriteLine("╚════════════════════════════════════════╝\n");
 
-await RunCycleAsync(channelHandle);
+await RunCycleAsync(channelHandle, publishAllTested);
 return 0;
 
-static async Task RunCycleAsync(string channelHandle)
+static async Task RunCycleAsync(string channelHandle, bool publishAllTested)
 {
     var httpClient = CreateHttpClient(TimeSpan.FromSeconds(30));
     var parser = new SubscriptionParser(httpClient);
     var geoService = new GeoIPService();
-    var notifier = new TelegramNotifier();
     var healthChecker = new HealthChecker();
     var allNodes = new List<VpnNode>();
     var healthyNodes = new List<VpnNode>();
@@ -94,11 +98,12 @@ static async Task RunCycleAsync(string channelHandle)
         try
         {
             var (isAlive, ping) = await healthChecker.CheckNodeAsync(node.Address, node.Port, node.OriginalLink, node.Protocol);
+            node.IsAlive = isAlive;
+            node.PingMs = ping;
+            node.PingType = "Xray RTT";
             if (!isAlive)
                 return;
 
-            node.IsAlive = true;
-            node.PingMs = ping;
             lock (healthyNodes)
             {
                 healthyNodes.Add(node);
@@ -114,11 +119,12 @@ static async Task RunCycleAsync(string channelHandle)
 
     if (healthyNodes.Count == 0)
     {
-        Console.WriteLine("✗ هیچ کانفیگی از آزمون کامل TCP + Xray عبور نکرد؛ خروجی‌ها و پست‌های قبلی حفظ شدند تا قطعی شبکه باعث حذف اشتباهی نشود.");
-        return;
+        Console.WriteLine("✗ هیچ کانفیگی از آزمون کامل TCP + Xray عبور نکرد؛ خروجی خالی می‌شود و کانفیگ‌های قبلی از کانال حذف خواهند شد.");
     }
-
-    Console.WriteLine($"\n🌍 گرفتن لوکیشن سرورها...\n");
+    else
+    {
+        Console.WriteLine($"\n🌍 گرفتن لوکیشن سرورها...\n");
+    }
 
     foreach (var node in healthyNodes)
     {
@@ -159,12 +165,22 @@ static async Task RunCycleAsync(string channelHandle)
     Console.WriteLine($"[Telegram] وضعیت کانال: {(TelegramConfig.UsesUsernameChatId ? "username" : (TelegramConfig.UsesNumericChatId ? "numeric" : "not-set"))}");
     Console.WriteLine("════════════════════════════════════════\n");
 
+    var telegramToken = TelegramConfig.Token;
+    var notifier = new TelegramNotifier(
+        telegramToken,
+        TelegramConfig.ChatId,
+        TelegramConfig.ChannelHandle,
+        TelegramConfig.SubscriptionUrl);
+
     if (notifier.IsConfigured)
     {
         if (await notifier.VerifyAsync())
         {
             Console.WriteLine("[Telegram] ارسال واقعی به کانال شروع شد...");
-            var published = await notifier.PublishAsync(ordered, sourceCount, allNodes.Count);
+            var nodesToPublish = publishAllTested ? allNodes : ordered;
+            var published = await notifier.PublishAsync(
+                nodesToPublish,
+                includeHealthStatus: publishAllTested);
             Console.WriteLine("\n════════════════════════════════════════");
             Console.WriteLine(published ? "✓ انتشار موفق" : "✗ انتشار کامل نشد");
         }
@@ -321,4 +337,3 @@ static HttpClient CreateHttpClient(TimeSpan timeout)
 
     return new HttpClient(handler) { Timeout = timeout };
 }
-

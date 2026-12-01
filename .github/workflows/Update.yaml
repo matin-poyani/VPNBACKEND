@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+    inputs:
+      publish_all_tested:
+        description: Send all tested configs, including failed ones
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -44,9 +50,14 @@ jobs:
 
       - name: Run updater
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: dotnet run --configuration Release
+          PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested }}
+        run: |
+          set -euo pipefail
+          : "${TELEGRAM_BOT_TOKEN:?Missing TELEGRAM_BOT_TOKEN GitHub secret}"
+          : "${TELEGRAM_CHAT_ID:?Missing TELEGRAM_CHAT_ID GitHub secret}"
+          dotnet run --configuration Release
 
       - name: Commit if changed
         run: |
