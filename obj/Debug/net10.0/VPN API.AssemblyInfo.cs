@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VPN API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b47b35548558d9915e5dc6df2f94ed8ff83295fc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f3d97c56d3920e6569c280dacd0eaec2765df81")]
 [assembly: System.Reflection.AssemblyProductAttribute("VPN API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VPN API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

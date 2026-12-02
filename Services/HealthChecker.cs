@@ -18,6 +18,7 @@ namespace VpnBackend.Services
     /// </summary>
     public class HealthChecker
     {
+        
         private const int TimeoutMs = 2000;
         private const int XrayTimeoutMs = 15000;
         private const string ProbeUrl = "https://www.gstatic.com/generate_204";
