@@ -38,6 +38,7 @@ namespace VpnBackend.Services
 
                 var lines = decodedContent
                     .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
+                var ignoredLineCount = 0;
 
                 Console.WriteLine($"[Parser Debug] تعداد خط‌ها: {lines.Length}");
 
@@ -54,9 +55,12 @@ namespace VpnBackend.Services
                     }
                     else
                     {
-                        Console.WriteLine($"[Parser Debug] کانفیگ نامعتبر رد شد: {trimmed[..Math.Min(trimmed.Length, 80)]}");
+                        ignoredLineCount++;
                     }
                 }
+
+                if (ignoredLineCount > 0)
+                    Console.WriteLine($"[Parser Debug] تعداد خطوط غیرکانفیگ نادیده‌گرفته‌شده: {ignoredLineCount}");
             }
             catch (Exception ex)
             {

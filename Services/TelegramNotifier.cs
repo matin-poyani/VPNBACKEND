@@ -281,7 +281,7 @@ namespace VpnBackend.Services
                     messageState.ConfigMessageIds[key] = message.MessageId;
                     if (!await SaveMessageStateAsync(messageState))
                     {
-                        try { await _bot.DeleteMessage(resolvedChatId, message.MessageId, ct); }
+                        try { await _bot!.DeleteMessage(resolvedChatId, message.MessageId, ct); }
                         catch { }
 
                         messageState.ConfigMessageIds.Remove(key);

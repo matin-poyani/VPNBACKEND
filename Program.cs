@@ -51,29 +51,37 @@ static async Task RunCycleAsync(string channelHandle, bool publishAllTested)
 
     Console.WriteLine($"📡 خواندن {sourceUrls.Count} لینک منبع...\n");
 
-    var sourceCount = 0;
-    foreach (var url in sourceUrls)
+    using var sourceFetchSlots = new SemaphoreSlim(32);
+    var completedSourceCount = 0;
+    var sourceTasks = sourceUrls.Select(async url =>
     {
+        await sourceFetchSlots.WaitAsync();
         try
         {
-            Console.Write($"  {url[..Math.Min(50, url.Length)]}... ");
-            var urlNodes = await parser.ParseSubscriptionAsync(url);
-            if (urlNodes.Count == 0)
-            {
-                Console.WriteLine("✗");
-                continue;
-            }
-
-            allNodes.AddRange(urlNodes);
-            sourceCount++;
-            Console.WriteLine($"✓ ({urlNodes.Count})");
+            return await parser.ParseSubscriptionAsync(url);
         }
-        catch
+        catch (Exception ex)
         {
-            Console.WriteLine("✗");
+            Console.WriteLine($"[Source Error] Failed to fetch subscription: {ex.Message}");
+            return new List<VpnNode>();
         }
+        finally
+        {
+            sourceFetchSlots.Release();
+            var completed = Interlocked.Increment(ref completedSourceCount);
+            if (completed % 100 == 0 || completed == sourceUrls.Count)
+                Console.WriteLine($"[Sources] Fetched {completed}/{sourceUrls.Count} subscriptions.");
+        }
+    }).ToArray();
+    var sourceResults = await Task.WhenAll(sourceTasks);
+    var sourceCount = 0;
+    foreach (var urlNodes in sourceResults)
+    {
+        if (urlNodes.Count == 0)
+            continue;
 
-        await Task.Delay(500);
+        allNodes.AddRange(urlNodes);
+        sourceCount++;
     }
 
     allNodes = allNodes
