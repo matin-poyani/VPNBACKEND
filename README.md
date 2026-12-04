@@ -6,7 +6,7 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 
 - Reads all subscription URLs from `urls.txt`
 - Downloads and parses subscription content
-- Extracts VMess, VLESS, and Trojan configs
+- Extracts Shadowsocks, VMess, VLESS, and Trojan configs
 - Validates each server using TCP and Xray
 - Measures Xray RTT through a local SOCKS proxy and labels it explicitly
 - Removes duplicate and invalid entries

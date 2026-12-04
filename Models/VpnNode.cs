@@ -50,6 +50,19 @@ namespace VpnBackend.Models
                         .OrderBy(property => property.Name, StringComparer.OrdinalIgnoreCase)
                         .Select(property => $"{property.Name.ToLowerInvariant()}={property.Value.GetRawText()}"));
                 }
+                else if (OriginalLink.StartsWith("ss://", StringComparison.OrdinalIgnoreCase) &&
+                         ShadowsocksLinkParser.TryParse(OriginalLink, out var shadowsocks) &&
+                         shadowsocks is not null)
+                {
+                    canonical = string.Join(
+                        "|",
+                        "ss",
+                        shadowsocks.Method.ToLowerInvariant(),
+                        shadowsocks.Password,
+                        shadowsocks.Address.ToLowerInvariant(),
+                        shadowsocks.Port,
+                        shadowsocks.Plugin ?? "");
+                }
                 else if (OriginalLink.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
                 {

@@ -9,6 +9,7 @@ using System.Text;
 using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
+using VpnBackend.Models;
 
 namespace VpnBackend.Services
 {
@@ -372,6 +373,7 @@ namespace VpnBackend.Services
                     if (link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase)) normalizedProtocol = "vmess";
                     else if (link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase)) normalizedProtocol = "vless";
                     else if (link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase)) normalizedProtocol = "trojan";
+                    else if (link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase)) normalizedProtocol = "ss";
                 }
 
                 normalizedProtocol = normalizedProtocol.ToLowerInvariant();
@@ -381,6 +383,7 @@ namespace VpnBackend.Services
                     "vmess" => BuildVmessXrayConfig(link, address, port, socksPort),
                     "vless" => BuildVlessXrayConfig(link, address, port, socksPort),
                     "trojan" => BuildTrojanXrayConfig(link, address, port, socksPort),
+                    "ss" => BuildShadowsocksXrayConfig(link, socksPort),
                     _ => null
                 };
             }
@@ -534,6 +537,50 @@ namespace VpnBackend.Services
                     }
                 }
             };
+            return JsonSerializer.Serialize(config, JsonOptions);
+        }
+
+        private static string? BuildShadowsocksXrayConfig(string link, int socksPort)
+        {
+            if (!ShadowsocksLinkParser.TryParse(link, out var shadowsocks) ||
+                shadowsocks is null ||
+                !string.IsNullOrWhiteSpace(shadowsocks.Plugin))
+                return null;
+
+            var config = new
+            {
+                log = new { loglevel = "warning" },
+                inbounds = new[]
+                {
+                    new
+                    {
+                        port = socksPort,
+                        protocol = "socks",
+                        settings = new { auth = "noauth", udp = true }
+                    }
+                },
+                outbounds = new[]
+                {
+                    new
+                    {
+                        protocol = "shadowsocks",
+                        settings = new
+                        {
+                            servers = new[]
+                            {
+                                new
+                                {
+                                    address = shadowsocks.Address,
+                                    port = shadowsocks.Port,
+                                    method = shadowsocks.Method,
+                                    password = shadowsocks.Password
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
             return JsonSerializer.Serialize(config, JsonOptions);
         }
 

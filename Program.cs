@@ -641,6 +641,13 @@ static string ApplyConfigDisplayName(string originalLink, string displayName)
         }
     }
 
+    if (originalLink.StartsWith("ss://", StringComparison.OrdinalIgnoreCase))
+    {
+        var fragmentIndex = originalLink.IndexOf('#', StringComparison.Ordinal);
+        var basePart = fragmentIndex >= 0 ? originalLink[..fragmentIndex] : originalLink;
+        return $"{basePart}#{Uri.EscapeDataString(displayName)}";
+    }
+
     if (originalLink.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
         originalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
     {

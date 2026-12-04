@@ -188,6 +188,9 @@ namespace VpnBackend.Services
                 if (link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase))
                     return ParseVmess(link);
 
+                if (link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase))
+                    return ParseShadowsocks(link);
+
                 if (link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
                     return ParseUrlFormat(link);
@@ -198,6 +201,23 @@ namespace VpnBackend.Services
             }
 
             return null;
+        }
+
+        private static VpnNode? ParseShadowsocks(string link)
+        {
+            if (!ShadowsocksLinkParser.TryParse(link, out var shadowsocks) || shadowsocks is null)
+                return null;
+
+            return new VpnNode
+            {
+                Protocol = "ss",
+                OriginalLink = link,
+                Address = shadowsocks.Address,
+                Port = shadowsocks.Port,
+                Name = shadowsocks.Name,
+                DisplayName = shadowsocks.Name,
+                IsAlive = false
+            };
         }
 
         private static VpnNode ParseVmess(string link)
