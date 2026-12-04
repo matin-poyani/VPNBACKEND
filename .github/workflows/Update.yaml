@@ -1,6 +1,9 @@
 name: Update Subscription
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
@@ -56,10 +59,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested }}
-          VPN_SOURCE_CONCURRENCY: '32'
+          VPN_SOURCE_CONCURRENCY: '16'
           VPN_SOURCE_TIMEOUT_SECONDS: '15'
           VPN_SOURCE_MAX_ATTEMPTS: '2'
           VPN_SOURCE_RETRY_BASE_SECONDS: '2'
+          VPN_MIN_SOURCE_COVERAGE: '0.95'
           VPN_HEALTH_CONCURRENCY: '32'
           VPN_GEOIP_CONCURRENCY: '4'
           VPN_RUN_BUDGET_MINUTES: '40'

@@ -99,7 +99,7 @@ static async Task<int> RunCycleAsync(
     var healthChecker = new HealthChecker(
         tcpTimeout: TimeSpan.FromSeconds(2),
         xrayTimeout: TimeSpan.FromSeconds(15));
-    var allNodes = new ConcurrentBag<VpnNode>();
+    var deduplicatedNodesByKey = new ConcurrentDictionary<string, VpnNode>(StringComparer.Ordinal);
     var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var sourceSuccessCount = 0;
@@ -107,6 +107,7 @@ static async Task<int> RunCycleAsync(
     var totalFetchedNodeCount = 0;
     long sourceDownloadMilliseconds = 0;
     long sourceParseMilliseconds = 0;
+    long sourceDeduplicationMilliseconds = 0;
     var sourceTimer = Stopwatch.StartNew();
 
     try
@@ -160,8 +161,11 @@ static async Task<int> RunCycleAsync(
                 {
                     failureRecords.TryRemove(sourceId, out _);
                     successfulSourceIds.TryAdd(sourceId, 0);
+                    var deduplicationTimer = Stopwatch.StartNew();
                     foreach (var node in outcome.Nodes)
-                        allNodes.Add(node);
+                        deduplicatedNodesByKey.TryAdd(node.GetDeduplicationKey(), node);
+                    deduplicationTimer.Stop();
+                    Interlocked.Add(ref sourceDeduplicationMilliseconds, deduplicationTimer.ElapsedMilliseconds);
                     Interlocked.Add(ref totalFetchedNodeCount, outcome.Nodes.Count);
                     Interlocked.Increment(ref sourceSuccessCount);
                 }
@@ -206,6 +210,7 @@ static async Task<int> RunCycleAsync(
     metrics["nodes_fetched"] = totalFetchedNodeCount;
     metrics["source_download_ms"] = sourceDownloadMilliseconds;
     metrics["source_parse_ms"] = sourceParseMilliseconds;
+    metrics["dedup_ms"] = sourceDeduplicationMilliseconds;
     await sourceStore.SaveAsync(failureRecords.Values, CancellationToken.None);
     Console.WriteLine(
         $"[Metrics] sources elapsed={sourceTimer.ElapsedMilliseconds}ms total={sourceUrls.Count} " +
@@ -215,24 +220,24 @@ static async Task<int> RunCycleAsync(
     var sourceSuccessRatio = sourceUrls.Count == 0
         ? 0
         : (double)sourceSuccessCount / sourceUrls.Count;
-    if (sourceUrls.Count == 0 || sourceSuccessCount != sourceUrls.Count ||
-        sourceSkippedCount > 0 || failureRecords.Count > 0)
+    if (sourceUrls.Count == 0 || sourceSuccessRatio < options.MinimumSourceCoverage)
     {
         Console.WriteLine(
-            $"[Quality Gate] Source coverage {sourceSuccessRatio:P2} is incomplete; outputs and Telegram are unchanged.");
+            $"[Quality Gate] Source coverage {sourceSuccessRatio:P2} is below the required " +
+            $"{options.MinimumSourceCoverage:P2}; outputs and Telegram are unchanged.");
         totalTimer.Stop();
         metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
         await WriteRunMarkerAsync(false, "source-coverage-incomplete", metrics);
         return 1;
     }
 
+    if (sourceSkippedCount > 0 || failureRecords.Count > 0)
+        Console.WriteLine("[Sources] Continuing with recorded unavailable sources; output quality gates remain active.");
+
     var dedupTimer = Stopwatch.StartNew();
-    var deduplicatedNodes = allNodes
-        .GroupBy(node => node.GetDeduplicationKey(), StringComparer.Ordinal)
-        .Select(group => group.First())
-        .ToList();
+    var deduplicatedNodes = deduplicatedNodesByKey.Values.ToList();
     dedupTimer.Stop();
-    metrics["dedup_ms"] = dedupTimer.ElapsedMilliseconds;
+    metrics["dedup_ms"] += dedupTimer.ElapsedMilliseconds;
     metrics["nodes_deduplicated"] = deduplicatedNodes.Count;
 
     Console.WriteLine($"\n✓ کل کانفیگ‌ها: {deduplicatedNodes.Count}\n");
