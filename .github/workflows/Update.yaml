@@ -94,6 +94,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "بدون تغییر"
           else
+            if ! git diff --quiet; then
+              echo "Stashing unstaged runner-generated changes before rebasing."
+              git stash push --keep-index -m "runner-generated changes"
+            fi
             git commit -m "chore: update subscription [skip ci]"
             for attempt in 1 2 3; do
               git fetch origin main
