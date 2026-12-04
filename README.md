@@ -32,10 +32,10 @@ dotnet run
 The workflow in `.github/workflows/Update.yaml`:
 
 - installs Xray
-- runs the updater
-- writes the output files
-- commits and pushes only when the result actually changes
-- runs every five minutes; `workflow_dispatch` runs it on demand
+- runs the updater with bounded source and health-check concurrency and a 40-minute internal budget
+- commits subscription outputs only when source coverage and output-quality checks pass; failed-source retry state can be committed separately
+- runs hourly; `workflow_dispatch` runs it on demand
+- persists failed-source retry state in `failed-sources.json`; incomplete runs retain the last valid subscription files
 
 ### Telegram setup
 
@@ -44,11 +44,12 @@ Automatic publishing is enabled when these repository Actions secrets are config
 - `TELEGRAM_BOT_TOKEN` → bot token from BotFather
 - `TELEGRAM_CHAT_ID` → public channel username such as `@vpn_free_iranin`, or the numeric chat ID for a private channel
 
-Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted as individual name-and-link messages, configs already in the channel are not reposted, and configs that fail validation in a later run are deleted. The previous run's summary and subscription files are replaced, and no separate names-only server list is posted. If subscriptions were fetched and tested but none pass validation, the channel's tracked config messages are deleted. If no configs can be fetched at all, the run preserves the existing output and channel messages.
+Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted as individual name-and-link messages, configs already in the channel are not reposted, and configs that fail validation in a later run are deleted. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
 
 ## Files
 
 - `urls.txt` → input subscription sources
+- `failed-sources.json` → source failure classification and retry schedule (source URLs are represented by hashes)
 - `my-sub.txt` → final Base64 subscription
 - `valid-servers.txt` → readable healthy server list
 - `.telegram-message-ids.json` → config fingerprints and Telegram message IDs used to avoid reposts and delete configs that later fail validation

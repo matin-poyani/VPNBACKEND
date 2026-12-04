@@ -1,16 +1,18 @@
 using System;
 using System.Collections.Generic;
+using System.Collections.Concurrent;
 using System.Net.Http;
 using System.Text.Json;
+using System.Threading;
 using System.Threading.Tasks;
 using VpnBackend.Models;
 
 namespace VpnBackend.Services
 {
-    public class GeoIPService
+    public sealed class GeoIPService : IDisposable
     {
         private readonly HttpClient _http;
-        private readonly Dictionary<string, (string country, string code)> _cache = new();
+        private readonly ConcurrentDictionary<string, (string country, string code)> _cache = new();
 
         private static readonly Dictionary<string, string> CountryFlags = new()
         {
@@ -28,24 +30,18 @@ namespace VpnBackend.Services
             _http = new HttpClient { Timeout = TimeSpan.FromSeconds(5) };
         }
 
-        public async Task EnrichAsync(VpnNode node)
+        public async Task EnrichAsync(VpnNode node, CancellationToken cancellationToken = default)
         {
-            Console.WriteLine($"[GeoIP Debug] شروع enrich برای {node.Address}:{node.Port}");
-
             if (_cache.TryGetValue(node.Address, out var cached))
             {
-                node.Country = cached.country;
-                node.CountryCode = cached.code;
-                node.CountryFlag = GetFlag(cached.code);
-                Console.WriteLine($"[GeoIP Debug] نتیجه از cache: {cached.country} ({cached.code})");
+                ApplyLocation(node, cached);
                 return;
             }
 
             try
             {
                 var url = $"http://ip-api.com/json/{node.Address}";
-                Console.WriteLine($"[GeoIP Debug] درخواست به {url}");
-                var response = await _http.GetAsync(url);
+                using var response = await _http.GetAsync(url, cancellationToken);
 
                 if (!response.IsSuccessStatusCode)
                 {
@@ -53,30 +49,47 @@ namespace VpnBackend.Services
                     return;
                 }
 
-                var json = await response.Content.ReadAsStringAsync();
-                var doc = JsonDocument.Parse(json);
+                var json = await response.Content.ReadAsStringAsync(cancellationToken);
+                using var doc = JsonDocument.Parse(json);
                 var root = doc.RootElement;
 
                 if (root.GetProperty("status").GetString() != "success")
                 {
-                    Console.WriteLine($"[GeoIP Warning] GeoIP status success نبود برای {node.Address}: {json}");
+                    Console.WriteLine($"[GeoIP Warning] GeoIP returned a non-success status for {node.Address}.");
                     return;
                 }
 
                 var country = root.GetProperty("country").GetString() ?? "Unknown";
                 var code = root.GetProperty("countryCode").GetString() ?? "";
 
-                node.Country = country;
-                node.CountryCode = code;
-                node.CountryFlag = GetFlag(code);
-
-                _cache[node.Address] = (country, code);
-                Console.WriteLine($"[GeoIP Debug] ذخیره شد: {node.Address} -> {country} ({code})");
+                var location = _cache.GetOrAdd(node.Address, (country, code));
+                ApplyLocation(node, location);
             }
-            catch (Exception ex)
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
             {
-                Console.WriteLine($"[GeoIP Error] EnrichAsync برای {node.Address} شکست خورد: {ex.Message}");
+                throw;
             }
+            catch (OperationCanceledException)
+            {
+                Console.WriteLine($"[GeoIP Warning] Request timed out for {node.Address}.");
+            }
+            catch (HttpRequestException ex)
+            {
+                Console.WriteLine($"[GeoIP Error] Request failed for {node.Address}: {ex.GetType().Name}");
+            }
+            catch (Exception ex) when (ex is JsonException or InvalidOperationException or KeyNotFoundException)
+            {
+                Console.WriteLine($"[GeoIP Error] Invalid response for {node.Address}.");
+            }
+        }
+
+        public void Dispose() => _http.Dispose();
+
+        private static void ApplyLocation(VpnNode node, (string country, string code) location)
+        {
+            node.Country = location.country;
+            node.CountryCode = location.code;
+            node.CountryFlag = GetFlag(location.code);
         }
 
         private static string GetFlag(string countryCode) =>

@@ -1,3 +1,5 @@
+using System.Collections.Concurrent;
+using System.Diagnostics;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
@@ -27,137 +29,348 @@ Console.WriteLine("╔═══════════════════�
 Console.WriteLine("║   VPN Subscription Updater Started     ║");
 Console.WriteLine("╚════════════════════════════════════════╝\n");
 
-await RunCycleAsync(channelHandle, publishAllTested);
-return 0;
-
-static async Task RunCycleAsync(string channelHandle, bool publishAllTested)
+var updaterOptions = new UpdaterOptions();
+using var stopSource = new CancellationTokenSource();
+Console.CancelKeyPress += (_, eventArgs) =>
 {
-    var httpClient = CreateHttpClient(TimeSpan.FromSeconds(30));
-    var parser = new SubscriptionParser(httpClient);
-    var geoService = new GeoIPService();
-    var healthChecker = new HealthChecker();
-    var allNodes = new List<VpnNode>();
-    var healthyNodes = new List<VpnNode>();
+    eventArgs.Cancel = true;
+    stopSource.Cancel();
+};
+using var budgetSource = new CancellationTokenSource(
+    TimeSpan.FromMinutes(updaterOptions.RunBudgetMinutes));
+using var cycleSource = CancellationTokenSource.CreateLinkedTokenSource(
+    stopSource.Token, budgetSource.Token);
+
+return await RunCycleAsync(channelHandle, publishAllTested, updaterOptions, cycleSource.Token);
+
+static async Task<int> RunCycleAsync(
+    string channelHandle,
+    bool publishAllTested,
+    UpdaterOptions options,
+    CancellationToken cancellationToken)
+{
+    var totalTimer = Stopwatch.StartNew();
+    var metrics = new Dictionary<string, long>(StringComparer.Ordinal);
+    var sourceStore = new SourceRetryStateStore();
+    var failureRecords = new ConcurrentDictionary<string, FailedSourceRecord>(StringComparer.Ordinal);
+    await WriteRunMarkerAsync(false, "running", metrics);
 
     if (!File.Exists("urls.txt"))
     {
         Console.WriteLine("✗ فایل urls.txt پیدا نشد.");
-        return;
+        await WriteRunMarkerAsync(false, "missing-sources-file", metrics);
+        return 1;
     }
 
-    var sourceUrls = (await File.ReadAllLinesAsync("urls.txt"))
-        .Where(line => !string.IsNullOrWhiteSpace(line) && !line.StartsWith("#"))
+    var sourceUrls = (await File.ReadAllLinesAsync("urls.txt", cancellationToken))
+        .Select(line => line.Trim())
+        .Where(line => line.Length > 0 && !line.StartsWith("#", StringComparison.Ordinal))
+        .Distinct(StringComparer.Ordinal)
         .ToList();
 
     Console.WriteLine($"📡 خواندن {sourceUrls.Count} لینک منبع...\n");
-
-    using var sourceFetchSlots = new SemaphoreSlim(32);
-    var completedSourceCount = 0;
-    var sourceTasks = sourceUrls.Select(async url =>
+    Dictionary<string, FailedSourceRecord> previousFailures;
+    try
     {
-        await sourceFetchSlots.WaitAsync();
-        try
-        {
-            return await parser.ParseSubscriptionAsync(url);
-        }
-        catch (Exception ex)
-        {
-            Console.WriteLine($"[Source Error] Failed to fetch subscription: {ex.Message}");
-            return new List<VpnNode>();
-        }
-        finally
-        {
-            sourceFetchSlots.Release();
-            var completed = Interlocked.Increment(ref completedSourceCount);
-            if (completed % 100 == 0 || completed == sourceUrls.Count)
-                Console.WriteLine($"[Sources] Fetched {completed}/{sourceUrls.Count} subscriptions.");
-        }
-    }).ToArray();
-    var sourceResults = await Task.WhenAll(sourceTasks);
-    var sourceCount = 0;
-    foreach (var urlNodes in sourceResults)
+        previousFailures = await sourceStore.LoadAsync(cancellationToken);
+    }
+    catch (Exception ex) when (ex is IOException or JsonException)
     {
-        if (urlNodes.Count == 0)
-            continue;
-
-        allNodes.AddRange(urlNodes);
-        sourceCount++;
+        Console.WriteLine($"[State Error] Failed-source state cannot be read ({ex.GetType().Name}); outputs are preserved.");
+        await WriteRunMarkerAsync(false, "invalid-source-state", metrics);
+        return 1;
     }
 
-    allNodes = allNodes
+    foreach (var failure in previousFailures.Values)
+        failureRecords.TryAdd(failure.SourceId, failure);
+
+    var activeSourceIds = sourceUrls
+        .Select(SourceRetryStateStore.GetSourceId)
+        .ToHashSet(StringComparer.Ordinal);
+    foreach (var oldFailure in failureRecords.Keys)
+    {
+        if (!activeSourceIds.Contains(oldFailure))
+            failureRecords.TryRemove(oldFailure, out _);
+    }
+
+    using var httpClient = CreateHttpClient(Timeout.InfiniteTimeSpan);
+    var parser = new SubscriptionParser(httpClient);
+    using var geoService = new GeoIPService();
+    var healthChecker = new HealthChecker(
+        tcpTimeout: TimeSpan.FromSeconds(2),
+        xrayTimeout: TimeSpan.FromSeconds(15));
+    var allNodes = new ConcurrentBag<VpnNode>();
+    var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+    var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+    var sourceSuccessCount = 0;
+    var sourceSkippedCount = 0;
+    var totalFetchedNodeCount = 0;
+    long sourceDownloadMilliseconds = 0;
+    long sourceParseMilliseconds = 0;
+    var sourceTimer = Stopwatch.StartNew();
+
+    try
+    {
+        await Parallel.ForEachAsync(
+            sourceUrls,
+            new ParallelOptions
+            {
+                MaxDegreeOfParallelism = options.SourceConcurrency,
+                CancellationToken = cancellationToken
+            },
+            async (url, token) =>
+            {
+                var sourceId = SourceRetryStateStore.GetSourceId(url);
+                completedSourceIds.TryAdd(sourceId, 0);
+
+                if (failureRecords.TryGetValue(sourceId, out var previousFailure) &&
+                    previousFailure.NextRetryAtUtc > DateTimeOffset.UtcNow)
+                {
+                    Interlocked.Increment(ref sourceSkippedCount);
+                    Console.WriteLine($"[Sources] {sourceId} deferred until {previousFailure.NextRetryAtUtc:O}.");
+                    return;
+                }
+
+                SubscriptionFetchOutcome? outcome = null;
+                var attempt = 0;
+                while (attempt < options.SourceMaxAttempts)
+                {
+                    token.ThrowIfCancellationRequested();
+                    attempt++;
+                    outcome = await parser.ParseSubscriptionDetailedAsync(
+                        url, TimeSpan.FromSeconds(options.SourceTimeoutSeconds), token);
+                    Interlocked.Add(ref sourceDownloadMilliseconds, outcome.DownloadMilliseconds);
+                    Interlocked.Add(ref sourceParseMilliseconds, outcome.ParseMilliseconds);
+                    if (outcome.Succeeded)
+                        break;
+
+                    if (!IsTransientSourceFailure(outcome.FailureType!.Value) ||
+                        attempt >= options.SourceMaxAttempts)
+                        break;
+
+                    var retryDelay = GetRetryDelay(attempt, options.SourceRetryBaseSeconds);
+                    Console.WriteLine($"[Sources] {sourceId} transient {outcome.ErrorCode}; retrying after {retryDelay.TotalSeconds:F1}s.");
+                    await Task.Delay(retryDelay, token);
+                }
+
+                if (outcome is null)
+                    throw new InvalidOperationException("Source fetch completed without a result.");
+
+                if (outcome.Succeeded)
+                {
+                    failureRecords.TryRemove(sourceId, out _);
+                    successfulSourceIds.TryAdd(sourceId, 0);
+                    foreach (var node in outcome.Nodes)
+                        allNodes.Add(node);
+                    Interlocked.Add(ref totalFetchedNodeCount, outcome.Nodes.Count);
+                    Interlocked.Increment(ref sourceSuccessCount);
+                }
+                else
+                {
+                    var now = DateTimeOffset.UtcNow;
+                    var firstFailure = failureRecords.TryGetValue(sourceId, out var previous)
+                        ? previous.FirstFailedAtUtc
+                        : now;
+                    var attemptTotal = (previous?.AttemptCount ?? 0) + attempt;
+                    var nextRetry = now.Add(GetNextRetryDelay(outcome.FailureType!.Value, attemptTotal));
+                    failureRecords[sourceId] = new FailedSourceRecord(
+                        sourceId,
+                        outcome.FailureType.Value,
+                        attemptTotal,
+                        firstFailure,
+                        now,
+                        nextRetry,
+                        outcome.ErrorCode);
+                    Console.WriteLine($"[Sources] {sourceId} failed ({outcome.FailureType}, {outcome.ErrorCode}); retry due {nextRetry:O}.");
+                }
+            });
+    }
+    catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+    {
+        MarkUnprocessedSourcesForRetry(sourceUrls, successfulSourceIds.Keys, failureRecords);
+        await sourceStore.SaveAsync(failureRecords.Values, CancellationToken.None);
+        sourceTimer.Stop();
+        metrics["source_ms"] = sourceTimer.ElapsedMilliseconds;
+        metrics["sources_completed"] = completedSourceIds.Count;
+        metrics["sources_total"] = sourceUrls.Count;
+        Console.WriteLine("[Run] Time budget or cancellation reached during source collection; previous outputs remain unchanged.");
+        await WriteRunMarkerAsync(false, "source-stage-incomplete", metrics);
+        return 1;
+    }
+
+    sourceTimer.Stop();
+    metrics["source_ms"] = sourceTimer.ElapsedMilliseconds;
+    metrics["sources_completed"] = sourceSuccessCount + sourceSkippedCount;
+    metrics["sources_total"] = sourceUrls.Count;
+    metrics["sources_failed"] = failureRecords.Count;
+    metrics["nodes_fetched"] = totalFetchedNodeCount;
+    metrics["source_download_ms"] = sourceDownloadMilliseconds;
+    metrics["source_parse_ms"] = sourceParseMilliseconds;
+    await sourceStore.SaveAsync(failureRecords.Values, CancellationToken.None);
+    Console.WriteLine(
+        $"[Metrics] sources elapsed={sourceTimer.ElapsedMilliseconds}ms total={sourceUrls.Count} " +
+        $"download={sourceDownloadMilliseconds}ms parse={sourceParseMilliseconds}ms " +
+        $"success={sourceSuccessCount} skipped={sourceSkippedCount} failed={failureRecords.Count} nodes={totalFetchedNodeCount}");
+
+    var sourceSuccessRatio = sourceUrls.Count == 0
+        ? 0
+        : (double)sourceSuccessCount / sourceUrls.Count;
+    if (sourceUrls.Count == 0 || sourceSuccessCount != sourceUrls.Count ||
+        sourceSkippedCount > 0 || failureRecords.Count > 0)
+    {
+        Console.WriteLine(
+            $"[Quality Gate] Source coverage {sourceSuccessRatio:P2} is incomplete; outputs and Telegram are unchanged.");
+        totalTimer.Stop();
+        metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+        await WriteRunMarkerAsync(false, "source-coverage-incomplete", metrics);
+        return 1;
+    }
+
+    var dedupTimer = Stopwatch.StartNew();
+    var deduplicatedNodes = allNodes
         .GroupBy(node => node.GetDeduplicationKey(), StringComparer.Ordinal)
         .Select(group => group.First())
         .ToList();
+    dedupTimer.Stop();
+    metrics["dedup_ms"] = dedupTimer.ElapsedMilliseconds;
+    metrics["nodes_deduplicated"] = deduplicatedNodes.Count;
 
-    Console.WriteLine($"\n✓ کل کانفیگ‌ها: {allNodes.Count}\n");
+    Console.WriteLine($"\n✓ کل کانفیگ‌ها: {deduplicatedNodes.Count}\n");
 
-    if (allNodes.Count == 0)
+    if (deduplicatedNodes.Count == 0)
     {
         Console.WriteLine("✗ کانفیگی استخراج نشد.");
-        return;
+        await WriteRunMarkerAsync(false, "no-configurations", metrics);
+        return 1;
     }
 
-    Console.WriteLine($"🔍 تست {allNodes.Count} کانفیگ...\n");
-
-    using var healthCheckSlots = new SemaphoreSlim(24);
-    var testTasks = allNodes.Select(async node =>
+    Console.WriteLine($"🔍 تست {deduplicatedNodes.Count} کانفیگ...\n");
+    var healthyNodes = new ConcurrentBag<VpnNode>();
+    var healthTimer = Stopwatch.StartNew();
+    var completedHealthChecks = 0;
+    try
     {
-        await healthCheckSlots.WaitAsync();
-        try
-        {
-            var (isAlive, ping) = await healthChecker.CheckNodeAsync(node.Address, node.Port, node.OriginalLink, node.Protocol);
-            node.IsAlive = isAlive;
-            node.PingMs = ping;
-            node.PingType = "Xray RTT";
-            if (!isAlive)
-                return;
-
-            lock (healthyNodes)
+        await Parallel.ForEachAsync(
+            deduplicatedNodes,
+            new ParallelOptions
             {
-                healthyNodes.Add(node);
-            }
-        }
-        finally
-        {
-            healthCheckSlots.Release();
-        }
-    }).ToList();
+                MaxDegreeOfParallelism = options.HealthConcurrency,
+                CancellationToken = cancellationToken
+            },
+            async (node, token) =>
+            {
+                var (isAlive, ping) = await healthChecker.CheckNodeAsync(
+                    node.Address, node.Port, node.OriginalLink, node.Protocol, token);
+                node.IsAlive = isAlive;
+                node.PingMs = ping;
+                node.PingType = "Xray RTT";
+                if (isAlive)
+                    healthyNodes.Add(node);
 
-    await Task.WhenAll(testTasks);
+                var completed = Interlocked.Increment(ref completedHealthChecks);
+                if (completed % 500 == 0 || completed == deduplicatedNodes.Count)
+                    Console.WriteLine($"[Health] checked {completed}/{deduplicatedNodes.Count}, healthy={healthyNodes.Count}.");
+            });
+    }
+    catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+    {
+        healthTimer.Stop();
+        metrics["health_ms"] = healthTimer.ElapsedMilliseconds;
+        metrics["health_completed"] = completedHealthChecks;
+        metrics["health_total"] = deduplicatedNodes.Count;
+        Console.WriteLine("[Run] Time budget or cancellation reached during health checks; previous outputs remain unchanged.");
+        totalTimer.Stop();
+        metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+        await WriteRunMarkerAsync(false, "health-stage-incomplete", metrics);
+        return 1;
+    }
 
-    if (healthyNodes.Count == 0)
+    healthTimer.Stop();
+    metrics["health_ms"] = healthTimer.ElapsedMilliseconds;
+    metrics["health_completed"] = completedHealthChecks;
+    metrics["health_total"] = deduplicatedNodes.Count;
+    metrics["healthy_nodes"] = healthyNodes.Count;
+    var healthMetrics = healthChecker.GetMetrics();
+    metrics["tcp_checks"] = healthMetrics.TcpChecks;
+    metrics["tcp_elapsed_ms"] = healthMetrics.TcpElapsedMilliseconds;
+    metrics["xray_checks"] = healthMetrics.XrayChecks;
+    metrics["xray_elapsed_ms"] = healthMetrics.XrayElapsedMilliseconds;
+    metrics["xray_successes"] = healthMetrics.XraySuccesses;
+    Console.WriteLine(
+        $"[Metrics] health elapsed={healthTimer.ElapsedMilliseconds}ms checked={completedHealthChecks} " +
+        $"total={deduplicatedNodes.Count} healthy={healthyNodes.Count} " +
+        $"tcp={healthMetrics.TcpChecks}/{healthMetrics.TcpElapsedMilliseconds}ms " +
+        $"xray={healthMetrics.XrayChecks}/{healthMetrics.XrayElapsedMilliseconds}ms " +
+        $"xrayOk={healthMetrics.XraySuccesses}");
+
+    var previousHealthyCount = ReadPreviousHealthyCount("valid-servers.txt");
+    if (healthyNodes.IsEmpty ||
+        (previousHealthyCount > 0 &&
+         (double)healthyNodes.Count / previousHealthyCount < options.MinimumHealthyNodeRatio))
     {
-        Console.WriteLine("✗ هیچ کانفیگی از آزمون کامل TCP + Xray عبور نکرد؛ خروجی خالی می‌شود و کانفیگ‌های قبلی از کانال حذف خواهند شد.");
+        Console.WriteLine("[Quality Gate] Healthy-node count is zero or unexpectedly degraded; previous outputs are unchanged.");
+        totalTimer.Stop();
+        metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+        await WriteRunMarkerAsync(false, "healthy-node-count-degraded", metrics);
+        return 1;
     }
-    else
+
+    var geoTimer = Stopwatch.StartNew();
+    var addressGroups = healthyNodes
+        .GroupBy(node => node.Address, StringComparer.OrdinalIgnoreCase)
+        .ToList();
+    try
     {
-        Console.WriteLine($"\n🌍 گرفتن لوکیشن سرورها...\n");
+        await Parallel.ForEachAsync(
+            addressGroups,
+            new ParallelOptions
+            {
+                MaxDegreeOfParallelism = options.GeoIpConcurrency,
+                CancellationToken = cancellationToken
+            },
+            async (group, token) =>
+            {
+                var first = group.First();
+                await geoService.EnrichAsync(first, token);
+                foreach (var node in group)
+                {
+                    node.Country = first.Country;
+                    node.CountryCode = first.CountryCode;
+                    node.CountryFlag = first.CountryFlag;
+                }
+            });
     }
+    catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+    {
+        geoTimer.Stop();
+        metrics["geoip_ms"] = geoTimer.ElapsedMilliseconds;
+        Console.WriteLine("[Run] Time budget or cancellation reached during GeoIP enrichment; previous outputs remain unchanged.");
+        totalTimer.Stop();
+        metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+        await WriteRunMarkerAsync(false, "geoip-stage-incomplete", metrics);
+        return 1;
+    }
+    geoTimer.Stop();
+    metrics["geoip_ms"] = geoTimer.ElapsedMilliseconds;
 
     foreach (var node in healthyNodes)
     {
-        await geoService.EnrichAsync(node);
         node.TelegramChannelHandle = channelHandle;
         node.PingType = "Xray RTT";
         node.DisplayName = node.BuildTelegramLabel(channelHandle);
         node.Name = node.DisplayName;
         node.OriginalLink = ApplyConfigDisplayName(node.OriginalLink, node.DisplayName);
-        await Task.Delay(100);
     }
 
     var ordered = healthyNodes
         .OrderBy(n => n.PingMs)
         .ToList();
-
     var finalSubscription = string.Join("\n", ordered.Select(n => n.OriginalLink));
-    await File.WriteAllTextAsync("my-sub.txt", Convert.ToBase64String(Encoding.UTF8.GetBytes(finalSubscription)));
-
     var text = new StringBuilder();
     text.AppendLine($"تعداد: {ordered.Count}");
     text.AppendLine($"آپدیت: {DateTime.UtcNow:yyyy-MM-dd HH:mm} UTC");
     text.AppendLine(new string('=', 80));
     text.AppendLine();
-
     for (var i = 0; i < ordered.Count; i++)
     {
         var node = ordered[i];
@@ -165,44 +378,238 @@ static async Task RunCycleAsync(string channelHandle, bool publishAllTested)
         text.AppendLine($"   {node.OriginalLink}\n");
     }
 
-    await File.WriteAllTextAsync("valid-servers.txt", text.ToString());
-    Console.WriteLine("✓ نوشته شد: my-sub.txt, valid-servers.txt\n");
+    var outputTimer = Stopwatch.StartNew();
+    await WriteOutputFilesAtomicallyAsync(
+        Convert.ToBase64String(Encoding.UTF8.GetBytes(finalSubscription)),
+        text.ToString(),
+        cancellationToken);
+    outputTimer.Stop();
+    metrics["output_ms"] = outputTimer.ElapsedMilliseconds;
+    metrics["output_nodes"] = ordered.Count;
+    totalTimer.Stop();
+    metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+    await WriteRunMarkerAsync(true, "publishable", metrics);
 
-    Console.WriteLine("════════════════════════════════════════");
-    Console.WriteLine($"منابع: {sourceCount} | کل: {allNodes.Count} | سالم: {healthyNodes.Count}");
-    Console.WriteLine($"[Telegram] وضعیت کانال: {(TelegramConfig.UsesUsernameChatId ? "username" : (TelegramConfig.UsesNumericChatId ? "numeric" : "not-set"))}");
-    Console.WriteLine("════════════════════════════════════════\n");
+    Console.WriteLine("✓ نوشته شد: my-sub.txt, valid-servers.txt");
+    Console.WriteLine(
+        $"[Metrics] dedup={deduplicatedNodes.Count} healthy={ordered.Count} " +
+        $"sources={sourceSuccessCount}/{sourceUrls.Count} total={totalTimer.ElapsedMilliseconds}ms");
 
-    var telegramToken = TelegramConfig.Token;
     var notifier = new TelegramNotifier(
-        telegramToken,
+        TelegramConfig.Token,
         TelegramConfig.ChatId,
         TelegramConfig.ChannelHandle,
         TelegramConfig.SubscriptionUrl);
-
     if (notifier.IsConfigured)
     {
-        if (await notifier.VerifyAsync())
+        var telegramTimer = Stopwatch.StartNew();
+        if (!await notifier.VerifyAsync(cancellationToken))
         {
-            Console.WriteLine("[Telegram] ارسال واقعی به کانال شروع شد...");
-            var nodesToPublish = publishAllTested ? allNodes : ordered;
-            var published = await notifier.PublishAsync(
-                nodesToPublish,
-                includeHealthStatus: publishAllTested);
-            Console.WriteLine("\n════════════════════════════════════════");
-            Console.WriteLine(published ? "✓ انتشار موفق" : "✗ انتشار کامل نشد");
+            telegramTimer.Stop();
+            metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
+            await WriteRunMarkerAsync(true, "telegram-verification-failed", metrics);
+            Console.WriteLine("[Telegram] Verification failed; valid output files are retained.");
+            return 1;
         }
-        else
+
+        Console.WriteLine("[Telegram] Publication started...");
+        var nodesToPublish = publishAllTested ? deduplicatedNodes : ordered;
+        var published = await notifier.PublishAsync(
+            nodesToPublish,
+            cancellationToken,
+            includeHealthStatus: publishAllTested);
+        telegramTimer.Stop();
+        metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
+        if (!published)
         {
-            Console.WriteLine("\n════════════════════════════════════════");
-            Console.WriteLine("✗ انتشار انجام نشد؛ اتصال، توکن، Chat ID و دسترسی ادمین ربات را بررسی کنید.");
+            await WriteRunMarkerAsync(true, "telegram-publication-incomplete", metrics);
+            Console.WriteLine("[Telegram] Publication was incomplete; output files remain valid and are commit-eligible.");
+            return 1;
         }
+        await WriteRunMarkerAsync(true, "complete", metrics);
     }
     else
     {
-        Console.WriteLine("\n════════════════════════════════════════");
-        Console.WriteLine("✓ اتمام (بدون ارسال تلگرام — Token/ChatId تنظیم نشده است)");
+        Console.WriteLine("[Telegram] Not configured; valid output files are ready.");
     }
+
+    Console.WriteLine(
+        $"[Metrics] source={metrics["source_ms"]}ms dedup={metrics["dedup_ms"]}ms " +
+        $"health={metrics["health_ms"]}ms geoip={metrics["geoip_ms"]}ms " +
+        $"output={metrics["output_ms"]}ms total={metrics["total_ms"]}ms");
+    return 0;
+}
+
+static bool IsTransientSourceFailure(SourceFailureType failureType) =>
+    failureType is SourceFailureType.Timeout or
+        SourceFailureType.Network or
+        SourceFailureType.HttpTransient or
+        SourceFailureType.RunBudgetExceeded;
+
+static TimeSpan GetRetryDelay(int attempt, int baseDelaySeconds)
+{
+    var exponentialSeconds = Math.Min(30, baseDelaySeconds * Math.Pow(2, attempt - 1));
+    var jitter = Random.Shared.NextDouble() * 0.5 + 0.75;
+    return TimeSpan.FromSeconds(exponentialSeconds * jitter);
+}
+
+static TimeSpan GetNextRetryDelay(SourceFailureType failureType, int attempt)
+{
+    var maxSeconds = 3600;
+    var baseSeconds = IsTransientSourceFailure(failureType) ? 60 : 3600;
+    var exponentialSeconds = Math.Min(maxSeconds, baseSeconds * Math.Pow(2, Math.Min(attempt - 1, 10)));
+    var jitter = Random.Shared.NextDouble() * 0.5 + 0.75;
+    return TimeSpan.FromSeconds(Math.Min(maxSeconds, exponentialSeconds * jitter));
+}
+
+static void MarkUnprocessedSourcesForRetry(
+    IEnumerable<string> sources,
+    IEnumerable<string> successfulSourceIds,
+    ConcurrentDictionary<string, FailedSourceRecord> failures)
+{
+    var successfulIds = successfulSourceIds.ToHashSet(StringComparer.Ordinal);
+    var now = DateTimeOffset.UtcNow;
+
+    foreach (var sourceUrl in sources)
+    {
+        var sourceId = SourceRetryStateStore.GetSourceId(sourceUrl);
+        if (successfulIds.Contains(sourceId) || failures.ContainsKey(sourceId))
+            continue;
+
+        var previous = failures.TryGetValue(sourceId, out var existing) ? existing : null;
+        failures[sourceId] = new FailedSourceRecord(
+            sourceId,
+            SourceFailureType.RunBudgetExceeded,
+            previous?.AttemptCount ?? 0,
+            previous?.FirstFailedAtUtc ?? now,
+            now,
+            now.AddMinutes(10),
+            "RunBudgetExceeded");
+    }
+}
+
+static int ReadPreviousHealthyCount(string path)
+{
+    if (!File.Exists(path))
+        return 0;
+
+    var firstLine = File.ReadLines(path).FirstOrDefault();
+    if (firstLine is null)
+        return 0;
+
+    var separator = firstLine.IndexOf(':');
+    return separator >= 0 &&
+           int.TryParse(firstLine[(separator + 1)..].Trim(), out var count)
+        ? count
+        : 0;
+}
+
+static async Task WriteOutputFilesAtomicallyAsync(
+    string subscription,
+    string serverList,
+    CancellationToken cancellationToken)
+{
+    const string subscriptionPath = "my-sub.txt";
+    const string serverListPath = "valid-servers.txt";
+    var subscriptionTemp = subscriptionPath + ".tmp";
+    var serverListTemp = serverListPath + ".tmp";
+    var subscriptionBackup = subscriptionPath + ".bak";
+    var serverListBackup = serverListPath + ".bak";
+    var subscriptionExisted = File.Exists(subscriptionPath);
+    var serverListExisted = File.Exists(serverListPath);
+    var preserveBackups = false;
+
+    try
+    {
+        await File.WriteAllTextAsync(subscriptionTemp, subscription, cancellationToken);
+        await File.WriteAllTextAsync(serverListTemp, serverList, cancellationToken);
+        if (subscriptionExisted)
+            File.Copy(subscriptionPath, subscriptionBackup, overwrite: true);
+        if (serverListExisted)
+            File.Copy(serverListPath, serverListBackup, overwrite: true);
+
+        cancellationToken.ThrowIfCancellationRequested();
+        File.Move(subscriptionTemp, subscriptionPath, overwrite: true);
+        File.Move(serverListTemp, serverListPath, overwrite: true);
+    }
+    catch (Exception publishException)
+    {
+        try
+        {
+            RestoreFile(subscriptionPath, subscriptionBackup, subscriptionExisted);
+            RestoreFile(serverListPath, serverListBackup, serverListExisted);
+        }
+        catch (Exception restoreException)
+        {
+            preserveBackups = true;
+            throw new AggregateException(
+                "Output publication failed and rollback could not restore every previous file; backup files were retained.",
+                publishException,
+                restoreException);
+        }
+
+        throw;
+    }
+    finally
+    {
+        TryDelete(subscriptionTemp);
+        TryDelete(serverListTemp);
+        if (!preserveBackups)
+        {
+            TryDelete(subscriptionBackup);
+            TryDelete(serverListBackup);
+        }
+    }
+}
+
+static void RestoreFile(string path, string backupPath, bool existed)
+{
+    if (existed && File.Exists(backupPath))
+        File.Copy(backupPath, path, overwrite: true);
+    else if (!existed)
+        TryDelete(path);
+}
+
+static void TryDelete(string path)
+{
+    try
+    {
+        if (File.Exists(path))
+            File.Delete(path);
+    }
+    catch (IOException ex)
+    {
+        Console.WriteLine($"[Cleanup Warning] Failed to remove temporary output ({ex.GetType().Name}).");
+    }
+    catch (UnauthorizedAccessException ex)
+    {
+        Console.WriteLine($"[Cleanup Warning] Failed to remove temporary output ({ex.GetType().Name}).");
+    }
+}
+
+static async Task WriteRunMarkerAsync(
+    bool publishable,
+    string status,
+    IReadOnlyDictionary<string, long> metrics)
+{
+    const string markerPath = ".updater-result.json";
+    var temporaryPath = markerPath + ".tmp";
+    var result = new
+    {
+        publishable,
+        status,
+        completedAtUtc = DateTimeOffset.UtcNow,
+        metrics
+    };
+
+    await using (var stream = new FileStream(
+        temporaryPath, FileMode.Create, FileAccess.Write, FileShare.None, 4096, useAsync: true))
+    {
+        await JsonSerializer.SerializeAsync(stream, result, new JsonSerializerOptions { WriteIndented = true });
+        await stream.FlushAsync();
+    }
+
+    File.Move(temporaryPath, markerPath, overwrite: true);
 }
 
 static string ApplyConfigDisplayName(string originalLink, string displayName)
@@ -303,7 +710,7 @@ static async Task RunTelegramSmokeTestAsync()
     }
     catch (Exception ex)
     {
-        Console.WriteLine($"[Telegram] Smoke test failed: {ex.Message}");
+        Console.WriteLine($"[Telegram] Smoke test failed: {ex.GetType().Name}");
         Console.WriteLine($"[Telegram] Expected numeric chat ID or a resolvable @username/channel link. {TelegramConfig.ExplainChatIdRequirement()}");
         Environment.ExitCode = 1;
     }

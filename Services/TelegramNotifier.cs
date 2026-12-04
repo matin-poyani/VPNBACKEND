@@ -63,7 +63,7 @@ namespace VpnBackend.Services
 
             try
             {
-                var me = await _bot!.GetMe(ct);
+                var me = await GetBot().GetMe(ct);
                 var resolvedChatId = await ResolveChatTargetAsync(_chatId, ct);
                 if (string.IsNullOrWhiteSpace(resolvedChatId))
                 {
@@ -71,7 +71,7 @@ namespace VpnBackend.Services
                     return false;
                 }
 
-                var chat = await _bot!.GetChat(resolvedChatId, ct);
+                var chat = await GetBot().GetChat(resolvedChatId, ct);
                 Console.WriteLine($"[Telegram] ✓ @{me.Username} متصل شد → {chat.Title ?? resolvedChatId}");
                 return true;
             }
@@ -86,9 +86,13 @@ namespace VpnBackend.Services
                                   "ربات را ادمین کانال کن.");
                 return false;
             }
+            catch (OperationCanceledException) when (ct.IsCancellationRequested)
+            {
+                throw;
+            }
             catch (Exception ex)
             {
-                Console.WriteLine($"[Telegram] ✗ خطا: {ex.Message}");
+                Console.WriteLine($"[Telegram] ✗ خطا: {ex.GetType().Name}");
                 return false;
             }
         }
@@ -179,7 +183,7 @@ namespace VpnBackend.Services
 
             var summary = BuildPost(ordered);
             if (!await SendTrackedAsync(
-                    () => _bot!.SendMessage(
+                    () => GetBot().SendMessage(
                         chatId: resolvedChatId,
                         text: summary,
                         parseMode: ParseMode.Html,
@@ -271,7 +275,7 @@ namespace VpnBackend.Services
             {
                 try
                 {
-                    var message = await _bot!.SendMessage(
+                    var message = await GetBot().SendMessage(
                         chatId: resolvedChatId,
                         text: text,
                         parseMode: ParseMode.Html,
@@ -281,8 +285,12 @@ namespace VpnBackend.Services
                     messageState.ConfigMessageIds[key] = message.MessageId;
                     if (!await SaveMessageStateAsync(messageState))
                     {
-                        try { await _bot!.DeleteMessage(resolvedChatId, message.MessageId, ct); }
-                        catch { }
+                        try { await GetBot().DeleteMessage(resolvedChatId, message.MessageId, ct); }
+                        catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }
+                        catch (ApiRequestException ex)
+                        {
+                            Console.WriteLine($"[Telegram] Cleanup deletion failed (API {ex.ErrorCode}).");
+                        }
 
                         messageState.ConfigMessageIds.Remove(key);
                         Console.WriteLine("[Telegram] ✗ ذخیرهٔ شناسهٔ کانفیگ ناموفق بود؛ ارسال متوقف شد.");
@@ -291,6 +299,10 @@ namespace VpnBackend.Services
 
                     Console.WriteLine($"[Telegram] ✓ کانفیگ جدید ارسال شد: {node.Protocol} {node.Address}:{node.Port}");
                     return true;
+                }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
                 }
                 catch (ApiRequestException ex) when (ex.ErrorCode == 429)
                 {
@@ -306,7 +318,7 @@ namespace VpnBackend.Services
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"[Telegram] ✗ ارسال کانفیگ ناموفق/نامشخص بود ({ex.Message})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
+                    Console.WriteLine($"[Telegram] ✗ ارسال کانفیگ ناموفق/نامشخص بود ({ex.GetType().Name})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
                     return false;
                 }
             }
@@ -326,7 +338,7 @@ namespace VpnBackend.Services
             return await SendTrackedAsync(async () =>
             {
                 await using var stream = File.OpenRead(path);
-                return await _bot!.SendDocument(
+                return await GetBot().SendDocument(
                     chatId: resolvedChatId,
                     document: InputFile.FromStream(stream, Path.GetFileName(path)),
                     caption: caption,
@@ -351,8 +363,12 @@ namespace VpnBackend.Services
                     messageState.MessageIds.Add(message.MessageId);
                     if (!await SaveMessageStateAsync(messageState))
                     {
-                        try { await _bot!.DeleteMessage(resolvedChatId, message.MessageId, ct); }
-                        catch { }
+                        try { await GetBot().DeleteMessage(resolvedChatId, message.MessageId, ct); }
+                        catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }
+                        catch (ApiRequestException ex)
+                        {
+                            Console.WriteLine($"[Telegram] Cleanup deletion failed (API {ex.ErrorCode}).");
+                        }
 
                         messageState.MessageIds.Remove(message.MessageId);
                         Console.WriteLine($"[Telegram] ✗ ذخیرهٔ شناسهٔ {label} ناموفق بود؛ انتشار متوقف شد.");
@@ -361,6 +377,10 @@ namespace VpnBackend.Services
 
                     Console.WriteLine($"[Telegram] ✓ {label}");
                     return true;
+                }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
                 }
                 catch (ApiRequestException ex) when (ex.ErrorCode == 429)
                 {
@@ -376,7 +396,7 @@ namespace VpnBackend.Services
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"[Telegram] ✗ ارسال {label} ناموفق/نامشخص بود ({ex.Message})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
+                    Console.WriteLine($"[Telegram] ✗ ارسال {label} ناموفق/نامشخص بود ({ex.GetType().Name})؛ برای جلوگیری از ارسال تکراری دوباره تلاش نمی‌شود.");
                     return false;
                 }
             }
@@ -388,7 +408,7 @@ namespace VpnBackend.Services
         {
             try
             {
-                await _bot!.DeleteMessage(resolvedChatId, messageId, ct);
+                await GetBot().DeleteMessage(resolvedChatId, messageId, ct);
                 return true;
             }
             catch (ApiRequestException ex) when (
@@ -396,9 +416,13 @@ namespace VpnBackend.Services
             {
                 return true;
             }
+            catch (OperationCanceledException) when (ct.IsCancellationRequested)
+            {
+                throw;
+            }
             catch (Exception ex)
             {
-                Console.WriteLine($"[Telegram] ✗ حذف پیام {messageId} ناموفق بود ({ex.Message})؛ همگام‌سازی متوقف شد.");
+                Console.WriteLine($"[Telegram] ✗ حذف پیام {messageId} ناموفق بود ({ex.GetType().Name})؛ همگام‌سازی متوقف شد.");
                 return false;
             }
         }
@@ -430,7 +454,7 @@ namespace VpnBackend.Services
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"[Telegram] ✗ ذخیرهٔ وضعیت پیام‌ها ناموفق بود: {ex.Message}");
+                Console.WriteLine($"[Telegram] ✗ ذخیرهٔ وضعیت پیام‌ها ناموفق بود: {ex.GetType().Name}");
                 try { File.Delete(temporaryPath); }
                 catch { }
                 return false;
@@ -456,13 +480,17 @@ namespace VpnBackend.Services
                     if (!string.IsNullOrWhiteSpace(username))
                     {
                         Console.WriteLine($"[Telegram] resolving channel URL -> @{username}");
-                        var chat = await _bot!.GetChat($"@{username}", ct);
+                        var chat = await GetBot().GetChat($"@{username}", ct);
                         return chat.Id.ToString();
                     }
                 }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
+                }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"[Telegram] failed to resolve URL chat target: {ex.Message}");
+                    Console.WriteLine($"[Telegram] failed to resolve URL chat target: {ex.GetType().Name}");
                 }
             }
 
@@ -471,12 +499,16 @@ namespace VpnBackend.Services
                 try
                 {
                     Console.WriteLine($"[Telegram] resolving username -> {candidate}");
-                    var chat = await _bot!.GetChat(candidate, ct);
+                    var chat = await GetBot().GetChat(candidate, ct);
                     return chat.Id.ToString();
+                }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"[Telegram] failed to resolve username target: {ex.Message}");
+                    Console.WriteLine($"[Telegram] failed to resolve username target: {ex.GetType().Name}");
                 }
             }
 
@@ -489,5 +521,8 @@ namespace VpnBackend.Services
                 .Replace("&", "&amp;")
                 .Replace("<", "&lt;")
                 .Replace(">", "&gt;");
+
+        private ITelegramBotClient GetBot() =>
+            _bot ?? throw new InvalidOperationException("Telegram client is not configured.");
     }
 }

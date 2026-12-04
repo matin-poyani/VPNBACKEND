@@ -1,13 +1,26 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
+using System.Net;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
+using System.Threading;
 using System.Threading.Tasks;
 using VpnBackend.Models;
 
 namespace VpnBackend.Services
 {
+    public sealed record SubscriptionFetchOutcome(
+        List<VpnNode> Nodes,
+        SourceFailureType? FailureType = null,
+        string ErrorCode = "",
+        long DownloadMilliseconds = 0,
+        long ParseMilliseconds = 0)
+    {
+        public bool Succeeded => FailureType is null;
+    }
+
     public class SubscriptionParser
     {
         private readonly HttpClient _httpClient;
@@ -17,61 +30,156 @@ namespace VpnBackend.Services
             _httpClient = httpClient;
         }
 
-        public async Task<List<VpnNode>> ParseSubscriptionAsync(string subUrl)
+        public Task<List<VpnNode>> ParseSubscriptionAsync(string subUrl) =>
+            ParseSubscriptionAsync(subUrl, CancellationToken.None);
+
+        public async Task<List<VpnNode>> ParseSubscriptionAsync(
+            string subUrl,
+            CancellationToken cancellationToken)
         {
-            var nodes = new List<VpnNode>();
+            var outcome = await ParseSubscriptionDetailedAsync(
+                subUrl, TimeSpan.FromSeconds(30), cancellationToken);
+            if (!outcome.Succeeded)
+            {
+                Console.WriteLine(
+                    $"[Parser Warning] Source {SourceRetryStateStore.GetSourceId(subUrl)} failed: {outcome.ErrorCode}.");
+            }
 
-            Console.WriteLine($"[Parser Debug] شروع دانلود/تجزیه لینک: {subUrl}");
+            return outcome.Nodes;
+        }
 
+        public async Task<SubscriptionFetchOutcome> ParseSubscriptionDetailedAsync(
+            string subUrl,
+            TimeSpan timeout,
+            CancellationToken cancellationToken)
+        {
+            if (!Uri.TryCreate(subUrl, UriKind.Absolute, out var sourceUri) ||
+                !sourceUri.IsWellFormedOriginalString() ||
+                string.IsNullOrWhiteSpace(sourceUri.Host) ||
+                (sourceUri.Scheme != Uri.UriSchemeHttp && sourceUri.Scheme != Uri.UriSchemeHttps))
+            {
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.HttpPermanent, "InvalidSourceUrl");
+            }
+
+            using var timeoutSource = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeoutSource.CancelAfter(timeout);
+            var downloadTimer = Stopwatch.StartNew();
+            Stopwatch? parseTimer = null;
             try
             {
-                var base64Content = await _httpClient.GetStringAsync(subUrl);
-                string decodedContent = base64Content;
-
-                Console.WriteLine($"[Parser Debug] محتوای لینک دریافت شد. طول: {base64Content.Length}");
-
-                if (!base64Content.Contains("://", StringComparison.OrdinalIgnoreCase))
+                using var response = await _httpClient.GetAsync(
+                    subUrl, HttpCompletionOption.ResponseHeadersRead, timeoutSource.Token);
+                if (!response.IsSuccessStatusCode)
                 {
-                    Console.WriteLine("[Parser Debug] محتوا Base64 تشخیص داده شد؛ در حال decode...");
-                    decodedContent = DecodeSafeBase64(base64Content);
+                    downloadTimer.Stop();
+                    var failureType = IsTransient(response.StatusCode)
+                        ? SourceFailureType.HttpTransient
+                        : SourceFailureType.HttpPermanent;
+                    return new SubscriptionFetchOutcome(
+                        new List<VpnNode>(), failureType, $"Http{(int)response.StatusCode}",
+                        downloadTimer.ElapsedMilliseconds);
                 }
 
+                var base64Content = await response.Content.ReadAsStringAsync(timeoutSource.Token);
+                downloadTimer.Stop();
+                if (string.IsNullOrWhiteSpace(base64Content))
+                    return new SubscriptionFetchOutcome(
+                        new List<VpnNode>(), SourceFailureType.EmptyContent, "EmptyContent",
+                        downloadTimer.ElapsedMilliseconds);
+
+                parseTimer = Stopwatch.StartNew();
+                var decodedContent = base64Content.Contains("://", StringComparison.OrdinalIgnoreCase)
+                    ? base64Content
+                    : DecodeSafeBase64(base64Content);
                 var lines = decodedContent
                     .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
-                var ignoredLineCount = 0;
-
-                Console.WriteLine($"[Parser Debug] تعداد خط‌ها: {lines.Length}");
+                var nodes = new List<VpnNode>();
 
                 foreach (var line in lines)
                 {
+                    timeoutSource.Token.ThrowIfCancellationRequested();
                     var trimmed = line.Trim();
-                    if (string.IsNullOrWhiteSpace(trimmed))
+                    if (trimmed.Length == 0)
                         continue;
 
                     var node = ParseNode(trimmed);
                     if (node is not null)
-                    {
                         nodes.Add(node);
-                    }
-                    else
-                    {
-                        ignoredLineCount++;
-                    }
                 }
 
-                if (ignoredLineCount > 0)
-                    Console.WriteLine($"[Parser Debug] تعداد خطوط غیرکانفیگ نادیده‌گرفته‌شده: {ignoredLineCount}");
+                parseTimer.Stop();
+                return nodes.Count == 0
+                    ? new SubscriptionFetchOutcome(nodes, SourceFailureType.InvalidContent, "NoSupportedConfigs",
+                        downloadTimer.ElapsedMilliseconds, parseTimer.ElapsedMilliseconds)
+                    : new SubscriptionFetchOutcome(nodes, DownloadMilliseconds: downloadTimer.ElapsedMilliseconds,
+                        ParseMilliseconds: parseTimer.ElapsedMilliseconds);
             }
-            catch (Exception ex)
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
             {
-                Console.WriteLine($"[Parser Error] Failed to fetch sub: {subUrl}");
-                Console.WriteLine($"[Parser Error] Message: {ex.Message}");
-                Console.WriteLine($"[Parser Error] StackTrace: {ex.StackTrace}");
+                throw;
             }
-
-            Console.WriteLine($"[Parser Debug] نتیجه نهایی: {nodes.Count} کانفیگ معتبر از {subUrl}");
-            return nodes;
+            catch (OperationCanceledException)
+            {
+                downloadTimer.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.Timeout, "RequestTimeout",
+                    downloadTimer.ElapsedMilliseconds);
+            }
+            catch (HttpRequestException ex) when (ex.StatusCode.HasValue)
+            {
+                downloadTimer.Stop();
+                var failureType = IsTransient(ex.StatusCode.Value)
+                    ? SourceFailureType.HttpTransient
+                    : SourceFailureType.HttpPermanent;
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), failureType, $"Http{(int)ex.StatusCode.Value}",
+                    downloadTimer.ElapsedMilliseconds);
+            }
+            catch (HttpRequestException)
+            {
+                downloadTimer.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.Network, "NetworkRequestFailed",
+                    downloadTimer.ElapsedMilliseconds);
+            }
+            catch (JsonException)
+            {
+                downloadTimer.Stop();
+                parseTimer?.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.InvalidContent, "InvalidJson",
+                    downloadTimer.ElapsedMilliseconds, parseTimer?.ElapsedMilliseconds ?? 0);
+            }
+            catch (UriFormatException)
+            {
+                downloadTimer.Stop();
+                parseTimer?.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.InvalidContent, "InvalidConfigUri",
+                    downloadTimer.ElapsedMilliseconds, parseTimer?.ElapsedMilliseconds ?? 0);
+            }
+            catch (FormatException)
+            {
+                downloadTimer.Stop();
+                parseTimer?.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.InvalidContent, "InvalidEncoding",
+                    downloadTimer.ElapsedMilliseconds, parseTimer?.ElapsedMilliseconds ?? 0);
+            }
+            catch (IOException)
+            {
+                downloadTimer.Stop();
+                parseTimer?.Stop();
+                return new SubscriptionFetchOutcome(
+                    new List<VpnNode>(), SourceFailureType.Network, "ContentReadFailed",
+                    downloadTimer.ElapsedMilliseconds, parseTimer?.ElapsedMilliseconds ?? 0);
+            }
         }
+
+        private static bool IsTransient(HttpStatusCode statusCode) =>
+            statusCode is HttpStatusCode.RequestTimeout or HttpStatusCode.TooManyRequests ||
+            (int)statusCode >= 500;
 
         private static VpnNode? ParseNode(string link)
         {

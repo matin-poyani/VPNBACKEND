@@ -21,10 +21,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 45
 
     steps:
       - uses: actions/checkout@v4
+        id: checkout
         with:
           fetch-depth: 0
 
@@ -55,6 +56,14 @@ jobs:
           TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested }}
+          VPN_SOURCE_CONCURRENCY: '32'
+          VPN_SOURCE_TIMEOUT_SECONDS: '15'
+          VPN_SOURCE_MAX_ATTEMPTS: '2'
+          VPN_SOURCE_RETRY_BASE_SECONDS: '2'
+          VPN_HEALTH_CONCURRENCY: '32'
+          VPN_GEOIP_CONCURRENCY: '4'
+          VPN_RUN_BUDGET_MINUTES: '40'
+          VPN_MIN_HEALTHY_NODE_RATIO: '0.5'
         run: |
           set -euo pipefail
           : "${TELEGRAM_BOT_TOKEN:?Missing TELEGRAM_BOT_TOKEN GitHub secret}"
@@ -62,13 +71,25 @@ jobs:
           dotnet run --configuration Release
 
       - name: Commit if changed
+        if: always() && steps.checkout.outcome == 'success'
         run: |
           set -euo pipefail
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add my-sub.txt valid-servers.txt
-          if [ -f .telegram-message-ids.json ]; then
-            git add .telegram-message-ids.json
+          if [ -f failed-sources.json ]; then
+            git add failed-sources.json
+          fi
+          publishable=false
+          if [ -f .updater-result.json ] && jq -e '.publishable == true' .updater-result.json >/dev/null; then
+            publishable=true
+          fi
+          if [ "$publishable" = true ]; then
+            git add my-sub.txt valid-servers.txt
+            if [ -f .telegram-message-ids.json ]; then
+              git add .telegram-message-ids.json
+            fi
+          else
+            echo "::warning::Updater output was incomplete; existing subscription files were preserved."
           fi
           if git diff --cached --quiet; then
             echo "بدون تغییر"

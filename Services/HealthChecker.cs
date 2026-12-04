@@ -12,6 +12,13 @@ using System.Threading.Tasks;
 
 namespace VpnBackend.Services
 {
+    public sealed record HealthCheckMetrics(
+        long TcpChecks,
+        long TcpElapsedMilliseconds,
+        long XrayChecks,
+        long XrayElapsedMilliseconds,
+        long XraySuccesses);
+
     /// <summary>
     /// این سروه برای تست سلامت سرورهای VPN استفاده می‌شود.
     /// ابتدا TCP را بررسی می‌کند و اگر Xray موجود باشد، یک تست پروتکل-مستقل هم انجام می‌دهد.
@@ -19,24 +26,35 @@ namespace VpnBackend.Services
     public class HealthChecker
     {
         
-        private const int TimeoutMs = 2000;
-        private const int XrayTimeoutMs = 15000;
         private const string ProbeUrl = "https://www.gstatic.com/generate_204";
         private static readonly JsonSerializerOptions JsonOptions = new() { WriteIndented = true };
         private readonly string? _xrayBinaryPath;
+        private readonly TimeSpan _tcpTimeout;
+        private readonly TimeSpan _xrayTimeout;
+        private long _tcpChecks;
+        private long _tcpElapsedMilliseconds;
+        private long _xrayChecks;
+        private long _xrayElapsedMilliseconds;
+        private long _xraySuccesses;
 
-        public HealthChecker(string? xrayBinaryPath = null)
+        public HealthChecker(
+            string? xrayBinaryPath = null,
+            TimeSpan? tcpTimeout = null,
+            TimeSpan? xrayTimeout = null)
         {
             _xrayBinaryPath = string.IsNullOrWhiteSpace(xrayBinaryPath)
                 ? ResolveXrayPath()
                 : xrayBinaryPath;
+            _tcpTimeout = tcpTimeout ?? TimeSpan.FromSeconds(2);
+            _xrayTimeout = xrayTimeout ?? TimeSpan.FromSeconds(15);
         }
 
         public async Task<(bool IsAlive, long Ping)> CheckNodeAsync(
             string address,
             int port,
             string? link = null,
-            string? protocol = null)
+            string? protocol = null,
+            CancellationToken cancellationToken = default)
         {
             Console.WriteLine($"[Health Debug] شروع بررسی سرور: {address}:{port} | protocol={protocol ?? "unknown"}");
 
@@ -46,7 +64,19 @@ namespace VpnBackend.Services
                 return (false, -1);
             }
 
-            var tcpResult = await CheckTcpAsync(address, port);
+            var tcpTimer = Stopwatch.StartNew();
+            (bool IsAlive, long Ping) tcpResult;
+            try
+            {
+                tcpResult = await CheckTcpAsync(address, port, cancellationToken);
+            }
+            finally
+            {
+                tcpTimer.Stop();
+                Interlocked.Increment(ref _tcpChecks);
+                Interlocked.Add(ref _tcpElapsedMilliseconds, tcpTimer.ElapsedMilliseconds);
+            }
+
             if (!tcpResult.IsAlive)
             {
                 Console.WriteLine($"[Health Debug] TCP شکست خورد: {address}:{port}");
@@ -61,16 +91,42 @@ namespace VpnBackend.Services
                 return (false, -1);
             }
 
-            var xrayResult = await CheckNodeWithXrayAsync(address, port, link, protocol, _xrayBinaryPath);
+            var xrayTimer = Stopwatch.StartNew();
+            (bool IsAlive, long Ping) xrayResult;
+            try
+            {
+                xrayResult = await CheckNodeWithXrayAsync(
+                    address, port, link, protocol, _xrayBinaryPath, cancellationToken);
+            }
+            finally
+            {
+                xrayTimer.Stop();
+                Interlocked.Increment(ref _xrayChecks);
+                Interlocked.Add(ref _xrayElapsedMilliseconds, xrayTimer.ElapsedMilliseconds);
+            }
+
+            if (xrayResult.IsAlive)
+                Interlocked.Increment(ref _xraySuccesses);
             Console.WriteLine($"[Health Debug] نتیجه Xray برای {address}:{port}: {(xrayResult.IsAlive ? $"OK ({xrayResult.Ping}ms)" : "FAIL")}");
             return xrayResult;
         }
 
-        private async Task<(bool IsAlive, long Ping)> CheckTcpAsync(string address, int port)
+        public HealthCheckMetrics GetMetrics() => new(
+            Interlocked.Read(ref _tcpChecks),
+            Interlocked.Read(ref _tcpElapsedMilliseconds),
+            Interlocked.Read(ref _xrayChecks),
+            Interlocked.Read(ref _xrayElapsedMilliseconds),
+            Interlocked.Read(ref _xraySuccesses));
+
+        private async Task<(bool IsAlive, long Ping)> CheckTcpAsync(
+            string address,
+            int port,
+            CancellationToken cancellationToken)
         {
             using var tcpClient = new TcpClient();
             var stopwatch = new Stopwatch();
-            using var timeout = new CancellationTokenSource(TimeoutMs);
+            using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeout.CancelAfter(_tcpTimeout);
 
             try
             {
@@ -87,6 +143,7 @@ namespace VpnBackend.Services
             }
             catch (OperationCanceledException)
             {
+                cancellationToken.ThrowIfCancellationRequested();
                 return (false, -1);
             }
             catch (Exception ex)
@@ -101,7 +158,8 @@ namespace VpnBackend.Services
             int port,
             string? link,
             string? protocol,
-            string xrayBinaryPath)
+            string xrayBinaryPath,
+            CancellationToken cancellationToken)
         {
             if (string.IsNullOrWhiteSpace(link))
                 return (false, -1);
@@ -109,7 +167,10 @@ namespace VpnBackend.Services
             var socksPort = GetAvailablePort();
             string? xrayConfig = BuildXrayConfig(link, address, port, protocol, socksPort);
             if (string.IsNullOrWhiteSpace(xrayConfig))
+            {
+                Console.WriteLine($"[Health Warning] Xray config could not be built for protocol={protocol ?? "unknown"}.");
                 return (false, -1);
+            }
 
             string tempFile = Path.Combine(Path.GetTempPath(), $"xray-check-{Guid.NewGuid():N}.json");
             Process? process = null;
@@ -118,7 +179,7 @@ namespace VpnBackend.Services
 
             try
             {
-                await File.WriteAllTextAsync(tempFile, xrayConfig);
+                await File.WriteAllTextAsync(tempFile, xrayConfig, cancellationToken);
 
                 var psi = new ProcessStartInfo
                 {
@@ -138,15 +199,20 @@ namespace VpnBackend.Services
 
                 outputTask = process.StandardOutput.ReadToEndAsync();
                 errorTask = process.StandardError.ReadToEndAsync();
-                using var cancellation = new CancellationTokenSource(XrayTimeoutMs);
+                using var cancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+                cancellation.CancelAfter(_xrayTimeout);
 
                 if (!await WaitForProxyAsync(process, socksPort, cancellation.Token))
                     return (false, -1);
 
                 var stopwatch = Stopwatch.StartNew();
-                await ProbeThroughXrayAsync(socksPort, cancellation.Token);
+                await ProbeThroughXrayAsync(socksPort, cancellation.Token, _xrayTimeout);
                 stopwatch.Stop();
                 return (true, stopwatch.ElapsedMilliseconds);
+            }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+            {
+                throw;
             }
             catch (Exception ex)
             {
@@ -167,11 +233,21 @@ namespace VpnBackend.Services
                     try { await process.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(2)); }
                     catch { }
 
-                    try { await outputTask!.WaitAsync(TimeSpan.FromSeconds(2)); }
-                    catch { }
+                    if (outputTask is not null)
+                    {
+                        try { await outputTask.WaitAsync(TimeSpan.FromSeconds(2)); }
+                        catch (TimeoutException) { }
+                        catch (OperationCanceledException) { }
+                        catch (IOException) { }
+                    }
 
-                    try { await errorTask!.WaitAsync(TimeSpan.FromSeconds(2)); }
-                    catch { }
+                    if (errorTask is not null)
+                    {
+                        try { await errorTask.WaitAsync(TimeSpan.FromSeconds(2)); }
+                        catch (TimeoutException) { }
+                        catch (OperationCanceledException) { }
+                        catch (IOException) { }
+                    }
 
                     process.Dispose();
                 }
@@ -212,13 +288,16 @@ namespace VpnBackend.Services
             return false;
         }
 
-        private static async Task ProbeThroughXrayAsync(int socksPort, CancellationToken ct)
+        private static async Task ProbeThroughXrayAsync(
+            int socksPort,
+            CancellationToken ct,
+            TimeSpan timeout)
         {
             using var handler = new SocketsHttpHandler
             {
                 ConnectCallback = (context, token) => ConnectThroughSocksAsync(socksPort, context.DnsEndPoint, token)
             };
-            using var client = new HttpClient(handler) { Timeout = TimeSpan.FromMilliseconds(XrayTimeoutMs) };
+            using var client = new HttpClient(handler) { Timeout = timeout };
             using var response = await client.GetAsync(ProbeUrl, HttpCompletionOption.ResponseHeadersRead, ct);
             response.EnsureSuccessStatusCode();
         }
