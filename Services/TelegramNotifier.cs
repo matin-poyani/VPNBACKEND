@@ -34,6 +34,7 @@ namespace VpnBackend.Services
         {
             public string ChatId { get; set; } = "";
             public List<int> MessageIds { get; set; } = new();
+            public Dictionary<int, string> UndeletableMessages { get; set; } = new();
             public Dictionary<string, int> ConfigMessageIds { get; set; } = new(StringComparer.Ordinal);
         }
 
@@ -129,12 +130,13 @@ namespace VpnBackend.Services
             }
 
             messageState.MessageIds ??= new List<int>();
+            messageState.UndeletableMessages ??= new Dictionary<int, string>();
             messageState.ConfigMessageIds ??= new Dictionary<string, int>(StringComparer.Ordinal);
 
             // Replace the previous run's summary and documents; config posts are reconciled separately.
             foreach (var messageId in messageState.MessageIds.ToList())
             {
-                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, ct))
+                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, messageState, ct))
                     return false;
 
                 messageState.MessageIds.Remove(messageId);
@@ -167,7 +169,7 @@ namespace VpnBackend.Services
                 if (currentKeys.Contains(key))
                     continue;
 
-                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, ct))
+                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, messageState, ct))
                     return false;
 
                 messageState.ConfigMessageIds.Remove(key);
@@ -404,27 +406,73 @@ namespace VpnBackend.Services
             return false;
         }
 
-        private async Task<bool> DeleteMessageIfPresentAsync(string resolvedChatId, int messageId, CancellationToken ct)
+        private async Task<bool> DeleteMessageIfPresentAsync(
+            string resolvedChatId,
+            int messageId,
+            TelegramMessageState messageState,
+            CancellationToken ct)
         {
-            try
+            for (var attempt = 1; attempt <= MaxRetryAttempts; attempt++)
             {
-                await GetBot().DeleteMessage(resolvedChatId, messageId, ct);
-                return true;
+                try
+                {
+                    await GetBot().DeleteMessage(resolvedChatId, messageId, ct);
+                    return true;
+                }
+                catch (ApiRequestException ex) when (
+                    ex.ErrorCode == 400 &&
+                    ex.Message.Contains("message to delete not found", StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
+                catch (ApiRequestException ex) when (ex.ErrorCode == 400)
+                {
+                    var error = GetSafeApiError(ex.Message);
+                    messageState.UndeletableMessages[messageId] = error;
+
+                    Console.WriteLine(
+                        $"[Telegram] Warning: message {messageId} cannot be deleted (API 400: " +
+                        $"{error}); retaining its ID and continuing synchronization.");
+                    return true;
+                }
+                catch (ApiRequestException ex) when (ex.ErrorCode == 429)
+                {
+                    if (attempt == MaxRetryAttempts)
+                    {
+                        Console.WriteLine($"[Telegram] Delete rate limit persisted for message {messageId}; synchronization stopped.");
+                        return false;
+                    }
+
+                    var retryAfter = ex.Parameters?.RetryAfter ?? 5;
+                    Console.WriteLine($"[Telegram] Delete rate limit; retrying message {messageId} after {retryAfter}s.");
+                    await Task.Delay(TimeSpan.FromSeconds(retryAfter + 1), ct);
+                }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
+                }
+                catch (ApiRequestException ex)
+                {
+                    Console.WriteLine(
+                        $"[Telegram] Message {messageId} deletion failed (API {ex.ErrorCode}: " +
+                        $"{GetSafeApiError(ex.Message)}); synchronization stopped.");
+                    return false;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine(
+                        $"[Telegram] Message {messageId} deletion failed ({ex.GetType().Name}); synchronization stopped.");
+                    return false;
+                }
             }
-            catch (ApiRequestException ex) when (
-                ex.ErrorCode == 400 && ex.Message.Contains("message to delete not found", StringComparison.OrdinalIgnoreCase))
-            {
-                return true;
-            }
-            catch (OperationCanceledException) when (ct.IsCancellationRequested)
-            {
-                throw;
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"[Telegram] ✗ حذف پیام {messageId} ناموفق بود ({ex.GetType().Name})؛ همگام‌سازی متوقف شد.");
-                return false;
-            }
+
+            return false;
+        }
+
+        private static string GetSafeApiError(string message)
+        {
+            var safeMessage = message.Replace('\r', ' ').Replace('\n', ' ').Trim();
+            return safeMessage.Length <= 200 ? safeMessage : safeMessage[..200];
         }
 
         private static async Task<TelegramMessageState?> LoadMessageStateAsync(string resolvedChatId)
