@@ -28,6 +28,7 @@ namespace VpnBackend.Services
         private const int MaxMessageLength = 3800;
         private const int MaxRetryAttempts = 3;
         private const string ConfigMessageFormatVersion = "config-v2";
+        private const string ConfigMessageSeparator = "\n\n";
         private const string MessageStateFile = ".telegram-message-ids.json";
 
         private sealed class TelegramMessageState
@@ -151,29 +152,63 @@ namespace VpnBackend.Services
                 .ThenBy(node => node.PingMs)
                 .ToList();
 
-            foreach (var node in ordered)
-            {
-                var key = GetMessageStateKey(node, includeHealthStatus);
-                if (messageState.ConfigMessageIds.ContainsKey(key))
-                    continue;
+            var nodesByKey = ordered.ToDictionary(
+                node => GetMessageStateKey(node, includeHealthStatus),
+                StringComparer.Ordinal);
 
-                if (!await SendConfigAsync(node, key, resolvedChatId, messageState, ct, includeHealthStatus))
-                    return false;
+            foreach (var messageGroup in messageState.ConfigMessageIds
+                         .GroupBy(entry => entry.Value)
+                         .ToList())
+            {
+                var existingKeys = messageGroup.Select(entry => entry.Key).ToList();
+                var currentNodes = existingKeys
+                    .Where(nodesByKey.ContainsKey)
+                    .Select(key => nodesByKey[key])
+                    .ToList();
+
+                if (currentNodes.Count == 0)
+                {
+                    if (!await DeleteMessageIfPresentAsync(
+                            resolvedChatId, messageGroup.Key, messageState, ct))
+                        return false;
+                }
+                else if (currentNodes.Count != existingKeys.Count)
+                {
+                    var updatedText = string.Join(
+                        ConfigMessageSeparator,
+                        currentNodes.Select(node => BuildConfigText(node, includeHealthStatus)));
+                    if (!await EditConfigMessageAsync(
+                            messageGroup.Key, updatedText, resolvedChatId, ct))
+                        return false;
+                }
+
+                if (currentNodes.Count != existingKeys.Count)
+                {
+                    foreach (var key in existingKeys)
+                        messageState.ConfigMessageIds.Remove(key);
+
+                    foreach (var node in currentNodes)
+                        messageState.ConfigMessageIds[GetMessageStateKey(node, includeHealthStatus)] =
+                            messageGroup.Key;
+
+                    if (!await SaveMessageStateAsync(messageState))
+                        return false;
+                }
             }
 
-            var currentKeys = ordered
-                .Select(node => GetMessageStateKey(node, includeHealthStatus))
-                .ToHashSet(StringComparer.Ordinal);
-            foreach (var (key, messageId) in messageState.ConfigMessageIds.ToList())
+            var newConfigs = ordered
+                .Select(node => (Node: node, Key: GetMessageStateKey(node, includeHealthStatus)))
+                .Where(config => !messageState.ConfigMessageIds.ContainsKey(config.Key))
+                .Select(config => (config.Node, config.Key, Text: BuildConfigText(config.Node, includeHealthStatus)))
+                .ToList();
+
+            var configBatches = CreateConfigBatches(newConfigs);
+            if (configBatches is null)
+                return false;
+
+            foreach (var batch in configBatches)
             {
-                if (currentKeys.Contains(key))
-                    continue;
-
-                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, messageState, ct))
-                    return false;
-
-                messageState.ConfigMessageIds.Remove(key);
-                if (!await SaveMessageStateAsync(messageState))
+                if (!await SendConfigBatchAsync(batch, resolvedChatId, messageState, ct))
                     return false;
             }
 
@@ -254,24 +289,110 @@ namespace VpnBackend.Services
                 ? $"{ConfigMessageFormatVersion}|{node.GetDeduplicationKey()}|{(node.IsAlive ? "healthy" : "unhealthy")}"
                 : $"{ConfigMessageFormatVersion}|{node.GetDeduplicationKey()}";
 
-        private async Task<bool> SendConfigAsync(
-            VpnNode node,
-            string key,
-            string resolvedChatId,
-            TelegramMessageState messageState,
-            CancellationToken ct,
-            bool includeHealthStatus)
+        private string BuildConfigText(VpnNode node, bool includeHealthStatus)
         {
             var label = EscapeHtml(node.BuildTelegramLabel(_channel));
             var link = EscapeHtml(node.OriginalLink);
             var status = includeHealthStatus ? $" · {(node.IsAlive ? "✅ سالم" : "❌ ناموفق")}" : "";
-            var text = $"<b>{label}{status}</b>\n<code>{link}</code>";
-            if (text.Length > MaxMessageLength)
+            return $"<b>{label}{status}</b>\n<code>{link}</code>";
+        }
+
+        private static List<List<(VpnNode Node, string Key, string Text)>>? CreateConfigBatches(
+            List<(VpnNode Node, string Key, string Text)> configs)
+        {
+            var batches = new List<List<(VpnNode Node, string Key, string Text)>>();
+            var batch = new List<(VpnNode Node, string Key, string Text)>();
+            var batchLength = 0;
+
+            foreach (var config in configs)
             {
-                Console.WriteLine($"[Telegram] ✗ طول پیام کانفیگ از حد مجاز بیشتر است؛ ارسال نشد: {node.Protocol} {node.Address}:{node.Port}");
-                return false;
+                if (config.Text.Length > MaxMessageLength)
+                {
+                    Console.WriteLine(
+                        $"[Telegram] ✗ طول پیام کانفیگ از حد مجاز بیشتر است؛ ارسال نشد: " +
+                        $"{config.Node.Protocol} {config.Node.Address}:{config.Node.Port}");
+                    return null;
+                }
+
+                var addedLength = config.Text.Length +
+                    (batch.Count == 0 ? 0 : ConfigMessageSeparator.Length);
+                if (batch.Count > 0 && batchLength + addedLength > MaxMessageLength)
+                {
+                    batches.Add(batch);
+                    batch = new List<(VpnNode Node, string Key, string Text)>();
+                    batchLength = 0;
+                    addedLength = config.Text.Length;
+                }
+
+                batch.Add(config);
+                batchLength += addedLength;
             }
 
+            if (batch.Count > 0)
+                batches.Add(batch);
+
+            return batches;
+        }
+
+        private async Task<bool> EditConfigMessageAsync(
+            int messageId,
+            string text,
+            string resolvedChatId,
+            CancellationToken ct)
+        {
+            for (var attempt = 1; attempt <= MaxRetryAttempts; attempt++)
+            {
+                try
+                {
+                    await GetBot().EditMessageText(
+                        chatId: resolvedChatId,
+                        messageId: messageId,
+                        text: text,
+                        parseMode: ParseMode.Html,
+                        linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
+                        cancellationToken: ct);
+                    return true;
+                }
+                catch (OperationCanceledException) when (ct.IsCancellationRequested)
+                {
+                    throw;
+                }
+                catch (ApiRequestException ex) when (
+                    ex.ErrorCode == 400 &&
+                    ex.Message.Contains("message is not modified", StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
+                catch (ApiRequestException ex) when (ex.ErrorCode == 429 && attempt < MaxRetryAttempts)
+                {
+                    var wait = ex.Parameters?.RetryAfter ?? 5;
+                    Console.WriteLine($"[Telegram] محدودیت نرخ ویرایش پیام؛ {wait}s صبر...");
+                    await Task.Delay(TimeSpan.FromSeconds(wait + 1), ct);
+                }
+                catch (ApiRequestException ex)
+                {
+                    Console.WriteLine(
+                        $"[Telegram] ✗ به‌روزرسانی دستهٔ کانفیگ ناموفق بود (API {ex.ErrorCode}).");
+                    return false;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine(
+                        $"[Telegram] ✗ به‌روزرسانی دستهٔ کانفیگ ناموفق/نامشخص بود ({ex.GetType().Name}).");
+                    return false;
+                }
+            }
+
+            return false;
+        }
+
+        private async Task<bool> SendConfigBatchAsync(
+            List<(VpnNode Node, string Key, string Text)> batch,
+            string resolvedChatId,
+            TelegramMessageState messageState,
+            CancellationToken ct)
+        {
+            var text = string.Join(ConfigMessageSeparator, batch.Select(config => config.Text));
             var attempt = 0;
             while (attempt < MaxRetryAttempts)
             {
@@ -284,7 +405,9 @@ namespace VpnBackend.Services
                         linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
                         cancellationToken: ct);
 
-                    messageState.ConfigMessageIds[key] = message.MessageId;
+                    foreach (var config in batch)
+                        messageState.ConfigMessageIds[config.Key] = message.MessageId;
+
                     if (!await SaveMessageStateAsync(messageState))
                     {
                         try { await GetBot().DeleteMessage(resolvedChatId, message.MessageId, ct); }
@@ -294,12 +417,14 @@ namespace VpnBackend.Services
                             Console.WriteLine($"[Telegram] Cleanup deletion failed (API {ex.ErrorCode}).");
                         }
 
-                        messageState.ConfigMessageIds.Remove(key);
+                        foreach (var config in batch)
+                            messageState.ConfigMessageIds.Remove(config.Key);
+
                         Console.WriteLine("[Telegram] ✗ ذخیرهٔ شناسهٔ کانفیگ ناموفق بود؛ ارسال متوقف شد.");
                         return false;
                     }
 
-                    Console.WriteLine($"[Telegram] ✓ کانفیگ جدید ارسال شد: {node.Protocol} {node.Address}:{node.Port}");
+                    Console.WriteLine($"[Telegram] ✓ دستهٔ کانفیگ جدید ارسال شد: {batch.Count} مورد");
                     return true;
                 }
                 catch (OperationCanceledException) when (ct.IsCancellationRequested)
@@ -315,7 +440,7 @@ namespace VpnBackend.Services
                 }
                 catch (ApiRequestException ex)
                 {
-                    Console.WriteLine($"[Telegram] ✗ ارسال کانفیگ ناموفق بود (API {ex.ErrorCode}): {node.Protocol} {node.Address}:{node.Port}");
+                    Console.WriteLine($"[Telegram] ✗ ارسال دستهٔ کانفیگ ناموفق بود (API {ex.ErrorCode}).");
                     return false;
                 }
                 catch (Exception ex)

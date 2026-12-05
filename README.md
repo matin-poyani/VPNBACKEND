@@ -10,8 +10,8 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 - Validates each server using TCP and Xray
 - Measures Xray RTT through a local SOCKS proxy and labels it explicitly
 - Removes duplicate and invalid entries
-- Sends each healthy config to Telegram once, keeps it published while it remains healthy, and deletes its message after it fails a later health check
-- Publishes each config as one message containing its name and link, alongside the summary and subscription files; it does not post a separate names-only server list
+- Sends healthy configs to Telegram in length-bounded batches, keeps each config tracked while it remains healthy, and removes or edits its containing message after a later health check
+- Publishes config names and links in length-bounded messages, alongside the summary and subscription files; it does not post a separate names-only server list
 - Writes:
   - `my-sub.txt` → Base64 final subscription
   - `valid-servers.txt` → readable plain-text list of healthy links
@@ -44,7 +44,7 @@ Automatic publishing is enabled when these repository Actions secrets are config
 - `TELEGRAM_BOT_TOKEN` → bot token from BotFather
 - `TELEGRAM_CHAT_ID` → public channel username such as `@vpn_free_iranin`, or the numeric chat ID for a private channel
 
-Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted as individual name-and-link messages, configs already in the channel are not reposted, and configs that fail validation in a later run are deleted. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
+Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
 
 ## Files
 
@@ -55,6 +55,8 @@ Add them under **GitHub repository → Settings → Secrets and variables → Ac
 - `.telegram-message-ids.json` → config fingerprints, Telegram message IDs, and API error details for messages the Bot API permanently refused to delete
 
 The Telegram bot must be an administrator with permission to post and delete messages. Telegram only allows bots to delete messages within its supported deletion window. If the Bot API permanently refuses a delete request with HTTP 400, the message ID is retained in `.telegram-message-ids.json` as undeletable and synchronization continues; permission errors and other API failures still stop synchronization. On the first run after upgrading from the previous publication format, saved message IDs are used to remove the old summary, names-only list, and file posts before the refreshed summary/files and per-config posts are published. Messages created before tracking was enabled cannot be removed automatically. The previous run's summary and subscription files are replaced only after the configured source-coverage threshold and healthy-node quality check pass.
+
+New config posts are grouped into Telegram messages below the API message-size limit to reduce per-message rate-limit delays. The state file maps each config fingerprint to its containing message, allowing the updater to retain or edit a batch when only some of its configs remain healthy.
 
 The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. To keep runs within the Actions time budget, health checks are limited by `VPN_HEALTH_CHECK_MAX_NODES` (20,000 in Actions); selection is deterministic and includes nodes from the previous published list first, then fills the sample by config hash. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
 

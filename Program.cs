@@ -437,30 +437,41 @@ static async Task<int> RunCycleAsync(
     if (notifier.IsConfigured)
     {
         var telegramTimer = Stopwatch.StartNew();
-        if (!await notifier.VerifyAsync(cancellationToken))
+        try
+        {
+            if (!await notifier.VerifyAsync(cancellationToken))
+            {
+                telegramTimer.Stop();
+                metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
+                await WriteRunMarkerAsync(true, "telegram-verification-failed", metrics);
+                Console.WriteLine("[Telegram] Verification failed; valid output files are retained.");
+                return 1;
+            }
+
+            Console.WriteLine("[Telegram] Publication started...");
+            var nodesToPublish = publishAllTested ? healthCandidates : ordered;
+            var published = await notifier.PublishAsync(
+                nodesToPublish,
+                cancellationToken,
+                includeHealthStatus: publishAllTested);
+            telegramTimer.Stop();
+            metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
+            if (!published)
+            {
+                await WriteRunMarkerAsync(true, "telegram-publication-incomplete", metrics);
+                Console.WriteLine("[Telegram] Publication was incomplete; output files remain valid and are commit-eligible.");
+                return 1;
+            }
+            await WriteRunMarkerAsync(true, "complete", metrics);
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
             telegramTimer.Stop();
             metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
-            await WriteRunMarkerAsync(true, "telegram-verification-failed", metrics);
-            Console.WriteLine("[Telegram] Verification failed; valid output files are retained.");
-            return 1;
-        }
-
-        Console.WriteLine("[Telegram] Publication started...");
-        var nodesToPublish = publishAllTested ? healthCandidates : ordered;
-        var published = await notifier.PublishAsync(
-            nodesToPublish,
-            cancellationToken,
-            includeHealthStatus: publishAllTested);
-        telegramTimer.Stop();
-        metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
-        if (!published)
-        {
             await WriteRunMarkerAsync(true, "telegram-publication-incomplete", metrics);
-            Console.WriteLine("[Telegram] Publication was incomplete; output files remain valid and are commit-eligible.");
+            Console.WriteLine("[Telegram] Publication was canceled before synchronization completed; valid output files remain commit-eligible.");
             return 1;
         }
-        await WriteRunMarkerAsync(true, "complete", metrics);
     }
     else
     {
