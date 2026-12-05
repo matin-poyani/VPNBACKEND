@@ -442,7 +442,9 @@ static async Task<int> RunCycleAsync(
             var published = await notifier.PublishAsync(
                 nodesToPublish,
                 cancellationToken,
-                includeHealthStatus: publishAllTested);
+                includeHealthStatus: publishAllTested,
+                totalSources: sourceSuccessCount,
+                totalNodes: healthCandidates.Count);
             telegramTimer.Stop();
             metrics["telegram_ms"] = telegramTimer.ElapsedMilliseconds;
             if (!published)

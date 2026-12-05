@@ -26,6 +26,7 @@ namespace VpnBackend.Services
         private readonly string _subUrl;
 
         private const int MaxMessageLength = 3800;
+        private const int ShowcaseCount = 25;
         private const int MaxRetryAttempts = 3;
         private const string ConfigMessageFormatVersion = "config-v2";
         private const string ConfigMessageSeparator = "\n\n";
@@ -103,6 +104,21 @@ namespace VpnBackend.Services
             List<VpnNode> nodes,
             CancellationToken ct = default,
             bool includeHealthStatus = false)
+        {
+            return await PublishAsync(
+                nodes,
+                ct,
+                includeHealthStatus,
+                totalSources: 0,
+                totalNodes: nodes?.Count ?? 0);
+        }
+
+        internal async Task<bool> PublishAsync(
+            List<VpnNode> nodes,
+            CancellationToken ct,
+            bool includeHealthStatus,
+            int totalSources,
+            int totalNodes)
         {
             if (!IsConfigured || nodes is null)
             {
@@ -218,7 +234,7 @@ namespace VpnBackend.Services
                 return true;
             }
 
-            var summary = BuildPost(ordered);
+            var summary = BuildPost(ordered, totalSources, totalNodes);
             if (!await SendTrackedAsync(
                     () => GetBot().SendMessage(
                         chatId: resolvedChatId,
@@ -248,7 +264,7 @@ namespace VpnBackend.Services
             return true;
         }
 
-        private string BuildPost(List<VpnNode> nodes)
+        private string BuildPost(List<VpnNode> nodes, int totalSources, int totalNodes)
         {
             var localTime = DateTime.UtcNow.AddMinutes(210);
             var protocols = nodes
@@ -257,16 +273,40 @@ namespace VpnBackend.Services
                 .Select(group => $"{group.Key} ({group.Count()})");
 
             var bestPing = nodes.Min(node => node.PingMs);
-            return
-                $"⚡️ <b>کانفیگ‌های تست‌شده و سالم</b>\n" +
-                $"🕒 {localTime:yyyy/MM/dd HH:mm} (تهران)\n\n" +
-                $"✅ سرور سالم: <b>{nodes.Count}</b>\n" +
-                $"🚀 بهترین پینگ: <b>{bestPing}ms</b>\n" +
-                $"🔐 {EscapeHtml(string.Join(" · ", protocols))}\n\n" +
-                $"🔗 <a href=\"{EscapeHtml(_subUrl)}\">سابسکریپشن خودکار (my-sub.txt)</a>\n" +
-                $"📄 <a href=\"{EscapeHtml(TelegramConfig.ValidServersPageUrl)}\">مشاهدهٔ valid-servers.txt در GitHub</a>\n" +
-                $"📥 <a href=\"{EscapeHtml(TelegramConfig.ValidServersUrl)}\">لینک مستقیم valid-servers برای کلاینت‌ها</a>\n" +
-                $"📢 {EscapeHtml(_channel)}";
+            var post = new StringBuilder();
+            post.AppendLine("⚡️ <b>کانفیگ‌های تست‌شده و سالم</b>");
+            post.AppendLine($"🕒 {localTime:yyyy/MM/dd HH:mm} (تهران)");
+            post.AppendLine();
+            var sourceCountText = totalSources > 0 ? $" ({totalSources} منبع)" : "";
+            post.AppendLine($"✅ سالم: <b>{nodes.Count}</b> / {totalNodes} کانفیگ{sourceCountText}");
+            post.AppendLine($"🚀 بهترین پینگ: <b>{bestPing}ms</b>");
+            post.AppendLine($"🔐 {EscapeHtml(string.Join(" · ", protocols))}");
+            post.AppendLine();
+            post.AppendLine("🔗 <b>سابسکریپشن (خودکار آپدیت):</b>");
+            post.AppendLine($"<pre>{EscapeHtml(_subUrl)}\n{EscapeHtml(TelegramConfig.ValidServersUrl)}</pre>");
+            post.AppendLine($"👇 <b>{Math.Min(ShowcaseCount, nodes.Count)} نمونه (برای کپی ضربه بزنید):</b>");
+            post.Append("<blockquote expandable>");
+
+            var budget = MaxMessageLength - post.Length - 300;
+            var sampleCount = 0;
+            foreach (var node in nodes.Take(ShowcaseCount))
+            {
+                var label = node.BuildTelegramLabel(_channel);
+                var line = $"<b>{EscapeHtml(label)}</b>\n<code>{EscapeHtml(Truncate(node.OriginalLink, 1200))}</code>\n\n";
+                if (line.Length > budget)
+                    break;
+
+                post.Append(line);
+                budget -= line.Length;
+                sampleCount++;
+            }
+
+            post.AppendLine("</blockquote>");
+            post.AppendLine();
+            post.AppendLine("💡 روی کانفیگ‌ها بزنید تا کپی شود، سپس توی V2rayNG یا Streisand وارد کنید.");
+            post.Append($"\n📢 {EscapeHtml(_channel)}");
+            Console.WriteLine($"[Telegram] پست آماده: {sampleCount} نمونه");
+            return post.ToString();
         }
 
         private InlineKeyboardMarkup BuildButtons()
@@ -276,15 +316,6 @@ namespace VpnBackend.Services
 
             return new InlineKeyboardMarkup(new[]
             {
-                new[]
-                {
-                    InlineKeyboardButton.WithUrl("⬇️ سابسکریپشن my-sub", _subUrl),
-                    InlineKeyboardButton.WithUrl("📥 اشتراک valid-servers", TelegramConfig.ValidServersUrl)
-                },
-                new[]
-                {
-                    InlineKeyboardButton.WithUrl("📄 مشاهده در GitHub", TelegramConfig.ValidServersPageUrl)
-                },
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
                 new[]
                 {
@@ -293,6 +324,9 @@ namespace VpnBackend.Services
                 }
             });
         }
+
+        private static string Truncate(string? value, int maxLength) =>
+            string.IsNullOrEmpty(value) ? "" : value.Length <= maxLength ? value : value[..maxLength] + "...";
 
         private static string GetMessageStateKey(VpnNode node, bool includeHealthStatus) =>
             includeHealthStatus
