@@ -15,8 +15,10 @@ namespace VpnBackend.Services
 {
     public sealed record HealthCheckMetrics(
         long TcpChecks,
+        long TcpFailures,
         long TcpElapsedMilliseconds,
         long XrayChecks,
+        long XrayFailures,
         long XrayElapsedMilliseconds,
         long XraySuccesses);
 
@@ -33,8 +35,10 @@ namespace VpnBackend.Services
         private readonly TimeSpan _tcpTimeout;
         private readonly TimeSpan _xrayTimeout;
         private long _tcpChecks;
+        private long _tcpFailures;
         private long _tcpElapsedMilliseconds;
         private long _xrayChecks;
+        private long _xrayFailures;
         private long _xrayElapsedMilliseconds;
         private long _xraySuccesses;
 
@@ -57,11 +61,9 @@ namespace VpnBackend.Services
             string? protocol = null,
             CancellationToken cancellationToken = default)
         {
-            Console.WriteLine($"[Health Debug] شروع بررسی سرور: {address}:{port} | protocol={protocol ?? "unknown"}");
-
             if (string.IsNullOrEmpty(address) || port <= 0 || port > 65535)
             {
-                Console.WriteLine($"[Health Debug] ورودی نامعتبر: address='{address}', port={port}");
+                Interlocked.Increment(ref _tcpFailures);
                 return (false, -1);
             }
 
@@ -80,15 +82,13 @@ namespace VpnBackend.Services
 
             if (!tcpResult.IsAlive)
             {
-                Console.WriteLine($"[Health Debug] TCP شکست خورد: {address}:{port}");
+                Interlocked.Increment(ref _tcpFailures);
                 return (false, -1);
             }
 
-            Console.WriteLine($"[Health Debug] TCP OK: {address}:{port} | Ping={tcpResult.Ping}ms");
-
             if (string.IsNullOrWhiteSpace(_xrayBinaryPath))
             {
-                Console.WriteLine("[Health Debug] Xray پیدا نشد؛ پینگ Xray قابل‌اندازه‌گیری نیست.");
+                Interlocked.Increment(ref _xrayFailures);
                 return (false, -1);
             }
 
@@ -108,14 +108,17 @@ namespace VpnBackend.Services
 
             if (xrayResult.IsAlive)
                 Interlocked.Increment(ref _xraySuccesses);
-            Console.WriteLine($"[Health Debug] نتیجه Xray برای {address}:{port}: {(xrayResult.IsAlive ? $"OK ({xrayResult.Ping}ms)" : "FAIL")}");
+            else
+                Interlocked.Increment(ref _xrayFailures);
             return xrayResult;
         }
 
         public HealthCheckMetrics GetMetrics() => new(
             Interlocked.Read(ref _tcpChecks),
+            Interlocked.Read(ref _tcpFailures),
             Interlocked.Read(ref _tcpElapsedMilliseconds),
             Interlocked.Read(ref _xrayChecks),
+            Interlocked.Read(ref _xrayFailures),
             Interlocked.Read(ref _xrayElapsedMilliseconds),
             Interlocked.Read(ref _xraySuccesses));
 
@@ -147,9 +150,8 @@ namespace VpnBackend.Services
                 cancellationToken.ThrowIfCancellationRequested();
                 return (false, -1);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                Console.WriteLine($"[Health Error] CheckTcpAsync شکست خورد برای {address}:{port}. {ex.Message}");
                 return (false, -1);
             }
         }
@@ -169,7 +171,6 @@ namespace VpnBackend.Services
             string? xrayConfig = BuildXrayConfig(link, address, port, protocol, socksPort);
             if (string.IsNullOrWhiteSpace(xrayConfig))
             {
-                Console.WriteLine($"[Health Warning] Xray config could not be built for protocol={protocol ?? "unknown"}.");
                 return (false, -1);
             }
 
@@ -215,9 +216,8 @@ namespace VpnBackend.Services
             {
                 throw;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                Console.WriteLine($"[Health Error] Xray Validate شکست خورد برای {address}:{port}. {ex.Message}");
                 return (false, -1);
             }
             finally

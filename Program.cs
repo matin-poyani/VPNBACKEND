@@ -235,28 +235,55 @@ static async Task<int> RunCycleAsync(
         Console.WriteLine("[Sources] Continuing with recorded unavailable sources; output quality gates remain active.");
 
     var dedupTimer = Stopwatch.StartNew();
-    var deduplicatedNodes = deduplicatedNodesByKey.Values.ToList();
+    var deduplicatedNodeCount = deduplicatedNodesByKey.Count;
+    var previouslyPublishedKeys = ReadPreviouslyPublishedNodeKeys("valid-servers.txt");
+    var healthCandidates = new List<VpnNode>(Math.Min(options.HealthCheckMaxNodes, deduplicatedNodeCount));
+    var selectedNodeKeys = new HashSet<string>(StringComparer.Ordinal);
+
+    foreach (var key in previouslyPublishedKeys)
+    {
+        if (healthCandidates.Count >= options.HealthCheckMaxNodes)
+            break;
+        if (deduplicatedNodesByKey.TryGetValue(key, out var previouslyPublishedNode))
+        {
+            healthCandidates.Add(previouslyPublishedNode);
+            selectedNodeKeys.Add(key);
+        }
+    }
+
+    foreach (var (key, node) in deduplicatedNodesByKey
+                 .OrderBy(pair => pair.Key, StringComparer.Ordinal))
+    {
+        if (healthCandidates.Count >= options.HealthCheckMaxNodes)
+            break;
+        if (selectedNodeKeys.Add(key))
+            healthCandidates.Add(node);
+    }
+
     dedupTimer.Stop();
     metrics["dedup_ms"] += dedupTimer.ElapsedMilliseconds;
-    metrics["nodes_deduplicated"] = deduplicatedNodes.Count;
+    metrics["nodes_deduplicated"] = deduplicatedNodeCount;
+    metrics["health_candidates"] = healthCandidates.Count;
 
-    Console.WriteLine($"\n✓ کل کانفیگ‌ها: {deduplicatedNodes.Count}\n");
+    Console.WriteLine(
+        $"\n✓ کانفیگ یکتا: {deduplicatedNodeCount}; " +
+        $"نمونهٔ بررسی سلامت: {healthCandidates.Count}\n");
 
-    if (deduplicatedNodes.Count == 0)
+    if (healthCandidates.Count == 0)
     {
         Console.WriteLine("✗ کانفیگی استخراج نشد.");
         await WriteRunMarkerAsync(false, "no-configurations", metrics);
         return 1;
     }
 
-    Console.WriteLine($"🔍 تست {deduplicatedNodes.Count} کانفیگ...\n");
+    Console.WriteLine($"🔍 بررسی سلامت {healthCandidates.Count} کانفیگ...\n");
     var healthyNodes = new ConcurrentBag<VpnNode>();
     var healthTimer = Stopwatch.StartNew();
     var completedHealthChecks = 0;
     try
     {
         await Parallel.ForEachAsync(
-            deduplicatedNodes,
+            healthCandidates,
             new ParallelOptions
             {
                 MaxDegreeOfParallelism = options.HealthConcurrency,
@@ -273,8 +300,8 @@ static async Task<int> RunCycleAsync(
                     healthyNodes.Add(node);
 
                 var completed = Interlocked.Increment(ref completedHealthChecks);
-                if (completed % 500 == 0 || completed == deduplicatedNodes.Count)
-                    Console.WriteLine($"[Health] checked {completed}/{deduplicatedNodes.Count}, healthy={healthyNodes.Count}.");
+                if (completed % 500 == 0 || completed == healthCandidates.Count)
+                    Console.WriteLine($"[Health] checked {completed}/{healthCandidates.Count}, healthy={healthyNodes.Count}.");
             });
     }
     catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
@@ -282,7 +309,7 @@ static async Task<int> RunCycleAsync(
         healthTimer.Stop();
         metrics["health_ms"] = healthTimer.ElapsedMilliseconds;
         metrics["health_completed"] = completedHealthChecks;
-        metrics["health_total"] = deduplicatedNodes.Count;
+        metrics["health_total"] = healthCandidates.Count;
         Console.WriteLine("[Run] Time budget or cancellation reached during health checks; previous outputs remain unchanged.");
         totalTimer.Stop();
         metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
@@ -293,19 +320,21 @@ static async Task<int> RunCycleAsync(
     healthTimer.Stop();
     metrics["health_ms"] = healthTimer.ElapsedMilliseconds;
     metrics["health_completed"] = completedHealthChecks;
-    metrics["health_total"] = deduplicatedNodes.Count;
+    metrics["health_total"] = healthCandidates.Count;
     metrics["healthy_nodes"] = healthyNodes.Count;
     var healthMetrics = healthChecker.GetMetrics();
     metrics["tcp_checks"] = healthMetrics.TcpChecks;
+    metrics["tcp_failures"] = healthMetrics.TcpFailures;
     metrics["tcp_elapsed_ms"] = healthMetrics.TcpElapsedMilliseconds;
     metrics["xray_checks"] = healthMetrics.XrayChecks;
+    metrics["xray_failures"] = healthMetrics.XrayFailures;
     metrics["xray_elapsed_ms"] = healthMetrics.XrayElapsedMilliseconds;
     metrics["xray_successes"] = healthMetrics.XraySuccesses;
     Console.WriteLine(
         $"[Metrics] health elapsed={healthTimer.ElapsedMilliseconds}ms checked={completedHealthChecks} " +
-        $"total={deduplicatedNodes.Count} healthy={healthyNodes.Count} " +
-        $"tcp={healthMetrics.TcpChecks}/{healthMetrics.TcpElapsedMilliseconds}ms " +
-        $"xray={healthMetrics.XrayChecks}/{healthMetrics.XrayElapsedMilliseconds}ms " +
+        $"total={healthCandidates.Count} healthy={healthyNodes.Count} " +
+        $"tcp={healthMetrics.TcpChecks} failed={healthMetrics.TcpFailures}/{healthMetrics.TcpElapsedMilliseconds}ms " +
+        $"xray={healthMetrics.XrayChecks} failed={healthMetrics.XrayFailures}/{healthMetrics.XrayElapsedMilliseconds}ms " +
         $"xrayOk={healthMetrics.XraySuccesses}");
 
     var previousHealthyCount = ReadPreviousHealthyCount("valid-servers.txt");
@@ -397,7 +426,7 @@ static async Task<int> RunCycleAsync(
 
     Console.WriteLine("✓ نوشته شد: my-sub.txt, valid-servers.txt");
     Console.WriteLine(
-        $"[Metrics] dedup={deduplicatedNodes.Count} healthy={ordered.Count} " +
+        $"[Metrics] dedup={deduplicatedNodeCount} health_checked={healthCandidates.Count} healthy={ordered.Count} " +
         $"sources={sourceSuccessCount}/{sourceUrls.Count} total={totalTimer.ElapsedMilliseconds}ms");
 
     var notifier = new TelegramNotifier(
@@ -418,7 +447,7 @@ static async Task<int> RunCycleAsync(
         }
 
         Console.WriteLine("[Telegram] Publication started...");
-        var nodesToPublish = publishAllTested ? deduplicatedNodes : ordered;
+        var nodesToPublish = publishAllTested ? healthCandidates : ordered;
         var published = await notifier.PublishAsync(
             nodesToPublish,
             cancellationToken,
@@ -507,6 +536,27 @@ static int ReadPreviousHealthyCount(string path)
            int.TryParse(firstLine[(separator + 1)..].Trim(), out var count)
         ? count
         : 0;
+}
+
+static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
+{
+    var keys = new HashSet<string>(StringComparer.Ordinal);
+    if (!File.Exists(path))
+        return keys;
+
+    foreach (var line in File.ReadLines(path))
+    {
+        var link = line.Trim();
+        if (!link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase) &&
+            !link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) &&
+            !link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) &&
+            !link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase))
+            continue;
+
+        keys.Add(new VpnNode { OriginalLink = link }.GetDeduplicationKey());
+    }
+
+    return keys;
 }
 
 static async Task WriteOutputFilesAtomicallyAsync(

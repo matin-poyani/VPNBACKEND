@@ -32,7 +32,7 @@ dotnet run
 The workflow in `.github/workflows/Update.yaml`:
 
 - installs Xray
-- runs the updater with bounded source and health-check concurrency and a 40-minute internal budget
+- runs the updater with bounded source and health-check concurrency, health-checks up to 20,000 deterministically selected nodes (including previously published nodes), and uses a 40-minute internal budget
 - commits subscription outputs when at least 95% of configured sources succeed and output-quality checks pass; failed-source retry state can be committed separately
 - runs hourly, after commits to `main`, or on demand through `workflow_dispatch`
 - persists failed-source retry state in `failed-sources.json`; incomplete runs retain the last valid subscription files
@@ -56,7 +56,7 @@ Add them under **GitHub repository → Settings → Secrets and variables → Ac
 
 The Telegram bot must be an administrator with permission to post and delete messages. Telegram only allows bots to delete messages within its supported deletion window; if a tracked message can no longer be deleted, synchronization stops rather than silently losing track of channel state. On the first run after upgrading from the previous publication format, saved message IDs are used to remove the old summary, names-only list, and file posts before the refreshed summary/files and per-config posts are published. Messages created before tracking was enabled cannot be removed automatically. The previous run's summary and subscription files are replaced only after the configured source-coverage threshold and healthy-node quality check pass.
 
-The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
+The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. To keep runs within the Actions time budget, health checks are limited by `VPN_HEALTH_CHECK_MAX_NODES` (20,000 in Actions); selection is deterministic and includes nodes from the previous published list first, then fills the sample by config hash. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
 
 ## Notes
 
