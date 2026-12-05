@@ -263,8 +263,9 @@ namespace VpnBackend.Services
                 $"✅ سرور سالم: <b>{nodes.Count}</b>\n" +
                 $"🚀 بهترین پینگ: <b>{bestPing}ms</b>\n" +
                 $"🔐 {EscapeHtml(string.Join(" · ", protocols))}\n\n" +
-                $"🔗 <b>سابسکریپشن (خودکار آپدیت):</b>\n" +
-                $"<pre>{EscapeHtml(_subUrl)}</pre>\n" +
+                $"🔗 <b>لینک سابسکریپشن خودکار:</b> " +
+                $"<a href=\"{EscapeHtml(_subUrl)}\">دریافت سابسکریپشن Base64</a>\n" +
+                $"📄 <a href=\"{EscapeHtml(TelegramConfig.ValidServersUrl)}\">لیست خام کانفیگ‌های سالم</a>\n" +
                 $"📢 {EscapeHtml(_channel)}";
         }
 
@@ -275,6 +276,11 @@ namespace VpnBackend.Services
 
             return new InlineKeyboardMarkup(new[]
             {
+                new[]
+                {
+                    InlineKeyboardButton.WithUrl("⬇️ سابسکریپشن Base64", _subUrl),
+                    InlineKeyboardButton.WithUrl("📄 کانفیگ‌های سالم", TelegramConfig.ValidServersUrl)
+                },
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
                 new[]
                 {

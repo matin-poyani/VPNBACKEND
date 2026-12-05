@@ -400,22 +400,11 @@ static async Task<int> RunCycleAsync(
         .OrderBy(n => n.PingMs)
         .ToList();
     var finalSubscription = string.Join("\n", ordered.Select(n => n.OriginalLink));
-    var text = new StringBuilder();
-    text.AppendLine($"تعداد: {ordered.Count}");
-    text.AppendLine($"آپدیت: {DateTime.UtcNow:yyyy-MM-dd HH:mm} UTC");
-    text.AppendLine(new string('=', 80));
-    text.AppendLine();
-    for (var i = 0; i < ordered.Count; i++)
-    {
-        var node = ordered[i];
-        text.AppendLine($"{i + 1}. {node.DisplayName}");
-        text.AppendLine($"   {node.OriginalLink}\n");
-    }
 
     var outputTimer = Stopwatch.StartNew();
     await WriteOutputFilesAtomicallyAsync(
         Convert.ToBase64String(Encoding.UTF8.GetBytes(finalSubscription)),
-        text.ToString(),
+        finalSubscription,
         cancellationToken);
     outputTimer.Stop();
     metrics["output_ms"] = outputTimer.ElapsedMilliseconds;
@@ -538,15 +527,14 @@ static int ReadPreviousHealthyCount(string path)
     if (!File.Exists(path))
         return 0;
 
-    var firstLine = File.ReadLines(path).FirstOrDefault();
-    if (firstLine is null)
-        return 0;
+    var lines = File.ReadLines(path).ToList();
+    var firstLine = lines.FirstOrDefault();
+    var separator = firstLine?.IndexOf(':') ?? -1;
+    if (separator >= 0 &&
+        int.TryParse(firstLine![(separator + 1)..].Trim(), out var count))
+        return count;
 
-    var separator = firstLine.IndexOf(':');
-    return separator >= 0 &&
-           int.TryParse(firstLine[(separator + 1)..].Trim(), out var count)
-        ? count
-        : 0;
+    return lines.Count(IsSupportedConfigLink);
 }
 
 static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
@@ -558,10 +546,7 @@ static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
     foreach (var line in File.ReadLines(path))
     {
         var link = line.Trim();
-        if (!link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase) &&
-            !link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) &&
-            !link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) &&
-            !link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase))
+        if (!IsSupportedConfigLink(link))
             continue;
 
         keys.Add(new VpnNode { OriginalLink = link }.GetDeduplicationKey());
@@ -569,6 +554,12 @@ static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
 
     return keys;
 }
+
+static bool IsSupportedConfigLink(string link) =>
+    link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase);
 
 static async Task WriteOutputFilesAtomicallyAsync(
     string subscription,

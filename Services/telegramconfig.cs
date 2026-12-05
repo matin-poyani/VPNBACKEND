@@ -18,6 +18,7 @@ namespace VpnBackend.Services
         public const string ChannelHandle = "@vpn_free_iranin";
         public const string BotLink = "https://t.me/VpnFreeIranin_Bot";
         public const string SubscriptionUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/main/my-sub.txt";
+        public const string ValidServersUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/main/valid-servers.txt";
 
         public static string? Token =>
             Environment.GetEnvironmentVariable("TELEGRAM_BOT_TOKEN") ??
