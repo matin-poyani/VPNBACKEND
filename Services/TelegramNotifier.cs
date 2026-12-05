@@ -263,9 +263,9 @@ namespace VpnBackend.Services
                 $"✅ سرور سالم: <b>{nodes.Count}</b>\n" +
                 $"🚀 بهترین پینگ: <b>{bestPing}ms</b>\n" +
                 $"🔐 {EscapeHtml(string.Join(" · ", protocols))}\n\n" +
-                $"🔗 <b>لینک سابسکریپشن خودکار:</b> " +
-                $"<a href=\"{EscapeHtml(_subUrl)}\">دریافت سابسکریپشن Base64</a>\n" +
-                $"📄 <a href=\"{EscapeHtml(TelegramConfig.ValidServersUrl)}\">لیست خام کانفیگ‌های سالم</a>\n" +
+                $"🔗 <a href=\"{EscapeHtml(_subUrl)}\">سابسکریپشن خودکار (my-sub.txt)</a>\n" +
+                $"📄 <a href=\"{EscapeHtml(TelegramConfig.ValidServersPageUrl)}\">مشاهدهٔ valid-servers.txt در GitHub</a>\n" +
+                $"📥 <a href=\"{EscapeHtml(TelegramConfig.ValidServersUrl)}\">لینک مستقیم valid-servers برای کلاینت‌ها</a>\n" +
                 $"📢 {EscapeHtml(_channel)}";
         }
 
@@ -278,8 +278,12 @@ namespace VpnBackend.Services
             {
                 new[]
                 {
-                    InlineKeyboardButton.WithUrl("⬇️ سابسکریپشن Base64", _subUrl),
-                    InlineKeyboardButton.WithUrl("📄 کانفیگ‌های سالم", TelegramConfig.ValidServersUrl)
+                    InlineKeyboardButton.WithUrl("⬇️ سابسکریپشن my-sub", _subUrl),
+                    InlineKeyboardButton.WithUrl("📥 اشتراک valid-servers", TelegramConfig.ValidServersUrl)
+                },
+                new[]
+                {
+                    InlineKeyboardButton.WithUrl("📄 مشاهده در GitHub", TelegramConfig.ValidServersPageUrl)
                 },
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
                 new[]

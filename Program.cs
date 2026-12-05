@@ -400,11 +400,11 @@ static async Task<int> RunCycleAsync(
         .OrderBy(n => n.PingMs)
         .ToList();
     var finalSubscription = string.Join("\n", ordered.Select(n => n.OriginalLink));
-
     var outputTimer = Stopwatch.StartNew();
+    var encodedSubscription = Convert.ToBase64String(Encoding.UTF8.GetBytes(finalSubscription));
     await WriteOutputFilesAtomicallyAsync(
-        Convert.ToBase64String(Encoding.UTF8.GetBytes(finalSubscription)),
-        finalSubscription,
+        encodedSubscription,
+        encodedSubscription,
         cancellationToken);
     outputTimer.Stop();
     metrics["output_ms"] = outputTimer.ElapsedMilliseconds;
@@ -527,14 +527,23 @@ static int ReadPreviousHealthyCount(string path)
     if (!File.Exists(path))
         return 0;
 
-    var lines = File.ReadLines(path).ToList();
-    var firstLine = lines.FirstOrDefault();
+    var content = File.ReadAllText(path);
+    var firstLine = content.Split('\n', StringSplitOptions.RemoveEmptyEntries).FirstOrDefault()?.Trim();
     var separator = firstLine?.IndexOf(':') ?? -1;
     if (separator >= 0 &&
         int.TryParse(firstLine![(separator + 1)..].Trim(), out var count))
         return count;
 
-    return lines.Count(IsSupportedConfigLink);
+    var directCount = content.Split('\n', StringSplitOptions.RemoveEmptyEntries)
+        .Count(line => IsSupportedConfigLink(line.Trim()));
+    if (directCount > 0)
+        return directCount;
+
+    var decoded = TryDecodeSubscription(content);
+    return decoded is null
+        ? 0
+        : decoded.Split('\n', StringSplitOptions.RemoveEmptyEntries)
+            .Count(line => IsSupportedConfigLink(line.Trim()));
 }
 
 static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
@@ -543,7 +552,17 @@ static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
     if (!File.Exists(path))
         return keys;
 
-    foreach (var line in File.ReadLines(path))
+    var content = File.ReadAllText(path);
+    AddPublishedNodeKeys(content, keys);
+    if (keys.Count == 0 && TryDecodeSubscription(content) is { } decoded)
+        AddPublishedNodeKeys(decoded, keys);
+
+    return keys;
+}
+
+static void AddPublishedNodeKeys(string content, HashSet<string> keys)
+{
+    foreach (var line in content.Split('\n', StringSplitOptions.RemoveEmptyEntries))
     {
         var link = line.Trim();
         if (!IsSupportedConfigLink(link))
@@ -551,8 +570,18 @@ static HashSet<string> ReadPreviouslyPublishedNodeKeys(string path)
 
         keys.Add(new VpnNode { OriginalLink = link }.GetDeduplicationKey());
     }
+}
 
-    return keys;
+static string? TryDecodeSubscription(string content)
+{
+    try
+    {
+        return Encoding.UTF8.GetString(Convert.FromBase64String(content.Trim()));
+    }
+    catch (FormatException)
+    {
+        return null;
+    }
 }
 
 static bool IsSupportedConfigLink(string link) =>
