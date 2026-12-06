@@ -313,9 +313,16 @@ namespace VpnBackend.Services
         {
             var handle = _channel.TrimStart('@');
             var text = Uri.EscapeDataString("کانفیگ‌های VPN سالم ۲۴/۷ 👇");
+            var subscriptionLinks = $"{_subUrl}\n{TelegramConfig.ValidServersUrl}";
 
             return new InlineKeyboardMarkup(new[]
             {
+                new[]
+                {
+                    InlineKeyboardButton.WithCopyText(
+                        "📋 کپی هر دو لینک سابسکریپشن",
+                        new CopyTextButton { Text = subscriptionLinks })
+                },
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
                 new[]
                 {
