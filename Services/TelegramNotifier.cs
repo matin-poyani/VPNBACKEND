@@ -40,6 +40,23 @@ namespace VpnBackend.Services
             public Dictionary<string, int> ConfigMessageIds { get; set; } = new(StringComparer.Ordinal);
         }
 
+        private enum MessageDeleteResult
+        {
+            Deleted,
+            AlreadyMissing,
+            Undeletable,
+            Failed
+        }
+
+        private enum ConfigMessageEditResult
+        {
+            Updated,
+            Unchanged,
+            AlreadyMissing,
+            Undeletable,
+            Failed
+        }
+
         public TelegramNotifier()
             : this(TelegramConfig.Token, TelegramConfig.ChatId,
                    TelegramConfig.ChannelHandle, TelegramConfig.SubscriptionUrl) { }
@@ -153,10 +170,17 @@ namespace VpnBackend.Services
             // Replace the previous run's summary and documents; config posts are reconciled separately.
             foreach (var messageId in messageState.MessageIds.ToList())
             {
-                if (!await DeleteMessageIfPresentAsync(resolvedChatId, messageId, messageState, ct))
+                var deletion = await DeleteMessageIfPresentAsync(
+                    resolvedChatId, messageId, messageState, ct);
+                if (deletion == MessageDeleteResult.Failed)
                     return false;
 
-                messageState.MessageIds.Remove(messageId);
+                if (deletion is MessageDeleteResult.Deleted or MessageDeleteResult.AlreadyMissing)
+                {
+                    messageState.MessageIds.Remove(messageId);
+                    messageState.UndeletableMessages.Remove(messageId);
+                }
+
                 if (!await SaveMessageStateAsync(messageState))
                     return false;
             }
@@ -176,6 +200,9 @@ namespace VpnBackend.Services
                          .GroupBy(entry => entry.Value)
                          .ToList())
             {
+                if (messageState.UndeletableMessages.ContainsKey(messageGroup.Key))
+                    continue;
+
                 var existingKeys = messageGroup.Select(entry => entry.Key).ToList();
                 var currentNodes = existingKeys
                     .Where(nodesByKey.ContainsKey)
@@ -184,18 +211,45 @@ namespace VpnBackend.Services
 
                 if (currentNodes.Count == 0)
                 {
-                    if (!await DeleteMessageIfPresentAsync(
-                            resolvedChatId, messageGroup.Key, messageState, ct))
+                    var deletion = await DeleteMessageIfPresentAsync(
+                        resolvedChatId, messageGroup.Key, messageState, ct);
+                    if (deletion == MessageDeleteResult.Failed)
                         return false;
+
+                    if (deletion == MessageDeleteResult.Undeletable)
+                    {
+                        if (!await SaveMessageStateAsync(messageState))
+                            return false;
+                        continue;
+                    }
                 }
                 else if (currentNodes.Count != existingKeys.Count)
                 {
                     var updatedText = string.Join(
                         ConfigMessageSeparator,
                         currentNodes.Select(node => BuildConfigText(node, includeHealthStatus)));
-                    if (!await EditConfigMessageAsync(
-                            messageGroup.Key, updatedText, resolvedChatId, ct))
+                    var editResult = await EditConfigMessageAsync(
+                        messageGroup.Key, updatedText, resolvedChatId, messageState, ct);
+                    if (editResult == ConfigMessageEditResult.Failed)
                         return false;
+
+                    if (editResult == ConfigMessageEditResult.Undeletable)
+                    {
+                        if (!await SaveMessageStateAsync(messageState))
+                            return false;
+                        continue;
+                    }
+
+                    if (editResult == ConfigMessageEditResult.AlreadyMissing)
+                    {
+                        foreach (var key in existingKeys)
+                            messageState.ConfigMessageIds.Remove(key);
+                        messageState.UndeletableMessages.Remove(messageGroup.Key);
+
+                        if (!await SaveMessageStateAsync(messageState))
+                            return false;
+                        continue;
+                    }
                 }
 
                 if (currentNodes.Count != existingKeys.Count)
@@ -385,10 +439,11 @@ namespace VpnBackend.Services
             return batches;
         }
 
-        private async Task<bool> EditConfigMessageAsync(
+        private async Task<ConfigMessageEditResult> EditConfigMessageAsync(
             int messageId,
             string text,
             string resolvedChatId,
+            TelegramMessageState messageState,
             CancellationToken ct)
         {
             for (var attempt = 1; attempt <= MaxRetryAttempts; attempt++)
@@ -402,7 +457,7 @@ namespace VpnBackend.Services
                         parseMode: ParseMode.Html,
                         linkPreviewOptions: new LinkPreviewOptions { IsDisabled = true },
                         cancellationToken: ct);
-                    return true;
+                    return ConfigMessageEditResult.Updated;
                 }
                 catch (OperationCanceledException) when (ct.IsCancellationRequested)
                 {
@@ -412,7 +467,13 @@ namespace VpnBackend.Services
                     ex.ErrorCode == 400 &&
                     ex.Message.Contains("message is not modified", StringComparison.OrdinalIgnoreCase))
                 {
-                    return true;
+                    return ConfigMessageEditResult.Unchanged;
+                }
+                catch (ApiRequestException ex) when (
+                    ex.ErrorCode == 400 &&
+                    ex.Message.Contains("message to edit not found", StringComparison.OrdinalIgnoreCase))
+                {
+                    return ConfigMessageEditResult.AlreadyMissing;
                 }
                 catch (ApiRequestException ex) when (ex.ErrorCode == 429 && attempt < MaxRetryAttempts)
                 {
@@ -422,19 +483,28 @@ namespace VpnBackend.Services
                 }
                 catch (ApiRequestException ex)
                 {
-                    Console.WriteLine(
-                        $"[Telegram] ✗ به‌روزرسانی دستهٔ کانفیگ ناموفق بود (API {ex.ErrorCode}).");
-                    return false;
+                    if (ex.ErrorCode == 400)
+                    {
+                        var error = GetSafeApiError(ex.Message);
+                        messageState.UndeletableMessages[messageId] = error;
+                        Console.WriteLine(
+                            $"[Telegram] Warning: config message {messageId} cannot be edited " +
+                            $"(API 400: {error}); retaining its tracked configs.");
+                        return ConfigMessageEditResult.Undeletable;
+                    }
+
+                    Console.WriteLine($"[Telegram] ✗ به‌روزرسانی دستهٔ کانفیگ ناموفق بود (API {ex.ErrorCode}).");
+                    return ConfigMessageEditResult.Failed;
                 }
                 catch (Exception ex)
                 {
                     Console.WriteLine(
                         $"[Telegram] ✗ به‌روزرسانی دستهٔ کانفیگ ناموفق/نامشخص بود ({ex.GetType().Name}).");
-                    return false;
+                    return ConfigMessageEditResult.Failed;
                 }
             }
 
-            return false;
+            return ConfigMessageEditResult.Failed;
         }
 
         private async Task<bool> SendConfigBatchAsync(
@@ -582,24 +652,27 @@ namespace VpnBackend.Services
             return false;
         }
 
-        private async Task<bool> DeleteMessageIfPresentAsync(
+        private async Task<MessageDeleteResult> DeleteMessageIfPresentAsync(
             string resolvedChatId,
             int messageId,
             TelegramMessageState messageState,
             CancellationToken ct)
         {
+            if (messageState.UndeletableMessages.ContainsKey(messageId))
+                return MessageDeleteResult.Undeletable;
+
             for (var attempt = 1; attempt <= MaxRetryAttempts; attempt++)
             {
                 try
                 {
                     await GetBot().DeleteMessage(resolvedChatId, messageId, ct);
-                    return true;
+                    return MessageDeleteResult.Deleted;
                 }
                 catch (ApiRequestException ex) when (
                     ex.ErrorCode == 400 &&
                     ex.Message.Contains("message to delete not found", StringComparison.OrdinalIgnoreCase))
                 {
-                    return true;
+                    return MessageDeleteResult.AlreadyMissing;
                 }
                 catch (ApiRequestException ex) when (ex.ErrorCode == 400)
                 {
@@ -609,14 +682,14 @@ namespace VpnBackend.Services
                     Console.WriteLine(
                         $"[Telegram] Warning: message {messageId} cannot be deleted (API 400: " +
                         $"{error}); retaining its ID and continuing synchronization.");
-                    return true;
+                    return MessageDeleteResult.Undeletable;
                 }
                 catch (ApiRequestException ex) when (ex.ErrorCode == 429)
                 {
                     if (attempt == MaxRetryAttempts)
                     {
                         Console.WriteLine($"[Telegram] Delete rate limit persisted for message {messageId}; synchronization stopped.");
-                        return false;
+                        return MessageDeleteResult.Failed;
                     }
 
                     var retryAfter = ex.Parameters?.RetryAfter ?? 5;
@@ -632,17 +705,17 @@ namespace VpnBackend.Services
                     Console.WriteLine(
                         $"[Telegram] Message {messageId} deletion failed (API {ex.ErrorCode}: " +
                         $"{GetSafeApiError(ex.Message)}); synchronization stopped.");
-                    return false;
+                    return MessageDeleteResult.Failed;
                 }
                 catch (Exception ex)
                 {
                     Console.WriteLine(
                         $"[Telegram] Message {messageId} deletion failed ({ex.GetType().Name}); synchronization stopped.");
-                    return false;
+                    return MessageDeleteResult.Failed;
                 }
             }
 
-            return false;
+            return MessageDeleteResult.Failed;
         }
 
         private static string GetSafeApiError(string message)
