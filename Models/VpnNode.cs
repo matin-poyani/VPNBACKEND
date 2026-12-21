@@ -27,11 +27,15 @@ namespace VpnBackend.Models
         {
             var handle = string.IsNullOrWhiteSpace(channelHandle) ? TelegramChannelHandle : channelHandle.Trim();
             var flag = string.IsNullOrWhiteSpace(CountryFlag) ? "🌍" : CountryFlag;
+            var country = string.IsNullOrWhiteSpace(Country) ||
+                          Country.Equals("Unknown", StringComparison.OrdinalIgnoreCase)
+                ? ""
+                : Country.Trim();
 
             var ping = PingMs > 0
                 ? $" {PingType} {PingMs}ms".TrimEnd()
                 : "";
-            return $"{handle} {flag}{ping}".Trim();
+            return $"{handle} {flag} {country}{ping}".Trim();
         }
 
         public string GetDeduplicationKey()

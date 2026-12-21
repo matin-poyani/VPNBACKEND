@@ -18,6 +18,13 @@ var publishAllTested = arguments.Contains("--publish-all-tested", StringComparer
 
 ConfigureProxyEnvironment();
 
+if (arguments.Contains("--serve-api", StringComparer.OrdinalIgnoreCase))
+{
+    // Keep the updater executable and the long-running report API as separate run modes.
+    await VpnBackend.ProbeReportApi.RunAsync();
+    return 0;
+}
+
 if (arguments.Contains("--test-telegram", StringComparer.OrdinalIgnoreCase) ||
     arguments.Contains("--telegram-check", StringComparer.OrdinalIgnoreCase))
 {
@@ -742,7 +749,8 @@ static string ApplyConfigDisplayName(string originalLink, string displayName)
         try
         {
             var uri = new Uri(originalLink);
-            var basePart = originalLink[..originalLink.IndexOf('#', StringComparison.Ordinal)];
+            var fragmentIndex = originalLink.IndexOf('#', StringComparison.Ordinal);
+            var basePart = fragmentIndex >= 0 ? originalLink[..fragmentIndex] : originalLink;
             return $"{basePart}#{Uri.EscapeDataString(displayName)}";
         }
         catch

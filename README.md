@@ -65,3 +65,90 @@ The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the test
 ## Notes
 
 The project is designed for automated GitHub-hosted updates and periodic validation of live VPN servers.
+
+## Optional Android probe-report API
+
+The updater workflow is a scheduled job and does not keep an HTTP server running. To accept
+opt-in Android reports, host this project as a separate long-running .NET 10 service with a
+persistent writable data directory, then start it with:
+
+```bash
+dotnet run --configuration Release -- --serve-api
+```
+
+Set `ASPNETCORE_URLS` to the host's internal listen address and terminate TLS at a trusted
+reverse proxy. The service provides:
+
+- `POST /api/reports` — accepts batches of up to 50 reports containing a random report ID,
+  a SHA-256 server fingerprint, network type, success, latency, and observation time.
+  Reports older than seven days are rejected. It does not accept VPN links, account
+  identifiers, or a client-supplied IP address.
+- `GET /api/reports?network=wifi|mobile|other` — returns seven-day aggregates only after at
+  least five samples, including success rate and approximate median latency.
+- `GET /health` — health check.
+
+Aggregates are persisted to `data/probe-reports.json`; mount that directory on durable
+storage and keep it out of source control. The report ID makes client retries idempotent.
+Uploads are rate-limited per apparent source IP, and batches are limited to 64 KB. Run one
+API instance unless the JSON store is replaced with shared transactional storage.
+
+### Anonymous app telemetry
+
+The same API accepts `POST /api/telemetry` batches containing a random event ID, event kind
+(`install` or `error`), app version, Android API level, and an error class name when applicable.
+It rejects raw exception messages, stack traces, VPN configs, and device identifiers. A reinstall
+or cleared app data can be counted as another installation; this is an installation-event count,
+not a unique physical-device count. The API uses the request IP only for rate limiting and does
+not persist or forward it.
+
+Telemetry is on by default in Android Settings, is disclosed there, and can be disabled. The API
+keeps aggregate counters and random event IDs for retry deduplication for 30 days in
+`data/anonymous-telemetry.json`. GitHub receives only the aggregate counters in one open issue
+titled `MATIN VPN anonymous telemetry`; per-event IDs and event payloads are not published.
+If the repository is public, these aggregate totals are public too.
+
+Configure these values only in the long-running API host:
+
+- `MATIN_GITHUB_TOKEN` — a GitHub token with Issues read/write permission for the destination
+  repository. Store it as a host secret; never add it to Android, source control, or app settings.
+- `MATIN_GITHUB_REPOSITORY` — optional `owner/repository`; defaults to `matin-poyani/MATIN-VPN`.
+
+The API creates the dashboard issue on its first successful publication and updates its body with
+aggregate totals. If GitHub is not configured or unavailable, the API returns `503` so Android
+keeps the queued events and retries later. Build the Android app with
+`vpnReportApiUrl` or `VPN_REPORT_API_URL` set to the API's public HTTPS origin; without it,
+telemetry remains queued locally and cannot reach GitHub. The API host necessarily sees the
+client connection IP, but the GitHub issue does not receive it.
+
+The `/api/reports` upload is public and its rankings are untrusted community signals, not
+authenticated measurements. Rate limiting reduces simple abuse but cannot prove a client actually
+tested a server; do not use these rankings alone for security decisions or unattended VPN
+connections. Strong authenticity would require platform attestation or another trusted client
+identity mechanism.
+
+Android server-probe report upload (`/api/reports`) is disabled until the user opts in and
+`vpnReportApiUrl` (or `VPN_REPORT_API_URL`) is configured at Android build time. The current report groups are
+Wi-Fi/mobile/other, not ISP/ASN-specific. Exact ASN grouping requires a privacy-reviewed
+IP-to-ASN database at the API host; this implementation deliberately does not forward
+client IP addresses to a third-party lookup service. The API must be deployed separately
+before the Android reporting switch can upload or retrieve crowd rankings. With consent
+and a configured API URL, Android stores reports locally and schedules up to four additional
+Xray checks every six hours while connected to a network.
+
+## Required Telegram channel membership
+
+The same API can verify membership in `@vpn_free_iranin` before the Android app displays
+servers or allows a VPN connection. The bot must be an administrator of the channel. Configure
+these values only on the API host:
+
+- `TELEGRAM_BOT_TOKEN` — the bot token; never put it in Android `BuildConfig` or source control.
+- `PUBLIC_API_BASE_URL` — the API's public HTTPS origin, for example `https://api.example.com`.
+
+Register that HTTPS domain for the bot's Telegram Login Widget in BotFather. Build the Android
+app with `VPN_REPORT_API_URL` set to the same API origin. The app opens Telegram's hosted login
+widget, the API validates its signed response, and then checks `getChatMember` server-side.
+Membership challenges expire after five minutes. If the API URL, bot token, or public origin is
+not configured, membership verification fails closed and the app keeps servers locked.
+
+Server-probe report upload remains an explicit opt-in; membership verification does not enable it.
+The anonymous telemetry endpoint described above is separate and controlled by its own Settings switch.
