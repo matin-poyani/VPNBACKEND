@@ -63,6 +63,8 @@ The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be conf
 
 For an Xray-only diagnostic run, manually start `Update Subscription` with `xray_only=true` and choose `diagnostic_sample_size` (default 100). This skips the TCP precheck and logs only bounded failure-stage/category samples and aggregate counts; it does not print raw VPN links or Xray error text. A commit whose message begins with `diagnostic:` also triggers a 100-node Xray-only sample.
 
+The workflow pins Xray to `v26.12.22`; update the pin only after validating the generated outbound configs against that release.
+
 ## Files
 
 - `urls.txt` → input subscription sources

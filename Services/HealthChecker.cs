@@ -370,6 +370,8 @@ namespace VpnBackend.Services
             if (normalized.Contains("failed to build reality", StringComparison.Ordinal) ||
                 normalized.Contains("empty \"realitysettings\"", StringComparison.Ordinal))
                 return "invalid-reality-config";
+            if (normalized.Contains("has been removed and migrated to flat", StringComparison.Ordinal))
+                return "xray-legacy-outbound-config";
             if (normalized.Contains("unknown field", StringComparison.Ordinal))
                 return "config-unknown-field";
             if (normalized.Contains("cannot unmarshal", StringComparison.Ordinal))
@@ -534,7 +536,6 @@ namespace VpnBackend.Services
             var id = root.TryGetProperty("id", out var idProp) ? idProp.GetString() ?? "" : "";
             var tls = root.TryGetProperty("tls", out var tlsProp) && tlsProp.ValueKind == JsonValueKind.String ? tlsProp.GetString() ?? "none" : "none";
             var net = root.TryGetProperty("net", out var netProp) && netProp.ValueKind == JsonValueKind.String ? netProp.GetString() ?? "tcp" : "tcp";
-            var alterId = root.TryGetProperty("aid", out var aidProp) && int.TryParse(aidProp.ToString(), out var parsedAlterId) ? parsedAlterId : 0;
             var cipher = root.TryGetProperty("scy", out var cipherProp) ? cipherProp.GetString() ?? "auto" : "auto";
             var serverName = GetJsonString(root, "sni") ?? GetJsonString(root, "host") ?? address;
             var networkType = GetJsonString(root, "type") ?? "none";
@@ -559,18 +560,10 @@ namespace VpnBackend.Services
                         protocol = "vmess",
                         settings = new
                         {
-                            vnext = new[]
-                            {
-                                new
-                                {
-                                    address = address,
-                                    port = port,
-                                    users = new[]
-                                    {
-                                        new { id = id, alterId, security = cipher }
-                                    }
-                                }
-                            }
+                            address,
+                            port,
+                            id,
+                            security = cipher
                         },
                         streamSettings = BuildStreamSettings(
                             net,
@@ -607,15 +600,11 @@ namespace VpnBackend.Services
                         protocol = "vless",
                         settings = new
                         {
-                            vnext = new[]
-                            {
-                                new
-                                {
-                                    address,
-                                    port,
-                                    users = new[] { new { id = Uri.UnescapeDataString(uri.UserInfo), encryption = GetQueryValue(query, "encryption") ?? "none", flow = GetQueryValue(query, "flow") ?? "", level = 0 } }
-                                }
-                            }
+                            address,
+                            port,
+                            id = Uri.UnescapeDataString(uri.UserInfo),
+                            encryption = GetQueryValue(query, "encryption") ?? "none",
+                            flow = GetQueryValue(query, "flow") ?? ""
                         },
                         streamSettings = BuildStreamSettings(
                             GetQueryValue(query, "type") ?? "tcp",
@@ -651,7 +640,10 @@ namespace VpnBackend.Services
                         protocol = "trojan",
                         settings = new
                         {
-                            servers = new[] { new { address, port, password = Uri.UnescapeDataString(uri.UserInfo), email = "xray-test@example.com" } }
+                            address,
+                            port,
+                            password = Uri.UnescapeDataString(uri.UserInfo),
+                            email = "xray-test@example.com"
                         },
                         streamSettings = BuildStreamSettings(
                             GetQueryValue(query, "type") ?? "tcp",
@@ -697,16 +689,10 @@ namespace VpnBackend.Services
                         protocol = "shadowsocks",
                         settings = new
                         {
-                            servers = new[]
-                            {
-                                new
-                                {
-                                    address = shadowsocks.Address,
-                                    port = shadowsocks.Port,
-                                    method = shadowsocks.Method,
-                                    password = shadowsocks.Password
-                                }
-                            }
+                            address = shadowsocks.Address,
+                            port = shadowsocks.Port,
+                            method = shadowsocks.Method,
+                            password = shadowsocks.Password
                         }
                     }
                 }

@@ -54,11 +54,13 @@ jobs:
           restore-keys: nuget-
 
       - name: Install Xray
+        env:
+          XRAY_VERSION: v26.12.22
         run: |
           set -euo pipefail
           mkdir -p "$HOME/.local/bin"
           curl -fsSL -o /tmp/xray.zip \
-            https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+            "https://github.com/XTLS/Xray-core/releases/download/${XRAY_VERSION}/Xray-linux-64.zip"
           unzip -o -q /tmp/xray.zip -d /tmp/xray
           install -m 755 /tmp/xray/xray "$HOME/.local/bin/xray"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
