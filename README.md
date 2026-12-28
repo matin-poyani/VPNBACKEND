@@ -39,6 +39,8 @@ The workflow in `.github/workflows/Update.yaml`:
 - searches GitHub on each run; repository search works without a token, while code search requires the optional `GH_SEARCH_TOKEN` Actions secret
 - runs every six hours, after commits to `main`, or on demand through `workflow_dispatch`
 - persists failed-source retry state in `failed-sources.json`; incomplete runs retain the last valid subscription files
+- writes the latest GitHub candidates to `github-discovered-sources.txt`, up to 5,000 parsed configs to `github-discovered-configs.txt`, and source failures with their URLs to `source-failures.csv`; Actions commits these reports even when the healthy-node gate rejects publication
+- comments configured sources out of `urls.txt` after at least four permanent/invalid-content failures; transient timeouts and network errors are not automatically disabled
 
 ### Telegram setup
 
@@ -54,10 +56,15 @@ To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A toke
 ## Files
 
 - `urls.txt` → input subscription sources
+- `github-discovered-sources.txt` → candidate file URLs found by the latest GitHub discovery run
+- `github-discovered-configs.txt` → up to 5,000 parsed config links collected from discovered files (not necessarily healthy)
+- `source-failures.csv` → latest retry state with readable source URLs, failure reasons, and retry times
 - `failed-sources.json` → source failure classification and retry schedule (source URLs are represented by hashes)
 - `my-sub.txt` → final Base64 subscription
 - `valid-servers.txt` → same Base64 data as `my-sub.txt`; kept as a compatibility URL
 - `.telegram-message-ids.json` → config fingerprints, Telegram message IDs, and API error details for messages the Bot API permanently refused to delete
+
+The discovery and failure reports are committed to this repository so they can be inspected directly on GitHub. `github-discovered-configs.txt` contains raw public VPN links and may include credential-like values; anyone with repository access can read them.
 
 The Telegram bot must be an administrator with permission to post and delete messages. Telegram only allows bots to delete messages within its supported deletion window. If the Bot API permanently refuses a delete request with HTTP 400, the message ID is retained in `.telegram-message-ids.json` as undeletable and synchronization continues; permission errors and other API failures still stop synchronization. On the first run after upgrading from the previous publication format, saved message IDs are used to remove the old summary, names-only list, and file posts before the refreshed summary/files and per-config posts are published. Messages created before tracking was enabled cannot be removed automatically. The previous run's summary and subscription files are replaced only after the configured source-coverage threshold and healthy-node quality check pass.
 

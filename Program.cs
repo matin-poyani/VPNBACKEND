@@ -84,6 +84,9 @@ static async Task<int> RunCycleAsync(
         .Concat(discovery.SourceUrls)
         .Distinct(StringComparer.Ordinal)
         .ToList();
+    var discoveredSourceIds = discovery.SourceUrls
+        .Select(SourceRetryStateStore.GetSourceId)
+        .ToHashSet(StringComparer.Ordinal);
     Console.WriteLine(
         $"[GitHub Discovery] Found {discovery.SourceUrls.Count} candidate source files; " +
         $"{configuredSourceUrls.Count} configured sources remain the publication coverage baseline.");
@@ -120,6 +123,7 @@ static async Task<int> RunCycleAsync(
     var deduplicatedNodesByKey = new ConcurrentDictionary<string, VpnNode>(StringComparer.Ordinal);
     var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+    var discoveredConfigLinks = new ConcurrentDictionary<string, string>(StringComparer.Ordinal);
     var configuredSourceIds = configuredSourceUrls
         .Select(SourceRetryStateStore.GetSourceId)
         .ToHashSet(StringComparer.Ordinal);
@@ -187,7 +191,12 @@ static async Task<int> RunCycleAsync(
                         Interlocked.Increment(ref configuredSourceSuccessCount);
                     var deduplicationTimer = Stopwatch.StartNew();
                     foreach (var node in outcome.Nodes)
+                    {
                         deduplicatedNodesByKey.TryAdd(node.GetDeduplicationKey(), node);
+                        if (discoveredSourceIds.Contains(sourceId) &&
+                            discoveredConfigLinks.Count < 5000)
+                            discoveredConfigLinks.TryAdd(node.GetDeduplicationKey(), node.OriginalLink);
+                    }
                     deduplicationTimer.Stop();
                     Interlocked.Add(ref sourceDeduplicationMilliseconds, deduplicationTimer.ElapsedMilliseconds);
                     Interlocked.Add(ref totalFetchedNodeCount, outcome.Nodes.Count);
@@ -217,6 +226,13 @@ static async Task<int> RunCycleAsync(
     {
         MarkUnprocessedSourcesForRetry(sourceUrls, successfulSourceIds.Keys, failureRecords);
         await sourceStore.SaveAsync(failureRecords.Values, CancellationToken.None);
+        await WriteDiscoveryReportsAsync(
+            configuredSourceUrls,
+            discovery.SourceUrls,
+            sourceUrls,
+            failureRecords,
+            discoveredConfigLinks,
+            allowSourceDisabling: false);
         sourceTimer.Stop();
         metrics["source_ms"] = sourceTimer.ElapsedMilliseconds;
         metrics["sources_completed"] = completedSourceIds.Count;
@@ -237,10 +253,19 @@ static async Task<int> RunCycleAsync(
     metrics["source_parse_ms"] = sourceParseMilliseconds;
     metrics["dedup_ms"] = sourceDeduplicationMilliseconds;
     await sourceStore.SaveAsync(failureRecords.Values, CancellationToken.None);
+    var disabledSourceCount = await WriteDiscoveryReportsAsync(
+        configuredSourceUrls,
+        discovery.SourceUrls,
+        sourceUrls,
+        failureRecords,
+        discoveredConfigLinks,
+        allowSourceDisabling: true);
     Console.WriteLine(
         $"[Metrics] sources elapsed={sourceTimer.ElapsedMilliseconds}ms total={sourceUrls.Count} " +
         $"download={sourceDownloadMilliseconds}ms parse={sourceParseMilliseconds}ms " +
-        $"success={sourceSuccessCount} skipped={sourceSkippedCount} failed={failureRecords.Count} nodes={totalFetchedNodeCount}");
+        $"success={sourceSuccessCount} skipped={sourceSkippedCount} failed={failureRecords.Count} " +
+        $"nodes={totalFetchedNodeCount} github_configs_saved={discoveredConfigLinks.Count} " +
+        $"manual_sources_disabled={disabledSourceCount}");
 
     var sourceSuccessRatio = configuredSourceUrls.Count == 0
         ? sourceUrls.Count == 0 ? 0 : (double)sourceSuccessCount / sourceUrls.Count
@@ -264,16 +289,28 @@ static async Task<int> RunCycleAsync(
     var previouslyPublishedKeys = ReadPreviouslyPublishedNodeKeys("valid-servers.txt");
     var healthCandidates = new List<VpnNode>(Math.Min(options.HealthCheckMaxNodes, deduplicatedNodeCount));
     var selectedNodeKeys = new HashSet<string>(StringComparer.Ordinal);
+    var discoveryCheckReservation = discoveredConfigLinks.Count == 0
+        ? 0
+        : Math.Min(options.HealthCheckMaxNodes, Math.Max(1, options.HealthCheckMaxNodes / 4));
+    var previousNodeCheckLimit = options.HealthCheckMaxNodes - discoveryCheckReservation;
 
     foreach (var key in previouslyPublishedKeys)
     {
-        if (healthCandidates.Count >= options.HealthCheckMaxNodes)
+        if (healthCandidates.Count >= previousNodeCheckLimit)
             break;
         if (deduplicatedNodesByKey.TryGetValue(key, out var previouslyPublishedNode))
         {
             healthCandidates.Add(previouslyPublishedNode);
             selectedNodeKeys.Add(key);
         }
+    }
+
+    foreach (var key in discoveredConfigLinks.Keys.OrderBy(key => key, StringComparer.Ordinal))
+    {
+        if (healthCandidates.Count >= options.HealthCheckMaxNodes)
+            break;
+        if (selectedNodeKeys.Add(key) && deduplicatedNodesByKey.TryGetValue(key, out var discoveredNode))
+            healthCandidates.Add(discoveredNode);
     }
 
     foreach (var (key, node) in deduplicatedNodesByKey
@@ -548,6 +585,116 @@ static void MarkUnprocessedSourcesForRetry(
             now,
             now.AddMinutes(10),
             "RunBudgetExceeded");
+    }
+}
+
+static async Task<int> WriteDiscoveryReportsAsync(
+    IReadOnlyList<string> configuredSourceUrls,
+    IReadOnlyList<string> discoveredSourceUrls,
+    IReadOnlyList<string> allSourceUrls,
+    IReadOnlyDictionary<string, FailedSourceRecord> failureRecords,
+    IReadOnlyDictionary<string, string> discoveredConfigLinks,
+    bool allowSourceDisabling)
+{
+    const int minimumAttemptsToDisable = 4;
+    var sourceUrlsById = allSourceUrls
+        .GroupBy(SourceRetryStateStore.GetSourceId, StringComparer.Ordinal)
+        .ToDictionary(group => group.Key, group => group.First(), StringComparer.Ordinal);
+
+    await WriteLinesAtomicallyAsync(
+        "github-discovered-sources.txt",
+        discoveredSourceUrls
+            .OrderBy(url => url, StringComparer.OrdinalIgnoreCase)
+            .Prepend("# GitHub candidate files discovered in the latest updater run."),
+        CancellationToken.None);
+    await WriteLinesAtomicallyAsync(
+        "github-discovered-configs.txt",
+        discoveredConfigLinks.Values
+            .OrderBy(link => link, StringComparer.Ordinal)
+            .Take(5000),
+        CancellationToken.None);
+
+    var failureReport = new List<string>
+    {
+        "source_type,source_url,failure_type,error_code,attempt_count,next_retry_at_utc"
+    };
+    foreach (var (sourceId, failure) in failureRecords.OrderBy(pair => pair.Key, StringComparer.Ordinal))
+    {
+        if (!sourceUrlsById.TryGetValue(sourceId, out var sourceUrl))
+            continue;
+        failureReport.Add(string.Join(",",
+            CsvEscape(configuredSourceUrls.Contains(sourceUrl, StringComparer.Ordinal) ? "configured" : "github"),
+            CsvEscape(sourceUrl),
+            CsvEscape(failure.FailureType.ToString()),
+            CsvEscape(failure.ErrorCode),
+            failure.AttemptCount.ToString(System.Globalization.CultureInfo.InvariantCulture),
+            CsvEscape(failure.NextRetryAtUtc.ToString("O"))));
+    }
+    await WriteLinesAtomicallyAsync("source-failures.csv", failureReport, CancellationToken.None);
+
+    if (!allowSourceDisabling)
+        return 0;
+
+    var sourcesToDisable = configuredSourceUrls
+        .Select(url => new
+        {
+            Url = url,
+            SourceId = SourceRetryStateStore.GetSourceId(url)
+        })
+        .Where(source =>
+            failureRecords.TryGetValue(source.SourceId, out var failure) &&
+            failure.AttemptCount >= minimumAttemptsToDisable &&
+            failure.FailureType is SourceFailureType.HttpPermanent or
+                SourceFailureType.InvalidContent or SourceFailureType.EmptyContent)
+        .ToDictionary(source => source.SourceId, source => source.Url, StringComparer.Ordinal);
+    if (sourcesToDisable.Count == 0)
+        return 0;
+
+    var updatedSourceLines = await File.ReadAllLinesAsync("urls.txt");
+    var disabledCount = 0;
+    for (var index = 0; index < updatedSourceLines.Length; index++)
+    {
+        var sourceUrl = updatedSourceLines[index].Trim();
+        var sourceId = SourceRetryStateStore.GetSourceId(sourceUrl);
+        if (sourceUrl.Length == 0 ||
+            sourceUrl.StartsWith("#", StringComparison.Ordinal) ||
+            !sourcesToDisable.TryGetValue(sourceId, out var configuredUrl) ||
+            !string.Equals(sourceUrl, configuredUrl, StringComparison.Ordinal) ||
+            !failureRecords.TryGetValue(sourceId, out var failure))
+            continue;
+
+        updatedSourceLines[index] =
+            $"# disabled by updater sourceId={sourceId} attempts={failure.AttemptCount} " +
+            $"reason={failure.FailureType}/{failure.ErrorCode} url={configuredUrl}";
+        disabledCount++;
+    }
+
+    if (disabledCount > 0)
+        await WriteLinesAtomicallyAsync("urls.txt", updatedSourceLines, CancellationToken.None);
+    return disabledCount;
+}
+
+static string CsvEscape(string value) =>
+    $"\"{value.Replace("\"", "\"\"", StringComparison.Ordinal)}\"";
+
+static async Task WriteLinesAtomicallyAsync(
+    string path,
+    IEnumerable<string> lines,
+    CancellationToken cancellationToken)
+{
+    var temporaryPath = path + ".tmp";
+    try
+    {
+        await File.WriteAllLinesAsync(
+            temporaryPath,
+            lines,
+            new UTF8Encoding(encoderShouldEmitUTF8Identifier: false),
+            cancellationToken);
+        File.Move(temporaryPath, path, overwrite: true);
+    }
+    finally
+    {
+        TryDelete(temporaryPath);
     }
 }
 

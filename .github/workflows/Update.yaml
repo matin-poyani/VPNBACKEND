@@ -85,6 +85,11 @@ jobs:
           if [ -f failed-sources.json ]; then
             git add failed-sources.json
           fi
+          for file in urls.txt github-discovered-sources.txt github-discovered-configs.txt source-failures.csv; do
+            if [ -f "$file" ]; then
+              git add "$file"
+            fi
+          done
           publishable=false
           if [ -f .updater-result.json ] && jq -e '.publishable == true' .updater-result.json >/dev/null; then
             publishable=true
