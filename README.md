@@ -5,9 +5,11 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 ## What it does
 
 - Reads all subscription URLs from `urls.txt`
+- Discovers additional public GitHub repositories and searches indexed code for supported VPN links; candidate files are fetched and fed through the same parser and health checks
 - Downloads and parses subscription content
 - Extracts Shadowsocks, VMess, VLESS, and Trojan configs
 - Validates each server using TCP and Xray
+- The current parser and Xray validator do not yet publish Hysteria2 or TUIC links, even when GitHub search discovers files mentioning them
 - Measures Xray RTT through a local SOCKS proxy and labels it explicitly
 - Removes duplicate and invalid entries
 - Sends healthy configs to Telegram in length-bounded batches, keeps each config tracked while it remains healthy, and removes or edits its containing message after a later health check
@@ -34,7 +36,8 @@ The workflow in `.github/workflows/Update.yaml`:
 - installs Xray
 - runs the updater with bounded source and health-check concurrency, health-checks up to 20,000 deterministically selected nodes (including previously published nodes), and uses a 40-minute internal budget
 - commits subscription outputs when at least 95% of configured sources succeed and output-quality checks pass; failed-source retry state can be committed separately
-- runs every five minutes, after commits to `main`, or on demand through `workflow_dispatch`
+- searches GitHub on each run; repository search works without a token, while code search requires the optional `GH_SEARCH_TOKEN` Actions secret
+- runs every six hours, after commits to `main`, or on demand through `workflow_dispatch`
 - persists failed-source retry state in `failed-sources.json`; incomplete runs retain the last valid subscription files
 
 ### Telegram setup
@@ -45,6 +48,8 @@ Automatic publishing is enabled when these repository Actions secrets are config
 - `TELEGRAM_CHAT_ID` → public channel username such as `@vpn_free_iranin`, or the numeric chat ID for a private channel
 
 Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
+
+To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A token is optional: without it, repository search still discovers candidate repositories, but code search is skipped. Use a read-only token, keep it in Actions secrets, and never commit it. Discovery is bounded to recent search results, at most 15 repositories and 100 candidate files per run; discovered sources are best-effort and do not weaken the coverage gate for the manually configured sources.
 
 ## Files
 

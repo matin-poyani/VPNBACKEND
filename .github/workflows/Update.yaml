@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-     - cron: '*/5 * * * *'
+     - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
       publish_all_tested:
@@ -58,6 +58,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GH_SEARCH_TOKEN: ${{ secrets.GH_SEARCH_TOKEN }}
           PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested }}
           VPN_SOURCE_CONCURRENCY: '16'
           VPN_SOURCE_TIMEOUT_SECONDS: '15'

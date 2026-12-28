@@ -69,12 +69,24 @@ static async Task<int> RunCycleAsync(
         return 1;
     }
 
-    var sourceUrls = (await File.ReadAllLinesAsync("urls.txt", cancellationToken))
+    var configuredSourceUrls = (await File.ReadAllLinesAsync("urls.txt", cancellationToken))
         .Select(line => line.Trim())
         .Where(line => line.Length > 0 && !line.StartsWith("#", StringComparison.Ordinal))
         .Distinct(StringComparer.Ordinal)
         .ToList();
 
+    using var httpClient = CreateHttpClient(Timeout.InfiniteTimeSpan);
+    var discovery = await new GitHubSourceDiscovery(httpClient).DiscoverAsync(cancellationToken);
+    foreach (var warning in discovery.Warnings)
+        Console.WriteLine($"[GitHub Discovery] {warning}");
+
+    var sourceUrls = configuredSourceUrls
+        .Concat(discovery.SourceUrls)
+        .Distinct(StringComparer.Ordinal)
+        .ToList();
+    Console.WriteLine(
+        $"[GitHub Discovery] Found {discovery.SourceUrls.Count} candidate source files; " +
+        $"{configuredSourceUrls.Count} configured sources remain the publication coverage baseline.");
     Console.WriteLine($"📡 خواندن {sourceUrls.Count} لینک منبع...\n");
     Dictionary<string, FailedSourceRecord> previousFailures;
     try
@@ -100,7 +112,6 @@ static async Task<int> RunCycleAsync(
             failureRecords.TryRemove(oldFailure, out _);
     }
 
-    using var httpClient = CreateHttpClient(Timeout.InfiniteTimeSpan);
     var parser = new SubscriptionParser(httpClient);
     using var geoService = new GeoIPService();
     var healthChecker = new HealthChecker(
@@ -109,7 +120,11 @@ static async Task<int> RunCycleAsync(
     var deduplicatedNodesByKey = new ConcurrentDictionary<string, VpnNode>(StringComparer.Ordinal);
     var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+    var configuredSourceIds = configuredSourceUrls
+        .Select(SourceRetryStateStore.GetSourceId)
+        .ToHashSet(StringComparer.Ordinal);
     var sourceSuccessCount = 0;
+    var configuredSourceSuccessCount = 0;
     var sourceSkippedCount = 0;
     var totalFetchedNodeCount = 0;
     long sourceDownloadMilliseconds = 0;
@@ -168,6 +183,8 @@ static async Task<int> RunCycleAsync(
                 {
                     failureRecords.TryRemove(sourceId, out _);
                     successfulSourceIds.TryAdd(sourceId, 0);
+                    if (configuredSourceIds.Contains(sourceId))
+                        Interlocked.Increment(ref configuredSourceSuccessCount);
                     var deduplicationTimer = Stopwatch.StartNew();
                     foreach (var node in outcome.Nodes)
                         deduplicatedNodesByKey.TryAdd(node.GetDeduplicationKey(), node);
@@ -214,6 +231,7 @@ static async Task<int> RunCycleAsync(
     metrics["sources_completed"] = sourceSuccessCount + sourceSkippedCount;
     metrics["sources_total"] = sourceUrls.Count;
     metrics["sources_failed"] = failureRecords.Count;
+    metrics["github_discovered_sources"] = discovery.SourceUrls.Count;
     metrics["nodes_fetched"] = totalFetchedNodeCount;
     metrics["source_download_ms"] = sourceDownloadMilliseconds;
     metrics["source_parse_ms"] = sourceParseMilliseconds;
@@ -224,14 +242,14 @@ static async Task<int> RunCycleAsync(
         $"download={sourceDownloadMilliseconds}ms parse={sourceParseMilliseconds}ms " +
         $"success={sourceSuccessCount} skipped={sourceSkippedCount} failed={failureRecords.Count} nodes={totalFetchedNodeCount}");
 
-    var sourceSuccessRatio = sourceUrls.Count == 0
-        ? 0
-        : (double)sourceSuccessCount / sourceUrls.Count;
+    var sourceSuccessRatio = configuredSourceUrls.Count == 0
+        ? sourceUrls.Count == 0 ? 0 : (double)sourceSuccessCount / sourceUrls.Count
+        : (double)configuredSourceSuccessCount / configuredSourceUrls.Count;
     if (sourceUrls.Count == 0 || sourceSuccessRatio < options.MinimumSourceCoverage)
     {
         Console.WriteLine(
             $"[Quality Gate] Source coverage {sourceSuccessRatio:P2} is below the required " +
-            $"{options.MinimumSourceCoverage:P2}; outputs and Telegram are unchanged.");
+            $"{options.MinimumSourceCoverage:P2}; configured sources are the baseline, and outputs and Telegram are unchanged.");
         totalTimer.Stop();
         metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
         await WriteRunMarkerAsync(false, "source-coverage-incomplete", metrics);
@@ -423,7 +441,9 @@ static async Task<int> RunCycleAsync(
     Console.WriteLine("✓ نوشته شد: my-sub.txt, valid-servers.txt");
     Console.WriteLine(
         $"[Metrics] dedup={deduplicatedNodeCount} health_checked={healthCandidates.Count} healthy={ordered.Count} " +
-        $"sources={sourceSuccessCount}/{sourceUrls.Count} total={totalTimer.ElapsedMilliseconds}ms");
+        $"sources={sourceSuccessCount}/{sourceUrls.Count} " +
+        $"configured_sources={configuredSourceSuccessCount}/{configuredSourceUrls.Count} " +
+        $"github_candidates={discovery.SourceUrls.Count} total={totalTimer.ElapsedMilliseconds}ms");
 
     var notifier = new TelegramNotifier(
         TelegramConfig.Token,
