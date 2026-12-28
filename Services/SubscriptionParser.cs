@@ -16,7 +16,8 @@ namespace VpnBackend.Services
         SourceFailureType? FailureType = null,
         string ErrorCode = "",
         long DownloadMilliseconds = 0,
-        long ParseMilliseconds = 0)
+        long ParseMilliseconds = 0,
+        IReadOnlyList<string>? UnsupportedProtocols = null)
     {
         public bool Succeeded => FailureType is null;
     }
@@ -95,6 +96,7 @@ namespace VpnBackend.Services
                 var lines = decodedContent
                     .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries);
                 var nodes = new List<VpnNode>();
+                var unsupportedProtocols = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
                 foreach (var line in lines)
                 {
@@ -106,14 +108,22 @@ namespace VpnBackend.Services
                     var node = ParseNode(trimmed);
                     if (node is not null)
                         nodes.Add(node);
+                    else if (TryGetUriScheme(trimmed, out var scheme) &&
+                             !IsSupportedProtocol(scheme) &&
+                             !IsNonProxyScheme(scheme))
+                        unsupportedProtocols.Add(scheme);
                 }
 
                 parseTimer.Stop();
                 return nodes.Count == 0
                     ? new SubscriptionFetchOutcome(nodes, SourceFailureType.InvalidContent, "NoSupportedConfigs",
-                        downloadTimer.ElapsedMilliseconds, parseTimer.ElapsedMilliseconds)
+                        downloadTimer.ElapsedMilliseconds, parseTimer.ElapsedMilliseconds,
+                        unsupportedProtocols.OrderBy(protocol => protocol, StringComparer.OrdinalIgnoreCase).ToArray())
                     : new SubscriptionFetchOutcome(nodes, DownloadMilliseconds: downloadTimer.ElapsedMilliseconds,
-                        ParseMilliseconds: parseTimer.ElapsedMilliseconds);
+                        ParseMilliseconds: parseTimer.ElapsedMilliseconds,
+                        UnsupportedProtocols: unsupportedProtocols
+                            .OrderBy(protocol => protocol, StringComparer.OrdinalIgnoreCase)
+                            .ToArray());
             }
             catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
             {
@@ -181,6 +191,28 @@ namespace VpnBackend.Services
             statusCode is HttpStatusCode.RequestTimeout or HttpStatusCode.TooManyRequests ||
             (int)statusCode >= 500;
 
+        private static bool TryGetUriScheme(string value, out string scheme)
+        {
+            scheme = "";
+            var separator = value.IndexOf("://", StringComparison.Ordinal);
+            if (separator is < 1 or > 32 || !char.IsAsciiLetter(value[0]))
+                return false;
+
+            var candidate = value[..separator];
+            if (!candidate.All(character =>
+                    char.IsAsciiLetterOrDigit(character) || character is '+' or '.' or '-'))
+                return false;
+
+            scheme = candidate.ToLowerInvariant();
+            return true;
+        }
+
+        private static bool IsNonProxyScheme(string scheme) =>
+            scheme is "http" or "https" or "ftp" or "mailto" or "file" or "data" or "tg";
+
+        private static bool IsSupportedProtocol(string scheme) =>
+            scheme is "vmess" or "vless" or "trojan" or "ss" or "hysteria2" or "hy2" or "tuic";
+
         private static VpnNode? ParseNode(string link)
         {
             try
@@ -192,7 +224,10 @@ namespace VpnBackend.Services
                     return ParseShadowsocks(link);
 
                 if (link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
-                    link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
+                    link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
                     return ParseUrlFormat(link);
             }
             catch
@@ -249,6 +284,10 @@ namespace VpnBackend.Services
         private static VpnNode ParseUrlFormat(string link)
         {
             var uri = new Uri(link);
+            if (uri.Scheme is "hysteria2" or "hy2" or "tuic" &&
+                uri.Port is < 1 or > 65535)
+                throw new UriFormatException("VPN config must include a valid port.");
+
             var name = !string.IsNullOrEmpty(uri.Fragment)
                 ? Uri.UnescapeDataString(uri.Fragment.TrimStart('#'))
                 : $"{uri.Scheme.ToUpperInvariant()} {uri.Host}";

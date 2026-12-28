@@ -13,13 +13,13 @@ on:
         required: false
         default: false
         type: boolean
-      xray_only:
-        description: Skip TCP prechecks and diagnose Xray directly
+      diagnostic_sample:
+        description: Run a bounded sample without publishing subscription outputs
         required: false
         default: false
         type: boolean
       diagnostic_sample_size:
-        description: Node limit used only when xray_only is enabled
+        description: Node limit used only when diagnostic_sample is enabled
         required: false
         default: 100
         type: number
@@ -66,6 +66,19 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           xray version
 
+      - name: Install sing-box
+        env:
+          SING_BOX_VERSION: v1.14.12
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/bin" /tmp/sing-box
+          archive_version="${SING_BOX_VERSION#v}"
+          curl -fsSL -o /tmp/sing-box.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/${SING_BOX_VERSION}/sing-box-${archive_version}-linux-amd64.tar.gz"
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box
+          install -m 755 "/tmp/sing-box/sing-box-${archive_version}-linux-amd64/sing-box" "$HOME/.local/bin/sing-box"
+          sing-box version
+
       - name: Run updater
         env:
           TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
@@ -77,12 +90,13 @@ jobs:
           VPN_SOURCE_MAX_ATTEMPTS: '2'
           VPN_SOURCE_RETRY_BASE_SECONDS: '2'
           VPN_MIN_SOURCE_COVERAGE: '0.95'
-          VPN_HEALTH_CHECK_MAX_NODES: ${{ (inputs.xray_only && inputs.diagnostic_sample_size) || (startsWith(github.event.head_commit.message, 'diagnostic:') && 100) || vars.VPN_HEALTH_CHECK_MAX_NODES || '1000000' }}
+          VPN_HEALTH_CHECK_MAX_NODES: ${{ (inputs.diagnostic_sample && inputs.diagnostic_sample_size) || (startsWith(github.event.head_commit.message, 'diagnostic:') && 100) || vars.VPN_HEALTH_CHECK_MAX_NODES || '1000000' }}
           VPN_HEALTH_CONCURRENCY: ${{ vars.VPN_HEALTH_CONCURRENCY || '32' }}
           VPN_GEOIP_CONCURRENCY: '4'
           VPN_RUN_BUDGET_MINUTES: ${{ vars.VPN_RUN_BUDGET_MINUTES || '350' }}
           VPN_MIN_HEALTHY_NODE_RATIO: '0.5'
-          VPN_XRAY_ONLY: ${{ inputs.xray_only || startsWith(github.event.head_commit.message, 'diagnostic:') }}
+          VPN_RUNTIME_ONLY: 'true'
+          VPN_DIAGNOSTIC_SAMPLE: ${{ inputs.diagnostic_sample || startsWith(github.event.head_commit.message, 'diagnostic:') }}
         run: |
           set -euo pipefail
           : "${TELEGRAM_BOT_TOKEN:?Missing TELEGRAM_BOT_TOKEN GitHub secret}"

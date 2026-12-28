@@ -68,7 +68,10 @@ namespace VpnBackend.Models
                         shadowsocks.Plugin ?? "");
                 }
                 else if (OriginalLink.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
-                         OriginalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
+                         OriginalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
                 {
                     var uri = new Uri(OriginalLink);
                     var query = uri.Query.TrimStart('?').Split('&', StringSplitOptions.RemoveEmptyEntries)
@@ -81,7 +84,10 @@ namespace VpnBackend.Models
                         })
                         .OrderBy(part => part, StringComparer.Ordinal);
 
-                    canonical = $"{uri.Scheme.ToLowerInvariant()}|{Uri.UnescapeDataString(uri.UserInfo)}|{uri.Host.ToLowerInvariant()}|{uri.Port}|{string.Join("&", query)}";
+                    var scheme = uri.Scheme.Equals("hy2", StringComparison.OrdinalIgnoreCase)
+                        ? "hysteria2"
+                        : uri.Scheme.ToLowerInvariant();
+                    canonical = $"{scheme}|{Uri.UnescapeDataString(uri.UserInfo)}|{uri.Host.ToLowerInvariant()}|{uri.Port}|{string.Join("&", query)}";
                 }
             }
             catch

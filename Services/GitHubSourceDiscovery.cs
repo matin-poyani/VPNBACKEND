@@ -30,6 +30,7 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "trojan://",
         "ss://",
         "hysteria2://",
+        "hy2://",
         "tuic://"
     ];
     private static readonly string[] SupportedExtensions =

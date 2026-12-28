@@ -22,11 +22,15 @@ namespace VpnBackend.Services
         long XrayChecks,
         long XrayFailures,
         long XrayElapsedMilliseconds,
-        long XraySuccesses);
+        long XraySuccesses,
+        long SingBoxChecks,
+        long SingBoxFailures,
+        long SingBoxElapsedMilliseconds,
+        long SingBoxSuccesses);
 
     /// <summary>
     /// این سروه برای تست سلامت سرورهای VPN استفاده می‌شود.
-    /// ابتدا TCP را بررسی می‌کند و اگر Xray موجود باشد، یک تست پروتکل-مستقل هم انجام می‌دهد.
+    /// Runs the native proxy runtime for each supported protocol and optionally performs a TCP precheck.
     /// </summary>
     public class HealthChecker
     {
@@ -34,11 +38,12 @@ namespace VpnBackend.Services
         private const string ProbeUrl = "https://www.gstatic.com/generate_204";
         private static readonly JsonSerializerOptions JsonOptions = new() { WriteIndented = true };
         private readonly string? _xrayBinaryPath;
+        private readonly string? _singBoxBinaryPath;
         private readonly TimeSpan _tcpTimeout;
-        private readonly TimeSpan _xrayTimeout;
-        private readonly bool _xrayOnly;
-        private readonly ConcurrentDictionary<string, long> _xrayFailureCounts = new(StringComparer.Ordinal);
-        private readonly ConcurrentDictionary<string, int> _xrayFailureSamples = new(StringComparer.Ordinal);
+        private readonly TimeSpan _proxyTimeout;
+        private readonly bool _runtimeOnly;
+        private readonly ConcurrentDictionary<string, long> _healthFailureCounts = new(StringComparer.Ordinal);
+        private readonly ConcurrentDictionary<string, int> _healthFailureSamples = new(StringComparer.Ordinal);
         private long _tcpChecks;
         private long _tcpFailures;
         private long _tcpElapsedMilliseconds;
@@ -46,19 +51,27 @@ namespace VpnBackend.Services
         private long _xrayFailures;
         private long _xrayElapsedMilliseconds;
         private long _xraySuccesses;
+        private long _singBoxChecks;
+        private long _singBoxFailures;
+        private long _singBoxElapsedMilliseconds;
+        private long _singBoxSuccesses;
 
         public HealthChecker(
             string? xrayBinaryPath = null,
             TimeSpan? tcpTimeout = null,
-            TimeSpan? xrayTimeout = null,
-            bool xrayOnly = false)
+            TimeSpan? proxyTimeout = null,
+            bool runtimeOnly = false,
+            string? singBoxBinaryPath = null)
         {
             _xrayBinaryPath = string.IsNullOrWhiteSpace(xrayBinaryPath)
                 ? ResolveXrayPath()
                 : xrayBinaryPath;
+            _singBoxBinaryPath = string.IsNullOrWhiteSpace(singBoxBinaryPath)
+                ? ResolveSingBoxPath()
+                : singBoxBinaryPath;
             _tcpTimeout = tcpTimeout ?? TimeSpan.FromSeconds(2);
-            _xrayTimeout = xrayTimeout ?? TimeSpan.FromSeconds(15);
-            _xrayOnly = xrayOnly;
+            _proxyTimeout = proxyTimeout ?? TimeSpan.FromSeconds(15);
+            _runtimeOnly = runtimeOnly;
         }
 
         public async Task<(bool IsAlive, long Ping)> CheckNodeAsync(
@@ -68,16 +81,22 @@ namespace VpnBackend.Services
             string? protocol = null,
             CancellationToken cancellationToken = default)
         {
-            if (string.IsNullOrEmpty(address) || port <= 0 || port > 65535)
+            var runtime = GetRuntime(protocol, link);
+            if (runtime is null)
             {
-                if (!_xrayOnly)
-                    Interlocked.Increment(ref _tcpFailures);
-                if (_xrayOnly)
-                    RecordXrayFailure("input-validation", "invalid-endpoint", protocol);
+                RecordHealthFailure("unsupported", "runtime-selection", "unsupported-protocol", protocol);
                 return (false, -1);
             }
 
-            if (!_xrayOnly)
+            if (string.IsNullOrEmpty(address) || port <= 0 || port > 65535)
+            {
+                if (!_runtimeOnly)
+                    Interlocked.Increment(ref _tcpFailures);
+                RecordHealthFailure(runtime, "input-validation", "invalid-endpoint", protocol);
+                return (false, -1);
+            }
+
+            if (!_runtimeOnly)
             {
                 var tcpTimer = Stopwatch.StartNew();
                 (bool IsAlive, long Ping) tcpResult;
@@ -99,32 +118,64 @@ namespace VpnBackend.Services
                 }
             }
 
-            if (string.IsNullOrWhiteSpace(_xrayBinaryPath))
-            {
-                Interlocked.Increment(ref _xrayFailures);
-                RecordXrayFailure("xray-setup", "binary-not-found", protocol);
-                return (false, -1);
-            }
-
-            var xrayTimer = Stopwatch.StartNew();
-            (bool IsAlive, long Ping) xrayResult;
+            var runtimeTimer = Stopwatch.StartNew();
+            (bool IsAlive, long Ping) result;
             try
             {
-                xrayResult = await CheckNodeWithXrayAsync(
-                    address, port, link, protocol, _xrayBinaryPath, cancellationToken);
+                if (runtime == "sing-box")
+                {
+                    if (string.IsNullOrWhiteSpace(_singBoxBinaryPath))
+                    {
+                        RecordHealthFailure(runtime, "setup", "binary-not-found", protocol);
+                        result = (false, -1);
+                    }
+                    else
+                    {
+                        result = await CheckNodeWithSingBoxAsync(
+                            link, protocol, _singBoxBinaryPath, cancellationToken);
+                    }
+                }
+                else if (string.IsNullOrWhiteSpace(_xrayBinaryPath))
+                {
+                    RecordHealthFailure(runtime, "setup", "binary-not-found", protocol);
+                    result = (false, -1);
+                }
+                else
+                {
+                    result = await CheckNodeWithXrayAsync(
+                        address, port, link, protocol, _xrayBinaryPath, cancellationToken);
+                }
             }
             finally
             {
-                xrayTimer.Stop();
-                Interlocked.Increment(ref _xrayChecks);
-                Interlocked.Add(ref _xrayElapsedMilliseconds, xrayTimer.ElapsedMilliseconds);
+                runtimeTimer.Stop();
+                if (runtime == "sing-box")
+                {
+                    Interlocked.Increment(ref _singBoxChecks);
+                    Interlocked.Add(ref _singBoxElapsedMilliseconds, runtimeTimer.ElapsedMilliseconds);
+                }
+                else
+                {
+                    Interlocked.Increment(ref _xrayChecks);
+                    Interlocked.Add(ref _xrayElapsedMilliseconds, runtimeTimer.ElapsedMilliseconds);
+                }
             }
 
-            if (xrayResult.IsAlive)
-                Interlocked.Increment(ref _xraySuccesses);
+            if (result.IsAlive)
+            {
+                if (runtime == "sing-box")
+                    Interlocked.Increment(ref _singBoxSuccesses);
+                else
+                    Interlocked.Increment(ref _xraySuccesses);
+            }
             else
-                Interlocked.Increment(ref _xrayFailures);
-            return xrayResult;
+            {
+                if (runtime == "sing-box")
+                    Interlocked.Increment(ref _singBoxFailures);
+                else
+                    Interlocked.Increment(ref _xrayFailures);
+            }
+            return result;
         }
 
         public HealthCheckMetrics GetMetrics() => new(
@@ -134,21 +185,25 @@ namespace VpnBackend.Services
             Interlocked.Read(ref _xrayChecks),
             Interlocked.Read(ref _xrayFailures),
             Interlocked.Read(ref _xrayElapsedMilliseconds),
-            Interlocked.Read(ref _xraySuccesses));
+            Interlocked.Read(ref _xraySuccesses),
+            Interlocked.Read(ref _singBoxChecks),
+            Interlocked.Read(ref _singBoxFailures),
+            Interlocked.Read(ref _singBoxElapsedMilliseconds),
+            Interlocked.Read(ref _singBoxSuccesses));
 
-        public IReadOnlyDictionary<string, long> GetXrayFailureDiagnostics() =>
-            _xrayFailureCounts.ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.Ordinal);
+        public IReadOnlyDictionary<string, long> GetHealthFailureDiagnostics() =>
+            _healthFailureCounts.ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.Ordinal);
 
-        private void RecordXrayFailure(string stage, string category, string? protocol, string? detail = null)
+        private void RecordHealthFailure(string runtime, string stage, string category, string? protocol, string? detail = null)
         {
             var protocolName = string.IsNullOrWhiteSpace(protocol) ? "unknown" : protocol.ToLowerInvariant();
-            var key = $"{stage}/{category}/{protocolName}";
-            _xrayFailureCounts.AddOrUpdate(key, 1, static (_, count) => count + 1);
-            var sampleNumber = _xrayFailureSamples.AddOrUpdate(key, 1, static (_, count) => count + 1);
+            var key = $"{runtime}/{stage}/{category}/{protocolName}";
+            _healthFailureCounts.AddOrUpdate(key, 1, static (_, count) => count + 1);
+            var sampleNumber = _healthFailureSamples.AddOrUpdate(key, 1, static (_, count) => count + 1);
             if (sampleNumber <= 3)
             {
                 var detailText = string.IsNullOrWhiteSpace(detail) ? "" : $" detail={detail}";
-                Console.WriteLine($"[Xray Diagnostic] failure={key}{detailText}");
+                Console.WriteLine($"[Health Diagnostic] failure={key}{detailText}");
             }
         }
 
@@ -186,6 +241,21 @@ namespace VpnBackend.Services
             }
         }
 
+        private static string? GetRuntime(string? protocol, string? link)
+        {
+            var normalizedProtocol = protocol?.Trim().ToLowerInvariant();
+            if (string.IsNullOrWhiteSpace(normalizedProtocol) &&
+                Uri.TryCreate(link, UriKind.Absolute, out var uri))
+                normalizedProtocol = uri.Scheme.ToLowerInvariant();
+
+            return normalizedProtocol switch
+            {
+                "vless" or "vmess" or "trojan" or "ss" => "xray",
+                "hysteria2" or "hy2" or "tuic" => "sing-box",
+                _ => null
+            };
+        }
+
         private async Task<(bool IsAlive, long Ping)> CheckNodeWithXrayAsync(
             string address,
             int port,
@@ -196,29 +266,76 @@ namespace VpnBackend.Services
         {
             if (string.IsNullOrWhiteSpace(link))
             {
-                RecordXrayFailure("config-build", "missing-config", protocol);
+                RecordHealthFailure("xray", "config-build", "missing-config", protocol);
                 return (false, -1);
             }
 
             var socksPort = GetAvailablePort();
-            string? xrayConfig;
+            string? config;
             try
             {
-                xrayConfig = BuildXrayConfig(link, address, port, protocol, socksPort);
+                config = BuildXrayConfig(link, address, port, protocol, socksPort);
             }
             catch (Exception ex)
             {
-                RecordXrayFailure("config-build", "builder-exception", protocol, ex.GetType().Name);
+                RecordHealthFailure("xray", "config-build", "builder-exception", protocol, ex.GetType().Name);
                 return (false, -1);
             }
 
-            if (string.IsNullOrWhiteSpace(xrayConfig))
+            if (string.IsNullOrWhiteSpace(config))
             {
-                RecordXrayFailure("config-build", "unsupported-or-invalid-config", protocol);
+                RecordHealthFailure("xray", "config-build", "unsupported-or-invalid-config", protocol);
                 return (false, -1);
             }
 
-            string tempFile = Path.Combine(Path.GetTempPath(), $"xray-check-{Guid.NewGuid():N}.json");
+            return await CheckNodeWithProxyAsync(
+                "xray", xrayBinaryPath, config, socksPort, ["run", "-config"], protocol, cancellationToken);
+        }
+
+        private async Task<(bool IsAlive, long Ping)> CheckNodeWithSingBoxAsync(
+            string? link,
+            string? protocol,
+            string singBoxBinaryPath,
+            CancellationToken cancellationToken)
+        {
+            if (string.IsNullOrWhiteSpace(link))
+            {
+                RecordHealthFailure("sing-box", "config-build", "missing-config", protocol);
+                return (false, -1);
+            }
+
+            var socksPort = GetAvailablePort();
+            string? config;
+            try
+            {
+                config = BuildSingBoxConfig(link, protocol, socksPort);
+            }
+            catch (Exception ex)
+            {
+                RecordHealthFailure("sing-box", "config-build", "builder-exception", protocol, ex.GetType().Name);
+                return (false, -1);
+            }
+
+            if (string.IsNullOrWhiteSpace(config))
+            {
+                RecordHealthFailure("sing-box", "config-build", "unsupported-or-invalid-config", protocol);
+                return (false, -1);
+            }
+
+            return await CheckNodeWithProxyAsync(
+                "sing-box", singBoxBinaryPath, config, socksPort, ["run", "-c"], protocol, cancellationToken);
+        }
+
+        private async Task<(bool IsAlive, long Ping)> CheckNodeWithProxyAsync(
+            string runtime,
+            string binaryPath,
+            string config,
+            int socksPort,
+            IReadOnlyList<string> commandArguments,
+            string? protocol,
+            CancellationToken cancellationToken)
+        {
+            var tempFile = Path.Combine(Path.GetTempPath(), $"{runtime}-check-{Guid.NewGuid():N}.json");
             Process? process = null;
             Task<string>? outputTask = null;
             Task<string>? errorTask = null;
@@ -226,57 +343,53 @@ namespace VpnBackend.Services
 
             try
             {
-                await File.WriteAllTextAsync(tempFile, xrayConfig, cancellationToken);
+                await File.WriteAllTextAsync(tempFile, config, cancellationToken);
 
                 var psi = new ProcessStartInfo
                 {
-                    FileName = xrayBinaryPath,
+                    FileName = binaryPath,
                     UseShellExecute = false,
                     RedirectStandardOutput = true,
                     RedirectStandardError = true,
                     CreateNoWindow = true
                 };
-                psi.ArgumentList.Add("run");
-                psi.ArgumentList.Add("-config");
+                foreach (var argument in commandArguments)
+                    psi.ArgumentList.Add(argument);
                 psi.ArgumentList.Add(tempFile);
 
                 stage = "start-process";
                 process = Process.Start(psi);
-                if (process == null)
+                if (process is null)
                 {
-                    RecordXrayFailure(stage, "process-start-returned-null", protocol);
+                    RecordHealthFailure(runtime, stage, "process-start-returned-null", protocol);
                     return (false, -1);
                 }
 
                 outputTask = process.StandardOutput.ReadToEndAsync();
                 errorTask = process.StandardError.ReadToEndAsync();
                 using var cancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-                cancellation.CancelAfter(_xrayTimeout);
+                cancellation.CancelAfter(_proxyTimeout);
 
-                stage = "wait-for-socks";
+                stage = "wait-for-proxy";
                 if (!await WaitForProxyAsync(process, socksPort, cancellation.Token))
                 {
                     if (process.HasExited)
                     {
                         var errorOutput = await ReadProcessOutputAsync(errorTask);
                         var standardOutput = await ReadProcessOutputAsync(outputTask);
-                        var category = ClassifyXrayProcessOutput(errorOutput + "\n" + standardOutput);
-                        RecordXrayFailure(
-                            "xray-startup",
-                            category,
-                            protocol,
-                            $"exit={process.ExitCode}");
+                        var category = ClassifyProxyProcessOutput(errorOutput + "\n" + standardOutput);
+                        RecordHealthFailure(runtime, "startup", category, protocol, $"exit={process.ExitCode}");
                     }
                     else
                     {
-                        RecordXrayFailure("wait-for-socks", "startup-timeout", protocol);
+                        RecordHealthFailure(runtime, stage, "startup-timeout", protocol);
                     }
                     return (false, -1);
                 }
 
                 var stopwatch = Stopwatch.StartNew();
                 stage = "probe-through-socks";
-                await ProbeThroughXrayAsync(socksPort, cancellation.Token, _xrayTimeout);
+                await ProbeThroughProxyAsync(socksPort, cancellation.Token, _proxyTimeout);
                 stopwatch.Stop();
                 return (true, stopwatch.ElapsedMilliseconds);
             }
@@ -286,17 +399,17 @@ namespace VpnBackend.Services
             }
             catch (OperationCanceledException)
             {
-                RecordXrayFailure(stage, "timeout", protocol);
+                RecordHealthFailure(runtime, stage, "timeout", protocol);
                 return (false, -1);
             }
             catch (HttpRequestException ex) when (ex.StatusCode.HasValue)
             {
-                RecordXrayFailure(stage, $"http-{(int)ex.StatusCode.Value}", protocol);
+                RecordHealthFailure(runtime, stage, $"http-{(int)ex.StatusCode.Value}", protocol);
                 return (false, -1);
             }
             catch (Exception)
             {
-                RecordXrayFailure(stage, "exception", protocol, "see-stage-and-category");
+                RecordHealthFailure(runtime, stage, "exception", protocol);
                 return (false, -1);
             }
             finally
@@ -335,7 +448,7 @@ namespace VpnBackend.Services
                 try { File.Delete(tempFile); }
                 catch (Exception deleteEx)
                 {
-                    Console.WriteLine($"[Health Warning] حذف فایل موقت Xray ناموفق بود: {deleteEx.Message}");
+                    Console.WriteLine($"[Health Warning] حذف فایل موقت {runtime} ناموفق بود: {deleteEx.GetType().Name}");
                 }
             }
         }
@@ -358,7 +471,7 @@ namespace VpnBackend.Services
             }
         }
 
-        private static string ClassifyXrayProcessOutput(string output)
+        private static string ClassifyProxyProcessOutput(string output)
         {
             var normalized = output.ToLowerInvariant();
             if (normalized.Contains("reality only supports", StringComparison.Ordinal))
@@ -429,7 +542,7 @@ namespace VpnBackend.Services
             return false;
         }
 
-        private static async Task ProbeThroughXrayAsync(
+        private static async Task ProbeThroughProxyAsync(
             int socksPort,
             CancellationToken ct,
             TimeSpan timeout)
@@ -456,7 +569,7 @@ namespace VpnBackend.Services
                 var greeting = new byte[2];
                 await stream.ReadExactlyAsync(greeting, ct);
                 if (greeting[0] != 5 || greeting[1] != 0)
-                    throw new IOException("Xray SOCKS5 proxy rejected no-auth negotiation.");
+                    throw new IOException("SOCKS5 proxy rejected no-auth negotiation.");
 
                 var hostname = Encoding.ASCII.GetBytes(new System.Globalization.IdnMapping().GetAscii(destination.Host));
                 if (hostname.Length is 0 or > 255)
@@ -476,14 +589,14 @@ namespace VpnBackend.Services
                 var reply = new byte[4];
                 await stream.ReadExactlyAsync(reply, ct);
                 if (reply[0] != 5 || reply[1] != 0)
-                    throw new IOException($"Xray SOCKS5 connect failed with code {reply[1]}.");
+                    throw new IOException($"SOCKS5 connect failed with code {reply[1]}.");
 
                 var addressLength = reply[3] switch
                 {
                     1 => 4,
                     4 => 16,
                     3 => await ReadSocksDomainLengthAsync(stream, ct),
-                    _ => throw new IOException("Xray SOCKS5 returned an invalid address type.")
+                    _ => throw new IOException("SOCKS5 proxy returned an invalid address type.")
                 };
                 var boundAddress = new byte[addressLength + 2];
                 await stream.ReadExactlyAsync(boundAddress, ct);
@@ -501,6 +614,182 @@ namespace VpnBackend.Services
             var length = new byte[1];
             await stream.ReadExactlyAsync(length, ct);
             return length[0];
+        }
+
+        private static string? BuildSingBoxConfig(string link, string? protocol, int socksPort)
+        {
+            if (!Uri.TryCreate(link, UriKind.Absolute, out var uri) ||
+                string.IsNullOrWhiteSpace(uri.Host))
+                return null;
+
+            var normalizedProtocol = string.IsNullOrWhiteSpace(protocol)
+                ? uri.Scheme.ToLowerInvariant()
+                : protocol.Trim().ToLowerInvariant();
+            var query = ParseQuery(uri.Query);
+            var server = uri.Host;
+            var port = uri.Port;
+            if (port is < 1 or > 65535)
+                return null;
+
+            var tls = BuildSingBoxTlsSettings(uri, query);
+            JsonObject outbound;
+            if (normalizedProtocol is "hysteria2" or "hy2")
+            {
+                var password = Uri.UnescapeDataString(uri.UserInfo);
+                if (string.IsNullOrWhiteSpace(password))
+                    return null;
+
+                outbound = new JsonObject
+                {
+                    ["type"] = "hysteria2",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["password"] = password,
+                    ["tls"] = tls
+                };
+
+                var serverPorts = GetQueryValue(query, "server_ports") ?? GetQueryValue(query, "mport");
+                if (!string.IsNullOrWhiteSpace(serverPorts))
+                {
+                    var ports = new JsonArray();
+                    foreach (var serverPort in serverPorts.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                        ports.Add(serverPort);
+                    if (ports.Count == 0)
+                        return null;
+                    outbound["server_ports"] = ports;
+                }
+                else
+                {
+                    outbound["server_port"] = port;
+                }
+
+                var obfsType = GetQueryValue(query, "obfs");
+                if (!string.IsNullOrWhiteSpace(obfsType))
+                {
+                    var obfsPassword = GetQueryValue(query, "obfs-password") ??
+                                       GetQueryValue(query, "obfs_password");
+                    if (string.IsNullOrWhiteSpace(obfsPassword))
+                        return null;
+                    outbound["obfs"] = new JsonObject
+                    {
+                        ["type"] = obfsType,
+                        ["password"] = obfsPassword
+                    };
+                }
+
+                AddPositiveInteger(query, "up_mbps", "upmbps", outbound);
+                AddPositiveInteger(query, "down_mbps", "downmbps", outbound);
+            }
+            else if (normalizedProtocol == "tuic")
+            {
+                var userInfo = Uri.UnescapeDataString(uri.UserInfo);
+                var separator = userInfo.IndexOf(':');
+                var uuid = separator < 0 ? userInfo : userInfo[..separator];
+                var password = separator < 0 ? "" : userInfo[(separator + 1)..];
+                if (!Guid.TryParse(uuid, out var parsedUuid))
+                    return null;
+
+                var congestionControl = (GetQueryValue(query, "congestion_control") ?? "cubic").ToLowerInvariant();
+                if (congestionControl is not ("cubic" or "new_reno" or "bbr"))
+                    return null;
+                var udpRelayMode = (GetQueryValue(query, "udp_relay_mode") ?? "native").ToLowerInvariant();
+                if (udpRelayMode is not ("native" or "quic"))
+                    return null;
+
+                outbound = new JsonObject
+                {
+                    ["type"] = "tuic",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["server_port"] = port,
+                    ["uuid"] = parsedUuid.ToString(),
+                    ["password"] = password,
+                    ["congestion_control"] = congestionControl,
+                    ["udp_relay_mode"] = udpRelayMode,
+                    ["tls"] = tls
+                };
+
+                var heartbeat = GetQueryValue(query, "heartbeat");
+                if (!string.IsNullOrWhiteSpace(heartbeat))
+                    outbound["heartbeat"] = heartbeat;
+                if (IsTrue(GetQueryValue(query, "zero_rtt_handshake")))
+                    outbound["zero_rtt_handshake"] = true;
+            }
+            else
+            {
+                return null;
+            }
+
+            var inbounds = new JsonArray
+            {
+                new JsonObject
+                {
+                    ["type"] = "socks",
+                    ["tag"] = "socks-in",
+                    ["listen"] = IPAddress.Loopback.ToString(),
+                    ["listen_port"] = socksPort
+                }
+            };
+            var outbounds = new JsonArray
+            {
+                outbound,
+                new JsonObject { ["type"] = "direct", ["tag"] = "direct" }
+            };
+            var config = new JsonObject
+            {
+                ["log"] = new JsonObject { ["level"] = "error" },
+                ["inbounds"] = inbounds,
+                ["outbounds"] = outbounds
+            };
+
+            return config.ToJsonString(JsonOptions);
+        }
+
+        private static JsonObject BuildSingBoxTlsSettings(
+            Uri uri,
+            IReadOnlyDictionary<string, string> query)
+        {
+            var serverName = GetQueryValue(query, "sni") ??
+                             GetQueryValue(query, "server_name") ??
+                             GetQueryValue(query, "peer") ??
+                             uri.Host;
+            var insecure = IsTrue(
+                GetQueryValue(query, "insecure") ??
+                GetQueryValue(query, "allow_insecure") ??
+                GetQueryValue(query, "allowInsecure"));
+            var tls = new JsonObject
+            {
+                ["enabled"] = true,
+                ["server_name"] = serverName,
+                ["insecure"] = insecure
+            };
+
+            var alpnValue = GetQueryValue(query, "alpn");
+            if (!string.IsNullOrWhiteSpace(alpnValue))
+            {
+                var alpn = new JsonArray();
+                foreach (var protocol in alpnValue.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                    alpn.Add(protocol);
+                if (alpn.Count > 0)
+                    tls["alpn"] = alpn;
+            }
+
+            return tls;
+        }
+
+        private static void AddPositiveInteger(
+            IReadOnlyDictionary<string, string> query,
+            string propertyName,
+            string queryName,
+            JsonObject target)
+        {
+            if (int.TryParse(
+                    GetQueryValue(query, queryName),
+                    System.Globalization.NumberStyles.None,
+                    System.Globalization.CultureInfo.InvariantCulture,
+                    out var value) &&
+                value > 0)
+                target[propertyName] = value;
         }
 
         private static string? BuildXrayConfig(string link, string address, int port, string? protocol, int socksPort)
@@ -746,9 +1035,11 @@ namespace VpnBackend.Services
             return values;
         }
 
-        private static string? GetQueryValue(Dictionary<string, string> query, string key) => query.TryGetValue(key, out var value) ? value : null;
+        private static string? GetQueryValue(IReadOnlyDictionary<string, string> query, string key) =>
+            query.TryGetValue(key, out var value) ? value : null;
 
-        private static bool IsTrue(string? value) => value is "1" or "true";
+        private static bool IsTrue(string? value) =>
+            value == "1" || string.Equals(value, "true", StringComparison.OrdinalIgnoreCase);
 
         private static string? GetJsonString(JsonElement element, string propertyName) =>
             element.TryGetProperty(propertyName, out var value) && value.ValueKind == JsonValueKind.String ? value.GetString() : null;
@@ -774,6 +1065,33 @@ namespace VpnBackend.Services
 
                 if (candidate.Equals("xray", StringComparison.OrdinalIgnoreCase))
                     return "xray";
+
+                if (File.Exists(candidate))
+                    return candidate;
+            }
+
+            return string.Empty;
+        }
+
+        private static string ResolveSingBoxPath()
+        {
+            var candidates = new List<string>
+            {
+                Environment.GetEnvironmentVariable("SING_BOX_BINARY_PATH") ?? "",
+                Environment.GetEnvironmentVariable("SING_BOX_PATH") ?? "",
+                "/usr/local/bin/sing-box",
+                "/usr/bin/sing-box",
+                "sing-box",
+                "sing-box.exe"
+            };
+
+            foreach (var candidate in candidates)
+            {
+                if (string.IsNullOrWhiteSpace(candidate))
+                    continue;
+
+                if (candidate is "sing-box" or "sing-box.exe")
+                    return candidate;
 
                 if (File.Exists(candidate))
                     return candidate;

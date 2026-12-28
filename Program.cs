@@ -119,12 +119,13 @@ static async Task<int> RunCycleAsync(
     using var geoService = new GeoIPService();
     var healthChecker = new HealthChecker(
         tcpTimeout: TimeSpan.FromSeconds(2),
-        xrayTimeout: TimeSpan.FromSeconds(15),
-        xrayOnly: options.XrayOnlyHealthCheck);
+        proxyTimeout: TimeSpan.FromSeconds(15),
+        runtimeOnly: options.RuntimeOnlyHealthCheck);
     var deduplicatedNodesByKey = new ConcurrentDictionary<string, VpnNode>(StringComparer.Ordinal);
     var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var discoveredConfigLinks = new ConcurrentDictionary<string, string>(StringComparer.Ordinal);
+    var unsupportedProtocolSourceCounts = new ConcurrentDictionary<string, int>(StringComparer.OrdinalIgnoreCase);
     var configuredSourceIds = configuredSourceUrls
         .Select(SourceRetryStateStore.GetSourceId)
         .ToHashSet(StringComparer.Ordinal);
@@ -183,6 +184,9 @@ static async Task<int> RunCycleAsync(
 
                 if (outcome is null)
                     throw new InvalidOperationException("Source fetch completed without a result.");
+
+                foreach (var unsupportedProtocol in outcome.UnsupportedProtocols ?? Array.Empty<string>())
+                    unsupportedProtocolSourceCounts.AddOrUpdate(unsupportedProtocol, 1, static (_, count) => count + 1);
 
                 if (outcome.Succeeded)
                 {
@@ -267,6 +271,12 @@ static async Task<int> RunCycleAsync(
         $"success={sourceSuccessCount} skipped={sourceSkippedCount} failed={failureRecords.Count} " +
         $"nodes={totalFetchedNodeCount} github_configs_saved={discoveredConfigLinks.Count} " +
         $"manual_sources_disabled={disabledSourceCount}");
+    foreach (var (protocol, count) in unsupportedProtocolSourceCounts.OrderBy(pair => pair.Key, StringComparer.OrdinalIgnoreCase))
+    {
+        var metricName = protocol.Replace('+', '_').Replace('-', '_').Replace('.', '_');
+        metrics[$"unsupported_protocol_{metricName}"] = count;
+        Console.WriteLine($"[Unsupported Protocol] scheme={protocol} sources={count}; not tested because no adapter exists.");
+    }
 
     var sourceSuccessRatio = configuredSourceUrls.Count == 0
         ? sourceUrls.Count == 0 ? 0 : (double)sourceSuccessCount / sourceUrls.Count
@@ -343,7 +353,7 @@ static async Task<int> RunCycleAsync(
 
     Console.WriteLine(
         $"🔍 بررسی سلامت {healthCandidates.Count} کانفیگ " +
-        $"(Xray-only={options.XrayOnlyHealthCheck})...\n");
+        $"(runtime-only={options.RuntimeOnlyHealthCheck})...\n");
     var healthyNodes = new ConcurrentBag<VpnNode>();
     var healthTimer = Stopwatch.StartNew();
     var completedHealthChecks = 0;
@@ -362,7 +372,7 @@ static async Task<int> RunCycleAsync(
                     node.Address, node.Port, node.OriginalLink, node.Protocol, token);
                 node.IsAlive = isAlive;
                 node.PingMs = ping;
-                node.PingType = "Xray RTT";
+                node.PingType = "VPN RTT";
                 if (isAlive)
                     healthyNodes.Add(node);
 
@@ -397,17 +407,34 @@ static async Task<int> RunCycleAsync(
     metrics["xray_failures"] = healthMetrics.XrayFailures;
     metrics["xray_elapsed_ms"] = healthMetrics.XrayElapsedMilliseconds;
     metrics["xray_successes"] = healthMetrics.XraySuccesses;
-    foreach (var (failure, count) in healthChecker.GetXrayFailureDiagnostics())
+    foreach (var (failure, count) in healthChecker.GetHealthFailureDiagnostics())
     {
-        metrics[$"xray_failure_{failure.Replace('/', '_')}"] = count;
-        Console.WriteLine($"[Xray Diagnostic Summary] failure={failure} count={count}");
+        metrics[$"health_failure_{failure.Replace('/', '_')}"] = count;
+        Console.WriteLine($"[Health Diagnostic Summary] failure={failure} count={count}");
     }
     Console.WriteLine(
         $"[Metrics] health elapsed={healthTimer.ElapsedMilliseconds}ms checked={completedHealthChecks} " +
         $"total={healthCandidates.Count} healthy={healthyNodes.Count} " +
         $"tcp={healthMetrics.TcpChecks} failed={healthMetrics.TcpFailures}/{healthMetrics.TcpElapsedMilliseconds}ms " +
         $"xray={healthMetrics.XrayChecks} failed={healthMetrics.XrayFailures}/{healthMetrics.XrayElapsedMilliseconds}ms " +
-        $"xrayOk={healthMetrics.XraySuccesses}");
+        $"xrayOk={healthMetrics.XraySuccesses} " +
+        $"sing-box={healthMetrics.SingBoxChecks} failed={healthMetrics.SingBoxFailures}/{healthMetrics.SingBoxElapsedMilliseconds}ms " +
+        $"sing-boxOk={healthMetrics.SingBoxSuccesses}");
+
+    metrics["singbox_checks"] = healthMetrics.SingBoxChecks;
+    metrics["singbox_failures"] = healthMetrics.SingBoxFailures;
+    metrics["singbox_elapsed_ms"] = healthMetrics.SingBoxElapsedMilliseconds;
+    metrics["singbox_successes"] = healthMetrics.SingBoxSuccesses;
+    if (options.DiagnosticSampleRun)
+    {
+        Console.WriteLine(
+            $"[Diagnostic] Runtime sample complete: healthy={healthyNodes.Count}/{healthCandidates.Count}; " +
+            "existing subscription outputs were preserved.");
+        totalTimer.Stop();
+        metrics["total_ms"] = totalTimer.ElapsedMilliseconds;
+        await WriteRunMarkerAsync(false, "runtime-diagnostic-complete", metrics);
+        return 0;
+    }
 
     var previousHealthyCount = ReadPreviousHealthyCount("valid-servers.txt");
     if (healthyNodes.IsEmpty ||
@@ -774,7 +801,10 @@ static bool IsSupportedConfigLink(string link) =>
     link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
-    link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase);
+    link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase);
 
 static async Task WriteOutputFilesAtomicallyAsync(
     string subscription,
@@ -921,7 +951,10 @@ static string ApplyConfigDisplayName(string originalLink, string displayName)
     }
 
     if (originalLink.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
-        originalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase))
+        originalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
     {
         try
         {
