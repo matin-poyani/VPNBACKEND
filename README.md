@@ -61,6 +61,8 @@ The updater's health-check settings can be changed under **Settings → Secrets 
 
 The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be configured for eight hours; scans that cannot finish within six hours need a self-hosted runner or work split across multiple jobs/runs. If the node count exceeds the configured cap or the run budget expires, the updater reports an incomplete health scan and preserves the previous subscription.
 
+For an Xray-only diagnostic run, manually start `Update Subscription` with `xray_only=true` and choose `diagnostic_sample_size` (default 100). This skips the TCP precheck and logs only bounded failure-stage/category samples and aggregate counts; it does not print raw VPN links or Xray error text. A commit whose message begins with `diagnostic:` also triggers a 100-node Xray-only sample.
+
 ## Files
 
 - `urls.txt` → input subscription sources

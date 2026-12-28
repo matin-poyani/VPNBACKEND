@@ -119,7 +119,8 @@ static async Task<int> RunCycleAsync(
     using var geoService = new GeoIPService();
     var healthChecker = new HealthChecker(
         tcpTimeout: TimeSpan.FromSeconds(2),
-        xrayTimeout: TimeSpan.FromSeconds(15));
+        xrayTimeout: TimeSpan.FromSeconds(15),
+        xrayOnly: options.XrayOnlyHealthCheck);
     var deduplicatedNodesByKey = new ConcurrentDictionary<string, VpnNode>(StringComparer.Ordinal);
     var completedSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
     var successfulSourceIds = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
@@ -340,7 +341,9 @@ static async Task<int> RunCycleAsync(
         return 1;
     }
 
-    Console.WriteLine($"🔍 بررسی سلامت {healthCandidates.Count} کانفیگ...\n");
+    Console.WriteLine(
+        $"🔍 بررسی سلامت {healthCandidates.Count} کانفیگ " +
+        $"(Xray-only={options.XrayOnlyHealthCheck})...\n");
     var healthyNodes = new ConcurrentBag<VpnNode>();
     var healthTimer = Stopwatch.StartNew();
     var completedHealthChecks = 0;
@@ -394,6 +397,11 @@ static async Task<int> RunCycleAsync(
     metrics["xray_failures"] = healthMetrics.XrayFailures;
     metrics["xray_elapsed_ms"] = healthMetrics.XrayElapsedMilliseconds;
     metrics["xray_successes"] = healthMetrics.XraySuccesses;
+    foreach (var (failure, count) in healthChecker.GetXrayFailureDiagnostics())
+    {
+        metrics[$"xray_failure_{failure.Replace('/', '_')}"] = count;
+        Console.WriteLine($"[Xray Diagnostic Summary] failure={failure} count={count}");
+    }
     Console.WriteLine(
         $"[Metrics] health elapsed={healthTimer.ElapsedMilliseconds}ms checked={completedHealthChecks} " +
         $"total={healthCandidates.Count} healthy={healthyNodes.Count} " +
