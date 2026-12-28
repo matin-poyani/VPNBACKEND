@@ -54,13 +54,13 @@ To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A toke
 
 The updater's health-check settings can be changed under **Settings → Secrets and variables → Actions → Variables**:
 
-- `VPN_HEALTH_CHECK_MAX_NODES` → maximum unique nodes checked in one run (default `1000000`, supported range `1`–`2000000`). If this is greater than the number of unique nodes, all unique nodes are checked.
+- `VPN_HEALTH_CHECK_MAX_NODES` → optional maximum unique nodes checked in one run (default `2147483647`, supported range `1`–`2147483647`). By default, every unique extracted config is checked; set a lower Actions variable only when you intentionally want a cap.
 - `VPN_RUN_BUDGET_MINUTES` → internal run budget (default `350`, maximum `350`).
 - `VPN_HEALTH_CONCURRENCY` → parallel health checks (default `32`, maximum `64`).
 
 The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be configured for eight hours; scans that cannot finish within six hours need a self-hosted runner or work split across multiple jobs/runs. If the node count exceeds the configured cap or the run budget expires, the updater reports an incomplete health scan and preserves the previous subscription.
 
-All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. For a bounded diagnostic run, manually start `Update Subscription` with `diagnostic_sample=true` and choose `diagnostic_sample_size` (default 100). The sample reports a bounded set of failure categories and preserves the published subscription regardless of its healthy-node ratio. A commit whose message begins with `diagnostic:` also triggers a 100-node diagnostic sample.
+All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. Normal scheduled and push-triggered runs check every unique extracted config by default. For an intentionally bounded diagnostic run, manually start `Update Subscription` with `diagnostic_sample=true` and choose `diagnostic_sample_size` (default 100). The diagnostic sample reports a bounded set of failure categories and preserves the published subscription regardless of its healthy-node ratio; commit-message prefixes do not enable diagnostic sampling. The GitHub-hosted job still has a six-hour limit, so a scan that reaches its configured run budget is reported as incomplete and preserves the previous subscription.
 
 The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS (including `nm-vless`), VMess, Trojan, and Shadowsocks use Xray. Hysteria2 (including `hy2://`), Hysteria v1, TUIC, AnyTLS, SOCKS4/4a/5, NaiveProxy (`naive+https://`), complete WireGuard/WARP links, and SSR `origin`/`plain` links use sing-box. Other SSR modes and GitHub-discovered schemes without a compatible adapter are listed in the run logs and are not published as working nodes.
 
@@ -83,7 +83,7 @@ The Telegram bot must be an administrator with permission to post and delete mes
 
 New config posts are grouped into Telegram messages below the API message-size limit to reduce per-message rate-limit delays. The state file maps each config fingerprint to its containing message, allowing the updater to retain or edit a batch when only some of its configs remain healthy.
 
-The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. Health checks include previously published nodes and newly discovered nodes first, then fill remaining capacity by config hash; when the total unique-node count is within `VPN_HEALTH_CHECK_MAX_NODES`, every unique node is checked. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
+The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. Health checks include previously published nodes and newly discovered nodes first, then fill remaining capacity by config hash. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
 
 ## Notes
 
