@@ -76,7 +76,11 @@ jobs:
           curl -fsSL -o /tmp/sing-box.tar.gz \
             "https://github.com/SagerNet/sing-box/releases/download/${SING_BOX_VERSION}/sing-box-${archive_version}-linux-amd64.tar.gz"
           tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box
-          install -m 755 "/tmp/sing-box/sing-box-${archive_version}-linux-amd64/sing-box" "$HOME/.local/bin/sing-box"
+          release_dir="/tmp/sing-box/sing-box-${archive_version}-linux-amd64"
+          install -m 755 "$release_dir/sing-box" "$HOME/.local/bin/sing-box"
+          if [ -f "$release_dir/libcronet.so" ]; then
+            install -m 644 "$release_dir/libcronet.so" "$HOME/.local/bin/libcronet.so"
+          fi
           sing-box version
 
       - name: Run updater

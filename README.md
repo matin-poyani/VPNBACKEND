@@ -63,7 +63,7 @@ The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be conf
 
 All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. For a bounded diagnostic run, manually start `Update Subscription` with `diagnostic_sample=true` and choose `diagnostic_sample_size` (default 100). The sample reports a bounded set of failure categories and preserves the published subscription regardless of its healthy-node ratio. A commit whose message begins with `diagnostic:` also triggers a 100-node diagnostic sample.
 
-The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS, VMess, Trojan, and Shadowsocks use Xray; Hysteria2 (including `hy2://`) and TUIC use sing-box.
+The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS, VMess, Trojan, and Shadowsocks use Xray. Hysteria2 (including `hy2://`), Hysteria v1, TUIC, AnyTLS, SOCKS4/4a/5, NaiveProxy (`naive+https://`), and complete WireGuard/WARP links use sing-box. GitHub-discovered schemes without a compatible adapter (for example, SSR) are listed in the run logs and are not published as working nodes.
 
 ## Files
 

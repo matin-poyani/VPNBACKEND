@@ -305,6 +305,25 @@ static async Task<int> RunCycleAsync(
         : Math.Min(options.HealthCheckMaxNodes, Math.Max(1, options.HealthCheckMaxNodes / 4));
     var previousNodeCheckLimit = options.HealthCheckMaxNodes - discoveryCheckReservation;
 
+    if (options.DiagnosticSampleRun && discoveryCheckReservation > 0)
+    {
+        var protocolCandidates = discoveredConfigLinks
+            .Where(pair => IsSingBoxProtocolLink(pair.Value))
+            .GroupBy(pair => GetConfigScheme(pair.Value), StringComparer.OrdinalIgnoreCase)
+            .SelectMany(group => group
+                .OrderBy(pair => pair.Key, StringComparer.Ordinal)
+                .Select((pair, index) => new { Pair = pair, Index = index }))
+            .OrderBy(candidate => candidate.Index)
+            .ThenBy(candidate => candidate.Pair.Key, StringComparer.Ordinal)
+            .Take(discoveryCheckReservation);
+        foreach (var candidate in protocolCandidates)
+        {
+            var key = candidate.Pair.Key;
+            if (selectedNodeKeys.Add(key) && deduplicatedNodesByKey.TryGetValue(key, out var discoveredNode))
+                healthCandidates.Add(discoveredNode);
+        }
+    }
+
     foreach (var key in previouslyPublishedKeys)
     {
         if (healthCandidates.Count >= previousNodeCheckLimit)
@@ -489,7 +508,7 @@ static async Task<int> RunCycleAsync(
     foreach (var node in healthyNodes)
     {
         node.TelegramChannelHandle = channelHandle;
-        node.PingType = "Xray RTT";
+        node.PingType = "VPN RTT";
         node.DisplayName = node.BuildTelegramLabel(channelHandle);
         node.Name = node.DisplayName;
         node.OriginalLink = ApplyConfigDisplayName(node.OriginalLink, node.DisplayName);
@@ -804,7 +823,36 @@ static bool IsSupportedConfigLink(string link) =>
     link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
-    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase);
+    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("anytls://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("hysteria://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks4://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks4a://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase);
+
+static bool IsSingBoxProtocolLink(string link) =>
+    link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("anytls://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("hysteria://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks4://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks4a://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase);
+
+static string GetConfigScheme(string link)
+{
+    var separator = link.IndexOf("://", StringComparison.Ordinal);
+    return separator > 0 ? link[..separator] : "";
+}
 
 static async Task WriteOutputFilesAtomicallyAsync(
     string subscription,
@@ -954,7 +1002,16 @@ static string ApplyConfigDisplayName(string originalLink, string displayName)
         originalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
         originalLink.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
         originalLink.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
-        originalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
+        originalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("anytls://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("hysteria://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("socks://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("socks4://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("socks4a://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("warp://", StringComparison.OrdinalIgnoreCase))
     {
         try
         {

@@ -71,7 +71,16 @@ namespace VpnBackend.Models
                          OriginalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
-                         OriginalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
+                         OriginalLink.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("anytls://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("hysteria://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("socks://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("socks4://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("socks4a://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("warp://", StringComparison.OrdinalIgnoreCase))
                 {
                     var uri = new Uri(OriginalLink);
                     var query = uri.Query.TrimStart('?').Split('&', StringSplitOptions.RemoveEmptyEntries)
@@ -84,9 +93,12 @@ namespace VpnBackend.Models
                         })
                         .OrderBy(part => part, StringComparer.Ordinal);
 
-                    var scheme = uri.Scheme.Equals("hy2", StringComparison.OrdinalIgnoreCase)
-                        ? "hysteria2"
-                        : uri.Scheme.ToLowerInvariant();
+                    var scheme = uri.Scheme.ToLowerInvariant() switch
+                    {
+                        "hy2" => "hysteria2",
+                        "socks" => "socks5",
+                        _ => uri.Scheme.ToLowerInvariant()
+                    };
                     canonical = $"{scheme}|{Uri.UnescapeDataString(uri.UserInfo)}|{uri.Host.ToLowerInvariant()}|{uri.Port}|{string.Join("&", query)}";
                 }
             }

@@ -251,7 +251,8 @@ namespace VpnBackend.Services
             return normalizedProtocol switch
             {
                 "vless" or "vmess" or "trojan" or "ss" => "xray",
-                "hysteria2" or "hy2" or "tuic" => "sing-box",
+                "hysteria2" or "hy2" or "tuic" or "anytls" or "hysteria" or
+                    "socks" or "socks4" or "socks4a" or "socks5" or "naive+https" or "wireguard" or "warp" => "sing-box",
                 _ => null
             };
         }
@@ -631,6 +632,9 @@ namespace VpnBackend.Services
             if (port is < 1 or > 65535)
                 return null;
 
+            if (normalizedProtocol is "wireguard" or "warp")
+                return BuildSingBoxWireGuardConfig(uri, query, socksPort);
+
             var tls = BuildSingBoxTlsSettings(uri, query);
             JsonObject outbound;
             if (normalizedProtocol is "hysteria2" or "hy2")
@@ -680,6 +684,47 @@ namespace VpnBackend.Services
                 AddPositiveInteger(query, "up_mbps", "upmbps", outbound);
                 AddPositiveInteger(query, "down_mbps", "downmbps", outbound);
             }
+            else if (normalizedProtocol == "hysteria")
+            {
+                var upMbps = ReadPositiveInteger(query, "up_mbps", "upmbps");
+                var downMbps = ReadPositiveInteger(query, "down_mbps", "downmbps");
+                if ((!string.IsNullOrWhiteSpace(GetQueryValue(query, "up_mbps") ?? GetQueryValue(query, "upmbps")) && upMbps is null) ||
+                    (!string.IsNullOrWhiteSpace(GetQueryValue(query, "down_mbps") ?? GetQueryValue(query, "downmbps")) && downMbps is null))
+                    return null;
+
+                outbound = new JsonObject
+                {
+                    ["type"] = "hysteria",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["server_port"] = port,
+                    ["up_mbps"] = upMbps ?? 100,
+                    ["down_mbps"] = downMbps ?? 100,
+                    ["tls"] = tls
+                };
+
+                var auth = GetQueryValue(query, "auth_str") ??
+                           GetQueryValue(query, "auth") ??
+                           Uri.UnescapeDataString(uri.UserInfo);
+                if (!string.IsNullOrWhiteSpace(auth))
+                    outbound["auth_str"] = auth;
+
+                var obfs = GetQueryValue(query, "obfs");
+                if (!string.IsNullOrWhiteSpace(obfs))
+                    outbound["obfs"] = obfs;
+
+                var serverPorts = GetQueryValue(query, "server_ports") ?? GetQueryValue(query, "mport");
+                if (!string.IsNullOrWhiteSpace(serverPorts))
+                {
+                    var ports = new JsonArray();
+                    foreach (var serverPort in serverPorts.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                        ports.Add(serverPort);
+                    if (ports.Count == 0)
+                        return null;
+                    outbound.Remove("server_port");
+                    outbound["server_ports"] = ports;
+                }
+            }
             else if (normalizedProtocol == "tuic")
             {
                 var userInfo = Uri.UnescapeDataString(uri.UserInfo);
@@ -714,6 +759,70 @@ namespace VpnBackend.Services
                     outbound["heartbeat"] = heartbeat;
                 if (IsTrue(GetQueryValue(query, "zero_rtt_handshake")))
                     outbound["zero_rtt_handshake"] = true;
+            }
+            else if (normalizedProtocol == "anytls")
+            {
+                var password = Uri.UnescapeDataString(uri.UserInfo);
+                if (string.IsNullOrWhiteSpace(password))
+                    return null;
+
+                outbound = new JsonObject
+                {
+                    ["type"] = "anytls",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["server_port"] = port,
+                    ["password"] = password,
+                    ["tls"] = tls
+                };
+            }
+            else if (normalizedProtocol is "socks" or "socks4" or "socks4a" or "socks5")
+            {
+                var credentials = Uri.UnescapeDataString(uri.UserInfo).Split(':', 2);
+                var version = normalizedProtocol switch
+                {
+                    "socks4" => "4",
+                    "socks4a" => "4a",
+                    _ => "5"
+                };
+                outbound = new JsonObject
+                {
+                    ["type"] = "socks",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["server_port"] = port,
+                    ["version"] = version
+                };
+                if (credentials.Length > 0 && !string.IsNullOrWhiteSpace(credentials[0]))
+                    outbound["username"] = credentials[0];
+                if (credentials.Length > 1 && !string.IsNullOrWhiteSpace(credentials[1]))
+                    outbound["password"] = credentials[1];
+            }
+            else if (normalizedProtocol == "naive+https")
+            {
+                var credentials = Uri.UnescapeDataString(uri.UserInfo).Split(':', 2);
+                if (credentials.Length != 2 ||
+                    string.IsNullOrWhiteSpace(credentials[0]) ||
+                    string.IsNullOrWhiteSpace(credentials[1]))
+                    return null;
+
+                var serverName = GetQueryValue(query, "sni") ??
+                                 GetQueryValue(query, "server_name") ??
+                                 uri.Host;
+                outbound = new JsonObject
+                {
+                    ["type"] = "naive",
+                    ["tag"] = "proxy",
+                    ["server"] = server,
+                    ["server_port"] = port,
+                    ["username"] = credentials[0],
+                    ["password"] = credentials[1],
+                    ["tls"] = new JsonObject
+                    {
+                        ["enabled"] = true,
+                        ["server_name"] = serverName
+                    }
+                };
             }
             else
             {
@@ -777,6 +886,117 @@ namespace VpnBackend.Services
             return tls;
         }
 
+        private static string? BuildSingBoxWireGuardConfig(
+            Uri uri,
+            IReadOnlyDictionary<string, string> query,
+            int socksPort)
+        {
+            var privateKey = GetQueryValue(query, "private_key") ??
+                             GetQueryValue(query, "privatekey") ??
+                             Uri.UnescapeDataString(uri.UserInfo);
+            var publicKey = GetQueryValue(query, "public_key") ??
+                            GetQueryValue(query, "publickey") ??
+                            GetQueryValue(query, "peer_public_key");
+            var addressesValue = GetQueryValue(query, "local_address") ??
+                                 GetQueryValue(query, "address");
+            if (string.IsNullOrWhiteSpace(privateKey) ||
+                string.IsNullOrWhiteSpace(publicKey) ||
+                string.IsNullOrWhiteSpace(addressesValue))
+                return null;
+
+            var addresses = new JsonArray();
+            foreach (var address in addressesValue.Split(
+                         ',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+            {
+                if (!System.Net.IPAddress.TryParse(address.Split('/')[0], out var ipAddress))
+                    return null;
+                addresses.Add(address.Contains('/', StringComparison.Ordinal)
+                    ? address
+                    : $"{address}/{(ipAddress.AddressFamily == AddressFamily.InterNetwork ? 32 : 128)}");
+            }
+            if (addresses.Count == 0)
+                return null;
+
+            var allowedIpsValue = GetQueryValue(query, "allowed_ips") ?? "0.0.0.0/0,::/0";
+            var allowedIps = new JsonArray();
+            foreach (var allowedIp in allowedIpsValue.Split(
+                         ',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                allowedIps.Add(allowedIp);
+            if (allowedIps.Count == 0)
+                return null;
+
+            var peer = new JsonObject
+            {
+                ["address"] = uri.Host,
+                ["port"] = uri.Port,
+                ["public_key"] = publicKey,
+                ["allowed_ips"] = allowedIps
+            };
+
+            var preSharedKey = GetQueryValue(query, "pre_shared_key") ??
+                               GetQueryValue(query, "presharedkey");
+            if (!string.IsNullOrWhiteSpace(preSharedKey))
+                peer["pre_shared_key"] = preSharedKey;
+
+            var reservedValue = GetQueryValue(query, "reserved");
+            if (!string.IsNullOrWhiteSpace(reservedValue))
+            {
+                var reserved = new JsonArray();
+                foreach (var value in reservedValue.Split(',', StringSplitOptions.TrimEntries))
+                {
+                    if (!byte.TryParse(value, System.Globalization.NumberStyles.None,
+                            System.Globalization.CultureInfo.InvariantCulture, out var parsed))
+                        return null;
+                    reserved.Add(parsed);
+                }
+                if (reserved.Count != 3)
+                    return null;
+                peer["reserved"] = reserved;
+            }
+
+            var endpoint = new JsonObject
+            {
+                ["type"] = "wireguard",
+                ["tag"] = "proxy",
+                ["address"] = addresses,
+                ["private_key"] = privateKey,
+                ["peers"] = new JsonArray(peer)
+            };
+            var config = new JsonObject
+            {
+                ["log"] = new JsonObject { ["level"] = "error" },
+                ["inbounds"] = new JsonArray
+                {
+                    new JsonObject
+                    {
+                        ["type"] = "socks",
+                        ["tag"] = "socks-in",
+                        ["listen"] = IPAddress.Loopback.ToString(),
+                        ["listen_port"] = socksPort
+                    }
+                },
+                ["outbounds"] = new JsonArray
+                {
+                    new JsonObject { ["type"] = "direct", ["tag"] = "direct" }
+                },
+                ["endpoints"] = new JsonArray { endpoint },
+                ["route"] = new JsonObject
+                {
+                    ["rules"] = new JsonArray
+                    {
+                        new JsonObject
+                        {
+                            ["action"] = "route",
+                            ["outbound"] = "proxy"
+                        }
+                    },
+                    ["final"] = "direct"
+                }
+            };
+
+            return config.ToJsonString(JsonOptions);
+        }
+
         private static void AddPositiveInteger(
             IReadOnlyDictionary<string, string> query,
             string propertyName,
@@ -790,6 +1010,21 @@ namespace VpnBackend.Services
                     out var value) &&
                 value > 0)
                 target[propertyName] = value;
+        }
+
+        private static int? ReadPositiveInteger(
+            IReadOnlyDictionary<string, string> query,
+            string propertyName,
+            string queryName)
+        {
+            var value = GetQueryValue(query, propertyName) ?? GetQueryValue(query, queryName);
+            return int.TryParse(
+                    value,
+                    System.Globalization.NumberStyles.None,
+                    System.Globalization.CultureInfo.InvariantCulture,
+                    out var parsed) && parsed > 0
+                ? parsed
+                : null;
         }
 
         private static string? BuildXrayConfig(string link, string address, int port, string? protocol, int socksPort)

@@ -21,7 +21,12 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "trojan proxy config",
         "shadowsocks config",
         "hysteria2 config",
-        "tuic proxy config"
+        "tuic proxy config",
+        "anytls config",
+        "hysteria proxy",
+        "socks proxy config",
+        "wireguard vpn config",
+        "shadowsocksr config"
     ];
     private static readonly string[] CodeQueries =
     [
@@ -31,7 +36,17 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "ss://",
         "hysteria2://",
         "hy2://",
-        "tuic://"
+        "tuic://",
+        "anytls://",
+        "hysteria://",
+        "socks://",
+        "socks4://",
+        "socks4a://",
+        "socks5://",
+        "naive+https://",
+        "ssr://",
+        "wireguard://",
+        "warp://"
     ];
     private static readonly string[] SupportedExtensions =
     [
@@ -40,7 +55,8 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
     private static readonly string[] RelevantPathTerms =
     [
         "config", "subscription", "proxy", "vpn", "vless", "vmess", "trojan",
-        "shadowsocks", "hysteria", "tuic", "sub", "all"
+        "shadowsocks", "shadowsocksr", "hysteria", "tuic", "anytls", "socks",
+        "wireguard", "naive", "sub", "all"
     ];
 
     public async Task<GitHubDiscoveryResult> DiscoverAsync(CancellationToken cancellationToken)

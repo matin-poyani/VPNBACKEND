@@ -211,7 +211,9 @@ namespace VpnBackend.Services
             scheme is "http" or "https" or "ftp" or "mailto" or "file" or "data" or "tg";
 
         private static bool IsSupportedProtocol(string scheme) =>
-            scheme is "vmess" or "vless" or "trojan" or "ss" or "hysteria2" or "hy2" or "tuic";
+            scheme is "vmess" or "vless" or "trojan" or "ss" or "hysteria2" or "hy2" or "tuic" or
+                "anytls" or "hysteria" or "socks" or "socks4" or "socks4a" or "socks5" or "naive+https" or
+                "wireguard" or "warp";
 
         private static VpnNode? ParseNode(string link)
         {
@@ -227,7 +229,16 @@ namespace VpnBackend.Services
                     link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
-                    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase))
+                    link.StartsWith("tuic://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("anytls://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("hysteria://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("socks://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("socks4://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("socks4a://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase))
                     return ParseUrlFormat(link);
             }
             catch
@@ -284,8 +295,7 @@ namespace VpnBackend.Services
         private static VpnNode ParseUrlFormat(string link)
         {
             var uri = new Uri(link);
-            if (uri.Scheme is "hysteria2" or "hy2" or "tuic" &&
-                uri.Port is < 1 or > 65535)
+            if (string.IsNullOrWhiteSpace(uri.Host) || uri.Port is < 1 or > 65535)
                 throw new UriFormatException("VPN config must include a valid port.");
 
             var name = !string.IsNullOrEmpty(uri.Fragment)
