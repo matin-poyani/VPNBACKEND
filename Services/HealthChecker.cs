@@ -250,9 +250,10 @@ namespace VpnBackend.Services
 
             return normalizedProtocol switch
             {
-                "vless" or "vmess" or "trojan" or "ss" => "xray",
+                "vless" or "nm-vless" or "vmess" or "trojan" or "ss" => "xray",
                 "hysteria2" or "hy2" or "tuic" or "anytls" or "hysteria" or
-                    "socks" or "socks4" or "socks4a" or "socks5" or "naive+https" or "wireguard" or "warp" => "sing-box",
+                    "socks" or "socks4" or "socks4a" or "socks5" or "naive+https" or
+                    "wireguard" or "warp" or "ssr" => "sing-box",
                 _ => null
             };
         }
@@ -619,13 +620,17 @@ namespace VpnBackend.Services
 
         private static string? BuildSingBoxConfig(string link, string? protocol, int socksPort)
         {
+            var normalizedProtocol = string.IsNullOrWhiteSpace(protocol)
+                ? link.StartsWith("ssr://", StringComparison.OrdinalIgnoreCase) ? "ssr" : null
+                : protocol.Trim().ToLowerInvariant();
+            if (normalizedProtocol == "ssr")
+                return BuildSingBoxShadowsocksRConfig(link, socksPort);
+
             if (!Uri.TryCreate(link, UriKind.Absolute, out var uri) ||
                 string.IsNullOrWhiteSpace(uri.Host))
                 return null;
 
-            var normalizedProtocol = string.IsNullOrWhiteSpace(protocol)
-                ? uri.Scheme.ToLowerInvariant()
-                : protocol.Trim().ToLowerInvariant();
+            normalizedProtocol ??= uri.Scheme.ToLowerInvariant();
             var query = ParseQuery(uri.Query);
             var server = uri.Host;
             var port = uri.Port;
@@ -829,6 +834,28 @@ namespace VpnBackend.Services
                 return null;
             }
 
+            return BuildSingBoxProxyConfig(outbound, socksPort);
+        }
+
+        private static string? BuildSingBoxShadowsocksRConfig(string link, int socksPort)
+        {
+            if (!ShadowsocksRLinkParser.TryParse(link, out var shadowsocksR) || shadowsocksR is null)
+                return null;
+
+            var outbound = new JsonObject
+            {
+                ["type"] = "shadowsocks",
+                ["tag"] = "proxy",
+                ["server"] = shadowsocksR.Address,
+                ["server_port"] = shadowsocksR.Port,
+                ["method"] = shadowsocksR.Method,
+                ["password"] = shadowsocksR.Password
+            };
+            return BuildSingBoxProxyConfig(outbound, socksPort);
+        }
+
+        private static string BuildSingBoxProxyConfig(JsonObject outbound, int socksPort)
+        {
             var inbounds = new JsonArray
             {
                 new JsonObject
@@ -839,16 +866,15 @@ namespace VpnBackend.Services
                     ["listen_port"] = socksPort
                 }
             };
-            var outbounds = new JsonArray
-            {
-                outbound,
-                new JsonObject { ["type"] = "direct", ["tag"] = "direct" }
-            };
             var config = new JsonObject
             {
                 ["log"] = new JsonObject { ["level"] = "error" },
                 ["inbounds"] = inbounds,
-                ["outbounds"] = outbounds
+                ["outbounds"] = new JsonArray
+                {
+                    outbound,
+                    new JsonObject { ["type"] = "direct", ["tag"] = "direct" }
+                }
             };
 
             return config.ToJsonString(JsonOptions);
@@ -1044,6 +1070,7 @@ namespace VpnBackend.Services
             {
                 "vmess" => BuildVmessXrayConfig(link, address, port, socksPort),
                 "vless" => BuildVlessXrayConfig(link, address, port, socksPort),
+                "nm-vless" => BuildVlessXrayConfig(link, address, port, socksPort),
                 "trojan" => BuildTrojanXrayConfig(link, address, port, socksPort),
                 "ss" => BuildShadowsocksXrayConfig(link, socksPort),
                 _ => null

@@ -7,10 +7,9 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 - Reads all subscription URLs from `urls.txt`
 - Discovers additional public GitHub repositories and searches indexed code for supported VPN links; candidate files are fetched and fed through the same parser and health checks
 - Downloads and parses subscription content
-- Extracts Shadowsocks, VMess, VLESS, and Trojan configs
-- Validates each server using TCP and Xray
-- The current parser and Xray validator do not yet publish Hysteria2 or TUIC links, even when GitHub search discovers files mentioning them
-- Measures Xray RTT through a local SOCKS proxy and labels it explicitly
+- Extracts VLESS (including `nm-vless`), VMess, Trojan, Shadowsocks, Hysteria/Hysteria2, TUIC, AnyTLS, SOCKS, NaiveProxy, and complete WireGuard/WARP links; SSR is supported only for the compatible `origin`/`plain` variant
+- Validates each server directly through Xray or sing-box; it does not use TCP as a health precheck
+- Measures VPN RTT through a local SOCKS proxy
 - Removes duplicate and invalid entries
 - Sends healthy configs to Telegram in length-bounded batches, keeps each config tracked while it remains healthy, and removes or edits its containing message after a later health check
 - Publishes config names and links in length-bounded messages, alongside the summary and subscription files; it does not post a separate names-only server list
@@ -21,7 +20,7 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 ## Requirements
 
 - .NET 10 SDK
-- Xray binary installed (required to validate servers and measure Xray RTT)
+- Xray and sing-box binaries installed (required to validate their supported protocols)
 
 ## Run locally
 
@@ -63,7 +62,7 @@ The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be conf
 
 All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. For a bounded diagnostic run, manually start `Update Subscription` with `diagnostic_sample=true` and choose `diagnostic_sample_size` (default 100). The sample reports a bounded set of failure categories and preserves the published subscription regardless of its healthy-node ratio. A commit whose message begins with `diagnostic:` also triggers a 100-node diagnostic sample.
 
-The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS, VMess, Trojan, and Shadowsocks use Xray. Hysteria2 (including `hy2://`), Hysteria v1, TUIC, AnyTLS, SOCKS4/4a/5, NaiveProxy (`naive+https://`), and complete WireGuard/WARP links use sing-box. GitHub-discovered schemes without a compatible adapter (for example, SSR) are listed in the run logs and are not published as working nodes.
+The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS (including `nm-vless`), VMess, Trojan, and Shadowsocks use Xray. Hysteria2 (including `hy2://`), Hysteria v1, TUIC, AnyTLS, SOCKS4/4a/5, NaiveProxy (`naive+https://`), complete WireGuard/WARP links, and SSR `origin`/`plain` links use sing-box. Other SSR modes and GitHub-discovered schemes without a compatible adapter are listed in the run logs and are not published as working nodes.
 
 ## Files
 

@@ -26,7 +26,8 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "hysteria proxy",
         "socks proxy config",
         "wireguard vpn config",
-        "shadowsocksr config"
+        "shadowsocksr config",
+        "nm-vless config"
     ];
     private static readonly string[] CodeQueries =
     [
@@ -45,6 +46,7 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "socks5://",
         "naive+https://",
         "ssr://",
+        "nm-vless://",
         "wireguard://",
         "warp://"
     ];

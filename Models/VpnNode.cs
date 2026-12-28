@@ -68,6 +68,7 @@ namespace VpnBackend.Models
                         shadowsocks.Plugin ?? "");
                 }
                 else if (OriginalLink.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
+                         OriginalLink.StartsWith("nm-vless://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
                          OriginalLink.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||
@@ -97,9 +98,22 @@ namespace VpnBackend.Models
                     {
                         "hy2" => "hysteria2",
                         "socks" => "socks5",
+                        "nm-vless" => "vless",
                         _ => uri.Scheme.ToLowerInvariant()
                     };
                     canonical = $"{scheme}|{Uri.UnescapeDataString(uri.UserInfo)}|{uri.Host.ToLowerInvariant()}|{uri.Port}|{string.Join("&", query)}";
+                }
+                else if (OriginalLink.StartsWith("ssr://", StringComparison.OrdinalIgnoreCase) &&
+                         ShadowsocksRLinkParser.TryParse(OriginalLink, out var shadowsocksR) &&
+                         shadowsocksR is not null)
+                {
+                    canonical = string.Join(
+                        "|",
+                        "ssr",
+                        shadowsocksR.Method.ToLowerInvariant(),
+                        shadowsocksR.Password,
+                        shadowsocksR.Address.ToLowerInvariant(),
+                        shadowsocksR.Port);
                 }
             }
             catch

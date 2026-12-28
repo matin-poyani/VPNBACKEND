@@ -213,7 +213,7 @@ namespace VpnBackend.Services
         private static bool IsSupportedProtocol(string scheme) =>
             scheme is "vmess" or "vless" or "trojan" or "ss" or "hysteria2" or "hy2" or "tuic" or
                 "anytls" or "hysteria" or "socks" or "socks4" or "socks4a" or "socks5" or "naive+https" or
-                "wireguard" or "warp";
+                "wireguard" or "warp" or "nm-vless";
 
         private static VpnNode? ParseNode(string link)
         {
@@ -222,10 +222,27 @@ namespace VpnBackend.Services
                 if (link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase))
                     return ParseVmess(link);
 
+                if (link.StartsWith("ssr://", StringComparison.OrdinalIgnoreCase) &&
+                    ShadowsocksRLinkParser.TryParse(link, out var shadowsocksR) &&
+                    shadowsocksR is not null)
+                {
+                    return new VpnNode
+                    {
+                        Protocol = "ssr",
+                        OriginalLink = link,
+                        Address = shadowsocksR.Address,
+                        Port = shadowsocksR.Port,
+                        Name = $"SSR {shadowsocksR.Address}",
+                        DisplayName = $"SSR {shadowsocksR.Address}",
+                        IsAlive = false
+                    };
+                }
+
                 if (link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase))
                     return ParseShadowsocks(link);
 
                 if (link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
+                    link.StartsWith("nm-vless://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
                     link.StartsWith("hy2://", StringComparison.OrdinalIgnoreCase) ||

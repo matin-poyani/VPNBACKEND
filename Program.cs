@@ -819,6 +819,7 @@ static string? TryDecodeSubscription(string content)
 static bool IsSupportedConfigLink(string link) =>
     link.StartsWith("vmess://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("vless://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("nm-vless://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("trojan://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("ss://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
@@ -832,7 +833,8 @@ static bool IsSupportedConfigLink(string link) =>
     link.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
-    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase);
+    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("ssr://", StringComparison.OrdinalIgnoreCase);
 
 static bool IsSingBoxProtocolLink(string link) =>
     link.StartsWith("hysteria2://", StringComparison.OrdinalIgnoreCase) ||
@@ -846,7 +848,8 @@ static bool IsSingBoxProtocolLink(string link) =>
     link.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
     link.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
-    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase);
+    link.StartsWith("warp://", StringComparison.OrdinalIgnoreCase) ||
+    link.StartsWith("ssr://", StringComparison.OrdinalIgnoreCase);
 
 static string GetConfigScheme(string link)
 {
@@ -1011,7 +1014,8 @@ static string ApplyConfigDisplayName(string originalLink, string displayName)
         originalLink.StartsWith("socks5://", StringComparison.OrdinalIgnoreCase) ||
         originalLink.StartsWith("naive+https://", StringComparison.OrdinalIgnoreCase) ||
         originalLink.StartsWith("wireguard://", StringComparison.OrdinalIgnoreCase) ||
-        originalLink.StartsWith("warp://", StringComparison.OrdinalIgnoreCase))
+        originalLink.StartsWith("warp://", StringComparison.OrdinalIgnoreCase) ||
+        originalLink.StartsWith("nm-vless://", StringComparison.OrdinalIgnoreCase))
     {
         try
         {
