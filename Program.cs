@@ -275,7 +275,8 @@ static async Task<int> RunCycleAsync(
     {
         var metricName = protocol.Replace('+', '_').Replace('-', '_').Replace('.', '_');
         metrics[$"unsupported_protocol_{metricName}"] = count;
-        Console.WriteLine($"[Unsupported Protocol] scheme={protocol} sources={count}; not tested because no adapter exists.");
+        Console.WriteLine(
+            $"[Unsupported Protocol] scheme={protocol} sources={count}; not tested because no compatible adapter supports this scheme or config variant.");
     }
 
     var sourceSuccessRatio = configuredSourceUrls.Count == 0
