@@ -7,10 +7,10 @@ public sealed record UpdaterOptions
     public int SourceMaxAttempts { get; } = ReadInt("VPN_SOURCE_MAX_ATTEMPTS", 2, 1, 5);
     public int SourceRetryBaseSeconds { get; } = ReadInt("VPN_SOURCE_RETRY_BASE_SECONDS", 2, 1, 300);
     public double MinimumSourceCoverage { get; } = ReadDouble("VPN_MIN_SOURCE_COVERAGE", 0.95, 0.5, 1.0);
-    public int HealthCheckMaxNodes { get; } = ReadInt("VPN_HEALTH_CHECK_MAX_NODES", 20000, 1, 100000);
+    public int HealthCheckMaxNodes { get; } = ReadInt("VPN_HEALTH_CHECK_MAX_NODES", 1000000, 1, 2000000);
     public int HealthConcurrency { get; } = ReadInt("VPN_HEALTH_CONCURRENCY", 32, 1, 64);
     public int GeoIpConcurrency { get; } = ReadInt("VPN_GEOIP_CONCURRENCY", 4, 1, 16);
-    public int RunBudgetMinutes { get; } = ReadInt("VPN_RUN_BUDGET_MINUTES", 40, 1, 44);
+    public int RunBudgetMinutes { get; } = ReadInt("VPN_RUN_BUDGET_MINUTES", 350, 1, 350);
     public double MinimumHealthyNodeRatio { get; } = ReadDouble("VPN_MIN_HEALTHY_NODE_RATIO", 0.5, 0.0, 1.0);
 
     private static int ReadInt(string name, int defaultValue, int minimum, int maximum)

@@ -34,7 +34,7 @@ dotnet run
 The workflow in `.github/workflows/Update.yaml`:
 
 - installs Xray
-- runs the updater with bounded source and health-check concurrency, health-checks up to 20,000 deterministically selected nodes (including previously published nodes), and uses a 40-minute internal budget
+- runs the updater with bounded concurrency, health-checks up to `VPN_HEALTH_CHECK_MAX_NODES` unique nodes (default 1,000,000), and uses a configurable internal budget (default 350 minutes)
 - commits subscription outputs when at least 95% of configured sources succeed and output-quality checks pass; failed-source retry state can be committed separately
 - searches GitHub on each run; repository search works without a token, while code search requires the optional `GH_SEARCH_TOKEN` Actions secret
 - runs every six hours, after commits to `main`, or on demand through `workflow_dispatch`
@@ -52,6 +52,14 @@ Automatic publishing is enabled when these repository Actions secrets are config
 Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
 
 To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A token is optional: without it, repository search still discovers candidate repositories, but code search is skipped. Use a read-only token, keep it in Actions secrets, and never commit it. Discovery is bounded to recent search results, at most 15 repositories and 100 candidate files per run; discovered sources are best-effort and do not weaken the coverage gate for the manually configured sources.
+
+The updater's health-check settings can be changed under **Settings → Secrets and variables → Actions → Variables**:
+
+- `VPN_HEALTH_CHECK_MAX_NODES` → maximum unique nodes checked in one run (default `1000000`, supported range `1`–`2000000`). If this is greater than the number of unique nodes, all unique nodes are checked.
+- `VPN_RUN_BUDGET_MINUTES` → internal run budget (default `350`, maximum `350`).
+- `VPN_HEALTH_CONCURRENCY` → parallel health checks (default `32`, maximum `64`).
+
+The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be configured for eight hours; scans that cannot finish within six hours need a self-hosted runner or work split across multiple jobs/runs. If the node count exceeds the configured cap or the run budget expires, the updater reports an incomplete health scan and preserves the previous subscription.
 
 ## Files
 
@@ -72,7 +80,7 @@ The Telegram bot must be an administrator with permission to post and delete mes
 
 New config posts are grouped into Telegram messages below the API message-size limit to reduce per-message rate-limit delays. The state file maps each config fingerprint to its containing message, allowing the updater to retain or edit a batch when only some of its configs remain healthy.
 
-The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. To keep runs within the Actions time budget, health checks are limited by `VPN_HEALTH_CHECK_MAX_NODES` (20,000 in Actions); selection is deterministic and includes nodes from the previous published list first, then fills the sample by config hash. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
+The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. Health checks include previously published nodes and newly discovered nodes first, then fill remaining capacity by config hash; when the total unique-node count is within `VPN_HEALTH_CHECK_MAX_NODES`, every unique node is checked. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
 
 ## Notes
 

@@ -326,10 +326,12 @@ static async Task<int> RunCycleAsync(
     metrics["dedup_ms"] += dedupTimer.ElapsedMilliseconds;
     metrics["nodes_deduplicated"] = deduplicatedNodeCount;
     metrics["health_candidates"] = healthCandidates.Count;
+    var checksEveryUniqueNode = healthCandidates.Count == deduplicatedNodeCount;
 
     Console.WriteLine(
         $"\n✓ کانفیگ یکتا: {deduplicatedNodeCount}; " +
-        $"نمونهٔ بررسی سلامت: {healthCandidates.Count}\n");
+        $"بررسی سلامت: {healthCandidates.Count} " +
+        $"({(checksEveryUniqueNode ? "همهٔ کانفیگ‌ها" : $"محدود به سقف {options.HealthCheckMaxNodes}")})\n");
 
     if (healthCandidates.Count == 0)
     {
