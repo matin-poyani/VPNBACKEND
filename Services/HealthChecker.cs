@@ -370,9 +370,26 @@ namespace VpnBackend.Services
             if (normalized.Contains("failed to build reality", StringComparison.Ordinal) ||
                 normalized.Contains("empty \"realitysettings\"", StringComparison.Ordinal))
                 return "invalid-reality-config";
-            if (normalized.Contains("cannot unmarshal", StringComparison.Ordinal) ||
-                normalized.Contains("unknown field", StringComparison.Ordinal) ||
-                normalized.Contains("failed to load config", StringComparison.Ordinal) ||
+            if (normalized.Contains("unknown field", StringComparison.Ordinal))
+                return "config-unknown-field";
+            if (normalized.Contains("cannot unmarshal", StringComparison.Ordinal))
+                return "config-type-mismatch";
+            if (normalized.Contains("invalid character", StringComparison.Ordinal) ||
+                normalized.Contains("unexpected end of json input", StringComparison.Ordinal))
+                return "config-invalid-json";
+            if (normalized.Contains("unknown cipher", StringComparison.Ordinal))
+                return "config-unknown-cipher";
+            if (normalized.Contains("unsupported security", StringComparison.Ordinal) ||
+                normalized.Contains("unknown security", StringComparison.Ordinal))
+                return "config-unsupported-security";
+            if (normalized.Contains("invalid protocol", StringComparison.Ordinal) ||
+                normalized.Contains("unknown protocol", StringComparison.Ordinal))
+                return "config-invalid-protocol";
+            if (normalized.Contains("failed to build inbound config", StringComparison.Ordinal))
+                return "config-invalid-inbound";
+            if (normalized.Contains("failed to build outbound config", StringComparison.Ordinal))
+                return "config-invalid-outbound";
+            if (normalized.Contains("failed to load config", StringComparison.Ordinal) ||
                 normalized.Contains("failed to read config", StringComparison.Ordinal))
                 return "config-rejected";
             if (normalized.Contains("failed to dial", StringComparison.Ordinal) ||
