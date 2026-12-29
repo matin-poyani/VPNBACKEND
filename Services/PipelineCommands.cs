@@ -52,19 +52,24 @@ public sealed class PipelineCommands
             });
 
         var workerCount = ReadInt("VPN_WORKER_COUNT", 100, 1, 256);
+        var maxConfigurations = ReadInt(
+            "VPN_PIPELINE_MAX_CONFIGS", int.MaxValue, 1, int.MaxValue);
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
             ?? Guid.NewGuid().ToString("N");
+        var orderedConfigurations = configurations.Values
+            .OrderBy(configuration => configuration.ConfigHash, StringComparer.Ordinal)
+            .Take(maxConfigurations)
+            .ToList();
         var queue = new PipelineQueue(
             1,
             runId,
             workerCount,
-            configurations.Values
-                .OrderBy(configuration => configuration.ConfigHash, StringComparer.Ordinal)
-                .ToList());
+            orderedConfigurations);
 
         await new PipelineQueueStore().SaveAsync(queue, cancellationToken);
         Console.WriteLine(
-            $"[Pipeline Collect] run={runId} configurations={queue.Configurations.Count} worker_count={workerCount}");
+            $"[Pipeline Collect] run={runId} configurations={queue.Configurations.Count} " +
+            $"available={configurations.Count} limit={maxConfigurations} worker_count={workerCount}");
         return 0;
     }
 

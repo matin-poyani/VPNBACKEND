@@ -8,6 +8,11 @@ on:
         required: false
         default: 100
         type: number
+      validation_limit:
+        description: Maximum number of configurations to validate (0 means unlimited)
+        required: false
+        default: 0
+        type: number
       resume_run_id:
         description: Resume final state persistence from a previous run's checkpoint artifact
         required: false
@@ -55,6 +60,7 @@ jobs:
         env:
           VPN_PIPELINE_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
           VPN_WORKER_COUNT: ${{ inputs.worker_count || '100' }}
+          VPN_PIPELINE_MAX_CONFIGS: ${{ inputs.validation_limit || '2147483647' }}
       - name: Build worker matrix
         id: worker-matrix
         env:

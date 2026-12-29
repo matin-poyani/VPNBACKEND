@@ -115,7 +115,9 @@ Pipeline V2 provides:
 
 The default worker count is 100 (`worker-01` through `worker-100`). Change it with
 `VPN_WORKER_COUNT` or the workflow's `worker_count` dispatch input; worker IDs are generated
-sequentially as `worker-01`, `worker-02`, and so on.
+sequentially as `worker-01`, `worker-02`, and so on. For bounded verification runs, set
+the `validation_limit` workflow input; configurations are selected by sorted fingerprint,
+so the sample is repeatable.
 GitHub Actions capacity is not assumed: configure concurrency and runner availability,
 and do not treat the workflow as a 24/7 server. GitHub-hosted jobs are event-driven and
 scheduled infrastructure with finite execution limits.
