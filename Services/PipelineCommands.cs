@@ -8,48 +8,64 @@ public sealed class PipelineCommands
 {
     public async Task<int> CollectAsync(CancellationToken cancellationToken)
     {
-        if (!File.Exists("urls.txt"))
-        {
-            Console.WriteLine("[Pipeline Collect] urls.txt was not found.");
-            return 1;
-        }
-
-        var urls = (await File.ReadAllLinesAsync("urls.txt", cancellationToken))
-            .Select(line => line.Trim())
-            .Where(line => line.Length > 0 && !line.StartsWith("#", StringComparison.Ordinal))
-            .Distinct(StringComparer.Ordinal)
-            .ToList();
-
-        using var httpClient = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
-        var parser = new SubscriptionParser(httpClient);
         var configurations = new ConcurrentDictionary<string, PipelineConfiguration>(StringComparer.Ordinal);
-
-        await Parallel.ForEachAsync(
-            urls,
-            new ParallelOptions { MaxDegreeOfParallelism = 16, CancellationToken = cancellationToken },
-            async (url, token) =>
+        var mockCountValue = Environment.GetEnvironmentVariable("VPN_PIPELINE_MOCK_CONFIG_COUNT");
+        var mockConfigurationCount = string.IsNullOrWhiteSpace(mockCountValue)
+            ? 0
+            : ReadInt("VPN_PIPELINE_MOCK_CONFIG_COUNT", 0, 1, 1000);
+        if (mockConfigurationCount > 0)
+        {
+            foreach (var index in Enumerable.Range(1, mockConfigurationCount))
             {
-                var outcome = await parser.ParseSubscriptionDetailedAsync(
-                    url, TimeSpan.FromSeconds(15), token);
-                if (!outcome.Succeeded)
-                    return;
+                var name = $"synthetic-{index:D4}";
+                var hash = ConfigurationFingerprint.FromCanonicalText($"mock-vless://{name}");
+                configurations.TryAdd(hash, new PipelineConfiguration(
+                    hash, "VLESS", "127.0.0.1", 1, $"mock-vless://{name}", name));
+            }
+        }
+        else
+        {
+            if (!File.Exists("urls.txt"))
+            {
+                Console.WriteLine("[Pipeline Collect] urls.txt was not found.");
+                return 1;
+            }
 
-                foreach (var node in outcome.Nodes)
+            var urls = (await File.ReadAllLinesAsync("urls.txt", cancellationToken))
+                .Select(line => line.Trim())
+                .Where(line => line.Length > 0 && !line.StartsWith("#", StringComparison.Ordinal))
+                .Distinct(StringComparer.Ordinal)
+                .ToList();
+
+            using var httpClient = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
+            var parser = new SubscriptionParser(httpClient);
+            await Parallel.ForEachAsync(
+                urls,
+                new ParallelOptions { MaxDegreeOfParallelism = 16, CancellationToken = cancellationToken },
+                async (url, token) =>
                 {
-                    var hash = ConfigurationFingerprint.FromVpnNode(node);
-                    var configuration = new PipelineConfiguration(
-                        hash,
-                        node.Protocol,
-                        node.Address,
-                        node.Port,
-                        node.OriginalLink,
-                        node.Name,
-                        node.Country,
-                        node.CountryCode,
-                        node.CountryFlag);
-                    configurations.TryAdd(hash, configuration);
-                }
-            });
+                    var outcome = await parser.ParseSubscriptionDetailedAsync(
+                        url, TimeSpan.FromSeconds(15), token);
+                    if (!outcome.Succeeded)
+                        return;
+
+                    foreach (var node in outcome.Nodes)
+                    {
+                        var hash = ConfigurationFingerprint.FromVpnNode(node);
+                        var configuration = new PipelineConfiguration(
+                            hash,
+                            node.Protocol,
+                            node.Address,
+                            node.Port,
+                            node.OriginalLink,
+                            node.Name,
+                            node.Country,
+                            node.CountryCode,
+                            node.CountryFlag);
+                        configurations.TryAdd(hash, configuration);
+                    }
+                });
+        }
 
         var workerCount = ReadInt("VPN_WORKER_COUNT", 100, 1, 256);
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
@@ -85,10 +101,20 @@ public sealed class PipelineCommands
 
         var healthConcurrency = ReadInt("VPN_HEALTH_CONCURRENCY", 32, 1, 64);
         var proxyTimeoutSeconds = ReadInt("VPN_PROXY_TIMEOUT_SECONDS", 15, 1, 120);
-        var healthChecker = new HealthChecker(
-            tcpTimeout: TimeSpan.FromSeconds(2),
-            proxyTimeout: TimeSpan.FromSeconds(proxyTimeoutSeconds),
-            runtimeOnly: true);
+        var mockValidation = ReadBool("VPN_PIPELINE_MOCK_VALIDATION", false);
+        if (mockValidation && queue.Configurations.Any(configuration =>
+                !configuration.OriginalLink.StartsWith("mock-vless://", StringComparison.Ordinal)))
+        {
+            throw new InvalidDataException(
+                "Mock validation only accepts synthetic mock-vless configurations.");
+        }
+
+        var healthChecker = mockValidation
+            ? null
+            : new HealthChecker(
+                tcpTimeout: TimeSpan.FromSeconds(2),
+                proxyTimeout: TimeSpan.FromSeconds(proxyTimeoutSeconds),
+                runtimeOnly: true);
 
         var leaseMinutes = ReadInt("VPN_WORKER_LEASE_MINUTES", 30, 1, 360);
         var now = DateTimeOffset.UtcNow;
@@ -119,12 +145,14 @@ public sealed class PipelineCommands
                     configuration.Name);
                 records.Add(processing);
 
-                var (isAlive, latency) = await healthChecker.CheckNodeAsync(
-                    configuration.Address,
-                    configuration.Port,
-                    configuration.OriginalLink,
-                    configuration.Protocol,
-                    token);
+                var (isAlive, latency) = mockValidation
+                    ? (true, 1L)
+                    : await healthChecker!.CheckNodeAsync(
+                        configuration.Address,
+                        configuration.Port,
+                        configuration.OriginalLink,
+                        configuration.Protocol,
+                        token);
 
                 var resultStatus = isAlive
                     ? ValidationStatus.Healthy

@@ -134,6 +134,10 @@ The aggregation job verifies all worker result structures and run identifiers be
 the checkpoint. Set `PIPELINE_ALLOW_INCOMPLETE=true` only for diagnostics; normal aggregation
 fails safely when a worker artifact is missing.
 
+For an end-to-end CI check without connecting to VPN endpoints, trigger
+**Validate Pipeline V2 (Mock)**. It uses synthetic configurations and mock health checks,
+then pushes its checkpoint to a per-run `pipeline-mock-validation-*` branch.
+
 To resume only the persistence step from an already completed aggregation, manually run
 **Validate Pipeline V2** on the same feature branch and set `resume_run_id` to the failed
 run ID and `resume_attempt` to the attempt containing its checkpoint artifact. This mode

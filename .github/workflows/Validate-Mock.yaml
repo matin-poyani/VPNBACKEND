@@ -1,0 +1,148 @@
+name: Validate Pipeline V2 (Mock)
+
+on:
+  workflow_dispatch:
+    inputs:
+      configuration_count:
+        description: Number of synthetic configurations (1-1000)
+        required: false
+        default: 100
+        type: number
+      worker_count:
+        description: Number of logical workers (1-256)
+        required: false
+        default: 100
+        type: number
+  push:
+    branches:
+      - mock-online-validation
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vpn-pipeline-v2-mock
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      worker_ids: ${{ steps.worker-matrix.outputs.worker_ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Collect synthetic queue
+        run: dotnet run --configuration Release -- collect
+        env:
+          VPN_PIPELINE_RUN_ID: mock-${{ github.run_id }}-${{ github.run_attempt }}
+          VPN_PIPELINE_MOCK_CONFIG_COUNT: ${{ github.event_name == 'push' && '100' || inputs.configuration_count }}
+          VPN_WORKER_COUNT: ${{ github.event_name == 'push' && '100' || inputs.worker_count }}
+      - name: Build worker matrix
+        id: worker-matrix
+        env:
+          VPN_WORKER_COUNT: ${{ github.event_name == 'push' && '100' || inputs.worker_count }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$VPN_WORKER_COUNT" =~ ^[0-9]+$ ]] || (( VPN_WORKER_COUNT < 1 || VPN_WORKER_COUNT > 256)); then
+            echo "::error::VPN_WORKER_COUNT must be between 1 and 256"
+            exit 1
+          fi
+          worker_ids=$(python3 -c 'import json,sys; print(json.dumps([f"worker-{i:02d}" for i in range(1, int(sys.argv[1])+1)]))' "$VPN_WORKER_COUNT")
+          echo "worker_ids=$worker_ids" >> "$GITHUB_OUTPUT"
+      - name: Upload synthetic queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-mock-queue-${{ github.run_id }}-${{ github.run_attempt }}
+          path: pipeline-queue.json
+          if-no-files-found: error
+          retention-days: 7
+
+  validate:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 100
+      matrix:
+        worker_id: ${{ fromJSON(needs.collect.outputs.worker_ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Download synthetic queue
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-mock-queue-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Validate assigned partition with mock health checks
+        env:
+          VPN_WORKER_ID: ${{ matrix.worker_id }}
+          VPN_PIPELINE_MOCK_VALIDATION: 'true'
+        run: dotnet run --configuration Release -- validate --worker-id "${VPN_WORKER_ID}"
+      - name: Upload isolated worker result
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-mock-result-${{ matrix.worker_id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: worker-results/${{ matrix.worker_id }}.json
+          if-no-files-found: error
+          retention-days: 7
+
+  aggregate-and-push:
+    needs: [collect, validate]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Download synthetic queue
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-mock-queue-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Download worker results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: pipeline-mock-result-*-${{ github.run_id }}-${{ github.run_attempt }}
+          path: worker-results
+          merge-multiple: false
+      - name: Flatten downloaded artifacts
+        run: |
+          set -euo pipefail
+          find worker-results -mindepth 2 -type f -name '*.json' -exec cp {} worker-results/ \;
+      - name: Aggregate and verify synthetic results
+        env:
+          VPN_PIPELINE_MOCK_CONFIG_COUNT: ${{ github.event_name == 'push' && '100' || inputs.configuration_count }}
+        run: |
+          set -euo pipefail
+          dotnet run --configuration Release -- aggregate
+          jq -e --argjson expected "$VPN_PIPELINE_MOCK_CONFIG_COUNT" \
+            '(.records | length == $expected) and all(.records[]; .status == "Healthy")' \
+            pipeline-checkpoint.json
+      - name: Commit and push isolated mock checkpoint
+        run: |
+          set -euo pipefail
+          git restore --worktree -- bin obj
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline-checkpoint.json
+          git commit -m "test: persist mock pipeline checkpoint [skip ci]"
+          test_branch="pipeline-mock-validation-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git push origin "HEAD:refs/heads/${test_branch}"
+          echo "Mock checkpoint pushed to ${test_branch}"
+      - name: Upload mock result files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-mock-output-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            pipeline-queue.json
+            pipeline-checkpoint.json
+            worker-results/**/*.json
+          if-no-files-found: ignore
+          retention-days: 7
