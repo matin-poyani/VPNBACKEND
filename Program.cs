@@ -32,6 +32,80 @@ if (arguments.Contains("--test-telegram", StringComparer.OrdinalIgnoreCase) ||
     return 0;
 }
 
+var pipelineMode = arguments.FirstOrDefault(argument =>
+    argument.Equals("collect", StringComparison.OrdinalIgnoreCase) ||
+    argument.Equals("validate", StringComparison.OrdinalIgnoreCase) ||
+    argument.Equals("aggregate", StringComparison.OrdinalIgnoreCase) ||
+    argument.Equals("publish", StringComparison.OrdinalIgnoreCase) ||
+    argument.Equals("maintenance", StringComparison.OrdinalIgnoreCase));
+
+if (!string.IsNullOrWhiteSpace(pipelineMode))
+{
+    var commands = new PipelineCommands();
+    using var pipelineCancellation = new CancellationTokenSource();
+    Console.CancelKeyPress += (_, eventArgs) =>
+    {
+        eventArgs.Cancel = true;
+        pipelineCancellation.Cancel();
+    };
+
+    if (pipelineMode.Equals("collect", StringComparison.OrdinalIgnoreCase))
+        return await commands.CollectAsync(pipelineCancellation.Token);
+
+    if (pipelineMode.Equals("validate", StringComparison.OrdinalIgnoreCase))
+    {
+        var workerIndex = Array.FindIndex(arguments,
+            argument => argument.Equals("--worker-id", StringComparison.OrdinalIgnoreCase));
+        var workerId = workerIndex >= 0 && workerIndex + 1 < arguments.Length
+            ? arguments[workerIndex + 1]
+            : Environment.GetEnvironmentVariable("VPN_WORKER_ID");
+        return await commands.ValidateAsync(workerId ?? "", pipelineCancellation.Token);
+    }
+
+    if (pipelineMode.Equals("aggregate", StringComparison.OrdinalIgnoreCase))
+        return await commands.AggregateAsync(pipelineCancellation.Token);
+
+    if (pipelineMode.Equals("maintenance", StringComparison.OrdinalIgnoreCase))
+        return await commands.MaintenanceAsync(pipelineCancellation.Token);
+
+    if (pipelineMode.Equals("publish", StringComparison.OrdinalIgnoreCase))
+    {
+        var checkpoint = await new PipelineCheckpointStore().LoadAsync(pipelineCancellation.Token);
+        if (checkpoint is null)
+        {
+            Console.WriteLine("[Pipeline Publish] No checkpoint found.");
+            return 1;
+        }
+
+        var healthyNodes = checkpoint.Records
+            .Where(record => record.Status == ValidationStatus.Healthy)
+            .Select(record => new VpnNode
+            {
+                Protocol = record.Protocol,
+                OriginalLink = record.OriginalLink ?? "",
+                Name = record.Name ?? "",
+                IsAlive = true,
+                PingMs = record.LatencyMs ?? 0,
+                PingType = "VPN RTT"
+            })
+            .ToList();
+
+        var notifier = new TelegramNotifier();
+        if (!notifier.IsConfigured)
+        {
+            Console.WriteLine("[Pipeline Publish] Telegram secrets are not configured.");
+            return 1;
+        }
+
+        return await notifier.PublishAsync(
+            healthyNodes,
+            pipelineCancellation.Token,
+            includeHealthStatus: true)
+            ? 0
+            : 1;
+    }
+}
+
 Console.WriteLine("╔════════════════════════════════════════╗");
 Console.WriteLine("║   VPN Subscription Updater Started     ║");
 Console.WriteLine("╚════════════════════════════════════════╝\n");

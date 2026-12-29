@@ -1,0 +1,159 @@
+name: Validate Pipeline V2
+
+on:
+  workflow_dispatch:
+    inputs:
+      allow_incomplete:
+        description: Allow aggregation of partial worker results for diagnostics
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - feature/pipeline-v2-foundation
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vpn-pipeline-v2
+  cancel-in-progress: false
+
+env:
+  VPN_WORKER_COUNT: '10'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Collect immutable queue
+        run: dotnet run --configuration Release -- collect
+        env:
+          VPN_PIPELINE_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Upload queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-queue-${{ github.run_id }}-${{ github.run_attempt }}
+          path: pipeline-queue.json
+          if-no-files-found: error
+          retention-days: 7
+
+  validate:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        worker_id:
+          - worker-01
+          - worker-02
+          - worker-03
+          - worker-04
+          - worker-05
+          - worker-06
+          - worker-07
+          - worker-08
+          - worker-09
+          - worker-10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Download immutable queue
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-queue-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Install Xray
+        env:
+          XRAY_VERSION: v26.12.22
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/bin"
+          curl -fsSL -o /tmp/xray.zip "https://github.com/XTLS/Xray-core/releases/download/${XRAY_VERSION}/Xray-linux-64.zip"
+          unzip -o -q /tmp/xray.zip -d /tmp/xray
+          install -m 755 /tmp/xray/xray "$HOME/.local/bin/xray"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Install sing-box
+        env:
+          SING_BOX_VERSION: v1.14.12
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/bin" /tmp/sing-box
+          archive_version="${SING_BOX_VERSION#v}"
+          curl -fsSL -o /tmp/sing-box.tar.gz "https://github.com/SagerNet/sing-box/releases/download/${SING_BOX_VERSION}/sing-box-${archive_version}-linux-amd64.tar.gz"
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box
+          release_dir="/tmp/sing-box/sing-box-${archive_version}-linux-amd64"
+          install -m 755 "$release_dir/sing-box" "$HOME/.local/bin/sing-box"
+      - name: Validate assigned partition
+        env:
+          VPN_WORKER_ID: ${{ matrix.worker_id }}
+          VPN_HEALTH_CONCURRENCY: ${{ vars.VPN_HEALTH_CONCURRENCY || '32' }}
+          VPN_PROXY_TIMEOUT_SECONDS: ${{ vars.VPN_PROXY_TIMEOUT_SECONDS || '15' }}
+        run: dotnet run --configuration Release -- validate --worker-id "${VPN_WORKER_ID}"
+      - name: Upload isolated worker result
+        uses: actions/upload-artifact@v4
+        with:
+          name: worker-result-${{ matrix.worker_id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: worker-results/${{ matrix.worker_id }}.json
+          if-no-files-found: error
+          retention-days: 7
+
+  aggregate:
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Download immutable queue
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-queue-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Download worker results
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: worker-result-*-${{ github.run_id }}-${{ github.run_attempt }}
+          path: worker-results
+          merge-multiple: false
+      - name: Flatten downloaded artifacts
+        run: |
+          set -euo pipefail
+          find worker-results -mindepth 2 -type f -name '*.json' -exec cp {} worker-results/ \; 2>/dev/null || true
+      - name: Aggregate and detect missing workers
+        env:
+          PIPELINE_ALLOW_INCOMPLETE: ${{ inputs.allow_incomplete || 'false' }}
+        run: dotnet run --configuration Release -- aggregate
+      - name: Upload checkpoint
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          path: pipeline-checkpoint.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Commit pipeline state
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline-checkpoint.json pipeline-queue.json
+          if git diff --cached --quiet; then
+            echo "No pipeline state changes"
+            exit 0
+          fi
+          git fetch origin "${{ github.ref_name }}"
+          git rebase "origin/${{ github.ref_name }}"
+          git commit -m "chore: persist pipeline v2 checkpoint [skip ci]"
+          git push origin "HEAD:${{ github.ref_name }}"

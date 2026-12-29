@@ -89,6 +89,57 @@ The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the test
 
 The project is designed for automated GitHub-hosted updates and periodic validation of live VPN servers.
 
+## Pipeline V2 foundation
+
+The repository also contains an opt-in, resumable Pipeline V2 implementation. The existing
+`dotnet run` behavior remains unchanged; the distributed commands are separate:
+
+```bash
+dotnet run --configuration Release -- collect
+dotnet run --configuration Release -- validate --worker-id worker-01
+dotnet run --configuration Release -- aggregate
+dotnet run --configuration Release -- publish
+dotnet run --configuration Release -- maintenance
+```
+
+Pipeline V2 provides:
+
+- canonical SHA-256 configuration fingerprints;
+- deterministic SHA-256 partitioning across configurable logical workers;
+- atomic `pipeline-checkpoint.json` and `pipeline-queue.json` persistence;
+- processing leases that are recovered by `maintenance`;
+- isolated `worker-results/worker-NN.json` artifacts;
+- aggregation that rejects run mismatches and missing worker artifacts unless an explicit diagnostic override is set;
+- a ten-worker GitHub Actions matrix in `.github/workflows/Validate.yaml`.
+
+The default worker count is 10 (`worker-01` through `worker-10`). Change it with
+`VPN_WORKER_COUNT`; worker IDs are generated as `worker-01`, `worker-02`, and so on.
+GitHub Actions capacity is not assumed: configure concurrency and runner availability,
+and do not treat the workflow as a 24/7 server. GitHub-hosted jobs are event-driven and
+scheduled infrastructure with finite execution limits.
+
+The checkpoint stores validation status, latency, test timestamp, validation version,
+failure count, worker lease, and protocol-specific source link metadata. Healthy records
+are not revalidated by the worker unless a later validation policy or expiration logic
+requires revalidation. Git remains the durable source for checkpoints and queue state;
+GitHub Actions artifacts transfer only isolated worker outputs. Intermediate artifacts
+expire after seven days.
+
+To run Pipeline V2, trigger **Validate Pipeline V2** manually or push the
+`feature/pipeline-v2-foundation` branch. The workflow uses the existing Xray and sing-box
+pins and creates one immutable queue artifact before starting ten logical validation jobs.
+The aggregation job verifies all worker result structures and run identifiers before writing
+the checkpoint. Set `PIPELINE_ALLOW_INCOMPLETE=true` only for diagnostics; normal aggregation
+fails safely when a worker artifact is missing.
+
+The `publish` command uses the existing Telegram configuration and idempotent message-state
+file. It publishes only healthy records. Existing Telegram secrets remain:
+
+- `TELEGRAM_BOT_TOKEN`
+- `TELEGRAM_CHAT_ID`
+
+No bot credentials belong in source files or workflow YAML.
+
 ## Optional Android probe-report API
 
 The updater workflow is a scheduled job and does not keep an HTTP server running. To accept
