@@ -3,6 +3,11 @@ name: Validate Pipeline V2
 on:
   workflow_dispatch:
     inputs:
+      worker_count:
+        description: Number of logical validation workers
+        required: false
+        default: 100
+        type: number
       allow_incomplete:
         description: Allow aggregation of partial worker results for diagnostics
         required: false
@@ -20,12 +25,15 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  VPN_WORKER_COUNT: '10'
+  VPN_WORKER_COUNT: '100'
 
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    outputs:
+      worker_ids: ${{ steps.worker-matrix.outputs.worker_ids }}
+      worker_count: ${{ steps.worker-matrix.outputs.worker_count }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -35,6 +43,29 @@ jobs:
         run: dotnet run --configuration Release -- collect
         env:
           VPN_PIPELINE_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+          VPN_WORKER_COUNT: ${{ inputs.worker_count || '100' }}
+      - name: Build worker matrix
+        id: worker-matrix
+        env:
+          VPN_WORKER_COUNT: ${{ inputs.worker_count || '100' }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$VPN_WORKER_COUNT" =~ ^[0-9]+$ ]] || (( VPN_WORKER_COUNT < 1 || VPN_WORKER_COUNT > 256)); then
+            echo "::error::VPN_WORKER_COUNT must be between 1 and 256"
+            exit 1
+          fi
+          python3 - "$VPN_WORKER_COUNT" <<'PY'
+          import json
+          import sys
+
+          count = int(sys.argv[1])
+          ids = [f"worker-{index:02d}" for index in range(1, count + 1)]
+          print("worker_ids=" + json.dumps(ids))
+          print("worker_count=" + str(count))
+          PY
+          worker_ids=$(python3 -c 'import json,sys; print(json.dumps([f"worker-{i:02d}" for i in range(1, int(sys.argv[1])+1)]))' "$VPN_WORKER_COUNT")
+          echo "worker_ids=$worker_ids" >> "$GITHUB_OUTPUT"
+          echo "worker_count=$VPN_WORKER_COUNT" >> "$GITHUB_OUTPUT"
       - name: Upload queue
         uses: actions/upload-artifact@v4
         with:
@@ -49,19 +80,9 @@ jobs:
     timeout-minutes: 360
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: 100
       matrix:
-        worker_id:
-          - worker-01
-          - worker-02
-          - worker-03
-          - worker-04
-          - worker-05
-          - worker-06
-          - worker-07
-          - worker-08
-          - worker-09
-          - worker-10
+        worker_id: ${{ fromJSON(needs.collect.outputs.worker_ids) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -107,7 +128,7 @@ jobs:
           retention-days: 7
 
   aggregate:
-    needs: validate
+    needs: [collect, validate]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

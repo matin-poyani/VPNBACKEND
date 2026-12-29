@@ -40,6 +40,17 @@ public class PipelineTests
     }
 
     [Fact]
+    public void HundredWorkers_AreGeneratedDeterministically()
+    {
+        var workerIds = WorkerPartitioner.GenerateWorkerIds(100);
+
+        Assert.Equal(100, workerIds.Count);
+        Assert.Equal("worker-01", workerIds.First());
+        Assert.Equal("worker-100", workerIds.Last());
+        Assert.Equal(100, workerIds.Distinct(StringComparer.Ordinal).Count());
+    }
+
+    [Fact]
     public async Task CheckpointStore_UsesAtomicReplacement()
     {
         var directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));

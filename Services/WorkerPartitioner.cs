@@ -9,6 +9,16 @@ public static class WorkerPartitioner
     public static IReadOnlyList<string> DefaultWorkerIds { get; } =
         Enumerable.Range(1, 10).Select(index => $"worker-{index:D2}").ToArray();
 
+    public static IReadOnlyList<string> GenerateWorkerIds(int workerCount)
+    {
+        if (workerCount < 1)
+            throw new ArgumentOutOfRangeException(nameof(workerCount));
+
+        return Enumerable.Range(1, workerCount)
+            .Select(index => $"worker-{index:D2}")
+            .ToArray();
+    }
+
     public static string ResolveWorkerId(string configHash, int workerCount)
     {
         if (workerCount < 1)

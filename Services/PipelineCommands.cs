@@ -51,7 +51,7 @@ public sealed class PipelineCommands
                 }
             });
 
-        var workerCount = ReadInt("VPN_WORKER_COUNT", 10, 1, 64);
+        var workerCount = ReadInt("VPN_WORKER_COUNT", 100, 1, 256);
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
             ?? Guid.NewGuid().ToString("N");
         var queue = new PipelineQueue(
