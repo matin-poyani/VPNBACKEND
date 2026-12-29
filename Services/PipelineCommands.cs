@@ -22,7 +22,7 @@ public sealed class PipelineCommands
 
         using var httpClient = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
         var parser = new SubscriptionParser(httpClient);
-        var configurations = new Dictionary<string, PipelineConfiguration>(StringComparer.Ordinal);
+        var configurations = new ConcurrentDictionary<string, PipelineConfiguration>(StringComparer.Ordinal);
 
         await Parallel.ForEachAsync(
             urls,
