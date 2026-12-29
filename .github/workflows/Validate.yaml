@@ -174,7 +174,19 @@ jobs:
             echo "No pipeline state changes"
             exit 0
           fi
-          git fetch origin "${{ github.ref_name }}"
-          git rebase "origin/${{ github.ref_name }}"
           git commit -m "chore: persist pipeline v2 checkpoint [skip ci]"
-          git push origin "HEAD:${{ github.ref_name }}"
+          for attempt in 1 2 3; do
+            git fetch origin "${{ github.ref_name }}"
+            if ! git rebase "origin/${{ github.ref_name }}"; then
+              git rebase --abort || true
+              echo "::error::Unable to rebase pipeline state commit; manual conflict resolution is required."
+              exit 1
+            fi
+            if git push origin "HEAD:${{ github.ref_name }}"; then
+              exit 0
+            fi
+            echo "Push failed; retrying ($attempt/3)..." >&2
+            sleep "$((attempt * 2))"
+          done
+          echo "::error::Unable to push pipeline state after three attempts."
+          exit 1
