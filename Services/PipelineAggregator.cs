@@ -67,6 +67,9 @@ public sealed class PipelineAggregator
             now,
             pipelineRunId,
             merged.Values
+                .Select(record => record.Status == ValidationStatus.Healthy
+                    ? record
+                    : record with { OriginalLink = null, Name = null })
                 .OrderBy(record => record.ConfigHash, StringComparer.Ordinal)
                 .ToList());
     }

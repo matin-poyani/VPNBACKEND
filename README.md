@@ -106,11 +106,12 @@ Pipeline V2 provides:
 
 - canonical SHA-256 configuration fingerprints;
 - deterministic SHA-256 partitioning across configurable logical workers;
-- atomic `pipeline-checkpoint.json` and `pipeline-queue.json` persistence;
+- atomic local `pipeline-checkpoint.json` and `pipeline-queue.json` persistence;
+- gzip-compressed checkpoint shards for Git persistence, each kept below GitHub's 100 MB per-file limit;
 - processing leases that are recovered by `maintenance`;
 - isolated `worker-results/worker-NN.json` artifacts;
 - aggregation that rejects run mismatches and missing worker artifacts unless an explicit diagnostic override is set;
-- a ten-worker GitHub Actions matrix in `.github/workflows/Validate.yaml`.
+- a 100-worker default GitHub Actions matrix in `.github/workflows/Validate.yaml`.
 
 The default worker count is 100 (`worker-01` through `worker-100`). Change it with
 `VPN_WORKER_COUNT` or the workflow's `worker_count` dispatch input; worker IDs are generated
@@ -120,18 +121,23 @@ and do not treat the workflow as a 24/7 server. GitHub-hosted jobs are event-dri
 scheduled infrastructure with finite execution limits.
 
 The checkpoint stores validation status, latency, test timestamp, validation version,
-failure count, worker lease, and protocol-specific source link metadata. Healthy records
-are not revalidated by the worker unless a later validation policy or expiration logic
-requires revalidation. Git remains the durable source for checkpoints and queue state;
-GitHub Actions artifacts transfer only isolated worker outputs. Intermediate artifacts
-expire after seven days.
+failure count, worker lease, and configuration fingerprints. Healthy records retain their
+links for publishing; links are omitted from non-healthy records to reduce durable state size.
+The queue is transferred as a GitHub Artifact and is not committed to Git. Compressed
+checkpoint chunks are committed instead; `PipelineCheckpointStore` reassembles them when
+loading. Intermediate artifacts expire after seven days.
 
 To run Pipeline V2, trigger **Validate Pipeline V2** manually or push the
 `feature/pipeline-v2-foundation` branch. The workflow uses the existing Xray and sing-box
-pins and creates one immutable queue artifact before starting ten logical validation jobs.
+pins and creates one immutable queue artifact before starting the configured logical validation jobs.
 The aggregation job verifies all worker result structures and run identifiers before writing
 the checkpoint. Set `PIPELINE_ALLOW_INCOMPLETE=true` only for diagnostics; normal aggregation
 fails safely when a worker artifact is missing.
+
+To resume only the persistence step from an already completed aggregation, manually run
+**Validate Pipeline V2** on the same feature branch and set `resume_run_id` to the failed
+run ID and `resume_attempt` to the attempt containing its checkpoint artifact. This mode
+downloads the saved checkpoint and does not re-run collection or validation workers.
 
 The `publish` command uses the existing Telegram configuration and idempotent message-state
 file. It publishes only healthy records. Existing Telegram secrets remain:

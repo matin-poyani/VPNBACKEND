@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.IO.Compression;
 using VpnBackend.Models;
 
 namespace VpnBackend.Services;
@@ -20,10 +21,58 @@ public sealed class PipelineCheckpointStore
 
     public async Task<PipelineCheckpoint?> LoadAsync(CancellationToken cancellationToken = default)
     {
-        if (!File.Exists(FilePath))
+        if (File.Exists(FilePath))
+        {
+            await using var stream = File.OpenRead(FilePath);
+            return await DeserializeAsync(stream, cancellationToken);
+        }
+
+        var compressedPath = FilePath + ".gz";
+        if (File.Exists(compressedPath))
+        {
+            await using var fileStream = File.OpenRead(compressedPath);
+            await using var gzipStream = new GZipStream(fileStream, CompressionMode.Decompress);
+            return await DeserializeAsync(gzipStream, cancellationToken);
+        }
+
+        var fullPath = Path.GetFullPath(FilePath);
+        var directory = Path.GetDirectoryName(fullPath)!;
+        var chunks = Directory.GetFiles(
+                directory,
+                Path.GetFileName(FilePath) + ".gz.part-*")
+            .OrderBy(path => path, StringComparer.Ordinal)
+            .ToArray();
+        if (chunks.Length == 0)
             return null;
 
-        await using var stream = File.OpenRead(FilePath);
+        var joinedPath = Path.Combine(directory, $".{Path.GetFileName(FilePath)}.{Guid.NewGuid():N}.tmp.gz");
+        try
+        {
+            await using (var joinedStream = new FileStream(
+                joinedPath, FileMode.CreateNew, FileAccess.Write, FileShare.None, 81920, useAsync: true))
+            {
+                foreach (var chunk in chunks)
+                {
+                    await using var chunkStream = File.OpenRead(chunk);
+                    await chunkStream.CopyToAsync(joinedStream, cancellationToken);
+                }
+            }
+
+            await using var compressedStream = File.OpenRead(joinedPath);
+            await using var decompressionStream = new GZipStream(
+                compressedStream, CompressionMode.Decompress);
+            return await DeserializeAsync(decompressionStream, cancellationToken);
+        }
+        finally
+        {
+            try { File.Delete(joinedPath); } catch (IOException) { }
+        }
+    }
+
+    private static async Task<PipelineCheckpoint> DeserializeAsync(
+        Stream stream,
+        CancellationToken cancellationToken)
+    {
         var checkpoint = await JsonSerializer.DeserializeAsync<PipelineCheckpoint>(
             stream, JsonOptions, cancellationToken);
         if (checkpoint is null || checkpoint.Version != 1)

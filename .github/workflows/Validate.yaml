@@ -8,6 +8,15 @@ on:
         required: false
         default: 100
         type: number
+      resume_run_id:
+        description: Resume final state persistence from a previous run's checkpoint artifact
+        required: false
+        type: string
+      resume_attempt:
+        description: Attempt number containing the checkpoint artifact
+        required: false
+        default: 1
+        type: number
       allow_incomplete:
         description: Allow aggregation of partial worker results for diagnostics
         required: false
@@ -18,6 +27,7 @@ on:
       - feature/pipeline-v2-foundation
 
 permissions:
+  actions: read
   contents: write
 
 concurrency:
@@ -29,6 +39,7 @@ env:
 
 jobs:
   collect:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
@@ -75,6 +86,7 @@ jobs:
           retention-days: 7
 
   validate:
+    if: ${{ needs.collect.result == 'success' }}
     needs: collect
     runs-on: ubuntu-latest
     timeout-minutes: 360
@@ -128,6 +140,7 @@ jobs:
           retention-days: 7
 
   aggregate:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
     needs: [collect, validate]
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -155,12 +168,22 @@ jobs:
         env:
           PIPELINE_ALLOW_INCOMPLETE: ${{ inputs.allow_incomplete || 'false' }}
         run: dotnet run --configuration Release -- aggregate
+      - name: Compact and split checkpoint for Git persistence
+        run: |
+          set -euo pipefail
+          jq '(.records) |= map(if ((.status | ascii_downcase) == "healthy") then . else del(.originalLink, .name) end)' \
+            pipeline-checkpoint.json > pipeline-checkpoint.compact.json
+          mv pipeline-checkpoint.compact.json pipeline-checkpoint.json
+          gzip -9 -n pipeline-checkpoint.json
+          rm -f pipeline-checkpoint.json.gz.part-*
+          split -b 90m -d -a 3 pipeline-checkpoint.json.gz pipeline-checkpoint.json.gz.part-
+          rm pipeline-checkpoint.json.gz
       - name: Upload checkpoint
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: pipeline-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
-          path: pipeline-checkpoint.json
+          path: pipeline-checkpoint.json.gz.part-*
           if-no-files-found: error
           retention-days: 7
       - name: Commit pipeline state
@@ -169,7 +192,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline-checkpoint.json pipeline-queue.json
+          git add pipeline-checkpoint.json.gz.part-*
           if git diff --cached --quiet; then
             echo "No pipeline state changes"
             exit 0
@@ -189,4 +212,62 @@ jobs:
             sleep "$((attempt * 2))"
           done
           echo "::error::Unable to push pipeline state after three attempts."
+          exit 1
+
+  resume:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download checkpoint artifact from previous run
+        env:
+          SOURCE_RUN_ID: ${{ inputs.resume_run_id }}
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-checkpoint-${{ inputs.resume_run_id }}-${{ inputs.resume_attempt }}
+          path: recovered
+          run-id: ${{ inputs.resume_run_id }}
+          github-token: ${{ github.token }}
+      - name: Compact and split recovered checkpoint
+        run: |
+          set -euo pipefail
+          if [ -s recovered/pipeline-checkpoint.json ]; then
+            cp recovered/pipeline-checkpoint.json pipeline-checkpoint.json
+          else
+            cat recovered/pipeline-checkpoint.json.gz.part-* > recovered-checkpoint.json.gz
+            gzip -dc recovered-checkpoint.json.gz > pipeline-checkpoint.json
+          fi
+          jq '(.records) |= map(if ((.status | ascii_downcase) == "healthy") then . else del(.originalLink, .name) end)' \
+            pipeline-checkpoint.json > pipeline-checkpoint.compact.json
+          mv pipeline-checkpoint.compact.json pipeline-checkpoint.json
+          gzip -9 -n pipeline-checkpoint.json
+          rm -f pipeline-checkpoint.json.gz.part-*
+          split -b 90m -d -a 3 pipeline-checkpoint.json.gz pipeline-checkpoint.json.gz.part-
+          rm pipeline-checkpoint.json.gz
+      - name: Commit recovered pipeline state
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline-checkpoint.json.gz.part-*
+          if git diff --cached --quiet; then
+            echo "No pipeline checkpoint changes"
+            exit 0
+          fi
+          git commit -m "chore: resume pipeline state persistence [skip ci]"
+          for attempt in 1 2 3; do
+            git fetch origin "${{ github.ref_name }}"
+            if ! git rebase "origin/${{ github.ref_name }}"; then
+              git rebase --abort || true
+              echo "::error::Unable to rebase resumed checkpoint; manual conflict resolution is required."
+              exit 1
+            fi
+            if git push origin "HEAD:${{ github.ref_name }}"; then
+              exit 0
+            fi
+            echo "Push failed; retrying ($attempt/3)..." >&2
+            sleep "$((attempt * 2))"
+          done
+          echo "::error::Unable to push resumed checkpoint after three attempts."
           exit 1
