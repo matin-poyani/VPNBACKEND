@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0c180d25873464e892a31d32d1cf43700ef5fd87c39915e2f9dcf44369c06f79",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:06:35.174192+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0836463b-214f-4af6-aa85-85a56a62388e@104.21.80.1:443/?type=ws\u0026encryption=none\u0026flow=\u0026host=d2127a49-flat-wood-c4b5.milia-akbarpoor.workers.dev\u0026path=%2Fsd5fvgnaejylipcc%3Fed%3D2560\u0026security=tls\u0026sni=d2127a49-flat-wood-c4b5.milia-akbarpoor.workers.dev\u0026alpn=h2%2Chttp%2F1.1\u0026fp=randomized#vless-28312",
+    "name": "vless-28312",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.80.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:06:34.8743679+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:06:35.341928+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
