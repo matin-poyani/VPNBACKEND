@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2400d1f64f26e6e44c0663593a922044eec7ea6583d7754bf81906fc8025b78f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:07:25.266645+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://440fe024-dd04-4581-9657-4a49afa65b81@piracy-android.video-streams.org:443?alpn=http%2F1.1\u0026fp=chrome\u0026host=piracy-android.video-streams.org\u0026path=%2Fws\u0026security=tls\u0026sni=piracy-android.video-streams.org\u0026type=ws#vless-1881164669",
+    "name": "vless-1881164669",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "piracy-android.video-streams.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:07:24.9625608+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:07:25.2667368+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
