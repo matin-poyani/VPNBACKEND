@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "09bc87a8ac51bc47fd4873008b43cfd9dd80015d327a09d983b1b9f039506e9d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:37.7574531+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a01daac7-1e65-4645-854d-b47d226f6b08@auth.vercel.com:443?path=/\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=y6-3cj.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=y6-3cj.pages.dev#vless-807",
+    "name": "vless-807",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "auth.vercel.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:35.3534841+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:37.757518+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
