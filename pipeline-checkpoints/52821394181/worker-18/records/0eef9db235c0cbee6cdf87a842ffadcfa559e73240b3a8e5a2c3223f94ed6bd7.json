@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "0eef9db235c0cbee6cdf87a842ffadcfa559e73240b3a8e5a2c3223f94ed6bd7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:15:15.4363333+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c85761bc-5d74-4ae5-b525-0d32443182fa@tr.mjt000.com:443/?type=tcp\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-4132",
+    "name": "trojan-4132",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tr.mjt000.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:15:14.1613865+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:15:15.4364363+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
