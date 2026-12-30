@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0deed566212eb508ee08ae30fd0485c078931ec3382dce3948b2aa33755054f2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:14:48.4540538+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b6f52521-c65d-43d6-bca4-76790c68d6fd@162.159.195.50:443/?type=ws\u0026encryption=none\u0026host=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev\u0026path=%2F%3Fed%3D2048\u0026security=tls\u0026sni=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev\u0026alpn=h3%2Ch2\u0026fp=chrome#[31195][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[31195][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.195.50",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:14:48.3233226+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:14:48.4541064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
