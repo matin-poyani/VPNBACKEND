@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "25a50bddb0167c8fef7db8faddccedac254b09209e395781a4e6422f573d6f12",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:14:32.4766715+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a396fa6e-9982-4978-a2de-d6a9270c5c45@104.198.14.52:443?encryption=none\u0026security=tls\u0026sni=104.198.14.52\u0026fp=chrome\u0026alpn=h2,http/1.1\u0026insecure=1\u0026allowInsecure=1\u0026type=xhttp\u0026host=classicreload.com\u0026path=/reza\u0026mode=auto\u0026extra={\u0022xPaddingBytes\u0022:\u00221\u0393\u00C7\u00AA",
+    "name": "VLESS 104.198.14.52",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.198.14.52",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:14:32.3742028+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:14:32.4767915+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
