@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "061091baf1888d2ca0789960ccdf07fc295fd13441850e7b7178592799338063",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:10:31.2927149+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eea1c59d-70fd-4829-8ed7-21ddfe55a0da@gem2.chipsomast.ir:8118?security=reality\u0026encryption=none\u0026pbk=LjAkLizwkZf35ObrUMFZ22UHXTEJzpgcTvHk9AuzcUM\u0026headerType=none\u0026fp=ios\u0026type=tcp\u0026sni=play.googleapis.com#@Vip_Security",
+    "name": "@Vip_Security",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gem2.chipsomast.ir",
+    "port": 8118,
+    "firstSeenAtUtc": "2026-12-30T20:10:16.278099+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:10:31.2927792+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
