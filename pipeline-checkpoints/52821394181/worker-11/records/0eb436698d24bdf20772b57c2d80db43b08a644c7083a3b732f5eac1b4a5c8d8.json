@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0eb436698d24bdf20772b57c2d80db43b08a644c7083a3b732f5eac1b4a5c8d8",
+    "protocol": "hysteria",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:13:52.4553044+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria://108.181.5.133:26022?upmbps=80\u0026downmbps=100\u0026auth=dongtaiwang.com\u0026insecure=1\u0026peer=google.com\u0026alpn=h3#@ToYoTA_PRoXY",
+    "name": "@ToYoTA_PRoXY",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.181.5.133",
+    "port": 26022,
+    "firstSeenAtUtc": "2026-12-30T21:13:37.4400084+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:13:52.4553835+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
