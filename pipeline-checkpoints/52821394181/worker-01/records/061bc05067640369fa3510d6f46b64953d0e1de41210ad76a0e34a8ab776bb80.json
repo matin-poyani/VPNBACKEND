@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "061bc05067640369fa3510d6f46b64953d0e1de41210ad76a0e34a8ab776bb80",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:13:34.4506186+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0068c687-73ef-4a2d-b849-f26e8afe43c2@api.rainblu.ir:8081?security=none\u0026encryption=none\u0026headerType=http\u0026type=tcp#ServerNett",
+    "name": "ServerNett",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.rainblu.ir",
+    "port": 8081,
+    "firstSeenAtUtc": "2026-12-30T20:13:34.3499215+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:13:34.4506938+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
