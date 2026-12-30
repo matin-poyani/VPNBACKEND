@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "280ace4aebd38876ced77706763b75e2fbe59e8510cc22c509d8235f77cbd52a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:25:59.1154044+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b3939095-14db-47ec-9c15-2619440cc54e@172.67.153.251:2086?mode=packet-up\u0026path=%2F\u0026security=none\u0026encryption=none\u0026host=xvh.andishehparenting.com\u0026type=xhttp#@Capoit",
+    "name": "@Capoit",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.153.251",
+    "port": 2086,
+    "firstSeenAtUtc": "2026-12-30T23:25:59.0138896+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:25:59.1154591+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
