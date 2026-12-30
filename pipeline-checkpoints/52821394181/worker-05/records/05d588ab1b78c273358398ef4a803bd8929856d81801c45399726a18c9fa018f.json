@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "05d588ab1b78c273358398ef4a803bd8929856d81801c45399726a18c9fa018f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:11:28.1503833+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1fbd6005-2228-44f4-b33e-d7845afd725d@python.org:80/?type=ws\u0026encryption=none\u0026flow=\u0026host=yalandonya.global.ssl.fastly.net\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]#vless-6545",
+    "name": "vless-6545",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "python.org",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T20:11:28.0490133+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:11:28.1504548+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
