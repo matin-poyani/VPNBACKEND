@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d2066255268474c6218b19ba6e750c2166aba1ef1332a1c9aca8b054263ac36",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:15:41.075608+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@46.101.110.34:443?path=%2Fassignment\u0026security=tls\u0026insecure=0\u0026host=www.volumeroot.com\u0026type=ws\u0026allowInsecure=0\u0026sni=www.volumeroot.com#[71688]",
+    "name": "[71688]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "46.101.110.34",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:15:38.77801+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:15:41.2706207+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
