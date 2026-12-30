@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "04eacd8fd587945c062d7479d3f297b367787e71c611983f1dc009a37b8aa631",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:03:42.106423+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6fa9f6ae-877b-4858-b128-a8377fd9038b@cdd.themesh.site:443?mode=packet-up\u0026path=%2Fapi%2Fv3%2Fcontent%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fapi%2Fv3%2Fcontent%2F%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%221%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22seqKey%22%3A%22x_seq%22%2C%22sessionKey%22%3A%22x_session%22%2C%22xPaddingKey%22%3A%22utm_source%22%2C%22seqPlacement%22%3A%22query%22%2C%22uplinkDataKey%22%3A%22X-Data%22%2C%22xPaddingBytes%22%3A%220%22%2C%22xPaddingHeader%22%3A%22Referer%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkChunkSize%22%3A%224096-8192%22%2C%22sessionPlacement%22%3A%22query%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Afalse%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxBufferedPosts%22%3A20%2C%22scMaxEachPostBytes%22%3A1500000%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A%2250-100%22%2C%22scStreamUpServerSecs%22%3A%222-4%22%2C%22serverMaxHeaderBytes%22%3A16384%7D\u0026insecure=0\u0026host=cdd.themesh.site\u0026fp=firefox\u0026type=xhttp\u0026allowInsecure=0\u0026sni=cdd.themesh.site# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdd.themesh.site",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:03:39.9571185+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:03:42.1065378+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
