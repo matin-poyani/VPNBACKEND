@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2509acb8b1c7c93ce8c4cf8b05994e02e88aad4cbc52588ccc8f13f3b39349ad",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:12:07.2965206+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8d351be1-e2af-4d0d-84d2-0238b5c3382b@[2606:4700:4408::ac40:9bd1]:443?security=tls\u0026type=ws\u0026host=hk5-cdn.xyn.lgbt\u0026path=%2F0e188904-0919-4ce7-b017-a83dfd14f308\u0026sni=hk5-cdn.xyn.lgbt\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A\u002B%5B%7B%22type%22%3A\u002B%22merge%22%2C\u002B%22settings%22%3A\u002B%7B%22times%22%3A\u002B100%2C\u002B%22delayMs%22%3A\u002B30%2C\u002B%22maxBytes%22%3A\u002B16384%7D%7D%2C\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%2243%22%5D%2C\u002B%22delays%22%3A\u002B%5B%2230%22%5D%2C\u002B%22maxSplit%22%3A\u002B%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-f6cc2c0692",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-f6cc2c0692",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:12:05.1748511+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:12:07.2969336+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
