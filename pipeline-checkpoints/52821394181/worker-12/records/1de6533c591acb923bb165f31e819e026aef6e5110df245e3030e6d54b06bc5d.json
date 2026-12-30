@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1de6533c591acb923bb165f31e819e026aef6e5110df245e3030e6d54b06bc5d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:40:06.2209815+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://632ab0ef-9d19-4801-92ca-93a548e8d3c6@volnagrid.top:443?encryption=none\u0026type=grpc\u0026mode=gun\u0026serviceName=r7Kp4mN9tQ2v\u0026authority=volnagrid.top\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D\u0026security=tls\u0026sni=volnagrid.top\u0026alpn=h2\u0026fp=firefox#4Kian-aac9b3c692",
+    "name": "4Kian-aac9b3c692",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "volnagrid.top",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T22:40:05.3690281+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:40:06.2210725+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
