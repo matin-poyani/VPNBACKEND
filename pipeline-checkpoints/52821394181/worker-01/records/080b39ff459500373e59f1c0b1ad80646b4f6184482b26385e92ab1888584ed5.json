@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "080b39ff459500373e59f1c0b1ad80646b4f6184482b26385e92ab1888584ed5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:28:56.493479+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c1d6961-f191-4822-b040-cfda3561ab15@ee1.fashion.beer:8443?encryption=none\u0026type=ws\u0026path=%2Fws\u0026host=ee1.fashion.beer\u0026security=tls\u0026sni=ee1.fashion.beer\u0026fp=qq\u0026alpn=http%2F1.1#4Mohsen-c315753b92",
+    "name": "4Mohsen-c315753b92",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ee1.fashion.beer",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:28:55.8976609+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:28:56.4935529+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
