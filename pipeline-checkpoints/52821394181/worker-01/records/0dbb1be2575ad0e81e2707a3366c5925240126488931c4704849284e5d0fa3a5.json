@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0dbb1be2575ad0e81e2707a3366c5925240126488931c4704849284e5d0fa3a5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:08:46.1046445+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6680846a-8a57-4dfd-9a0e-63209cfc8535@162.159.38.119:443?type=ws\u0026security=tls\u0026host=support.zoom.us.yxls.eu.cc\u0026path=/au-mt\u0026sni=support.zoom.us.yxls.eu.cc\u0026alpn=h2,http/1.1#@VPN_VIP_NOR",
+    "name": "@VPN_VIP_NOR",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.38.119",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:08:43.8134271+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:08:46.1047189+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
