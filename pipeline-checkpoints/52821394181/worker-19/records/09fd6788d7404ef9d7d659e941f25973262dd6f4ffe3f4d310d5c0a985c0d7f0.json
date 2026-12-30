@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "09fd6788d7404ef9d7d659e941f25973262dd6f4ffe3f4d310d5c0a985c0d7f0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:40:12.6229057+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://1vkFHbQX_gN1U8V8jVc@104.16.106.252:443?security=tls\u0026sni=mhpanel.kigaping.com\u0026type=ws\u0026host=mhpanel.kigaping.com\u0026path=%2Ftrojan-ws#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.106.252",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:40:10.6334713+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:40:12.6230005+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
