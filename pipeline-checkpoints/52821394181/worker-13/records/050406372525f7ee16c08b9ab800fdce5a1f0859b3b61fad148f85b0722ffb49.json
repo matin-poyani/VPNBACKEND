@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "050406372525f7ee16c08b9ab800fdce5a1f0859b3b61fad148f85b0722ffb49",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:05:08.233675+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://810b8ba9-3232-42ac-a474-3e921fdc8845@gbw40.moyvpns.com:443?mode=gun\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026fp=firefox\u0026type=grpc\u0026serviceName=grpc-api\u0026sni=gbw40.moyvpns.com# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gbw40.moyvpns.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:05:01.0946992+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:05:08.2337329+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
