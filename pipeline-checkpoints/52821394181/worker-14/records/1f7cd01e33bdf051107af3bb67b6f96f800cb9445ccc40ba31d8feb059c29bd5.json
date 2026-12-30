@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1f7cd01e33bdf051107af3bb67b6f96f800cb9445ccc40ba31d8feb059c29bd5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:46:16.9552068+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1ec1cd07-48df-49aa-a852-c65aa5ddee80@91.215.40.146:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=grw-guard-1.avito.business\u0026alpn=h2\u0026path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854\u0026mode=stream-one\u0026extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D\u0026fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20VLESS%20TLS%20XHTTP%20%C2%B7%20%D0%A7%D0%A1%20%C2%B7%204149",
+    "name": "\uD83C\uDDE9\uD83C\uDDEA VLESS TLS XHTTP \u00B7 \u0427\u0421 \u00B7 4149",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.215.40.146",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T22:46:16.1543032+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:46:16.9552894+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
