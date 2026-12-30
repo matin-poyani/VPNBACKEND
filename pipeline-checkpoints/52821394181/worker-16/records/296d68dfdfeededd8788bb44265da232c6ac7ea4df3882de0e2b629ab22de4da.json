@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "296d68dfdfeededd8788bb44265da232c6ac7ea4df3882de0e2b629ab22de4da",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:23:55.3231287+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1]:443?security=tls\u0026type=ws\u0026host=proxy.csctvawtfagent.com\u0026path=%2Ftrojan-cf\u0026sni=proxy.csctvawtfagent.com\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%2C%20%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%2243%22%5D%2C%20%22delays%22%3A%20%5B%2230%22%5D%2C%20%22maxSplit%22%3A%20%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026ech=AEX%2BDQBBXwAgACB0gnitPa6%2FxdFwbr4zgN3kPqrEErvTmQvSHFJzXZ33TwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D#IPv6%20oob%20US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%2004996C%20%7C%20e8e5bb",
+    "name": "IPv6 oob US \uD83C\uDDFA\uD83C\uDDF8 | @Raydikalx | 04996C | e8e5bb",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:23:54.2025524+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:23:55.3232526+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
