@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0d7257842aa368226c947c520d814514eeb65914b02a3c8c0e2c11be75d895db",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:07:26.4749769+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://87d1bfd4-574e-4c96-ad42-0426f27461ff@mfa.gov.ua:443?security=tls\u0026fp=\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-0412351d9b",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-0412351d9b",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mfa.gov.ua",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:07:26.3299125+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:07:26.4750528+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
