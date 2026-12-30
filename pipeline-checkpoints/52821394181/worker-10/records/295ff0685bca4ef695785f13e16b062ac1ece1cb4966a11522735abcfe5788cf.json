@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "295ff0685bca4ef695785f13e16b062ac1ece1cb4966a11522735abcfe5788cf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:31:03.4136738+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stream-one\u0026path=/kavir\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra={\u0022headers\u0022:{\u0022User-Agent\u0022:\u0022Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/101.0.4951.67Safari/537.36\u0022},\u0022noGRPCHeader\u0022:true,\u0022xmux\u0022:{\u0022hKeepAlivePeriod\u0022:12,\u0022maxConcurrency\u0022:\u00226\u0022}}\u0026insecure=0\u0026host=dey.lnmarketplace.net\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=dey.lnmarketplace.net#4Kian-7157",
+    "name": "4Kian-7157",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dey.lnmarketplace.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:31:03.2590501+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:31:03.4137336+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
