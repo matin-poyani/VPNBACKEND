@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "070750767e4ac145bbc8f516d953744e0e68a32babea320477b143eeb2352507",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:16:41.9595597+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://trojan@45.192.222.112:8443?security=tls\u0026sni=store.timimi.dpdns.org\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20TR-TCP-NA%20%F0%9F%87%AD%F0%9F%87%B0%20HK-45.192.222.112%3A8443",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDED\uD83C\uDDF0 HK-45.192.222.112:8443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.192.222.112",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:16:26.9458526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:16:41.9596346+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
