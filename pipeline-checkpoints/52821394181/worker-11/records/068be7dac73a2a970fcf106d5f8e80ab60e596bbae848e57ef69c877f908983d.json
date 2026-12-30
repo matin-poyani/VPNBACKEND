@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "068be7dac73a2a970fcf106d5f8e80ab60e596bbae848e57ef69c877f908983d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:12:46.357052+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e09c2ee4-ccec-47b9-fe5c-9d3a3de10a8a@kala.fortresshost.ir:443?security=tls\u0026sni=kala.fortresshost.ir\u0026type=tcp#vless-kala.fortresshost.ir%231",
+    "name": "vless-kala.fortresshost.ir#1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "kala.fortresshost.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:12:45.3701731+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:12:46.3571233+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
