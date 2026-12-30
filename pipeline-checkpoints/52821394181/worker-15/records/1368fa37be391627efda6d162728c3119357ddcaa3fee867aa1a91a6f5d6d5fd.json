@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1368fa37be391627efda6d162728c3119357ddcaa3fee867aa1a91a6f5d6d5fd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:40:39.2175438+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@18.194.130.12:443?security=tls\u0026sni=sterling-macaw.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.194.130.12",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:40:24.2029367+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:40:39.2176369+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
