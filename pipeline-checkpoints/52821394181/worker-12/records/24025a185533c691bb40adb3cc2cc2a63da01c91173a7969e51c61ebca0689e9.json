@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "24025a185533c691bb40adb3cc2cc2a63da01c91173a7969e51c61ebca0689e9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:08:30.8781418+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8443822d-6b68-4af2-d096-c03207ed880d@188.114.98.224:2087/?type=ws\u0026encryption=none\u0026flow=\u0026host=vds.rahedarro.com\u0026path=%2Frahh\u0026security=tls\u0026sni=vds.rahedarro.com#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.224",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-30T23:08:28.633944+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:08:30.8782401+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
