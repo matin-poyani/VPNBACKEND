@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0dbf537cf253b48acc44ed9b51e2390b1e499929c61bc51d2a9128e6434d94e6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:16:32.4622137+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f71957f3-29e0-d077-9b51-83da5cf31480@64.49.38.4:8443?sni=www.lenovo.com\u0026type=grpc\u0026serviceName=TunService\u0026fp=chrome\u0026security=tls#%E7%BE%8E%E5%9B%BD_1230202043",
+    "name": "\u7F8E\u56FD_1230202043",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "64.49.38.4",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T18:16:17.4472067+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:16:32.5683089+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
