@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "14c4847302af1d9bcfe96c3f54adc923386107ceb274bd79eace69eb1e27f9ff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:52:35.147656+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3328961c-c44a-4d0d-b16b-62f6117d75f1@72.56.247.88:453?security=tls\u0026sni=s12.24buratino.ru\u0026alpn=h2\u0026fp=firefox\u0026type=grpc\u0026serviceName=buratino#4Sarina-96a8bc8ace | 123ms",
+    "name": "4Sarina-96a8bc8ace | 123ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "72.56.247.88",
+    "port": 453,
+    "firstSeenAtUtc": "2026-12-30T21:52:34.4462963+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:52:35.1477409+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
