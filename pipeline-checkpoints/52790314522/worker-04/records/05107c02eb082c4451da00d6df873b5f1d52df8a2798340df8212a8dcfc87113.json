@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "05107c02eb082c4451da00d6df873b5f1d52df8a2798340df8212a8dcfc87113",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:07:56.340117+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?security=tls\u0026sni=site.check-looks.space\u0026fp=\u0026type=ws\u0026path=/\u0026host=site.check-looks.space\u0026packetEncoding=xudp\u0026encryption=none#Notorgames_0",
+    "name": "Notorgames_0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.118",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-30T17:07:53.8351386+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:07:56.3989673+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
