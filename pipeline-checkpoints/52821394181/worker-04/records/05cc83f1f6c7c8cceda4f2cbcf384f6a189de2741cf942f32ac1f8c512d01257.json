@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "05cc83f1f6c7c8cceda4f2cbcf384f6a189de2741cf942f32ac1f8c512d01257",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:09:00.1321041+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5bda6340-7fe2-4234-8c03-d009501333fb@F2.HaMrAhCoNf.Ir:8443/?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=p3-sync-03.hamrahconfig.ir\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=sp.hamrahconfig.ir#vless-33115",
+    "name": "vless-33115",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "f2.hamrahconf.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:08:57.841815+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:09:00.132185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
