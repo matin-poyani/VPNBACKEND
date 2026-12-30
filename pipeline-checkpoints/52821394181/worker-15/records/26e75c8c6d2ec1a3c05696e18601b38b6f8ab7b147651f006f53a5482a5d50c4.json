@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "26e75c8c6d2ec1a3c05696e18601b38b6f8ab7b147651f006f53a5482a5d50c4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:17:44.7843959+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1bddeeb9-869b-409a-8ad9-81a02e45abf3@80.191.56.105:8443?encryption=none\u0026security=tls\u0026sni=ebank.chmail.ir\u0026alpn=h2%2Chttp%2F1.1\u0026fp=firefox\u0026type=grpc\u0026serviceName=ebank.chmail.ir\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "80.191.56.105",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T23:17:37.6605803+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:17:44.7844837+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
