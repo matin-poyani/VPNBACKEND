@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0cf7c9fa1ff4ca806cb4cff27c1dff6ea7396ca90017e747972dcc5b357867c3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:09:55.5125345+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://654b7eca-aeda-4c3f-961e-ad88f4628b09@tr.webira.net:36279?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2F\u0026host=divarcdn.com#vless-35096",
+    "name": "vless-35096",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tr.webira.net",
+    "port": 36279,
+    "firstSeenAtUtc": "2026-12-30T18:09:55.4114864+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:09:55.611942+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
