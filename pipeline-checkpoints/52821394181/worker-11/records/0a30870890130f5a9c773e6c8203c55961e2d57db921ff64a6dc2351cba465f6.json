@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0a30870890130f5a9c773e6c8203c55961e2d57db921ff64a6dc2351cba465f6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:39:26.4876068+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://90d41578-2041-4b68-a8eb-18f22acab21a@173.245.49.206:443?path=%2Fws\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=posit.kindling.workers.dev\u0026fp=firefox\u0026type=ws\u0026allowInsecure=0\u0026sni=posit.kindling.workers.dev%40freenettir%20%F0%9F%8C%8F#vless-37367",
+    "name": "vless-37367",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "173.245.49.206",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:39:24.0569283+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:39:26.4876914+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
