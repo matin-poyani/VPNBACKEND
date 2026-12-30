@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0ea0b7a9e8208ce589d238b437bb3d9f1287e7943ee57f3435625f4a66ae1b9f",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:05.6028476+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://capadmbd5f18bd%3AjX4BuciLLIqLvzJZsHpoXtc2@51.77.217.70:33128?sni=vpn.local\u0026obfs=salamander\u0026obfs-password=ChY5QQQT3ZtUdNT8\u0026insecure=1#0020435",
+    "name": "0020435",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.77.217.70",
+    "port": 33128,
+    "firstSeenAtUtc": "2026-12-30T21:15:50.5872+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:05.6029342+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
