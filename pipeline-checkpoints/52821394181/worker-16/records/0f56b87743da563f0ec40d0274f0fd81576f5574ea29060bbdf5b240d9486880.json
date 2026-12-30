@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0f56b87743da563f0ec40d0274f0fd81576f5574ea29060bbdf5b240d9486880",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:27.1434581+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@104.16.37.70:443/?type=tcp\u0026security=tls\u0026sni=epcca.ambercc.filegear-sg.me#trojan-6171",
+    "name": "trojan-6171",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.37.70",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:25.9343029+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:27.1435359+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
