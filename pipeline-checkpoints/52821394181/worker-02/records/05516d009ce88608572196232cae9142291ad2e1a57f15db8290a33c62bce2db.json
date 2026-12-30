@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "05516d009ce88608572196232cae9142291ad2e1a57f15db8290a33c62bce2db",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:08:22.4432711+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a8dfbb3a-ed6e-499c-8c28-247a5045d8da@mtn.surena-ip.top:8443?type=grpc\u0026serviceName=shah.surena-ip.top\u0026security=tls\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026sni=shah.surena-ip.top#IRANCELL-prfuh8cplrancellll",
+    "name": "IRANCELL-prfuh8cplrancellll",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn.surena-ip.top",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:08:20.2862045+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:08:22.4433492+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
