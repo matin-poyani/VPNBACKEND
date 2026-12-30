@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "092bd72bfa940d9cf30245a1277612a89f88976a724db945d398ea464e72f248",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:31:49.5965105+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b93b22f2-ce13-43dd-827b-37eb2a93f661@vpn-srv-8.circlevpn.net:24475?type=tcp\u0026alpn=h2%252Chttp%252F1.1\u0026fp=chrome\u0026security=tls\u0026encryption=none# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vpn-srv-8.circlevpn.net",
+    "port": 24475,
+    "firstSeenAtUtc": "2026-12-30T20:31:47.3978759+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:31:49.5965976+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
