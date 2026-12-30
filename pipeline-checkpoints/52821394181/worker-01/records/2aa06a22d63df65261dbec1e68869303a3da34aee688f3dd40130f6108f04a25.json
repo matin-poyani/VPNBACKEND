@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2aa06a22d63df65261dbec1e68869303a3da34aee688f3dd40130f6108f04a25",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:34:44.3984787+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ed995eb6-a361-4822-9098-17114ef2a69d@199.232.78.159:80?path=%2F\u0026security=none\u0026encryption=none\u0026host=simorghgr.global.ssl.fastly.net\u0026type=ws#AutoAiVPN734967",
+    "name": "AutoAiVPN734967",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.159",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T23:34:44.2975825+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:34:44.3985497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
