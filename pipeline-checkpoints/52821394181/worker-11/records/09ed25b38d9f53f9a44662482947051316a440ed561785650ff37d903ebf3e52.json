@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "09ed25b38d9f53f9a44662482947051316a440ed561785650ff37d903ebf3e52",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:37:25.8870548+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://61e688aa-3e6f-4b74-bf6e-22362a2edb26@fin3.flotaw.ir:8443?security=tls\u0026fp=chrome\u0026sni=api.flotaw.ir\u0026type=ws\u0026path=%2Fapi\u0026host=api.flotaw.ir#TEL%3BFather_vpn%2323",
+    "name": "TEL;Father_vpn#23",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fin3.flotaw.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:37:23.3977885+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:37:25.8871322+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
