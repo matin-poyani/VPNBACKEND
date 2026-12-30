@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "123bfa855d9f27b859dc7127b2870a64a3dda9e0d94967a5cf70ca47107d4980",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:38:19.1850029+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4646@173.245.58.57:8443/?type=tcp\u0026security=tls\u0026sni=v2ngfast-v2ngfast-v2ngfast-v2ngfast.moket12807.workers.dev#[801][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[801][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "173.245.58.57",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T21:38:19.0114205+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:38:19.1850799+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
