@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2beec9f3a530f4fdff5843fdd2257c69b2bcd801b8038bf2bb1f8d029b70495a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:39:52.356417+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://vpnlime@Foxnt-joinbedde.ddns.net:2096?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@vpnlime,@vpnlime\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#vless-24012",
+    "name": "vless-24012",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "foxnt-joinbedde.ddns.net",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-30T23:39:50.1982544+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:39:52.3565037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
