@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "069c9605c17993580695ec94f658becae2f405d9afc6b7472b948cf2a4e5de7c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:15:17.1241183+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@193.233.247.193:443?security=tls\u0026sni=vector.yoopiyo.ru\u0026type=xhttp\u0026host=vector.yoopiyo.ru\u0026path=%2Fapi%2Fcart%2Fsync%2F\u0026mode=packet-up\u0026extra=%7B%22scMaxEachPostBytes%22%3A262144%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A3%7D%7D\u0026fp=qq#4FreeIran-e44ca52c37",
+    "name": "4FreeIran-e44ca52c37",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.233.247.193",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:15:16.3517953+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:15:17.1242015+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
