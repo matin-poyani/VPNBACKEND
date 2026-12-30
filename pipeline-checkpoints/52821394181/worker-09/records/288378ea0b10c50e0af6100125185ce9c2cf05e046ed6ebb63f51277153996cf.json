@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "288378ea0b10c50e0af6100125185ce9c2cf05e046ed6ebb63f51277153996cf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:17.7782656+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c0899a53-cc3b-4066-a3b4-d6d07b4853ee@vercel.com:443/?type=tcp\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=vercel.com\u0026alpn=h2\u0026fp=chrome#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vercel.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:27:17.5750196+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:17.7783232+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
