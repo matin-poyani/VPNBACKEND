@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "283af3b47379a2b2fc3cd9f42f47ffab43f2bcf591c05bb83c8699df3cc5bb5f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:19.0063253+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://aa28b265-baff-42e4-927e-7a8dee0ef623@eventloophub.org:8443?security=tls\u0026type=grpc\u0026mode=gun\u0026serviceName=grpc\u0026packetEncoding=xudp\u0026sni=eventloophub.org\u0026fp=chrome# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "eventloophub.org",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T23:27:11.8670393+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:19.0063814+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
