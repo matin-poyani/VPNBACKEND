@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0363e86103c38ef8b4f7fc6c69e7753a5f50c47cf7416d717da790bef610f7ba",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T19:51:20.8809013+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.17.92:51993?insecure=1\u0026sni=api.push.apple.com#US%20HY2-40%20%7C%20free-nodes",
+    "name": "US HY2-40 | free-nodes",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.181.17.92",
+    "port": 51993,
+    "firstSeenAtUtc": "2026-12-30T19:51:20.699626+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T19:51:20.8809757+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
