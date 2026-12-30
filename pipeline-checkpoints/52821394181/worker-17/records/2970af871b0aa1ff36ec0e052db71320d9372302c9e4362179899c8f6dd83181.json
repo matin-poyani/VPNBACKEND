@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "2970af871b0aa1ff36ec0e052db71320d9372302c9e4362179899c8f6dd83181",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:32:15.9156995+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a840a44b-f43a-46ea-a3c5-bab360f0de13@199.232.78.159:443?security=tls\u0026amp;encryption=none\u0026amp;insecure=1\u0026amp;host=pan2e.global.ssl.fastly.net\u0026amp;type=ws\u0026amp;allowInsecure=1\u0026amp;sni=sity.fastly.com#t.me/entryNET",
+    "name": "t.me/entryNET",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.159",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:32:13.7098256+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:32:15.9157746+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
