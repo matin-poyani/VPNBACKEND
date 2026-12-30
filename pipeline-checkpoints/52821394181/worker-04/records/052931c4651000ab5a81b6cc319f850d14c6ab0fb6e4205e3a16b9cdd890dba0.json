@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "052931c4651000ab5a81b6cc319f850d14c6ab0fb6e4205e3a16b9cdd890dba0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:03:41.9472132+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7026bbec-b5af-13a4-0b00-e3f5f94c6e5f@37.156.46.65:6718?security=tls\u0026flow=xtls-rprx-vision-udp443\u0026sni=stackoverflow.com\u0026fp=chrome\u0026allowInsecure=0#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.156.46.65",
+    "port": 6718,
+    "firstSeenAtUtc": "2026-12-30T20:03:26.9326462+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:03:41.9473024+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
