@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "04bbe49bdbe767599396e6cf9a36e8658ecdc3e6d728bf37c760f60fbd83b5e4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:04:19.765142+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d89d6641-3b1a-4f51-a194-9c9109fd21b6@108.162.198.154:443?path=%2Ffp\u0026security=tls\u0026encryption=none\u0026host=DiprOX.pages.DEV\u0026fp=chrome\u0026type=ws\u0026sni=DiprOX.pages.DEV#vless-71190",
+    "name": "vless-71190",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.162.198.154",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:04:17.5121614+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:04:19.7652073+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
