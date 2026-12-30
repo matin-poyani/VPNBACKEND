@@ -41,6 +41,34 @@ public class PipelineTests
     }
 
     [Fact]
+    public void TelegramTarget_PrefersGroupTargetOverLegacyChatId()
+    {
+        var previousGroupTarget = Environment.GetEnvironmentVariable("TELEGRAM_GROUP_CHAT_ID");
+        var previousChatTarget = Environment.GetEnvironmentVariable("TELEGRAM_CHAT_ID");
+        try
+        {
+            Environment.SetEnvironmentVariable(
+                "TELEGRAM_GROUP_CHAT_ID", "https://t.me/vpnfreeiranin");
+            Environment.SetEnvironmentVariable("TELEGRAM_CHAT_ID", "@channel");
+
+            Assert.Equal(
+                "https://t.me/vpnfreeiranin",
+                TelegramBotConfiguration.ChatId);
+            Assert.Equal(
+                "@vpnfreeiranin",
+                TelegramBotConfiguration.NormalizeChatTarget(
+                    TelegramBotConfiguration.ChatId));
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable(
+                "TELEGRAM_GROUP_CHAT_ID", previousGroupTarget);
+            Environment.SetEnvironmentVariable(
+                "TELEGRAM_CHAT_ID", previousChatTarget);
+        }
+    }
+
+    [Fact]
     public void HundredWorkers_AreGeneratedDeterministically()
     {
         var workerIds = WorkerPartitioner.GenerateWorkerIds(100);

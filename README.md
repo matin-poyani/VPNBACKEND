@@ -48,12 +48,15 @@ The production workflow in `.github/workflows/Validate.yaml`:
 
 ### Telegram setup
 
-Automatic publishing is enabled when these repository Actions secrets are configured:
+Automatic Telegram publishing needs this repository Actions secret:
 
 - `TELEGRAM_BOT_TOKEN` → bot token from BotFather
-- `TELEGRAM_CHAT_ID` → public channel username such as `@vpn_free_iranin`, or the numeric chat ID for a private channel
 
-Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after at least 95% of configured sources succeed and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
+Add it under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store.
+
+The production workflow sends all Telegram publication content—configuration batches, the summary, and subscription documents—to the linked group `@vpnfreeiranin`, not to the channel. The default target comes from the group's public URL, `https://t.me/vpnfreeiranin`. To override it, set the repository Actions variable `TELEGRAM_GROUP_CHAT_ID` to a group username such as `@mygroup` or its numeric chat ID. The bot must be a member of that group and have permission to send messages and delete its prior posts. The old `TELEGRAM_CHAT_ID` secret is not used by the production workflow.
+
+Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the group: only newly healthy configs are posted in compact name-and-link batches, configs already in the group are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after at least 95% of configured sources succeed and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and group messages.
 
 To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A token is optional: without it, repository search still discovers candidate repositories, but code search is skipped. Use a read-only token, keep it in Actions secrets, and never commit it. Discovery is bounded to recent search results, at most 15 repositories and 100 candidate files per run; discovered sources are best-effort and do not weaken the coverage gate for the manually configured sources.
 
@@ -174,11 +177,12 @@ manually run **Update Subscription (Pipeline V2)** on `main` and set `resume_run
 run ID and `resume_attempt` to the attempt containing its checkpoint artifact. This mode
 downloads the saved checkpoint and does not re-run collection or validation workers.
 
-The `publish` command uses the existing Telegram configuration and idempotent message-state
-file. It publishes only healthy records. Existing Telegram secrets remain:
+The `publish` command uses the Telegram target configuration and idempotent message-state
+file. It publishes only healthy records. Existing Telegram settings are:
 
 - `TELEGRAM_BOT_TOKEN`
-- `TELEGRAM_CHAT_ID`
+- `TELEGRAM_GROUP_CHAT_ID` for the group target (optional outside Actions)
+- `TELEGRAM_CHAT_ID` as a legacy/local target fallback
 
 No bot credentials belong in source files or workflow YAML.
 

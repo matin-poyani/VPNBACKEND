@@ -28,9 +28,12 @@ namespace WeaveNode.Services
             FirstConfigured(Config["Telegram:Token"]);
 
         public static string? ChatId =>
-            Environment.GetEnvironmentVariable("TELEGRAM_CHAT_ID") ??
-            Environment.GetEnvironmentVariable("TELEGRAM_CHANNEL_ID") ??
-            FirstConfigured(Config["Telegram:ChatId"], Config["Telegram:ChannelId"]);
+            FirstConfigured(
+                Environment.GetEnvironmentVariable("TELEGRAM_GROUP_CHAT_ID"),
+                Environment.GetEnvironmentVariable("TELEGRAM_CHAT_ID"),
+                Environment.GetEnvironmentVariable("TELEGRAM_CHANNEL_ID"),
+                Config["Telegram:ChatId"],
+                Config["Telegram:ChannelId"]);
 
         public static bool IsConfigured =>
             !string.IsNullOrWhiteSpace(Token) && !string.IsNullOrWhiteSpace(ChatId);
