@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0f4da6424d6b3b705e214b31513af47d3d85bfa47fb6fc2c77c5c6072afdc2e8",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:19:09.2446301+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://d9812081-7f61-456d-9340-a1fb8dfd603b:d9812081-7f61-456d-9340-a1fb8dfd603b@144.24.2.103:54759?congestion_control=bbr\u0026udp_relay_mode=native\u0026sni=phoenix-1.nezhasu.cn\u0026alpn=h3#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.24.2.103",
+    "port": 54759,
+    "firstSeenAtUtc": "2026-12-30T21:18:54.2303068+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:19:09.2447205+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
