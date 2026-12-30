@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0f518742db8b23ec6244ddcc6586efe422e94d7b60807e7000987ce529aa6956",
+    "protocol": "vless",
+    "status": "Healthy",
+    "latencyMs": 1265,
+    "lastTestedAtUtc": "2026-12-30T21:16:18.1702775+00:00",
+    "validationVersion": 1,
+    "failureCount": 0,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": null,
+    "originalLink": "vless://9983627b-bb13-483d-b789-05024496a239@104.16.115.81:8443?alpn=h2\u0026cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=none\u0026fm=%7B%0A\u002B\u002B%22tcp%22%3A\u002B%5B%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22%3A\u002B%2211%22%7D%7D%0A\u002B\u002B%5D%0A%7D\u0026fp=unsafe\u0026host=tjc.ensf.top\u0026path=%2Fapi%2Fv1%2Ftjc_payment_intent\u0026security=tls\u0026sni=tjc.ensf.top\u0026type=ws#Rose%20%7C%20VLESS%20%7C%2012535",
+    "name": "Rose | VLESS | 12535",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.115.81",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T21:16:16.7882045+00:00",
+    "retryStatus": "NotRequired",
+    "nextRetryAtUtc": null,
+    "persistenceStatus": "Persisted"
+  }
+}
