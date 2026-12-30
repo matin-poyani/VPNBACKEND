@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "281d80de778cde2ea28d4a70f7c60ba30bb83d804b4abde451b8efb77dea7414",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:24:49.8337214+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://31e19abc-cfda-4368-a80a-ea3429559668@31.76.27.151:12591?encryption=mlkem768x25519plus.native.0rtt.EUvJ5VppN88icAAhHJAIPLazNVrVx0powkXDaJujbzg\u0026security=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22ascii%22%3A%22%22%2C%22customTable%22%3A%22%22%2C%22customTables%22%3A%5B%5D%2C%22paddingMax%22%3A0%2C%22paddingMin%22%3A0%2C%22password%22%3A%225h%21h23%40H52opgolk2n6opiGV%402b%22%7D%2C%22type%22%3A%22sudoku%22%7D%5D%7D\u0026type=tcp\u0026headerType=none",
+    "name": "VLESS 31.76.27.151",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.76.27.151",
+    "port": 12591,
+    "firstSeenAtUtc": "2026-12-30T23:24:49.5139955+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:24:49.8338045+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
