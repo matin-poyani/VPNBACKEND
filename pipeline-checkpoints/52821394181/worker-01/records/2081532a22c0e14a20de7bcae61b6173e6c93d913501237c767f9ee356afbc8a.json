@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2081532a22c0e14a20de7bcae61b6173e6c93d913501237c767f9ee356afbc8a",
+    "protocol": "wireguard",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:51:52.0657117+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "wireguard://qBIHRrygIrBufAJ8L%2FxB6WfTGrh3ktmziLs3MdLgVkA%3D@8.6.112.187:4233?address=172.16.0.2/32,2606:4700:110:8a16:d911:b91c:6844:550f/128\u0026reserved=104,235,197\u0026publickey=bmXOC%2BF1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\u0026dns=1.1.1.1,1.0.0.1,8.8.8.8,8.8.4.4,2606:4700:4700::1111\u0026mtu=1280#NiREvil-24",
+    "name": "NiREvil-24",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8.6.112.187",
+    "port": 4233,
+    "firstSeenAtUtc": "2026-12-30T22:51:37.0456375+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:51:52.0658048+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
