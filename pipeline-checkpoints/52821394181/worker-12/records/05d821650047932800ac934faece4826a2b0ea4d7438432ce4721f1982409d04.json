@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "05d821650047932800ac934faece4826a2b0ea4d7438432ce4721f1982409d04",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:08:42.8684381+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://a4b36342-4b23-4ef6-91de-c0dfa068b7d3@us2.pmcloud.top:48000?insecure=0\u0026sni=us2.pmcloud.top\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:morpheus-hysteria2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us2.pmcloud.top",
+    "port": 48000,
+    "firstSeenAtUtc": "2026-12-30T20:08:42.6973331+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:08:42.8685162+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
