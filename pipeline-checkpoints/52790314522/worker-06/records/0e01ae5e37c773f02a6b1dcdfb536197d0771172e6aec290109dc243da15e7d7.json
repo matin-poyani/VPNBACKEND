@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0e01ae5e37c773f02a6b1dcdfb536197d0771172e6aec290109dc243da15e7d7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:20:40.4345223+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0f677eb7-bd99-4939-9327-a5d0334d4e04@188.114.99.123:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026alpn=h3%2Ch2\u0026host=steep-pine-3b0b.facic63646.workers.dev\u0026fp=chrome\u0026type=ws\u0026sni=steep-pine-3b0b.facic63646.workers.dev#Qconfig",
+    "name": "Qconfig",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.123",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:20:40.2582025+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:20:40.5733394+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
