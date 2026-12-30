@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "05c9f8219fbb383f129bdc89beeae7cb158e560b94bdf43f9f7cb08358838c3c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:11:14.7199019+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d78da814-b45c-4842-98bb-66c8cd33a88a@188.114.97.0:443?mode=gun\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026authority=\u0026fp=chrome\u0026type=grpc\u0026serviceName=%40ConfigTell%2C%40ConfigTell%2C%40ConfigTell\u0026sni=www.felafel.org#%5B%F0%9F%87%A8%F0%9F%87%A6%20CA%5D%20VLESS-grpc%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDE8\uD83C\uDDE6 CA] VLESS-grpc | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:11:12.5839146+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:11:14.7200001+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
