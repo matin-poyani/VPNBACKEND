@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "25e381f65dbbb33451043ec564e9a508231eb2265c8eb288ca4a970adfe6f16b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:15:52.0696821+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d5d414c0-5b0d-4dad-a1ed-1f9f282438df@usbad.osaip.net:443?type=grpc\u0026encryption=none\u0026host=\u0026path=\u0026headerType=none\u0026quicSecurity=none\u0026serviceName=violet\u0026security=\u0026fp=chrome\u0026insecure=0#vless-40389",
+    "name": "vless-40389",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "usbad.osaip.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:15:51.9683466+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:15:52.0697521+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
