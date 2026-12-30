@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "28a3da5545b27adb13b900988c05b21613601534bc5f5adc4f1677f5cebf4165",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:16.8623943+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6660712-4d18-47fd-b095-0c36db667250@188.114.98.195:443?security=tls\u0026sni=xxx.66500-280b-471c-b2b8-d68b7f9960010.workers.dev\u0026type=ws\u0026host=xxx.66500-280b-471c-b2b8-d68b7f9960010.workers.dev\u0026path=%2F%3Fed%3D2048\u0026fp=chrome\u0026alpn=h3%2Ch2#\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-188.114.98.195:443",
+    "name": "\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-188.114.98.195:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.195",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:27:16.7233099+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:16.8624751+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
