@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "09d8ca0958705257d9511a8be97246bc0170abf35bccb6b6e92327a6566cf10b",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:42:01.5730268+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?insecure=1\u0026sni=dc1.evilnet.lat#%5BOpenRay%5D%20%F0%9F%8C%90XX-2436",
+    "name": "[OpenRay] \uD83C\uDF10XX-2436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dc1.evilnet.lat",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:41:46.5421412+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:42:01.5731007+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
