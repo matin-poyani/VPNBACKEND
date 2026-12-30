@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2aea2a4fdd3375652caa26019014679b9029219699ffcbc09d6567705f28290a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:34:37.2608832+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://daee66b7-3f5e-46d7-83c1-4d93a5fb33c3@k2.cloud--vpn.site:443?security=tls\u0026fp=chrome\u0026sni=ssl.fastly.com\u0026type=ws\u0026path=%2F\u0026host=c12.com#%40leviconfigs%F0%9F%AA%90-9%231",
+    "name": "@leviconfigs\uD83E\uDE90-9#1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "k2.cloud--vpn.site",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:34:33.8521741+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:34:37.2609572+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
