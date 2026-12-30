@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0ebd0dfe34d9fba5b1143ee389e3f0bcf5b2538f081917aec986df99d857cb9b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:31.5464557+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://52c0dab9-2187-49a4-8e31-f1db94bd7a9e@199.232.78.160:443?path=/\u0026security=tls\u0026encryption=none\u0026host=alesis724.global.ssl.fastly.net\u0026type=ws\u0026sni=speedtest.net#4Kian-7097",
+    "name": "4Kian-7097",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.160",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:29.3463751+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:31.5465456+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
