@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24aebbcb92e501aaeb5be1fc401f55487301f10824c26d2dd05e78b5165ca53f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:10:05.932214+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MiTiVPN@151.101.71.71:80?ed=2560\u0026eh=Sec-WebSocket-Protocol\u0026host=cdn2-mitivpn.global.ssl.fastly.net\u0026path=/?ed=2560\u0026https://t.me/WangCai2\u0026security=none\u0026type=ws#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.71.71",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T23:10:05.8304509+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:10:05.9322904+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
