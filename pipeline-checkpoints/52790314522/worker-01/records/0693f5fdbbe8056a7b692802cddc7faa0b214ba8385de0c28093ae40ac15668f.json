@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0693f5fdbbe8056a7b692802cddc7faa0b214ba8385de0c28093ae40ac15668f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:19:32.9716631+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://df675329-88a4-4397-b87a-459a455833f6@jplic.osaip.net:25055?allowInsecure=0\u0026peer=\u0026sni=\u0026type=grpc\u0026serviceName=violet#%5B%F0%9F%8C%90%20XX%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-grpc | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jplic.osaip.net",
+    "port": 25055,
+    "firstSeenAtUtc": "2026-12-30T17:19:26.835915+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:19:33.0311428+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
