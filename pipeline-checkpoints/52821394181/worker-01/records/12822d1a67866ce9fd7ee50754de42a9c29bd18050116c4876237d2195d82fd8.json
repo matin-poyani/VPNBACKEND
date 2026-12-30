@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "12822d1a67866ce9fd7ee50754de42a9c29bd18050116c4876237d2195d82fd8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:39:41.1348167+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d446ca24-80b7-4e4a-8055-e23838e43705@cdnfire.xiaomispeed.com:21102/?type=tcp\u0026security=tls\u0026sni=cdnfire.xiaomispeed.com\u0026allowInsecure=1#4Mohsen-5601",
+    "name": "4Mohsen-5601",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdnfire.xiaomispeed.com",
+    "port": 21102,
+    "firstSeenAtUtc": "2026-12-30T21:39:41.0329734+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:39:41.1349105+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
