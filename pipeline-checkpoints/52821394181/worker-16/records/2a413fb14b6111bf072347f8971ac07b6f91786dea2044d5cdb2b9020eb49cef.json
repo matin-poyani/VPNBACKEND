@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2a413fb14b6111bf072347f8971ac07b6f91786dea2044d5cdb2b9020eb49cef",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:15.5706181+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2c634977-584e-4e1f-b501-1b70c77a6743@78.159.250.84:2053?alpn=h2,\u002B\u002Bhttp/1.1\u0026encryption=none\u0026fp=firefox\u0026host=summerculture.net\u0026mode=auto\u0026path=/api/v1/upload\u0026security=tls\u0026sni=summerculture.net\u0026type=xhttp#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "78.159.250.84",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-30T23:27:00.5563645+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:15.5706956+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
