@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "23915a7fe36d11edb52e191015e200b54124b2f1207b6c7c217df30381bcc4db",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:06:27.3807006+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://xhl549341@172.64.145.158:443?alpn=h3\u0026host=tro.baiyi.cloudns.org\u0026path=%2F%3Fed%3D2560\u0026security=tls\u0026sni=tro.baiyi.cloudns.org\u0026type=ws\u0026fp=firefox",
+    "name": "TROJAN 172.64.145.158",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.145.158",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:06:27.1946884+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:06:27.3807675+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
