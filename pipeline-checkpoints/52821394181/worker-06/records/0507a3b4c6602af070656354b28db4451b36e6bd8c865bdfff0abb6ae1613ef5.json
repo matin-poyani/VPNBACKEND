@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0507a3b4c6602af070656354b28db4451b36e6bd8c865bdfff0abb6ae1613ef5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:06:11.961378+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://adf846fa-04cc-4bec-a67d-e36f8a48bc83@152.42.192.226:443/?type=tcp\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=whatsapp.net\u0026alpn=h3%2Ch2%2Chttp%2F1.1#%40Hope_Net-join-us-on-Telegram",
+    "name": "@Hope_Net-join-us-on-Telegram",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "152.42.192.226",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:05:56.9454265+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:06:11.9616717+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
