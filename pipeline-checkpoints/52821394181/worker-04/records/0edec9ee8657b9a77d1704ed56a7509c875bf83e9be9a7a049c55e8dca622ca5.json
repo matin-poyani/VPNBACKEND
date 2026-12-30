@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0edec9ee8657b9a77d1704ed56a7509c875bf83e9be9a7a049c55e8dca622ca5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:15:05.8309623+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://29ca503d-e6b8-4509-b666-48133f450857@172.64.145.0:443?path=%2Ffdip\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=learn00.evany.de5.net\u0026fp=random\u0026type=ws\u0026allowInsecure=0\u0026sni=learn00.evany.de5.net#@netishield 116",
+    "name": "@netishield 116",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.145.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:15:03.530481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:15:05.8310454+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
