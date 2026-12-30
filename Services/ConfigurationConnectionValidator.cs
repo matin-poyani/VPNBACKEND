@@ -11,11 +11,11 @@ using System.Text;
 using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services
+namespace WeaveNode.Services
 {
-    public sealed record HealthCheckMetrics(
+    public sealed record ConnectionValidationMetrics(
         long TcpChecks,
         long TcpFailures,
         long TcpElapsedMilliseconds,
@@ -32,7 +32,7 @@ namespace VpnBackend.Services
     /// این سروه برای تست سلامت سرورهای VPN استفاده می‌شود.
     /// Runs the native proxy runtime for each supported protocol and optionally performs a TCP precheck.
     /// </summary>
-    public class HealthChecker
+    public class ConfigurationConnectionValidator
     {
         
         private const string ProbeUrl = "https://www.gstatic.com/generate_204";
@@ -56,7 +56,7 @@ namespace VpnBackend.Services
         private long _singBoxElapsedMilliseconds;
         private long _singBoxSuccesses;
 
-        public HealthChecker(
+        public ConfigurationConnectionValidator(
             string? xrayBinaryPath = null,
             TimeSpan? tcpTimeout = null,
             TimeSpan? proxyTimeout = null,
@@ -74,7 +74,7 @@ namespace VpnBackend.Services
             _runtimeOnly = runtimeOnly;
         }
 
-        public async Task<(bool IsAlive, long Ping)> CheckNodeAsync(
+        public async Task<(bool IsAlive, long Ping)> ValidateConnectionAsync(
             string address,
             int port,
             string? link = null,
@@ -178,7 +178,7 @@ namespace VpnBackend.Services
             return result;
         }
 
-        public HealthCheckMetrics GetMetrics() => new(
+        public ConnectionValidationMetrics GetMetrics() => new(
             Interlocked.Read(ref _tcpChecks),
             Interlocked.Read(ref _tcpFailures),
             Interlocked.Read(ref _tcpElapsedMilliseconds),

@@ -5,11 +5,11 @@ using System.Net.Http;
 using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services
+namespace WeaveNode.Services
 {
-    public sealed class GeoIPService : IDisposable
+    public sealed class IpGeolocationEnricher : IDisposable
     {
         private readonly HttpClient _http;
         private readonly ConcurrentDictionary<string, (string country, string code)> _cache = new();
@@ -25,7 +25,7 @@ namespace VpnBackend.Services
             { "VN", "🇻🇳" }, { "PH", "🇵🇭" }, { "ID", "🇮🇩" }, { "PK", "🇵🇰" },
         };
 
-        public GeoIPService()
+        public IpGeolocationEnricher()
         {
             _http = new HttpClient { Timeout = TimeSpan.FromSeconds(5) };
         }

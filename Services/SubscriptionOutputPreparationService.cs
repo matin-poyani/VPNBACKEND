@@ -1,22 +1,32 @@
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Nodes;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
-public sealed record PipelineOutputResult(
+public sealed record SubscriptionOutputPreparationResult(
     PipelineCheckpoint Checkpoint,
     bool Publishable,
     string Status);
 
-public sealed class PipelineOutputWriter
+public sealed class SubscriptionOutputPreparationService
 {
-    public async Task<PipelineOutputResult> PrepareAndWriteAsync(
+    private static readonly string[] OutputPaths =
+    [
+        "my-sub.txt",
+        "valid-servers.txt",
+        "serversvalid.txt"
+    ];
+
+    public async Task<SubscriptionOutputPreparationResult> PrepareAndPersistAsync(
         PipelineCheckpoint checkpoint,
         UpdaterOptions options,
         CancellationToken cancellationToken)
     {
+        await RecoverInterruptedOutputWriteAsync(cancellationToken);
+        var storage = new ConfigurationStorageService();
+        await storage.RecoverOutputsAsync(cancellationToken);
         var healthy = checkpoint.Records
             .Where(record => record.Status == ValidationStatus.Healthy)
             .ToList();
@@ -28,14 +38,14 @@ public sealed class PipelineOutputWriter
             await WriteRunMarkerAsync(false, "healthy-node-count-degraded", checkpoint, cancellationToken);
             Console.WriteLine(
                 "[Pipeline Output] Healthy-node count is zero or unexpectedly degraded; existing outputs are unchanged.");
-            return new PipelineOutputResult(checkpoint, false, "healthy-node-count-degraded");
+            return new SubscriptionOutputPreparationResult(checkpoint, false, "healthy-node-count-degraded");
         }
 
         var nodes = healthy.ToDictionary(
             record => record.ConfigHash,
             ToVpnNode,
             StringComparer.Ordinal);
-        using (var geoIp = new GeoIPService())
+        using (var geoIp = new IpGeolocationEnricher())
         {
             var addressGroups = nodes.Values
                 .Where(node => node.Country.Equals("Unknown", StringComparison.OrdinalIgnoreCase))
@@ -64,7 +74,7 @@ public sealed class PipelineOutputWriter
         foreach (var node in nodes.Values)
         {
             node.PingType = "VPN RTT";
-            node.DisplayName = node.BuildTelegramLabel(TelegramConfig.ChannelHandle);
+            node.DisplayName = node.BuildTelegramLabel(TelegramBotConfiguration.ChannelHandle);
             node.Name = node.DisplayName;
             node.OriginalLink = ApplyConfigDisplayName(node.OriginalLink, node.DisplayName);
         }
@@ -84,16 +94,10 @@ public sealed class PipelineOutputWriter
             .ToList();
         var preparedCheckpoint = checkpoint with { Records = records };
 
-        var subscription = string.Join(
-            "\n",
-            records.Where(record => record.Status == ValidationStatus.Healthy)
-                .OrderBy(record => record.LatencyMs ?? long.MaxValue)
-                .Select(record => record.OriginalLink));
-        var encoded = Convert.ToBase64String(Encoding.UTF8.GetBytes(subscription));
-        await WriteOutputsAtomicallyAsync(encoded, cancellationToken);
+        await storage.SynchronizeOutputsAsync(preparedCheckpoint, cancellationToken);
         await WriteRunMarkerAsync(true, "publishable", preparedCheckpoint, cancellationToken);
         Console.WriteLine($"[Pipeline Output] Published {healthy.Count} healthy configurations.");
-        return new PipelineOutputResult(preparedCheckpoint, true, "publishable");
+        return new SubscriptionOutputPreparationResult(preparedCheckpoint, true, "publishable");
     }
 
     private static VpnNode ToVpnNode(ValidationRecord record)
@@ -199,73 +203,61 @@ public sealed class PipelineOutputWriter
         return $"{basePart}#{Uri.EscapeDataString(displayName)}";
     }
 
-    private static async Task WriteOutputsAtomicallyAsync(
-        string content,
+    private static async Task RecoverInterruptedOutputWriteAsync(
         CancellationToken cancellationToken)
     {
-        const string subscriptionPath = "my-sub.txt";
-        const string serversPath = "valid-servers.txt";
-        var subscriptionTemp = subscriptionPath + ".tmp";
-        var serversTemp = serversPath + ".tmp";
-        var subscriptionBackup = subscriptionPath + ".bak";
-        var serversBackup = serversPath + ".bak";
-        var subscriptionExisted = File.Exists(subscriptionPath);
-        var serversExisted = File.Exists(serversPath);
-        var preserveBackups = false;
-
-        try
+        const string transactionPath = ".subscription-output-transaction.json";
+        if (!File.Exists(transactionPath))
         {
-            await File.WriteAllTextAsync(subscriptionTemp, content, cancellationToken);
-            await File.WriteAllTextAsync(serversTemp, content, cancellationToken);
-            if (subscriptionExisted)
-                File.Copy(subscriptionPath, subscriptionBackup, overwrite: true);
-            if (serversExisted)
-                File.Copy(serversPath, serversBackup, overwrite: true);
-
-            cancellationToken.ThrowIfCancellationRequested();
-            File.Move(subscriptionTemp, subscriptionPath, overwrite: true);
-            File.Move(serversTemp, serversPath, overwrite: true);
-        }
-        catch (Exception publishException)
-        {
-            try
+            foreach (var path in OutputPaths)
             {
-                RestoreFile(subscriptionPath, subscriptionBackup, subscriptionExisted);
-                RestoreFile(serversPath, serversBackup, serversExisted);
+                TryDelete(path + ".tmp");
+                TryDelete(path + ".bak");
             }
-            catch (Exception restoreException)
-            {
-                preserveBackups = true;
-                throw new AggregateException(
-                    "Output publication failed and rollback could not restore every previous file; backup files were retained.",
-                    publishException,
-                    restoreException);
-            }
-
-            throw;
-        }
-        finally
-        {
-            TryDelete(subscriptionTemp);
-            TryDelete(serversTemp);
-            if (!preserveBackups)
-            {
-                TryDelete(subscriptionBackup);
-                TryDelete(serversBackup);
-            }
-        }
-    }
-
-    private static void RestoreFile(string path, string backup, bool existed)
-    {
-        if (existed && File.Exists(backup))
-        {
-            File.Move(backup, path, overwrite: true);
             return;
         }
 
-        if (!existed)
-            TryDelete(path);
+        OutputTransactionManifest? manifest;
+        await using (var stream = File.OpenRead(transactionPath))
+        {
+            manifest = await JsonSerializer.DeserializeAsync<OutputTransactionManifest>(
+                stream, cancellationToken: cancellationToken);
+        }
+        if (manifest is null || manifest.Version != 1 ||
+            !manifest.Files.Select(file => file.Path)
+                .ToHashSet(StringComparer.Ordinal)
+                .SetEquals(OutputPaths))
+            throw new InvalidDataException(
+                "Subscription output recovery manifest is invalid; existing files were left untouched.");
+
+        foreach (var file in manifest.Files)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            if (file.Existed)
+            {
+                var backupPath = file.Path + ".bak";
+                if (!File.Exists(backupPath))
+                {
+                    if (!File.Exists(file.Path))
+                        throw new InvalidDataException(
+                            $"Cannot recover '{file.Path}': both the prior output and its backup are missing.");
+                    continue;
+                }
+                File.Move(backupPath, file.Path, overwrite: true);
+            }
+            else
+            {
+                TryDelete(file.Path);
+            }
+        }
+
+        File.Delete(transactionPath);
+        foreach (var path in OutputPaths)
+        {
+            TryDelete(path + ".tmp");
+            TryDelete(path + ".bak");
+        }
+        Console.WriteLine("[Pipeline Output] Recovered the previous complete subscription output set.");
     }
 
     private static void TryDelete(string path)
@@ -277,11 +269,18 @@ public sealed class PipelineOutputWriter
         }
         catch (IOException)
         {
+            Console.WriteLine($"[Pipeline Output] Could not remove temporary file '{path}'.");
         }
         catch (UnauthorizedAccessException)
         {
+            Console.WriteLine($"[Pipeline Output] Could not remove temporary file '{path}'.");
         }
     }
+
+    private sealed record OutputTransactionFile(string Path, bool Existed);
+    private sealed record OutputTransactionManifest(
+        int Version,
+        List<OutputTransactionFile> Files);
 
     private static async Task WriteRunMarkerAsync(
         bool publishable,

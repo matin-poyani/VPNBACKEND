@@ -1,10 +1,10 @@
 using System.Collections.Concurrent;
 using System.Text.Json;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
-public sealed class PipelineCommands
+public sealed class ConfigurationPipelineCommands
 {
     public async Task<int> CollectAsync(CancellationToken cancellationToken)
     {
@@ -52,7 +52,7 @@ public sealed class PipelineCommands
             }
 
             using var httpClient = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
-            var discovery = await new GitHubSourceDiscovery(httpClient).DiscoverAsync(cancellationToken);
+            var discovery = await new ConfigurationSourceDiscovery(httpClient).DiscoverAsync(cancellationToken);
             foreach (var warning in discovery.Warnings)
                 Console.WriteLine($"[GitHub Discovery] {warning}");
             var allSources = urls
@@ -60,7 +60,7 @@ public sealed class PipelineCommands
                 .Distinct(StringComparer.Ordinal)
                 .ToList();
             sourceCount = allSources.Count;
-            var parser = new SubscriptionParser(httpClient);
+            var parser = new SubscriptionConfigurationParser(httpClient);
             var options = new UpdaterOptions();
             var recoveredSources = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
             var discoveredConfigLinks = new ConcurrentDictionary<string, string>(StringComparer.Ordinal);
@@ -174,7 +174,7 @@ public sealed class PipelineCommands
             return 1;
         }
 
-        var workerCount = ReadInt("VPN_WORKER_COUNT", 100, 1, 256);
+        var workerCount = ReadInt("VPN_WORKER_COUNT", 10, 1, 256);
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
             ?? Guid.NewGuid().ToString("N");
         var orderedConfigurations = configurations.Values
@@ -209,6 +209,34 @@ public sealed class PipelineCommands
             .Where(configuration =>
                 WorkerPartitioner.IsAssigned(configuration.ConfigHash, workerId, workerCount))
             .ToList();
+        var storage = new ConfigurationStorageService();
+        var priorRecords = await storage.LoadWorkerRecordsAsync(
+            queue.PipelineRunId, workerId, cancellationToken);
+        var gitCheckpointPublisher = GitCheckpointPublisher.CreateFromEnvironment();
+        if (gitCheckpointPublisher is null)
+        {
+            Console.WriteLine(
+                "[Pipeline Validate] Git checkpoint branch is not configured; results will be saved locally.");
+        }
+
+        var expectedHashes = assigned
+            .Select(configuration => configuration.ConfigHash)
+            .OrderBy(hash => hash, StringComparer.Ordinal)
+            .ToList();
+        await storage.SaveWorkerManifestAsync(
+            queue.PipelineRunId,
+            workerId,
+            expectedHashes,
+            completed: false,
+            cancellationToken);
+        if (gitCheckpointPublisher is not null)
+        {
+            await gitCheckpointPublisher.QueueCheckpointAsync(
+                storage.GetWorkerManifestPath(queue.PipelineRunId, workerId),
+                isConfiguration: false,
+                force: true,
+                cancellationToken);
+        }
 
         var healthConcurrency = ReadInt("VPN_HEALTH_CONCURRENCY", 32, 1, 64);
         var proxyTimeoutSeconds = ReadInt("VPN_PROXY_TIMEOUT_SECONDS", 15, 1, 120);
@@ -222,14 +250,15 @@ public sealed class PipelineCommands
 
         var healthChecker = mockValidation
             ? null
-            : new HealthChecker(
+            : new ConfigurationConnectionValidator(
                 tcpTimeout: TimeSpan.FromSeconds(2),
                 proxyTimeout: TimeSpan.FromSeconds(proxyTimeoutSeconds),
                 runtimeOnly: true);
 
         var leaseMinutes = ReadInt("VPN_WORKER_LEASE_MINUTES", 30, 1, 360);
-        var now = DateTimeOffset.UtcNow;
-        var records = new ConcurrentBag<ValidationRecord>();
+        var records = new ConcurrentDictionary<string, ValidationRecord>(
+            priorRecords.ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.Ordinal),
+            StringComparer.Ordinal);
         var completed = 0;
 
         await Parallel.ForEachAsync(
@@ -241,14 +270,27 @@ public sealed class PipelineCommands
             },
             async (configuration, token) =>
             {
+                if (records.TryGetValue(configuration.ConfigHash, out var prior) &&
+                    prior.Status == ValidationStatus.Healthy &&
+                    prior.PersistenceStatus == ValidationPersistenceStatus.Persisted)
+                {
+                    var skippedCount = Interlocked.Increment(ref completed);
+                    if (skippedCount % 10 == 0 || skippedCount == assigned.Count)
+                        Console.WriteLine(
+                            $"[Pipeline Validate] {workerId}: {skippedCount}/{assigned.Count} " +
+                            "(restored from checkpoint)");
+                    return;
+                }
+
+                var now = DateTimeOffset.UtcNow;
                 var processing = new ValidationRecord(
                     configuration.ConfigHash,
                     configuration.Protocol,
                     ValidationStatus.Processing,
                     null,
                     null,
-                    1,
-                    0,
+                    (prior?.ValidationVersion ?? 0) + 1,
+                    prior?.FailureCount ?? 0,
                     now.AddMinutes(leaseMinutes),
                     workerId,
                     null,
@@ -258,12 +300,12 @@ public sealed class PipelineCommands
                     configuration.CountryCode,
                     configuration.CountryFlag,
                     configuration.Address,
-                    configuration.Port);
-                records.Add(processing);
+                    configuration.Port,
+                    prior?.FirstSeenAtUtc ?? now);
 
                 var (isAlive, latency) = mockValidation
                     ? (true, 1L)
-                    : await healthChecker!.CheckNodeAsync(
+                    : await healthChecker!.ValidateConnectionAsync(
                         configuration.Address,
                         configuration.Port,
                         configuration.OriginalLink,
@@ -284,30 +326,82 @@ public sealed class PipelineCommands
                     FailureCount = isAlive ? 0 : processing.FailureCount + 1,
                     ErrorCategory = isAlive ? null : "health-check-failed"
                 };
-                records.Add(result);
+                await storage.PersistValidatedConfigurationAsync(
+                    queue.PipelineRunId,
+                    workerId,
+                    result,
+                    retryExisting: prior is not null,
+                    token);
+                if (!isAlive)
+                {
+                    Console.WriteLine(
+                        $"[Pipeline Validate] {workerId}: {configuration.ConfigHash} " +
+                        $"result={resultStatus}; retry={result.FailureCount}.");
+                }
+
+                var persisted = result with
+                {
+                    ConfigHash = result.ConfigHash.ToLowerInvariant(),
+                    Protocol = result.Protocol.Trim().ToLowerInvariant(),
+                    WorkerId = workerId,
+                    PersistenceStatus = ValidationPersistenceStatus.Persisted,
+                    FirstSeenAtUtc = prior?.FirstSeenAtUtc ?? result.FirstSeenAtUtc ?? now,
+                    RetryStatus = isAlive
+                        ? ValidationRetryStatus.NotRequired
+                        : ValidationRetryStatus.RetryPending,
+                    NextRetryAtUtc = isAlive ? null : result.LastTestedAtUtc
+                };
+                records[configuration.ConfigHash] = persisted;
+                if (gitCheckpointPublisher is not null)
+                {
+                    await gitCheckpointPublisher.QueueCheckpointAsync(
+                        storage.GetWorkerRecordPath(
+                            queue.PipelineRunId, workerId, configuration.ConfigHash),
+                        cancellationToken: token);
+                }
 
                 var count = Interlocked.Increment(ref completed);
-                if (count % 500 == 0 || count == assigned.Count)
+                if (count % 10 == 0 || count == assigned.Count)
                     Console.WriteLine($"[Pipeline Validate] {workerId}: {count}/{assigned.Count}");
             });
 
-        var latest = records
-            .GroupBy(record => record.ConfigHash, StringComparer.Ordinal)
-            .Select(group => group.OrderByDescending(record =>
-                record.Status == ValidationStatus.Processing ? 0 : 1).First())
-            .OrderBy(record => record.ConfigHash, StringComparer.Ordinal)
-            .ToList();
+        if (completed != assigned.Count ||
+            expectedHashes.Any(hash => !records.ContainsKey(hash)))
+            throw new InvalidDataException(
+                $"Worker '{workerId}' ended without persisting every assigned configuration.");
 
-        var outputDirectory = "worker-results";
-        var artifact = new ValidationArtifact(
-            1,
+        if (gitCheckpointPublisher is not null)
+            await gitCheckpointPublisher.FlushAsync(cancellationToken);
+
+        await storage.SaveWorkerManifestAsync(
             queue.PipelineRunId,
             workerId,
-            DateTimeOffset.UtcNow,
-            true,
-            latest);
+            expectedHashes,
+            completed: true,
+            cancellationToken);
+        if (gitCheckpointPublisher is not null)
+        {
+            await gitCheckpointPublisher.QueueCheckpointAsync(
+                storage.GetWorkerManifestPath(queue.PipelineRunId, workerId),
+                isConfiguration: false,
+                force: true,
+                cancellationToken);
+        }
+
+        var completedArtifact = await storage.LoadWorkerArtifactAsync(
+            queue.PipelineRunId, workerId, cancellationToken)
+            ?? throw new InvalidDataException(
+                $"Worker '{workerId}' checkpoint disappeared before artifact generation.");
+        var artifact = new ValidationArtifact(
+            completedArtifact.Version,
+            completedArtifact.PipelineRunId,
+            completedArtifact.WorkerId,
+            completedArtifact.CompletedAtUtc,
+            completedArtifact.Completed,
+            completedArtifact.Records,
+            completedArtifact.ExpectedConfigHashes);
         await new ValidationArtifactStore().SaveAsync(
-            Path.Combine(outputDirectory, $"{workerId}.json"),
+            Path.Combine("worker-results", $"{workerId}.json"),
             artifact,
             cancellationToken);
 
@@ -329,30 +423,48 @@ public sealed class PipelineCommands
         var artifacts = new List<ValidationArtifact>();
         var missing = new List<string>();
         var artifactStore = new ValidationArtifactStore();
+        var configurationStorage = new ConfigurationStorageService();
 
-        var workerIds = WorkerPartitioner.DefaultWorkerIds;
-        if (workerCount != 10)
-            workerIds = Enumerable.Range(1, workerCount)
-                .Select(index => $"worker-{index:D2}")
-                .ToArray();
+        var workerIds = WorkerPartitioner.GenerateWorkerIds(workerCount);
 
         foreach (var workerId in workerIds)
         {
             var path = Path.Combine("worker-results", $"{workerId}.json");
-            if (!File.Exists(path))
-            {
-                missing.Add(workerId);
-                continue;
-            }
-
+            var expectedHashes = queue.Configurations
+                .Where(configuration =>
+                    WorkerPartitioner.IsAssigned(configuration.ConfigHash, workerId, workerCount))
+                .Select(configuration => configuration.ConfigHash)
+                .ToHashSet(StringComparer.Ordinal);
             try
             {
-                var artifact = await artifactStore.LoadAsync(path, cancellationToken);
-                if (!string.Equals(artifact.WorkerId, workerId, StringComparison.Ordinal) ||
-                    !artifact.Completed)
+                ValidationArtifact? artifact = null;
+                if (File.Exists(path))
                 {
-                    Console.WriteLine(
-                        $"[Pipeline Aggregate] Artifact identity/completion mismatch: {path}");
+                    try
+                    {
+                        artifact = await artifactStore.LoadAsync(path, cancellationToken);
+                    }
+                    catch (Exception ex) when (
+                        ex is IOException or JsonException or InvalidDataException)
+                    {
+                        Console.WriteLine(
+                            $"[Pipeline Aggregate] Worker artifact {path} is unavailable: {ex.GetType().Name}; trying its durable checkpoint.");
+                    }
+                }
+
+                if (artifact is null || !IsCompleteWorkerArtifact(
+                        artifact, queue.PipelineRunId, workerId, expectedHashes))
+                {
+                    var durableArtifact = await configurationStorage.LoadWorkerArtifactAsync(
+                        queue.PipelineRunId, workerId, cancellationToken);
+                    if (durableArtifact is not null)
+                        artifact = durableArtifact;
+                }
+
+                if (artifact is null || !IsCompleteWorkerArtifact(
+                        artifact, queue.PipelineRunId, workerId, expectedHashes))
+                {
+                    Console.WriteLine($"[Pipeline Aggregate] Worker result is incomplete: {workerId}.");
                     missing.Add(workerId);
                     continue;
                 }
@@ -373,7 +485,7 @@ public sealed class PipelineCommands
             return 2;
         }
 
-        var checkpoint = new PipelineAggregator().Merge(
+        var checkpoint = new WorkerResultAggregator().Merge(
             queue.PipelineRunId,
             artifacts,
             queue.Configurations,
@@ -388,13 +500,15 @@ public sealed class PipelineCommands
         }
         else
         {
-            var outputWriter = new PipelineOutputWriter();
-            var outputResult = await outputWriter.PrepareAndWriteAsync(
+            var checkpointStore = new PipelineCheckpointStore();
+            await checkpointStore.SaveAsync(checkpoint, cancellationToken);
+            var outputWriter = new SubscriptionOutputPreparationService();
+            var outputResult = await outputWriter.PrepareAndPersistAsync(
                 checkpoint,
                 new UpdaterOptions(),
                 cancellationToken);
             checkpoint = outputResult.Checkpoint;
-            await new PipelineCheckpointStore().SaveAsync(checkpoint, cancellationToken);
+            await checkpointStore.SaveAsync(checkpoint, cancellationToken);
             if (!outputResult.Publishable)
                 return 1;
         }
@@ -421,6 +535,36 @@ public sealed class PipelineCommands
             DateTimeOffset.UtcNow,
             cancellationToken);
         Console.WriteLine("[Pipeline Maintenance] Expired processing leases recovered.");
+        return 0;
+    }
+
+    public async Task<int> RestoreOutputsAsync(CancellationToken cancellationToken)
+    {
+        var recoveredStorage = await new ConfigurationStorageService()
+            .RecoverOutputsAsync(cancellationToken);
+        var checkpointStore = new PipelineCheckpointStore();
+        var checkpoint = await checkpointStore.LoadAsync(cancellationToken);
+        if (checkpoint is null)
+        {
+            Console.WriteLine(recoveredStorage
+                ? "[Pipeline Output Recovery] Subscription outputs were rebuilt from storage metadata."
+                : "[Pipeline Output Recovery] No durable storage metadata or checkpoint found.");
+            return recoveredStorage ? 0 : 1;
+        }
+
+        var output = await new SubscriptionOutputPreparationService().PrepareAndPersistAsync(
+            checkpoint,
+            new UpdaterOptions(),
+            cancellationToken);
+        await checkpointStore.SaveAsync(output.Checkpoint, cancellationToken);
+        if (!output.Publishable)
+        {
+            Console.WriteLine(
+                $"[Pipeline Output Recovery] Outputs were not replaced: {output.Status}.");
+            return 1;
+        }
+
+        Console.WriteLine("[Pipeline Output Recovery] Subscription output files were restored.");
         return 0;
     }
 
@@ -454,7 +598,7 @@ public sealed class PipelineCommands
             PingType = "VPN RTT"
         }).ToList();
 
-        var notifier = new TelegramNotifier();
+        var notifier = new TelegramSubscriptionPublisher();
         if (!notifier.IsConfigured)
         {
             Console.WriteLine("[Pipeline Publish] Telegram secrets are not configured.");
@@ -496,7 +640,7 @@ public sealed class PipelineCommands
         if (aggregateResult != 0)
             return aggregateResult;
 
-        var notifier = new TelegramNotifier();
+        var notifier = new TelegramSubscriptionPublisher();
         return notifier.IsConfigured
             ? await PublishAsync(publishAllTested, cancellationToken)
             : 0;
@@ -510,6 +654,30 @@ public sealed class PipelineCommands
         if (!int.TryParse(value, out var parsed) || parsed < minimum || parsed > maximum)
             throw new InvalidOperationException($"{name} must be between {minimum} and {maximum}.");
         return parsed;
+    }
+
+    private static bool IsCompleteWorkerArtifact(
+        ValidationArtifact artifact,
+        string pipelineRunId,
+        string workerId,
+        IReadOnlySet<string> expectedHashes)
+    {
+        if (artifact.Version is not (1 or 2) ||
+            !artifact.Completed ||
+            !string.Equals(artifact.PipelineRunId, pipelineRunId, StringComparison.Ordinal) ||
+            !string.Equals(artifact.WorkerId, workerId, StringComparison.Ordinal))
+            return false;
+
+        var recordHashes = artifact.Records
+            .Select(record => record.ConfigHash)
+            .ToHashSet(StringComparer.Ordinal);
+        if (!recordHashes.SetEquals(expectedHashes))
+            return false;
+
+        return artifact.Version < 2 ||
+            artifact.ExpectedConfigHashes is not null &&
+            artifact.ExpectedConfigHashes.ToHashSet(StringComparer.Ordinal)
+                .SetEquals(expectedHashes);
     }
 
     private static bool ReadBool(string name, bool defaultValue)

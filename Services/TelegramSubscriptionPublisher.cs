@@ -12,11 +12,11 @@ using Telegram.Bot.Exceptions;
 using Telegram.Bot.Types;
 using Telegram.Bot.Types.Enums;
 using Telegram.Bot.Types.ReplyMarkups;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services
+namespace WeaveNode.Services
 {
-    public class TelegramNotifier
+    public class TelegramSubscriptionPublisher
     {
         private static readonly HttpClient SharedHttp = new() { Timeout = TimeSpan.FromSeconds(60) };
 
@@ -57,13 +57,13 @@ namespace VpnBackend.Services
             Failed
         }
 
-        public TelegramNotifier()
-            : this(TelegramConfig.Token, TelegramConfig.ChatId,
-                   TelegramConfig.ChannelHandle, TelegramConfig.SubscriptionUrl) { }
+        public TelegramSubscriptionPublisher()
+            : this(TelegramBotConfiguration.Token, TelegramBotConfiguration.ChatId,
+                   TelegramBotConfiguration.ChannelHandle, TelegramBotConfiguration.AllConfigurationsUrl) { }
 
-        public TelegramNotifier(string? botToken, string? chatId, string channel, string subUrl)
+        public TelegramSubscriptionPublisher(string? botToken, string? chatId, string channel, string subUrl)
         {
-            _chatId  = TelegramConfig.NormalizeChatTarget(chatId)?.Trim() ?? "";
+            _chatId  = TelegramBotConfiguration.NormalizeChatTarget(chatId)?.Trim() ?? "";
             _channel = channel?.Trim() ?? "";
             _subUrl  = subUrl?.Trim() ?? "";
 
@@ -302,6 +302,13 @@ namespace VpnBackend.Services
 
             await Task.Delay(2000, ct);
             if (!await SendFileAsync(
+                    "subscriptions/all-configs.txt",
+                    $"📥 سابسکریپشن یکپارچه ({ordered.Count} سرور)\n{EscapeHtml(_channel)}",
+                    resolvedChatId, messageState, ct))
+                return false;
+
+            await Task.Delay(1500, ct);
+            if (!await SendFileAsync(
                     "my-sub.txt",
                     $"📥 فایل سابسکریپشن ({ordered.Count} سرور)\n{EscapeHtml(_channel)}",
                     resolvedChatId, messageState, ct))
@@ -337,7 +344,10 @@ namespace VpnBackend.Services
             post.AppendLine($"🔐 {EscapeHtml(string.Join(" · ", protocols))}");
             post.AppendLine();
             post.AppendLine("🔗 <b>سابسکریپشن (خودکار آپدیت):</b>");
-            post.AppendLine($"<pre>{EscapeHtml(_subUrl)}\n{EscapeHtml(TelegramConfig.ValidServersUrl)}</pre>");
+            post.AppendLine(
+                $"<pre>{EscapeHtml(_subUrl)}\n{EscapeHtml(TelegramBotConfiguration.SubscriptionUrl)}\n" +
+                $"{EscapeHtml(TelegramBotConfiguration.ValidServersUrl)}\n" +
+                $"{EscapeHtml(TelegramBotConfiguration.ServersValidUrl)}</pre>");
             post.AppendLine($"👇 <b>{Math.Min(ShowcaseCount, nodes.Count)} نمونه (برای کپی ضربه بزنید):</b>");
             post.Append("<blockquote expandable>");
 
@@ -367,7 +377,9 @@ namespace VpnBackend.Services
         {
             var handle = _channel.TrimStart('@');
             var text = Uri.EscapeDataString("کانفیگ‌های VPN سالم ۲۴/۷ 👇");
-            var subscriptionLinks = $"{_subUrl}\n{TelegramConfig.ValidServersUrl}";
+            var subscriptionLinks =
+                $"{_subUrl}\n{TelegramBotConfiguration.SubscriptionUrl}\n" +
+                $"{TelegramBotConfiguration.ValidServersUrl}\n{TelegramBotConfiguration.ServersValidUrl}";
 
             return new InlineKeyboardMarkup(new[]
             {
@@ -380,7 +392,7 @@ namespace VpnBackend.Services
                 new[] { InlineKeyboardButton.WithUrl("📢 عضویت", $"https://t.me/{handle}") },
                 new[]
                 {
-                    InlineKeyboardButton.WithUrl("🤖 ربات", TelegramConfig.BotLink),
+                    InlineKeyboardButton.WithUrl("🤖 ربات", TelegramBotConfiguration.BotLink),
                     InlineKeyboardButton.WithUrl("↗️ اشتراک", $"https://t.me/share/url?url=https://t.me/{handle}&text={text}")
                 }
             });

@@ -1,4 +1,4 @@
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 public sealed record UpdaterOptions
 {
@@ -16,7 +16,7 @@ public sealed record UpdaterOptions
         ReadBool("VPN_XRAY_ONLY", true));
     public bool DiagnosticSampleRun { get; } = ReadBool("VPN_DIAGNOSTIC_SAMPLE", false);
     public int GeoIpConcurrency { get; } = ReadInt("VPN_GEOIP_CONCURRENCY", 4, 1, 16);
-    public int RunBudgetMinutes { get; } = ReadInt("VPN_RUN_BUDGET_MINUTES", 350, 1, 350);
+    public int RunBudgetMinutes { get; } = ReadInt("VPN_RUN_BUDGET_MINUTES", 330, 1, 350);
     public double MinimumHealthyNodeRatio { get; } = ReadDouble("VPN_MIN_HEALTHY_NODE_RATIO", 0.5, 0.0, 1.0);
 
     private static int ReadInt(string name, int defaultValue, int minimum, int maximum)

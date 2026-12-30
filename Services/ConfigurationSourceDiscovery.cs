@@ -2,13 +2,13 @@ using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
-public sealed record GitHubDiscoveryResult(
+public sealed record ConfigurationSourceDiscoveryResult(
     IReadOnlyList<string> SourceUrls,
     IReadOnlyList<string> Warnings);
 
-public sealed class GitHubSourceDiscovery(HttpClient httpClient)
+public sealed class ConfigurationSourceDiscovery(HttpClient httpClient)
 {
     private const int MaxRepositories = 15;
     private const int MaxSources = 100;
@@ -61,7 +61,7 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         "wireguard", "naive", "sub", "all"
     ];
 
-    public async Task<GitHubDiscoveryResult> DiscoverAsync(CancellationToken cancellationToken)
+    public async Task<ConfigurationSourceDiscoveryResult> DiscoverAsync(CancellationToken cancellationToken)
     {
         var warnings = new List<string>();
         var repositories = new Dictionary<string, RepositoryReference>(StringComparer.OrdinalIgnoreCase);
@@ -163,7 +163,7 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
             }
         }
 
-        return new GitHubDiscoveryResult(
+        return new ConfigurationSourceDiscoveryResult(
             sources.OrderBy(url => url, StringComparer.OrdinalIgnoreCase).ToList(),
             warnings);
     }
@@ -180,7 +180,7 @@ public sealed class GitHubSourceDiscovery(HttpClient httpClient)
         {
             using var request = new HttpRequestMessage(HttpMethod.Get, uri);
             request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
-            request.Headers.UserAgent.ParseAdd("VpnBackendSubscriptionUpdater/1.0");
+            request.Headers.UserAgent.ParseAdd("WeaveNodeSubscriptionUpdater/1.0");
             var token = Environment.GetEnvironmentVariable("GH_SEARCH_TOKEN");
             if (!string.IsNullOrWhiteSpace(token))
                 request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);

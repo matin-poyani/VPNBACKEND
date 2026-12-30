@@ -1,7 +1,7 @@
 using System.Text.Json;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 public sealed class PipelineQueueStore
 {
@@ -26,17 +26,39 @@ public sealed class PipelineQueueStore
             Directory.CreateDirectory(directory);
 
         await using (var stream = new FileStream(
-            temporaryPath, FileMode.Create, FileAccess.Write, FileShare.None, 4096, useAsync: true))
+            temporaryPath,
+            FileMode.Create,
+            FileAccess.Write,
+            FileShare.None,
+            8192,
+            FileOptions.Asynchronous | FileOptions.WriteThrough))
         {
             await JsonSerializer.SerializeAsync(stream, queue, JsonOptions, cancellationToken);
             await stream.FlushAsync(cancellationToken);
+            stream.Flush(flushToDisk: true);
         }
         File.Move(temporaryPath, FilePath, overwrite: true);
     }
 
     public async Task<PipelineQueue> LoadAsync(CancellationToken cancellationToken = default)
     {
-        await using var stream = File.OpenRead(FilePath);
+        if (!File.Exists(FilePath) && File.Exists(FilePath + ".tmp"))
+        {
+            var recovered = await ReadQueueAsync(FilePath + ".tmp", cancellationToken);
+            File.Move(FilePath + ".tmp", FilePath, overwrite: true);
+            Console.WriteLine(
+                $"[Checkpoint Recovery] Recovered interrupted queue '{Path.GetFileName(FilePath)}'.");
+            return recovered;
+        }
+
+        return await ReadQueueAsync(FilePath, cancellationToken);
+    }
+
+    private static async Task<PipelineQueue> ReadQueueAsync(
+        string filePath,
+        CancellationToken cancellationToken)
+    {
+        await using var stream = File.OpenRead(filePath);
         var queue = await JsonSerializer.DeserializeAsync<PipelineQueue>(
             stream, JsonOptions, cancellationToken);
         if (queue is null || queue.Version != 1)

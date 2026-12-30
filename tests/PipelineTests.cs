@@ -1,9 +1,10 @@
-using VpnBackend.Models;
-using VpnBackend.Services;
+using WeaveNode.Models;
+using WeaveNode.Services;
 using Xunit;
 
-namespace VPN.API.Tests;
+namespace WeaveNode.Tests;
 
+[Collection("CurrentDirectory")]
 public class PipelineTests
 {
     [Fact]
@@ -90,7 +91,7 @@ public class PipelineTests
             1, runId, "worker-01", DateTimeOffset.UtcNow, true,
             new List<ValidationRecord> { unhealthy, healthy });
 
-        var checkpoint = new PipelineAggregator().Merge(
+        var checkpoint = new WorkerResultAggregator().Merge(
             runId,
             new[] { artifact },
             new[] { configuration });
@@ -116,7 +117,7 @@ public class PipelineTests
                     1, 0, null, "worker-01", null, "vless://uuid@example.com:443", null)
             });
 
-        Assert.Throws<InvalidDataException>(() => new PipelineAggregator().Merge(
+        Assert.Throws<InvalidDataException>(() => new WorkerResultAggregator().Merge(
             "run-1",
             new[] { artifact },
             new[]
@@ -124,6 +125,37 @@ public class PipelineTests
                 new PipelineConfiguration(
                     "expected", "VLESS", "example.com", 443, "vless://uuid@example.com:443")
             }));
+    }
+
+    [Fact]
+    public void Aggregator_RejectsWorkerArtifactMissingAssignedConfiguration()
+    {
+        var config = new PipelineConfiguration(
+            ConfigurationFingerprint.FromCanonicalText("vless://id@example.com:443"),
+            "VLESS",
+            "example.com",
+            443,
+            "vless://id@example.com:443");
+        var assignedWorker = WorkerPartitioner.ResolveWorkerId(config.ConfigHash, 10);
+        var artifacts = WorkerPartitioner.GenerateWorkerIds(10)
+            .Select(workerId =>
+            {
+                var expected = workerId == assignedWorker
+                    ? new List<string> { config.ConfigHash }
+                    : new List<string>();
+                return new ValidationArtifact(
+                    2,
+                    "run-1",
+                    workerId,
+                    DateTimeOffset.UtcNow,
+                    true,
+                    new List<ValidationRecord>(),
+                    expected);
+            })
+            .ToArray();
+
+        Assert.Throws<InvalidDataException>(() => new WorkerResultAggregator().Merge(
+            "run-1", artifacts, new[] { config }, workerCount: 10));
     }
 
     [Fact]
@@ -138,7 +170,7 @@ public class PipelineTests
         var artifact = new ValidationArtifact(
             1, "run-1", "worker-01", DateTimeOffset.UtcNow, true, new List<ValidationRecord> { record });
 
-        var checkpoint = new PipelineAggregator().Merge(
+        var checkpoint = new WorkerResultAggregator().Merge(
             "run-1",
             new[] { artifact },
             new[] { config });
@@ -160,6 +192,7 @@ public class PipelineTests
             const string priorServers = "prior-servers";
             await File.WriteAllTextAsync("my-sub.txt", priorSubscription);
             await File.WriteAllTextAsync("valid-servers.txt", priorServers);
+            await File.WriteAllTextAsync("serversvalid.txt", priorServers);
             var checkpoint = new PipelineCheckpoint(
                 1,
                 DateTimeOffset.UtcNow,
@@ -170,7 +203,7 @@ public class PipelineTests
                         1, 1, null, "worker-01", null, null, null)
                 });
 
-            var result = await new PipelineOutputWriter().PrepareAndWriteAsync(
+            var result = await new SubscriptionOutputPreparationService().PrepareAndPersistAsync(
                 checkpoint,
                 new UpdaterOptions(),
                 CancellationToken.None);
@@ -178,6 +211,7 @@ public class PipelineTests
             Assert.False(result.Publishable);
             Assert.Equal(priorSubscription, await File.ReadAllTextAsync("my-sub.txt"));
             Assert.Equal(priorServers, await File.ReadAllTextAsync("valid-servers.txt"));
+            Assert.Equal(priorServers, await File.ReadAllTextAsync("serversvalid.txt"));
         }
         finally
         {

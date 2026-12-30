@@ -1,6 +1,6 @@
-# VPN Subscription Updater
+# WeaveNode — VPN Subscription Updater
 
-This project downloads VPN subscription URLs from `urls.txt`, parses valid configs, validates the servers, and writes the final healthy results to `my-sub.txt`.
+WeaveNode downloads VPN subscription URLs from `urls.txt`, parses valid configurations, validates the servers, and publishes healthy results through compatible subscription URLs.
 
 ## What it does
 
@@ -14,8 +14,11 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 - Sends healthy configs to Telegram in length-bounded batches, keeps each config tracked while it remains healthy, and removes or edits its containing message after a later health check
 - Publishes config names and links in length-bounded messages, alongside the summary and subscription files; it does not post a separate names-only server list
 - Writes:
+  - `subscriptions/all-configs.txt` → plain-text master subscription containing all eligible configurations
+  - `subscriptions/protocols/*.txt` → protocol-specific plain-text subscriptions
   - `my-sub.txt` → Base64 final subscription
   - `valid-servers.txt` → identical Base64 subscription content for compatibility with existing links
+  - `serversvalid.txt` → identical Base64 subscription content for the legacy output name
 
 ## Requirements
 
@@ -26,18 +29,19 @@ This project downloads VPN subscription URLs from `urls.txt`, parses valid confi
 
 ```bash
 dotnet run
+dotnet test .\tests\WeaveNode.Tests.csproj
 ```
 
 ## GitHub Actions
 
 The production workflow in `.github/workflows/Validate.yaml`:
 
-- runs Pipeline V2 on pushes to `main`, every six hours, and on manual dispatch
-- collects all unique configurations from configured feeds and bounded GitHub discovery, then validates them through a 100-worker matrix (no 100-configuration cap)
+- runs Pipeline V2 on pushes to `main`, every five minutes, and on manual dispatch
+- collects all unique configurations from configured feeds and bounded GitHub discovery, then validates them through a 10-worker matrix by default (no configuration-count cap)
 - installs Xray and sing-box so VLESS, VMess, Trojan, Shadowsocks, Hysteria2, and TUIC are validated by their protocol runtimes
 - commits subscription outputs when at least 95% of configured sources succeed and output-quality checks pass; failed-source retry state can be committed separately
 - searches GitHub on each run; repository search works without a token, while code search requires the optional `GH_SEARCH_TOKEN` Actions secret
-- runs every six hours, after commits to `main`, or on demand through `workflow_dispatch`
+- runs every five minutes, after commits to `main`, or on demand through `workflow_dispatch`
 - persists failed-source retry state in `failed-sources.json`; incomplete runs retain the last valid subscription files
 - writes the latest GitHub candidates to `github-discovered-sources.txt`, up to 5,000 parsed configs to `github-discovered-configs.txt`, and source failures with their URLs to `source-failures.csv`; Actions commits these reports even when the healthy-node gate rejects publication
 - comments configured sources out of `urls.txt` after at least four permanent/invalid-content failures; transient timeouts and network errors are not automatically disabled
@@ -58,7 +62,7 @@ The pipeline settings can be changed under **Settings → Secrets and variables 
 - `VPN_HEALTH_CONCURRENCY` → parallel health checks (default `32`, maximum `64`).
 - `VPN_PROXY_TIMEOUT_SECONDS` → proxy probe timeout (default `15`, maximum `120`).
 
-All collected configurations are partitioned over 100 logical workers by default. The workflow matrix allows up to 100 concurrent jobs, and each validation job has a six-hour timeout; actual concurrency depends on runner availability. Incomplete worker results fail aggregation and preserve the prior subscription outputs.
+All collected configurations are partitioned over 10 logical workers by default. The workflow matrix allows up to 10 concurrent jobs, and each validation job has a six-hour timeout; actual concurrency depends on runner availability. Incomplete worker results fail aggregation and preserve the prior subscription outputs.
 
 All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. Production runs do not apply a configuration-count limit.
 
@@ -72,14 +76,14 @@ The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either 
 - `source-failures.csv` → latest retry state with readable source URLs, failure reasons, and retry times
 - `failed-sources.json` → source failure classification and retry schedule (source URLs are represented by hashes)
 - `my-sub.txt` → final Base64 subscription
-- `valid-servers.txt` → same Base64 data as `my-sub.txt`; kept as a compatibility URL
+- `valid-servers.txt` and `serversvalid.txt` → same Base64 data as `my-sub.txt`; kept as compatibility URLs
 - `.telegram-message-ids.json` → config fingerprints, Telegram message IDs, and API error details for messages the Bot API permanently refused to delete
 
 The discovery and failure reports are committed to this repository so they can be inspected directly on GitHub. `github-discovered-configs.txt` contains raw public VPN links and may include credential-like values; anyone with repository access can read them.
 
 The Telegram bot must be an administrator with permission to post and delete messages. Telegram only allows bots to delete messages within its supported deletion window. If the Bot API permanently refuses a delete request with HTTP 400, the message ID is retained in `.telegram-message-ids.json` as undeletable and synchronization continues; permission errors and other API failures still stop synchronization. On the first run after upgrading from the previous publication format, saved message IDs are used to remove the old summary, names-only list, and file posts before the refreshed summary/files and per-config posts are published. Messages created before tracking was enabled cannot be removed automatically. The previous run's summary and subscription files are replaced only after the configured source-coverage threshold and healthy-node quality check pass.
 
-`my-sub.txt` and `valid-servers.txt` intentionally contain the same Base64-encoded subscription so either endpoint works in subscription clients. The Telegram summary keeps both raw subscription URLs together in a copyable code block and shows a compact list of sample configs, matching the earlier post format.
+`my-sub.txt`, `valid-servers.txt`, and `serversvalid.txt` intentionally contain the same Base64-encoded subscription so existing subscription URLs remain compatible. The Telegram summary keeps the subscription URLs together in a copyable code block and shows a compact list of sample configs.
 
 New config posts are grouped into Telegram messages below the API message-size limit to reduce per-message rate-limit delays. The state file maps each config fingerprint to its containing message, allowing the updater to retain or edit a batch when only some of its configs remain healthy.
 
@@ -107,25 +111,53 @@ Pipeline V2 provides:
 - canonical SHA-256 configuration fingerprints;
 - deterministic SHA-256 partitioning across configurable logical workers;
 - atomic local `pipeline-checkpoint.json` and `pipeline-queue.json` persistence;
+- immediate per-result worker checkpoints in `pipeline-checkpoints/<run>/<worker>/records/<sha256>.json`, written through a flushed temporary file and atomic rename before validation work is counted as complete;
+- per-worker manifests listing the immutable expected fingerprints; a worker is complete only when its durable records exactly match that list;
+- optional in-flight Git commits and pushes to isolated `pipeline-checkpoint-<run>-<worker>` branches, with bounded retry/rebase and no force-push;
+- aggregation recovery from worker checkpoint branches if a worker artifact is missing, corrupt, or incomplete;
+- transactional replacement and startup recovery for all three identical subscription outputs;
 - gzip-compressed checkpoint shards for Git persistence, each kept below GitHub's 100 MB per-file limit;
 - processing leases that are recovered by `maintenance`;
 - isolated `worker-results/worker-NN.json` artifacts;
 - aggregation that rejects run mismatches, invalid worker artifacts, and missing worker results;
 - guarded output generation that preserves the last valid subscription when source coverage or healthy-node quality gates fail;
-- a 100-worker production GitHub Actions matrix in `.github/workflows/Validate.yaml`.
+- a configurable production GitHub Actions matrix in `.github/workflows/Validate.yaml`.
 
-The default worker count is 100 (`worker-01` through `worker-100`). Change only the logical
+The default worker count is 10 (`worker-01` through `worker-10`). Change only the logical
 worker count with `VPN_WORKER_COUNT` or the manual `worker_count` input; every collected
 configuration is always included. GitHub Actions is event-driven infrastructure, not a
 24/7 server, and actual parallelism depends on runner availability.
 
-The checkpoint stores validation status, latency, test timestamp, validation version,
-failure count, worker lease, and configuration fingerprints. The in-run checkpoint retains
-links long enough for optional Telegram publication of all tested results; non-healthy links
-are removed from compressed Git-persisted checkpoints to reduce durable state size.
-The queue is transferred as a GitHub Artifact and is not committed to Git. Compressed
-checkpoint chunks are committed instead; `PipelineCheckpointStore` reassembles them when
-loading. Intermediate artifacts expire after seven days.
+Worker checkpoints are keyed by the configuration's stable SHA-256 fingerprint, not by a
+queue index. Each record stores protocol, validation result, first-seen and last-tested times,
+worker ID, retry state, and persistence status. The immutable queue and worker artifacts are
+also transferred as GitHub Artifacts; artifacts expire after seven days. Worker branches are
+the primary recovery path while validation is running. After aggregation, compressed
+checkpoint chunks are committed to `main`; `PipelineCheckpointStore` reassembles them for
+output recovery.
+
+The workflow reserves a configurable execution budget below the six-hour validation job
+timeout. Relevant repository Actions variables are:
+
+- `VPN_RUN_BUDGET_MINUTES` → worker execution budget (default `330`, maximum `350`); collection and aggregation use smaller fixed budgets.
+- `VPN_CHECKPOINT_MAX_CONFIGS_BETWEEN_PUSHES` → validated configurations between Git pushes (default `1`, maximum `500`). Each result is first flushed locally; the default then pushes it before moving on, minimizing the runner-loss window. Raising this value reduces commits but means results since the last successful push are not recoverable if the runner itself is lost.
+- `VPN_HEALTH_CONCURRENCY` → health checks per worker (default `32`, maximum `64`).
+- `VPN_PROXY_TIMEOUT_SECONDS` → proxy probe timeout (default `15`, maximum `120`).
+
+On a GitHub job retry, the previous attempt's immutable queue is restored and uploaded for
+the new attempt; already-persisted healthy fingerprints are skipped, and unfinished or failed
+items are retried. To resume an interrupted validation in a new manual run, set
+`resume_validation_run_id` and `resume_validation_attempt` to the run and attempt that own
+the queue artifact. The worker branches are reused. To restore outputs after aggregation
+completed but its final commit failed, use `resume_run_id` and `resume_attempt` instead.
+
+The application flushes each validated record before continuing and pushes worker checkpoints
+while the job is active; the final aggregation/cleanup step is not the primary persistence
+mechanism. Artifacts and final checkpoint commits provide additional recovery paths. GitHub
+cannot guarantee recovery from a hard runner loss of data that has not yet been pushed; with
+the default push interval of one, at most the currently in-flight validation lacks a remote
+checkpoint. Checkpoint pushes use repository contents write permission and isolated per-worker
+branches, then remove those branches only after the aggregate state is committed.
 
 The production workflow creates an immutable queue before validation. Configured sources
 are retried and recorded; collection requires at least 95% configured-source coverage.
@@ -149,6 +181,77 @@ file. It publishes only healthy records. Existing Telegram secrets remain:
 - `TELEGRAM_CHAT_ID`
 
 No bot credentials belong in source files or workflow YAML.
+
+## Unified subscription storage
+
+The storage catalog is authoritative; text subscriptions are projections that can be
+rebuilt from it. A worker flushes each validation record to its SHA-256-keyed checkpoint
+before counting that configuration as complete. The aggregation stage then synchronizes
+the accepted cycle into the catalog and subscription files. If an output write is
+interrupted, the pending storage transaction is recovered on the next run and the
+projections are regenerated from the catalog.
+
+| Path | Content and purpose |
+| --- | --- |
+| `subscriptions/all-configs.txt` | UTF-8 plain-text master containing every eligible configuration, including entries beyond a per-protocol file limit. |
+| `subscriptions/protocols/<protocol>.txt` | UTF-8 plain-text output for one supported protocol; the default limit is 1,000 entries per protocol. |
+| `subscriptions/metadata/configurations.json` | Authoritative records, including normalized protocol, SHA-256 fingerprint, health, latency, first-seen and last-validation timestamps, worker, retry state, and persistence state. |
+| `subscriptions/metadata/checkpoints.json` | Pending/completed transaction state and hashes of the expected output files. |
+| `subscriptions/metadata/protocol-statistics.json` | Counts for eligible, written, rejected, and capacity-limited configurations by protocol. |
+
+The legacy URLs `my-sub.txt`, `valid-servers.txt`, and `serversvalid.txt` remain
+Base64-encoded aliases of the master subscription. The files are replaced as part of
+the same recoverable projection transaction; their format and existing URLs are kept
+for consumers. The first storage run imports existing subscription data from all three
+legacy files and deduplicates it by normalized configuration fingerprint. Imported
+entries retain their prior published/healthy classification for compatibility, but
+their original validation latency is unknown and is not reconstructed.
+
+The protocol outputs are `anytls.txt`, `hysteria.txt`, `hysteria2.txt`,
+`naive-https.txt`, `shadowsocks.txt`, `socks4.txt`, `socks4a.txt`, `socks5.txt`,
+`ssr.txt`, `trojan.txt`, `tuic.txt`, `vless.txt`, `vmess.txt`, `warp.txt`, and
+`wireguard.txt`. Scheme aliases such as `nm-vless`, `hy2`, `ss`, and `socks` are
+written to their canonical protocol file. The master includes all eligible records
+even when a protocol-specific file reaches its limit. Within each protocol file,
+healthy status, lower latency, recent validation, and then fingerprint determine
+which entries are retained.
+
+Storage defaults can be overridden in `appsettings.json` or through .NET environment
+configuration keys (use double underscores for nested keys):
+
+```json
+{
+  "storage": {
+    "masterFile": "subscriptions/all-configs.txt",
+    "protocolDirectory": "subscriptions/protocols",
+    "metadataDirectory": "subscriptions/metadata",
+    "onlyStoreHealthyConfigurations": true,
+    "removeDuplicates": true,
+    "maximumConfigurationsPerProtocol": {
+      "anytls": 1000,
+      "hysteria": 1000,
+      "hysteria2": 1000,
+      "naive-https": 1000,
+      "shadowsocks": 1000,
+      "socks4": 1000,
+      "socks4a": 1000,
+      "socks5": 1000,
+      "ssr": 1000,
+      "trojan": 1000,
+      "tuic": 1000,
+      "vless": 1000,
+      "vmess": 1000,
+      "warp": 1000,
+      "wireguard": 1000
+    }
+  }
+}
+```
+
+For example, `storage__maximumConfigurationsPerProtocol__vless=1500` changes the
+VLESS file limit. Limits accept values from 0 through 1,000,000; duplicate removal
+is mandatory, so disabling it is rejected. Configure output paths together so the
+master, protocol files, and metadata remain on persistent storage.
 
 ## Optional Android probe-report API
 

@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace VpnBackend.Models;
+namespace WeaveNode.Models;
 
 [JsonConverter(typeof(JsonStringEnumConverter))]
 public enum ValidationStatus
@@ -13,6 +13,22 @@ public enum ValidationStatus
     Timeout,
     Failed,
     RetryPending
+}
+
+[JsonConverter(typeof(JsonStringEnumConverter))]
+public enum ValidationRetryStatus
+{
+    NotTracked,
+    NotRequired,
+    RetryPending,
+    Exhausted
+}
+
+[JsonConverter(typeof(JsonStringEnumConverter))]
+public enum ValidationPersistenceStatus
+{
+    NotTracked,
+    Persisted
 }
 
 public sealed record PipelineConfiguration(
@@ -43,7 +59,11 @@ public sealed record ValidationRecord(
     string CountryCode = "",
     string CountryFlag = "🌍",
     string Address = "",
-    int Port = 0);
+    int Port = 0,
+    DateTimeOffset? FirstSeenAtUtc = null,
+    ValidationRetryStatus RetryStatus = ValidationRetryStatus.NotTracked,
+    DateTimeOffset? NextRetryAtUtc = null,
+    ValidationPersistenceStatus PersistenceStatus = ValidationPersistenceStatus.NotTracked);
 
 public sealed record PipelineCheckpoint(
     int Version,
@@ -60,3 +80,17 @@ public sealed record PipelineQueue(
     List<PipelineConfiguration> Configurations,
     int SourceCount = 0,
     int SuccessfulSourceCount = 0);
+
+public sealed record WorkerCheckpointRecord(
+    int Version,
+    string PipelineRunId,
+    string WorkerId,
+    ValidationRecord Record);
+
+public sealed record WorkerCheckpointManifest(
+    int Version,
+    string PipelineRunId,
+    string WorkerId,
+    List<string> ExpectedConfigHashes,
+    bool Completed,
+    DateTimeOffset UpdatedAtUtc);

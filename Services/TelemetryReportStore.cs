@@ -1,7 +1,7 @@
 using System.Text.Json;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 /// <summary>
 /// Deduplicates event retries and stores aggregate counts without retaining event payloads.

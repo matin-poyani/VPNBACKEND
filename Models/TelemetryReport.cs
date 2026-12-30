@@ -1,4 +1,4 @@
-namespace VpnBackend.Models;
+namespace WeaveNode.Models;
 
 /// <summary>A privacy-minimal app event; it intentionally contains no device identifier or raw log.</summary>
 public sealed record TelemetryEvent(

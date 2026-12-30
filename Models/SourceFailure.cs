@@ -1,4 +1,4 @@
-namespace VpnBackend.Models;
+namespace WeaveNode.Models;
 
 public enum SourceFailureType
 {

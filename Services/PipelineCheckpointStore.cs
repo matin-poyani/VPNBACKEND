@@ -1,8 +1,8 @@
 using System.Text.Json;
 using System.IO.Compression;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 public sealed class PipelineCheckpointStore
 {
@@ -25,6 +25,17 @@ public sealed class PipelineCheckpointStore
         {
             await using var stream = File.OpenRead(FilePath);
             return await DeserializeAsync(stream, cancellationToken);
+        }
+
+        var temporaryPath = FilePath + ".tmp";
+        if (File.Exists(temporaryPath))
+        {
+            await using var temporaryStream = File.OpenRead(temporaryPath);
+            var recovered = await DeserializeAsync(temporaryStream, cancellationToken);
+            File.Move(temporaryPath, FilePath, overwrite: true);
+            Console.WriteLine(
+                $"[Checkpoint Recovery] Recovered interrupted pipeline checkpoint '{Path.GetFileName(FilePath)}'.");
+            return recovered;
         }
 
         var compressedPath = FilePath + ".gz";
@@ -90,10 +101,16 @@ public sealed class PipelineCheckpointStore
         try
         {
             await using (var stream = new FileStream(
-                temporaryPath, FileMode.Create, FileAccess.Write, FileShare.None, 4096, useAsync: true))
+                temporaryPath,
+                FileMode.Create,
+                FileAccess.Write,
+                FileShare.None,
+                8192,
+                FileOptions.Asynchronous | FileOptions.WriteThrough))
             {
                 await JsonSerializer.SerializeAsync(stream, checkpoint, JsonOptions, cancellationToken);
                 await stream.FlushAsync(cancellationToken);
+                stream.Flush(flushToDisk: true);
             }
             File.Move(temporaryPath, FilePath, overwrite: true);
         }

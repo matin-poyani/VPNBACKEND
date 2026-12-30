@@ -6,10 +6,10 @@ using System.Threading.RateLimiting;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using Microsoft.AspNetCore.RateLimiting;
-using VpnBackend.Models;
-using VpnBackend.Services;
+using WeaveNode.Models;
+using WeaveNode.Services;
 
-namespace VpnBackend;
+namespace WeaveNode;
 
 /// <summary>Hosts the backend's membership, server-report, and anonymous-telemetry endpoints.</summary>
 public static partial class ProbeReportApi
@@ -99,7 +99,7 @@ public static partial class ProbeReportApi
 
         app.MapPost("/api/membership/challenges", (HttpContext context) =>
         {
-            if (!publicApiConfigured || string.IsNullOrWhiteSpace(TelegramConfig.Token))
+            if (!publicApiConfigured || string.IsNullOrWhiteSpace(TelegramBotConfiguration.Token))
                 return Results.Problem(
                     "Membership verification is not configured.",
                     statusCode: StatusCodes.Status503ServiceUnavailable,
@@ -175,13 +175,13 @@ public static partial class ProbeReportApi
                 challenge.ExpiresAt <= DateTimeOffset.UtcNow)
                 return Results.NotFound("درخواست بررسی عضویت منقضی شده است.");
 
-            if (!TryValidateTelegramLogin(request.Query, TelegramConfig.Token, out var userId))
+            if (!TryValidateTelegramLogin(request.Query, TelegramBotConfiguration.Token, out var userId))
             {
                 Interlocked.Exchange(ref challenge.State, 2);
                 return Results.BadRequest("ورود تلگرام معتبر نبود. به برنامه برگردید و دوباره تلاش کنید.");
             }
 
-            var isMember = await IsChannelMemberAsync(userId, TelegramConfig.Token!, cancellationToken);
+            var isMember = await IsChannelMemberAsync(userId, TelegramBotConfiguration.Token!, cancellationToken);
             Interlocked.Exchange(ref challenge.State, isMember ? 1 : 2);
             var message = isMember
                 ? "عضویت شما تأیید شد. اکنون به برنامه MATIN VPN برگردید."

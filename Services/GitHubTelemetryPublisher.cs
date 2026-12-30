@@ -1,9 +1,9 @@
 using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 /// <summary>Publishes aggregate telemetry to one GitHub issue using a server-side token.</summary>
 public sealed class GitHubTelemetryPublisher

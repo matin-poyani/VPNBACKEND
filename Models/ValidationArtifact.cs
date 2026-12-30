@@ -1,4 +1,4 @@
-namespace VpnBackend.Models;
+namespace WeaveNode.Models;
 
 public sealed record ValidationArtifact(
     int Version,
@@ -6,4 +6,5 @@ public sealed record ValidationArtifact(
     string WorkerId,
     DateTimeOffset CompletedAtUtc,
     bool Completed,
-    List<ValidationRecord> Records);
+    List<ValidationRecord> Records,
+    List<string>? ExpectedConfigHashes = null);

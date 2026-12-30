@@ -1,8 +1,8 @@
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
-public sealed class PipelineAggregator
+public sealed class WorkerResultAggregator
 {
     public PipelineCheckpoint Merge(
         string pipelineRunId,
@@ -19,10 +19,20 @@ public sealed class PipelineAggregator
         var configurations = queueConfigurations.ToDictionary(
             configuration => configuration.ConfigHash,
             StringComparer.Ordinal);
+        if (validWorkerIds is not null)
+        {
+            var actualWorkerIds = runArtifacts
+                .Select(artifact => artifact.WorkerId)
+                .ToHashSet(StringComparer.Ordinal);
+            if (!actualWorkerIds.SetEquals(validWorkerIds) ||
+                runArtifacts.Count != validWorkerIds.Count)
+                throw new InvalidDataException(
+                    "Worker artifacts do not contain exactly one result for every logical worker.");
+        }
 
         foreach (var artifact in runArtifacts)
         {
-            if (artifact.Version != 1 || !artifact.Completed)
+            if (artifact.Version is not (1 or 2) || !artifact.Completed)
                 throw new InvalidDataException(
                     $"Artifact worker '{artifact.WorkerId}' is incomplete or has an unsupported version.");
             if (validWorkerIds is not null && !validWorkerIds.Contains(artifact.WorkerId))
@@ -32,18 +42,48 @@ public sealed class PipelineAggregator
                 throw new InvalidDataException(
                     $"Artifact worker '{artifact.WorkerId}' belongs to run '{artifact.PipelineRunId}', expected '{pipelineRunId}'.");
 
+            var assignedHashes = workerCount > 0
+                ? configurations.Keys
+                    .Where(hash => WorkerPartitioner.IsAssigned(hash, artifact.WorkerId, workerCount))
+                    .ToHashSet(StringComparer.Ordinal)
+                : null;
+            var artifactHashes = artifact.Records
+                .Select(record => record.ConfigHash)
+                .ToHashSet(StringComparer.Ordinal);
+            if (assignedHashes is not null && !artifactHashes.SetEquals(assignedHashes))
+                throw new InvalidDataException(
+                    $"Artifact worker '{artifact.WorkerId}' does not cover its complete assigned partition.");
+            if (artifact.Version >= 2 &&
+                (artifact.ExpectedConfigHashes is null ||
+                 !artifact.ExpectedConfigHashes.ToHashSet(StringComparer.Ordinal)
+                     .SetEquals(assignedHashes ?? artifactHashes)))
+                throw new InvalidDataException(
+                    $"Artifact worker '{artifact.WorkerId}' has an invalid expected-configuration manifest.");
+
             foreach (var candidate in artifact.Records)
             {
                 if (!configurations.TryGetValue(candidate.ConfigHash, out var configuration))
                     throw new InvalidDataException(
                         $"Artifact worker '{artifact.WorkerId}' contains a configuration outside the immutable queue.");
-                if (!string.Equals(candidate.Protocol, configuration.Protocol, StringComparison.Ordinal))
+                if (!string.Equals(
+                        candidate.Protocol, configuration.Protocol, StringComparison.OrdinalIgnoreCase))
                     throw new InvalidDataException(
                         $"Artifact worker '{artifact.WorkerId}' has a protocol mismatch for '{candidate.ConfigHash}'.");
                 if (workerCount > 0 &&
                     !WorkerPartitioner.IsAssigned(candidate.ConfigHash, artifact.WorkerId, workerCount))
                     throw new InvalidDataException(
                         $"Artifact worker '{artifact.WorkerId}' contains a configuration assigned to another worker.");
+                if (artifact.Version >= 2 &&
+                    (candidate.PersistenceStatus != ValidationPersistenceStatus.Persisted ||
+                     candidate.Status is ValidationStatus.Pending or ValidationStatus.Processing or
+                         ValidationStatus.RetryPending))
+                    throw new InvalidDataException(
+                        $"Artifact worker '{artifact.WorkerId}' contains an unpersisted or incomplete result.");
+                if (workerCount > 0 &&
+                    candidate.WorkerId is not null &&
+                    !string.Equals(candidate.WorkerId, artifact.WorkerId, StringComparison.Ordinal))
+                    throw new InvalidDataException(
+                        $"Artifact worker '{artifact.WorkerId}' contains a record owned by another worker.");
 
                 var normalizedCandidate = candidate with
                 {

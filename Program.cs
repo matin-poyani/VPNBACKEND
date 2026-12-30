@@ -1,5 +1,5 @@
 using Telegram.Bot;
-using VpnBackend.Services;
+using WeaveNode.Services;
 
 ConfigureProxyEnvironment();
 
@@ -13,7 +13,7 @@ var publishAllTested =
 
 if (arguments.Contains("--serve-api", StringComparer.OrdinalIgnoreCase))
 {
-    await VpnBackend.ProbeReportApi.RunAsync();
+    await WeaveNode.ProbeReportApi.RunAsync();
     return 0;
 }
 
@@ -29,48 +29,63 @@ var pipelineMode = arguments.FirstOrDefault(argument =>
     argument.Equals("validate", StringComparison.OrdinalIgnoreCase) ||
     argument.Equals("aggregate", StringComparison.OrdinalIgnoreCase) ||
     argument.Equals("publish", StringComparison.OrdinalIgnoreCase) ||
+    argument.Equals("restore-outputs", StringComparison.OrdinalIgnoreCase) ||
     argument.Equals("maintenance", StringComparison.OrdinalIgnoreCase));
 
-var commands = new PipelineCommands();
+var options = new UpdaterOptions();
+var commands = new ConfigurationPipelineCommands();
 using var cancellation = new CancellationTokenSource();
 Console.CancelKeyPress += (_, eventArgs) =>
 {
     eventArgs.Cancel = true;
     cancellation.Cancel();
 };
-
-if (pipelineMode is not null)
-{
-    if (pipelineMode.Equals("collect", StringComparison.OrdinalIgnoreCase))
-        return await commands.CollectAsync(cancellation.Token);
-
-    if (pipelineMode.Equals("validate", StringComparison.OrdinalIgnoreCase))
-    {
-        var workerIndex = Array.FindIndex(arguments,
-            argument => argument.Equals("--worker-id", StringComparison.OrdinalIgnoreCase));
-        var workerId = workerIndex >= 0 && workerIndex + 1 < arguments.Length
-            ? arguments[workerIndex + 1]
-            : Environment.GetEnvironmentVariable("VPN_WORKER_ID");
-        return await commands.ValidateAsync(workerId ?? "", cancellation.Token);
-    }
-
-    if (pipelineMode.Equals("aggregate", StringComparison.OrdinalIgnoreCase))
-        return await commands.AggregateAsync(cancellation.Token);
-
-    if (pipelineMode.Equals("publish", StringComparison.OrdinalIgnoreCase))
-        return await commands.PublishAsync(publishAllTested, cancellation.Token);
-
-    return await commands.MaintenanceAsync(cancellation.Token);
-}
-
-var options = new UpdaterOptions();
 using var runBudget = new CancellationTokenSource(
     TimeSpan.FromMinutes(options.RunBudgetMinutes));
 using var runCancellation = CancellationTokenSource.CreateLinkedTokenSource(
     cancellation.Token,
     runBudget.Token);
-Console.WriteLine("[Pipeline V2] Running the production pipeline locally.");
-return await commands.RunLocalAsync(publishAllTested, runCancellation.Token);
+
+try
+{
+    if (pipelineMode is not null)
+    {
+        if (pipelineMode.Equals("collect", StringComparison.OrdinalIgnoreCase))
+            return await commands.CollectAsync(runCancellation.Token);
+
+        if (pipelineMode.Equals("validate", StringComparison.OrdinalIgnoreCase))
+        {
+            var workerIndex = Array.FindIndex(arguments,
+                argument => argument.Equals("--worker-id", StringComparison.OrdinalIgnoreCase));
+            var workerId = workerIndex >= 0 && workerIndex + 1 < arguments.Length
+                ? arguments[workerIndex + 1]
+                : Environment.GetEnvironmentVariable("VPN_WORKER_ID");
+            return await commands.ValidateAsync(workerId ?? "", runCancellation.Token);
+        }
+
+        if (pipelineMode.Equals("aggregate", StringComparison.OrdinalIgnoreCase))
+            return await commands.AggregateAsync(runCancellation.Token);
+
+        if (pipelineMode.Equals("publish", StringComparison.OrdinalIgnoreCase))
+            return await commands.PublishAsync(publishAllTested, runCancellation.Token);
+
+        if (pipelineMode.Equals("restore-outputs", StringComparison.OrdinalIgnoreCase))
+            return await commands.RestoreOutputsAsync(runCancellation.Token);
+
+        return await commands.MaintenanceAsync(runCancellation.Token);
+    }
+
+    Console.WriteLine("[Pipeline V2] Running the production pipeline locally.");
+    return await commands.RunLocalAsync(publishAllTested, runCancellation.Token);
+}
+catch (OperationCanceledException) when (
+    runBudget.IsCancellationRequested && !cancellation.IsCancellationRequested)
+{
+    Console.WriteLine(
+        $"[Pipeline] Execution budget of {options.RunBudgetMinutes} minutes elapsed; " +
+        "durable checkpoints remain available for recovery.");
+    return 124;
+}
 
 static void ConfigureProxyEnvironment()
 {
@@ -107,16 +122,16 @@ static HttpClient CreateHttpClient(TimeSpan timeout)
 static async Task RunTelegramSmokeTestAsync()
 {
     ConfigureProxyEnvironment();
-    var token = TelegramConfig.Token;
-    var rawChatId = TelegramConfig.ChatId;
-    var normalizedChatId = TelegramConfig.NormalizeChatTarget(rawChatId);
+    var token = TelegramBotConfiguration.Token;
+    var rawChatId = TelegramBotConfiguration.ChatId;
+    var normalizedChatId = TelegramBotConfiguration.NormalizeChatTarget(rawChatId);
 
     Console.WriteLine("════════════════════════════════════════");
     Console.WriteLine("[Telegram] Smoke Test Started");
     Console.WriteLine($"[Telegram] Token configured: {!string.IsNullOrWhiteSpace(token)}");
     Console.WriteLine($"[Telegram] Chat configured: {!string.IsNullOrWhiteSpace(rawChatId)}");
     Console.WriteLine($"[Telegram] Chat target configured: {!string.IsNullOrWhiteSpace(normalizedChatId)}");
-    Console.WriteLine($"[Telegram] Target classification: {(TelegramConfig.UsesNumericChatId ? "numeric" : (TelegramConfig.UsesUsernameChatId ? "username" : "unknown"))}");
+    Console.WriteLine($"[Telegram] Target classification: {(TelegramBotConfiguration.UsesNumericChatId ? "numeric" : (TelegramBotConfiguration.UsesUsernameChatId ? "username" : "unknown"))}");
     Console.WriteLine("════════════════════════════════════════");
 
     if (string.IsNullOrWhiteSpace(token) || string.IsNullOrWhiteSpace(rawChatId))
@@ -137,7 +152,7 @@ static async Task RunTelegramSmokeTestAsync()
 
         var message = await client.SendMessage(
             chatId: resolvedChat.Id.ToString(),
-            text: "VPNBACKEND Telegram smoke test ✅"
+            text: "WeaveNode Telegram smoke test ✅"
         );
 
         Console.WriteLine($"[Telegram] Test message delivered. MessageId={message.MessageId}");
@@ -147,7 +162,7 @@ static async Task RunTelegramSmokeTestAsync()
     catch (Exception ex)
     {
         Console.WriteLine($"[Telegram] Smoke test failed: {ex.GetType().Name}");
-        Console.WriteLine($"[Telegram] Expected numeric chat ID or a resolvable @username/channel link. {TelegramConfig.ExplainChatIdRequirement()}");
+        Console.WriteLine($"[Telegram] Expected numeric chat ID or a resolvable @username/channel link. {TelegramBotConfiguration.ExplainChatIdRequirement()}");
         Environment.ExitCode = 1;
     }
 }

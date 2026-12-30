@@ -1,7 +1,7 @@
 using System.Net;
 using System.Text;
 
-namespace VpnBackend.Models;
+namespace WeaveNode.Models;
 
 internal sealed record ShadowsocksRLinkData(
     string Method,

@@ -1,4 +1,4 @@
-name: Validate Pipeline V2 (Mock)
+name: Weave Node Subscription Pipeline (Mock)
 
 on:
   workflow_dispatch:
@@ -9,9 +9,9 @@ on:
         default: 100
         type: number
       worker_count:
-        description: Number of logical workers (1-256)
+        description: Number of logical workers (1-256; default 10)
         required: false
-        default: 100
+        default: 10
         type: number
   push:
     branches:

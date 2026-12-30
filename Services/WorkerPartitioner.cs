@@ -2,7 +2,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Buffers.Binary;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 public static class WorkerPartitioner
 {

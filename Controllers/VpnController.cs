@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Mvc;
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using VpnBackend.Models;
-using VpnBackend.Services;
+using WeaveNode.Models;
+using WeaveNode.Services;
 
-namespace VpnBackend.Controllers
+namespace WeaveNode.Controllers
 {
     /// <summary>
     /// این کنترلر درخواست‌های اپلیکیشن اندروید شما را پاسخ می‌دهد
@@ -13,10 +13,12 @@ namespace VpnBackend.Controllers
     [Route("api/[controller]")]
     public class VpnController : ControllerBase
     {
-        private readonly SubscriptionParser _parser;
-        private readonly HealthChecker _checker;
+        private readonly SubscriptionConfigurationParser _parser;
+        private readonly ConfigurationConnectionValidator _checker;
 
-        public VpnController(SubscriptionParser parser, HealthChecker checker)
+        public VpnController(
+            SubscriptionConfigurationParser parser,
+            ConfigurationConnectionValidator checker)
         {
             _parser = parser;
             _checker = checker;
@@ -41,7 +43,7 @@ namespace VpnBackend.Controllers
             foreach (var node in allNodes)
             {
                 Console.WriteLine($"[Controller Debug] بررسی سرور: {node.Address}:{node.Port} ({node.Protocol})");
-                var (isAlive, ping) = await _checker.CheckNodeAsync(node.Address, node.Port);
+                var (isAlive, ping) = await _checker.ValidateConnectionAsync(node.Address, node.Port);
                 if (isAlive)
                 {
                     node.IsAlive = true;

@@ -1,12 +1,12 @@
 using Microsoft.Extensions.Configuration;
 
-namespace VpnBackend.Services
+namespace WeaveNode.Services
 {
-    public static class TelegramConfig
+    public static class TelegramBotConfiguration
     {
         private static readonly IConfiguration Config;
 
-        static TelegramConfig()
+        static TelegramBotConfiguration()
         {
             Config = new ConfigurationBuilder()
                 .SetBasePath(Directory.GetCurrentDirectory())
@@ -17,8 +17,10 @@ namespace VpnBackend.Services
 
         public const string ChannelHandle = "@vpn_free_iranin";
         public const string BotLink = "https://t.me/VpnFreeIranin_Bot";
+        public const string AllConfigurationsUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/refs/heads/main/subscriptions/all-configs.txt";
         public const string SubscriptionUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/refs/heads/main/my-sub.txt";
         public const string ValidServersUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/refs/heads/main/valid-servers.txt";
+        public const string ServersValidUrl = "https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/refs/heads/main/serversvalid.txt";
 
         public static string? Token =>
             Environment.GetEnvironmentVariable("TELEGRAM_BOT_TOKEN") ??

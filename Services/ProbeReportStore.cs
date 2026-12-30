@@ -1,7 +1,7 @@
 using System.Text.Json;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services;
+namespace WeaveNode.Services;
 
 /// <summary>Stores deduplicated probe samples as daily aggregates for ranking retrieval.</summary>
 public sealed class ProbeReportStore

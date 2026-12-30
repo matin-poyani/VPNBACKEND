@@ -7,9 +7,9 @@ using System.Text;
 using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
-using VpnBackend.Models;
+using WeaveNode.Models;
 
-namespace VpnBackend.Services
+namespace WeaveNode.Services
 {
     public sealed record SubscriptionFetchOutcome(
         List<VpnNode> Nodes,
@@ -22,11 +22,11 @@ namespace VpnBackend.Services
         public bool Succeeded => FailureType is null;
     }
 
-    public class SubscriptionParser
+    public class SubscriptionConfigurationParser
     {
         private readonly HttpClient _httpClient;
 
-        public SubscriptionParser(HttpClient httpClient)
+        public SubscriptionConfigurationParser(HttpClient httpClient)
         {
             _httpClient = httpClient;
         }
@@ -264,6 +264,12 @@ namespace VpnBackend.Services
             }
 
             return null;
+        }
+
+        public static bool TryParseConfigurationLink(string link, out VpnNode? node)
+        {
+            node = ParseNode(link);
+            return node is not null;
         }
 
         private static VpnNode? ParseShadowsocks(string link)

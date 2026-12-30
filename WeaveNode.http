@@ -1,0 +1,6 @@
+@WeaveNode_HostAddress = http://localhost:5071
+
+GET {{WeaveNode_HostAddress}}/health
+Accept: application/json
+
+###
