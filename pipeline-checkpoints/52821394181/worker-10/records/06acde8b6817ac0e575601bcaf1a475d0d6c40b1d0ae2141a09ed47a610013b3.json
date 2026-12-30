@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "06acde8b6817ac0e575601bcaf1a475d0d6c40b1d0ae2141a09ed47a610013b3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:15:42.4860279+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://RmhZQ47pEm@180.131.145.169:18718?security=reality\u0026sni=www.tesla.com\u0026fp=chrome\u0026pbk=asandNdBjV4KsNXq9fmPx4nM6QtjJV7MYTyBOrTZ4zY\u0026sid=b7df2e7f077d\u0026allowInsecure=1\u0026type=grpc#trojan-5441",
+    "name": "trojan-5441",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "180.131.145.169",
+    "port": 18718,
+    "firstSeenAtUtc": "2026-12-30T20:15:42.384481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:15:42.4861063+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
