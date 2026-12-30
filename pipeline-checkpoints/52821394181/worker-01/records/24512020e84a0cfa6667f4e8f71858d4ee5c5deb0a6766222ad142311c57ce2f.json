@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24512020e84a0cfa6667f4e8f71858d4ee5c5deb0a6766222ad142311c57ce2f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:08:51.2421313+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ON38567014@leading-ram.rooster465.autos:443?security=tls\u0026sni=leading-ram.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026path=/\u0026allow_insecure=1#4Mohsen-5041",
+    "name": "4Mohsen-5041",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "leading-ram.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:08:36.2248576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:08:51.2422052+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
