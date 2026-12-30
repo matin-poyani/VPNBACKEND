@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "2ae7c0f859e3a97305296b2b2125620a5d8fb5862c2390b2bd3a64804d206f61",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:39:00.2482959+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@43.203.206.201:443?sni=massive-ocelot.rooster465.autos\u0026allowInsecure=1\u0026type=tcp#[4743][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[4743][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "43.203.206.201",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:39:00.1464789+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:39:00.2483636+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
