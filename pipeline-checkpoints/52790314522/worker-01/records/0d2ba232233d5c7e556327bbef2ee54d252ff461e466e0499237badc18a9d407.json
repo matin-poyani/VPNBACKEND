@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d2ba232233d5c7e556327bbef2ee54d252ff461e466e0499237badc18a9d407",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:13:07.3314396+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://dba20dcb635e430fa4d3bfc303a149d2@104.16.159.3:443?security=tls\u0026type=ws\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026host=bangladeshipatri.com#trojan-4253",
+    "name": "trojan-4253",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.159.3",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:13:06.1383751+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:13:07.4629004+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
