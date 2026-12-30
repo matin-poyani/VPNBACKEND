@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "29b02178348816e3903378a8c549fe9d13cbaa3213d63abd5bed3d373d86b424",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:24:48.5729652+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ec350ba0-fc5f-423b-8029-85afd61720f0@play.phonoma.ir:1310?security=none\u0026encryption=none\u0026host=play.google.com\u0026headerType=http\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "play.phonoma.ir",
+    "port": 1310,
+    "firstSeenAtUtc": "2026-12-30T23:24:48.4700551+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:24:48.5730812+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
