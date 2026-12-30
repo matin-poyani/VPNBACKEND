@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0e5dd9bb3b334cf6e87ade994df2c7584315eb98d801dd60d85c6c73eb14df65",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:13:26.1331299+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0cc81f11-c3b5-3fc6-4d08-c91f7e20a09a@soskeynets-7223530095-91958b-production.up.railway.app:443?path=/ws/0cc81f11-c3b5-3fc6-4d08-c91f7e20a09a\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026insecure=0\u0026host=node-7223530095-91958b-production.up.railway.app\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=node-7223530095-91958b-production.up.railway.app# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "soskeynets-7223530095-91958b-production.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:13:23.1581812+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:13:26.1332258+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
