@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d9d3dc626c61defbcd1c455a61a5c256b0ef59bb15c72e0e7b964cc86a4dfac",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:07:54.5941218+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://152ed3d9-5311-1a3f-6221-f7273a0d2ec6@url.valuenethealth.ir:443?mode=auto\u0026pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E\u0026path=%2F\u0026security=tls\u0026alpn=h2\u0026encryption=mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI\u0026extra=%7B%22xPaddingBytes%22%3A%2232-256%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A5%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22180-300%22%2C%22maxConcurrency%22%3A%222-4%22%2C%22maxConnections%22%3A%220%22%7D%7D\u0026insecure=0\u0026host=ulvqimer.global.ssl.fastly.net\u0026type=xhttp\u0026allowInsecure=0\u0026sni=sni.valuenethealth.ir#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "url.valuenethealth.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:07:54.2238761+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:07:54.5942316+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
