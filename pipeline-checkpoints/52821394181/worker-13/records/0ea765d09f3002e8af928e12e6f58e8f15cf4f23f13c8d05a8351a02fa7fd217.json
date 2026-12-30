@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0ea765d09f3002e8af928e12e6f58e8f15cf4f23f13c8d05a8351a02fa7fd217",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:34.5793327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@91.189.114.15:443?security=tls\u0026sni=lyra.yoopiyo.ru\u0026type=xhttp\u0026host=lyra.yoopiyo.ru\u0026path=%2Fapi%2FuploadFile32k%2F#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.189.114.15",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:33.9631565+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:34.5793948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
