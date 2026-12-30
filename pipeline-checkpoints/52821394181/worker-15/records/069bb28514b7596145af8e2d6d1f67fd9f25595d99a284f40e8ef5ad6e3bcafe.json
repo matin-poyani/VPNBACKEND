@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "069bb28514b7596145af8e2d6d1f67fd9f25595d99a284f40e8ef5ad6e3bcafe",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:14:36.0219226+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://63779501-4c22-4a03-83d3-9f611b227e7b@103.11.214.214:443?security=tls\u0026sni=c1mc.cdncisco4.co\u0026allowInsecure=1\u0026type=tcp#4Mohsen-3439",
+    "name": "4Mohsen-3439",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.11.214.214",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:14:35.9202534+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:14:36.0219961+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
