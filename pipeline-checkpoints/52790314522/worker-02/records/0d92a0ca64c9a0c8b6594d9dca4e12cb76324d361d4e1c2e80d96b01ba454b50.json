@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d92a0ca64c9a0c8b6594d9dca4e12cb76324d361d4e1c2e80d96b01ba454b50",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:19:39.2581883+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f88bde3-effd-4a49-bfa2-19fa4d0e1cc5@151.101.108.223:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=fancii.global.ssl.fastly.net\u0026type=ws\u0026allowInsecure=1\u0026sni=default.ssl.fastly.net#[1763][US][0][VLESS][None][nofiltering2][2026-06-05][2026-07-28 02:00]",
+    "name": "[1763][US][0][VLESS][None][nofiltering2][2026-06-05][2026-07-28 02:00]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.108.223",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:19:39.155978+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:19:39.5059227+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
