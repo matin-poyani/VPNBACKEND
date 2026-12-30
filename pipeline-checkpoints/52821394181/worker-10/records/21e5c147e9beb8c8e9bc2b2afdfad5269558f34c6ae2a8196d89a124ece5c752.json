@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "21e5c147e9beb8c8e9bc2b2afdfad5269558f34c6ae2a8196d89a124ece5c752",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:59:23.3201034+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e18b43e0-a21e-429d-9ad1-2f03a45c7bcc@83.147.246.101:459?encryption=none\u0026type=grpc\u0026security=tls\u0026sni=s3.24buratino.ru\u0026fp=android\u0026alpn=h2\u0026serviceName=buratino#4Kian-c368b5b846 | 119ms",
+    "name": "4Kian-c368b5b846 | 119ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "83.147.246.101",
+    "port": 459,
+    "firstSeenAtUtc": "2026-12-30T22:59:22.4625233+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:59:23.3201783+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
