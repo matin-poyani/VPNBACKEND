@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d5f85203c55708a055fe4139ce9893ad59591eeee9858b41649846c932d146f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:14:32.2304781+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@167.82.64.46:443?path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2FNLSs---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=mitivpn--s2.global.ssl.fastly.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=firefox.com#%40proxy_kafee",
+    "name": "@proxy_kafee",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.64.46",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:14:32.1292055+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:14:32.3575985+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
