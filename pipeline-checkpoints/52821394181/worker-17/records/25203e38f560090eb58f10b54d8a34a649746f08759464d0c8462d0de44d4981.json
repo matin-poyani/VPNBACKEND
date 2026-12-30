@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "25203e38f560090eb58f10b54d8a34a649746f08759464d0c8462d0de44d4981",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:12:52.3584234+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a25806c0-0e09-46a2-bd27-a94e92285ce9@alb.pineappled.org:443/?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026sni=www.amd.com\u0026fp=chrome\u0026security=reality\u0026pbk=SlyS4DeFZ7Ic9r8wc-FNpxfQvCqzEe05RsmhZ4jsYm0\u0026sid=3cc8ceccd9de7f#vless-54644",
+    "name": "vless-54644",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "alb.pineappled.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:12:49.8513059+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:12:52.3585021+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
