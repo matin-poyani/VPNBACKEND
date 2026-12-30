@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0cd4083cb4aac20b1ad39553b9e5a764fb22136749b17c9d9027b2fd23cf4969",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:13:21.8752076+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c2e177d4-e610-4abd-85cd-1a869d158751@188.114.97.202:8443?security=tls\u0026sni=teslakit1.pages.dev\u0026allowInsecure=1\u0026fp=chrome\u0026type=ws\u0026path=/Tel-@v2ray_configs_pools\u0026host=teslakit1.pages.dev\u0026packetEncoding=xudp\u0026encryption=none",
+    "name": "VLESS 188.114.97.202",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.202",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T18:13:21.7741727+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:13:21.9640329+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
