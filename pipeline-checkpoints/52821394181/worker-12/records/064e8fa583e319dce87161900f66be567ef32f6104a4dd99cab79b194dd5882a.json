@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "064e8fa583e319dce87161900f66be567ef32f6104a4dd99cab79b194dd5882a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:12:33.5720757+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://89b3cbba-e6ac-485a-9481-976a0415eab9@199.232.5.98:443?security=tls\u0026sni=mefa.ir\u0026type=ws\u0026host=mefa.ir\u0026path=%2FH%3Fed%3D2560\u0026fp=randomized\u0026alpn=h2%2Chttp%2F1.1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.5.98",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:12:33.2542166+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:12:33.5721567+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
