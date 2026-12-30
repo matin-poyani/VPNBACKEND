@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2b422b4bd18c3227d3460d0ea595e788677fedb80ba4ade4b7da9a55e97d24a6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:39:40.1998003+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1033368f-2a66-48c0-bd73-d3b1c2bbb361@s1.fastsnap.info:20943?type=tcp\u0026encryption=none\u0026security=none\u0026path=/XIXVPN?ed=2560#vless-4284",
+    "name": "vless-4284",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s1.fastsnap.info",
+    "port": 20943,
+    "firstSeenAtUtc": "2026-12-30T23:39:40.0978454+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:39:40.1998607+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
