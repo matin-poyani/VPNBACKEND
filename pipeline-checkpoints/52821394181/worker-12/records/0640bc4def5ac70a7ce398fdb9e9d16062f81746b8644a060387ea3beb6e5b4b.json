@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0640bc4def5ac70a7ce398fdb9e9d16062f81746b8644a060387ea3beb6e5b4b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:12:10.0687579+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://30f05ba0-9b94-422e-887c-d2d45918a06b@updatess.sub-zrj.com:6811?sni=data.sub-zrj.com\u0026type=tcp#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "updatess.sub-zrj.com",
+    "port": 6811,
+    "firstSeenAtUtc": "2026-12-30T20:12:08.1437999+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:12:10.0688399+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
