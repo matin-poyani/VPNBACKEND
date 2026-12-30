@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "098bb120cbb2dc9f496061a5a9d105f49bf7c726bd119f0496a0386e2a713599",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:37:26.2043162+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-v2rayvpnchannel@15.224.80.211:22223?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=trojan.burgerip.co.uk#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "15.224.80.211",
+    "port": 22223,
+    "firstSeenAtUtc": "2026-12-30T20:37:11.1897293+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:37:26.2044053+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
