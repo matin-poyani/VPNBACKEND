@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0ca55b460dd5d26039d9989484f87c03a32993c2ee88fa11331f319036711807",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:07:00.9623425+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://498e608a-7efa-4108-97f3-665c0f84f43b@other.binguo.link:10849?security=tls\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026sni=alibaba-node.cn#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "other.binguo.link",
+    "port": 10849,
+    "firstSeenAtUtc": "2026-12-30T18:06:59.6847645+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:07:01.0580634+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
