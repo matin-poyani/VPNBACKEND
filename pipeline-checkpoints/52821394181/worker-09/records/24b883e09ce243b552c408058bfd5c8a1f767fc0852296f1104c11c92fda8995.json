@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "24b883e09ce243b552c408058bfd5c8a1f767fc0852296f1104c11c92fda8995",
+    "protocol": "vless",
+    "status": "Healthy",
+    "latencyMs": 9318,
+    "lastTestedAtUtc": "2026-12-30T23:10:40.4029993+00:00",
+    "validationVersion": 1,
+    "failureCount": 0,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": null,
+    "originalLink": "vless://8344360f-0349-4784-a19f-33fd92e89389@188.114.99.0:443?cs=TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:TLS_AES_128_GCM_SHA256:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=none\u0026fm=%7B%22tcp%22:\u002B%5B%7B%22type%22:\u002B%22fragment%22%2C\u002B%22settings%22:\u002B%7B%22packets%22:\u002B%22tlshello%22%2C\u002B%22lengths%22:\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22:\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22:\u002B%220%22%7D%7D%2C%7B%22type%22:\u002B%22fragment%22%2C\u002B%22settings%22:\u002B%7B%22packets%22:\u002B%221-1%22%2C\u002B%22lengths%22:\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22:\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22:\u002B%2211%22%7D%7D%5D%7D\u0026fp=unsafe\u0026host=sync.2ml.bid\u0026mode=gun\u0026security=tls\u0026serviceName=v3-direct\u0026sni=sync.2ml.bid\u0026type=grpc#4FreeIran-5e10d15cdb",
+    "name": "4FreeIran-5e10d15cdb",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:10:30.966746+00:00",
+    "retryStatus": "NotRequired",
+    "nextRetryAtUtc": null,
+    "persistenceStatus": "Persisted"
+  }
+}
