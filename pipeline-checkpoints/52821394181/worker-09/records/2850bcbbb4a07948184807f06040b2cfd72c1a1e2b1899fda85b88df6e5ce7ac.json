@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2850bcbbb4a07948184807f06040b2cfd72c1a1e2b1899fda85b88df6e5ce7ac",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:26:48.9113399+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://nasnet@57.129.64.102:443?security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026headerType=none\u0026fp=randomized\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=nasnet-5712964102-direct.sharghdaily.co#@Vip_Security join us - 2300",
+    "name": "@Vip_Security join us - 2300",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "57.129.64.102",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:26:33.8968001+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:26:48.9114277+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
