@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "06f225dc8edeb007e97d8a3c82d342489c47ba650a61a4397d09ff7631c9b7b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:16:33.5655179+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b8794162-c583-48d2-a6f1-f253029e13e3@188.114.98.0:443?security=tls\u0026type=ws\u0026headerType=\u0026path=%2F\u0026host=FR.coffyshop-tehran.org\u0026sni=FR.coffyshop-tehran.org\u0026fp=chrome#vless-69731",
+    "name": "vless-69731",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:16:18.537245+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:16:33.5655859+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
