@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2a9b0d89a8824c95e7056767dc6ee445423345801c049204dcff527167171c23",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:34:38.880564+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://IQ68037294@91.243.81.114:443?security=tls\u0026sni=happy-mutt.rooster465.autos\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#4Mohsen-4202",
+    "name": "4Mohsen-4202",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.243.81.114",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:34:36.6256324+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:34:38.880646+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
