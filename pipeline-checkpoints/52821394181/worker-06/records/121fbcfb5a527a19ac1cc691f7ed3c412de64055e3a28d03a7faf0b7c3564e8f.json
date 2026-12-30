@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "121fbcfb5a527a19ac1cc691f7ed3c412de64055e3a28d03a7faf0b7c3564e8f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:42:33.9908876+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b698ece8-e29b-43ce-8c80-8167af6d3038@78.41.111.242:443?alpn=h2,http/1.1\u0026encryption=none\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/api/v4/client/events/poll/\u0022,\u0022mode\u0022:\u0022\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u00220\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022hash\u0022,\u0022xPaddingHeader\u0022:\u0022X-Client-Version\u0022,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022sessionIDPlacement\u0022:\u0022header\u0022,\u0022sessionIDKey\u0022:\u0022X-Upload-Token\u0022,\u0022sessionIDTable\u0022:\u0022\u0022,\u0022sessionIDLength\u0022:\u00220\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022chunk_id\u0022,\u0022uplinkDataPlacement\u0022:\u0022\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:\u00220\u0022,\u0022noGRPCHeader\u0022:false,\u0022noSSEHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:\u00220\u0022,\u0022scMinPostsIntervalMs\u0022:\u00220\u0022,\u0022scMaxBufferedPosts\u0022:0,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022serverMaxHeaderBytes\u0022:0,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00224-8\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u00222000\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=edge\u0026host=s47314.cdn.ngenix.net\u0026mode=packet-up\u0026path=/api/v4/client/events/poll/\u0026security=tls\u0026sni=s47314.cdn.ngenix.net\u0026type=xhttp# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "78.41.111.242",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:42:33.3097685+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:42:33.9909755+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
