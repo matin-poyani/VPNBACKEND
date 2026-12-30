@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "055484591c8e150144f81aaf311acb33724a783f3010f773e7c9511ce7aa0b92",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:08:35.9149519+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06ef598c-1555-4887-b3f9-08214a2f6792@172.64.152.23:443?path=%2F222.167.202.31%3A7443\u0026security=tls\u0026encryption=none\u0026host=2026.hhhhh.eu.org\u0026type=ws\u0026sni=2026.hhhhh.eu.org#\u003E\u003E@vip_vpn_2022",
+    "name": "\u003E\u003E@vip_vpn_2022",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:08:33.6625625+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:08:35.9150089+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
