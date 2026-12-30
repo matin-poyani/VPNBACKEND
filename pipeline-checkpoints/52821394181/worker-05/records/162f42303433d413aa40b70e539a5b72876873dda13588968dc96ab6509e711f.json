@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "162f42303433d413aa40b70e539a5b72876873dda13588968dc96ab6509e711f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:02:54.241367+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dcf8a2e0-29db-44cc-ac00-daeee330e8f1@uk.ratata.cc:443?security=tls\u0026fp=firefox\u0026sni=uk.ratata.cc\u0026type=grpc\u0026serviceName=storage.gateway.Transfer#US%F0%9F%87%BA%F0%9F%87%B8%2329",
+    "name": "US\uD83C\uDDFA\uD83C\uDDF8#29",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "uk.ratata.cc",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T22:02:53.4849731+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:02:54.2414483+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
