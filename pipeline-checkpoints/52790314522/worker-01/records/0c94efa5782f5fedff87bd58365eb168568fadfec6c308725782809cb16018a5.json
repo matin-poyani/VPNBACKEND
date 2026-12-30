@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0c94efa5782f5fedff87bd58365eb168568fadfec6c308725782809cb16018a5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:08:08.3718697+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MiTIVPN@167.82.76.7:443?security=tls\u0026sni=ssl.fastly.com\u0026type=ws\u0026host=mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net\u0026path=%2F#\uD83D\uDD12 TR-WS-TLS \uD83C\uDDFA\uD83C\uDDF8 US-167.82.76.7:443",
+    "name": "\uD83D\uDD12 TR-WS-TLS \uD83C\uDDFA\uD83C\uDDF8 US-167.82.76.7:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.76.7",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:08:07.13561+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:08:08.5272391+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
