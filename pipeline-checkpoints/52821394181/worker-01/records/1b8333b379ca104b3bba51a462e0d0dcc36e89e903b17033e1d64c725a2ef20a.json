@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1b8333b379ca104b3bba51a462e0d0dcc36e89e903b17033e1d64c725a2ef20a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:30:41.0124355+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ac502822-5b7a-40cd-8d79-a786b4c0f629@104.17.101.26:443?path=%2F%3Fu%3DTAiTANiCVPN\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=coral-grove-8a62.golden-robin-b352.workers.dev\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=coral-grove-8a62.golden-robin-b352.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.101.26",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T22:30:38.6030645+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:30:41.0125169+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
