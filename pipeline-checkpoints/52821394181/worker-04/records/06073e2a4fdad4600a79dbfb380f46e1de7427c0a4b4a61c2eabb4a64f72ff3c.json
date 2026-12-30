@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "06073e2a4fdad4600a79dbfb380f46e1de7427c0a4b4a61c2eabb4a64f72ff3c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:10:41.2769371+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://25af9eb2-3310-4f2b-bc82-ebea62ba7906@104.18.41.138:8880?type=ws\u0026path=%2F%3Fed%3D2560\u0026host=config-proxy-vl.telegram-config-proxy.workers.dev#4Jadi-cda73711ec",
+    "name": "4Jadi-cda73711ec",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.41.138",
+    "port": 8880,
+    "firstSeenAtUtc": "2026-12-30T20:10:41.1755655+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:10:41.2770058+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
