@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d0f7591bbaefd48b4ee633a1137cc822e4659ef9900f94cbf109b508f2dc72b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:14:49.9912357+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Gl123qwe@us.playstone.info:23443?type=tcp\u0026security=tls\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us.playstone.info",
+    "port": 23443,
+    "firstSeenAtUtc": "2026-12-30T18:14:48.2974888+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:14:50.1931782+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
