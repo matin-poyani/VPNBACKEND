@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "09867b6aca1c2f3892319eabe038e7ba61fc6a60605a0e8e6bd50ddadaddbe61",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:37.4123799+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4b162e24-7f55-4d5a-9eaf-13c8b4a1d7ec@104.17.148.22:443?security=tls\u0026sni=CARONLINE.FIERLINE.LINK\u0026type=grpc\u0026serviceName=CHANNEL%3DV2_GO\u0026fp=randomized\u0026alpn=h2%2Chttp%2F1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.148.22",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:35.2594842+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:37.4124568+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
