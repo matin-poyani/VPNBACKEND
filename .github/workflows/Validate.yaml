@@ -1,15 +1,25 @@
-name: Validate Pipeline V2
+name: Update Subscription (Pipeline V2)
 
 on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
       worker_count:
-        description: Number of logical validation workers
+        description: Logical validation workers; all collected configurations are always included
         required: false
         default: 100
         type: number
+      publish_all_tested:
+        description: Also send failed and unhealthy configurations to Telegram
+        required: false
+        default: false
+        type: boolean
       resume_run_id:
-        description: Resume final state persistence from a previous run's checkpoint artifact
+        description: Resume checkpoint persistence from an earlier run instead of validating
         required: false
         type: string
       resume_attempt:
@@ -17,25 +27,14 @@ on:
         required: false
         default: 1
         type: number
-      allow_incomplete:
-        description: Allow aggregation of partial worker results for diagnostics
-        required: false
-        default: false
-        type: boolean
-  push:
-    branches:
-      - feature/pipeline-v2-foundation
 
 permissions:
   actions: read
   contents: write
 
 concurrency:
-  group: vpn-pipeline-v2
+  group: vpn-pipeline-v2-main
   cancel-in-progress: false
-
-env:
-  VPN_WORKER_COUNT: '100'
 
 jobs:
   collect:
@@ -44,19 +43,33 @@ jobs:
     timeout-minutes: 30
     outputs:
       worker_ids: ${{ steps.worker-matrix.outputs.worker_ids }}
-      worker_count: ${{ steps.worker-matrix.outputs.worker_count }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - name: Collect immutable queue
+      - uses: actions/cache@v4
+        with:
+          path: ~/.nuget/packages
+          key: nuget-${{ runner.os }}-${{ hashFiles('**/*.csproj') }}
+          restore-keys: nuget-${{ runner.os }}-
+      - name: Collect all configurations and source reports
         run: dotnet run --configuration Release -- collect
         env:
+          GH_SEARCH_TOKEN: ${{ secrets.GH_SEARCH_TOKEN }}
           VPN_PIPELINE_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
           VPN_WORKER_COUNT: ${{ inputs.worker_count || '100' }}
+          VPN_SOURCE_CONCURRENCY: '16'
+          VPN_SOURCE_TIMEOUT_SECONDS: '15'
+          VPN_SOURCE_MAX_ATTEMPTS: '2'
+          VPN_SOURCE_RETRY_BASE_SECONDS: '2'
+          VPN_MIN_SOURCE_COVERAGE: '0.95'
       - name: Build worker matrix
         id: worker-matrix
+        if: success()
         env:
           VPN_WORKER_COUNT: ${{ inputs.worker_count || '100' }}
         run: |
@@ -65,24 +78,28 @@ jobs:
             echo "::error::VPN_WORKER_COUNT must be between 1 and 256"
             exit 1
           fi
-          python3 - "$VPN_WORKER_COUNT" <<'PY'
-          import json
-          import sys
-
-          count = int(sys.argv[1])
-          ids = [f"worker-{index:02d}" for index in range(1, count + 1)]
-          print("worker_ids=" + json.dumps(ids))
-          print("worker_count=" + str(count))
-          PY
           worker_ids=$(python3 -c 'import json,sys; print(json.dumps([f"worker-{i:02d}" for i in range(1, int(sys.argv[1])+1)]))' "$VPN_WORKER_COUNT")
           echo "worker_ids=$worker_ids" >> "$GITHUB_OUTPUT"
-          echo "worker_count=$VPN_WORKER_COUNT" >> "$GITHUB_OUTPUT"
-      - name: Upload queue
+      - name: Upload immutable queue
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: pipeline-queue-${{ github.run_id }}-${{ github.run_attempt }}
           path: pipeline-queue.json
           if-no-files-found: error
+          retention-days: 7
+      - name: Upload source state and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-sources-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            urls.txt
+            failed-sources.json
+            github-discovered-sources.txt
+            github-discovered-configs.txt
+            source-failures.csv
+          if-no-files-found: ignore
           retention-days: 7
 
   validate:
@@ -97,9 +114,16 @@ jobs:
         worker_id: ${{ fromJSON(needs.collect.outputs.worker_ids) }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.nuget/packages
+          key: nuget-${{ runner.os }}-${{ hashFiles('**/*.csproj') }}
+          restore-keys: nuget-${{ runner.os }}-
       - name: Download immutable queue
         uses: actions/download-artifact@v4
         with:
@@ -130,6 +154,7 @@ jobs:
           VPN_WORKER_ID: ${{ matrix.worker_id }}
           VPN_HEALTH_CONCURRENCY: ${{ vars.VPN_HEALTH_CONCURRENCY || '32' }}
           VPN_PROXY_TIMEOUT_SECONDS: ${{ vars.VPN_PROXY_TIMEOUT_SECONDS || '15' }}
+          VPN_RUNTIME_ONLY: 'true'
         run: dotnet run --configuration Release -- validate --worker-id "${VPN_WORKER_ID}"
       - name: Upload isolated worker result
         uses: actions/upload-artifact@v4
@@ -140,37 +165,78 @@ jobs:
           retention-days: 7
 
   aggregate:
-    if: ${{ github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '' }}
+    if: ${{ always() && (github.event_name != 'workflow_dispatch' || inputs.resume_run_id == '') }}
     needs: [collect, validate]
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.nuget/packages
+          key: nuget-${{ runner.os }}-${{ hashFiles('**/*.csproj') }}
+          restore-keys: nuget-${{ runner.os }}-
+      - name: Clear prior run marker
+        run: |
+          rm -f .updater-result.json .updater-result.json.tmp pipeline-checkpoint.json
+      - name: Download source state and reports
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: pipeline-sources-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Download immutable queue
+        if: ${{ needs.collect.result == 'success' }}
         uses: actions/download-artifact@v4
         with:
           name: pipeline-queue-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Download worker results
+        if: ${{ needs.validate.result == 'success' }}
         continue-on-error: true
         uses: actions/download-artifact@v4
         with:
           pattern: worker-result-*-${{ github.run_id }}-${{ github.run_attempt }}
           path: worker-results
           merge-multiple: false
-      - name: Flatten downloaded artifacts
+      - name: Flatten worker artifacts
+        if: ${{ needs.collect.result == 'success' }}
         run: |
           set -euo pipefail
+          mkdir -p worker-results
           find worker-results -mindepth 2 -type f -name '*.json' -exec cp {} worker-results/ \; 2>/dev/null || true
-      - name: Aggregate and detect missing workers
+      - name: Aggregate results and write subscription outputs
+        id: aggregate-run
+        if: ${{ needs.collect.result == 'success' }}
         env:
-          PIPELINE_ALLOW_INCOMPLETE: ${{ inputs.allow_incomplete || 'false' }}
+          PIPELINE_ALLOW_INCOMPLETE: 'false'
+          PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested || 'false' }}
         run: dotnet run --configuration Release -- aggregate
-      - name: Compact and split checkpoint for Git persistence
+      - name: Publish Telegram updates
+        if: ${{ success() }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PUBLISH_ALL_TESTED_CONFIGS: ${{ inputs.publish_all_tested || 'false' }}
         run: |
           set -euo pipefail
+          if [ -n "${TELEGRAM_BOT_TOKEN:-}" ] && [ -n "${TELEGRAM_CHAT_ID:-}" ]; then
+            dotnet run --configuration Release -- publish
+          else
+            echo "Telegram is not configured; healthy subscription files remain ready."
+          fi
+      - name: Compact and split checkpoint for Git persistence
+        if: ${{ always() && needs.collect.result == 'success' }}
+        run: |
+          set -euo pipefail
+          if [ ! -s pipeline-checkpoint.json ]; then
+            echo "No completed aggregate checkpoint to persist."
+            exit 0
+          fi
           jq '(.records) |= map(if ((.status | ascii_downcase) == "healthy") then . else del(.originalLink, .name) end)' \
             pipeline-checkpoint.json > pipeline-checkpoint.compact.json
           mv pipeline-checkpoint.compact.json pipeline-checkpoint.json
@@ -178,41 +244,48 @@ jobs:
           rm -f pipeline-checkpoint.json.gz.part-*
           split -b 90m -d -a 3 pipeline-checkpoint.json.gz pipeline-checkpoint.json.gz.part-
           rm pipeline-checkpoint.json.gz
-      - name: Upload checkpoint
-        if: success()
+      - name: Upload checkpoint for recovery
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: pipeline-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
           path: pipeline-checkpoint.json.gz.part-*
-          if-no-files-found: error
+          if-no-files-found: ignore
           retention-days: 7
-      - name: Commit pipeline state
-        if: success()
+      - name: Commit Pipeline V2 state and published outputs
+        if: always()
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git restore --worktree -- bin obj
-          git add pipeline-checkpoint.json.gz.part-*
+          for file in failed-sources.json github-discovered-sources.txt github-discovered-configs.txt source-failures.csv urls.txt; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          git add -f -A -- ':(glob)pipeline-checkpoint.json.gz.part-*'
+          if [ -f .updater-result.json ] && jq -e '.publishable == true' .updater-result.json >/dev/null; then
+            git add my-sub.txt valid-servers.txt
+            if [ -f .telegram-message-ids.json ]; then git add .telegram-message-ids.json; fi
+          else
+            echo "::warning::Pipeline output is incomplete; previous subscription files are preserved."
+          fi
           if git diff --cached --quiet; then
             echo "No pipeline state changes"
             exit 0
           fi
-          git commit -m "chore: persist pipeline v2 checkpoint [skip ci]"
+          git commit -m "chore: update subscription with pipeline v2 [skip ci]"
           for attempt in 1 2 3; do
-            git fetch origin "${{ github.ref_name }}"
-            if ! git rebase "origin/${{ github.ref_name }}"; then
+            git fetch origin main
+            if ! git rebase origin/main; then
               git rebase --abort || true
-              echo "::error::Unable to rebase pipeline state commit; manual conflict resolution is required."
+              echo "::error::Unable to rebase Pipeline V2 state; manual conflict resolution is required."
               exit 1
             fi
-            if git push origin "HEAD:${{ github.ref_name }}"; then
-              exit 0
-            fi
+            if git push origin HEAD:main; then exit 0; fi
             echo "Push failed; retrying ($attempt/3)..." >&2
             sleep "$((attempt * 2))"
           done
-          echo "::error::Unable to push pipeline state after three attempts."
+          echo "::error::Unable to push Pipeline V2 state after three attempts."
           exit 1
 
   resume:
@@ -221,9 +294,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Download checkpoint artifact from previous run
-        env:
-          SOURCE_RUN_ID: ${{ inputs.resume_run_id }}
         uses: actions/download-artifact@v4
         with:
           name: pipeline-checkpoint-${{ inputs.resume_run_id }}-${{ inputs.resume_attempt }}
@@ -239,37 +313,22 @@ jobs:
             cat recovered/pipeline-checkpoint.json.gz.part-* > recovered-checkpoint.json.gz
             gzip -dc recovered-checkpoint.json.gz > pipeline-checkpoint.json
           fi
-          jq '(.records) |= map(if ((.status | ascii_downcase) == "healthy") then . else del(.originalLink, .name) end)' \
-            pipeline-checkpoint.json > pipeline-checkpoint.compact.json
-          mv pipeline-checkpoint.compact.json pipeline-checkpoint.json
           gzip -9 -n pipeline-checkpoint.json
           rm -f pipeline-checkpoint.json.gz.part-*
           split -b 90m -d -a 3 pipeline-checkpoint.json.gz pipeline-checkpoint.json.gz.part-
           rm pipeline-checkpoint.json.gz
-      - name: Commit recovered pipeline state
+      - name: Commit recovered Pipeline V2 checkpoint
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git restore --worktree -- bin obj
-          git add pipeline-checkpoint.json.gz.part-*
+          git add -f -A -- ':(glob)pipeline-checkpoint.json.gz.part-*'
           if git diff --cached --quiet; then
             echo "No pipeline checkpoint changes"
             exit 0
           fi
-          git commit -m "chore: resume pipeline state persistence [skip ci]"
-          for attempt in 1 2 3; do
-            git fetch origin "${{ github.ref_name }}"
-            if ! git rebase "origin/${{ github.ref_name }}"; then
-              git rebase --abort || true
-              echo "::error::Unable to rebase resumed checkpoint; manual conflict resolution is required."
-              exit 1
-            fi
-            if git push origin "HEAD:${{ github.ref_name }}"; then
-              exit 0
-            fi
-            echo "Push failed; retrying ($attempt/3)..." >&2
-            sleep "$((attempt * 2))"
-          done
-          echo "::error::Unable to push resumed checkpoint after three attempts."
-          exit 1
+          git commit -m "chore: resume Pipeline V2 checkpoint persistence [skip ci]"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

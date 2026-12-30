@@ -9,6 +9,8 @@ public sealed class PipelineCommands
     public async Task<int> CollectAsync(CancellationToken cancellationToken)
     {
         var configurations = new ConcurrentDictionary<string, PipelineConfiguration>(StringComparer.Ordinal);
+        var sourceCount = 0;
+        var successfulSourceCount = 0;
         var mockCountValue = Environment.GetEnvironmentVariable("VPN_PIPELINE_MOCK_CONFIG_COUNT");
         var mockConfigurationCount = string.IsNullOrWhiteSpace(mockCountValue)
             ? 0
@@ -37,21 +39,102 @@ public sealed class PipelineCommands
                 .Distinct(StringComparer.Ordinal)
                 .ToList();
 
-            using var httpClient = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
+            Dictionary<string, FailedSourceRecord> priorFailures;
+            var sourceStateStore = new SourceRetryStateStore();
+            try
+            {
+                priorFailures = await sourceStateStore.LoadAsync(cancellationToken);
+            }
+            catch (Exception ex) when (ex is IOException or JsonException or InvalidDataException)
+            {
+                Console.WriteLine($"[Pipeline Collect] Failed-source state is invalid: {ex.Message}");
+                return 1;
+            }
+
+            using var httpClient = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
+            var discovery = await new GitHubSourceDiscovery(httpClient).DiscoverAsync(cancellationToken);
+            foreach (var warning in discovery.Warnings)
+                Console.WriteLine($"[GitHub Discovery] {warning}");
+            var allSources = urls
+                .Concat(discovery.SourceUrls)
+                .Distinct(StringComparer.Ordinal)
+                .ToList();
+            sourceCount = allSources.Count;
             var parser = new SubscriptionParser(httpClient);
+            var options = new UpdaterOptions();
+            var recoveredSources = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+            var discoveredConfigLinks = new ConcurrentDictionary<string, string>(StringComparer.Ordinal);
+            var failures = new ConcurrentDictionary<string, FailedSourceRecord>(
+                priorFailures, StringComparer.Ordinal);
+            var configuredSourceSuccesses = 0;
+            var successfulSources = 0;
             await Parallel.ForEachAsync(
-                urls,
-                new ParallelOptions { MaxDegreeOfParallelism = 16, CancellationToken = cancellationToken },
+                allSources,
+                new ParallelOptions
+                {
+                    MaxDegreeOfParallelism = options.SourceConcurrency,
+                    CancellationToken = cancellationToken
+                },
                 async (url, token) =>
                 {
-                    var outcome = await parser.ParseSubscriptionDetailedAsync(
-                        url, TimeSpan.FromSeconds(15), token);
-                    if (!outcome.Succeeded)
+                    var sourceId = SourceRetryStateStore.GetSourceId(url);
+                    var isConfiguredSource = urls.Contains(url, StringComparer.Ordinal);
+                    if (priorFailures.TryGetValue(sourceId, out var previousFailure) &&
+                        previousFailure.NextRetryAtUtc > DateTimeOffset.UtcNow)
+                    {
+                        Console.WriteLine($"[Pipeline Collect] Source {sourceId} deferred until its retry window.");
                         return;
+                    }
+
+                    SubscriptionFetchOutcome? outcome = null;
+                    for (var attempt = 1; attempt <= options.SourceMaxAttempts; attempt++)
+                    {
+                        outcome = await parser.ParseSubscriptionDetailedAsync(
+                            url, TimeSpan.FromSeconds(options.SourceTimeoutSeconds), token);
+                        if (outcome.Succeeded ||
+                            outcome.FailureType is not (SourceFailureType.Timeout or
+                                SourceFailureType.Network or SourceFailureType.HttpTransient) ||
+                            attempt == options.SourceMaxAttempts)
+                            break;
+
+                        await Task.Delay(
+                            TimeSpan.FromSeconds(options.SourceRetryBaseSeconds * attempt),
+                            token);
+                    }
+
+                    if (outcome is null || !outcome.Succeeded)
+                    {
+                        var now = DateTimeOffset.UtcNow;
+                        var failureType = outcome?.FailureType ?? SourceFailureType.Network;
+                        var previousAttemptCount = priorFailures.TryGetValue(sourceId, out var prior)
+                            ? prior.AttemptCount
+                            : 0;
+                        var attemptCount = previousAttemptCount +
+                            (outcome is null ? options.SourceMaxAttempts : 1);
+                        failures[sourceId] = new FailedSourceRecord(
+                            sourceId,
+                            failureType,
+                            attemptCount,
+                            prior?.FirstFailedAtUtc ?? now,
+                            now,
+                            GetNextRetryAt(failureType, attemptCount),
+                            outcome?.ErrorCode ?? "NoParseOutcome");
+                        Console.WriteLine(
+                            $"[Pipeline Collect] Source {sourceId} failed: {outcome?.ErrorCode ?? "NoParseOutcome"}.");
+                        return;
+                    }
+
+                    recoveredSources.TryAdd(sourceId, 0);
+                    failures.TryRemove(sourceId, out _);
+                    Interlocked.Increment(ref successfulSources);
+                    if (isConfiguredSource)
+                        Interlocked.Increment(ref configuredSourceSuccesses);
 
                     foreach (var node in outcome.Nodes)
                     {
                         var hash = ConfigurationFingerprint.FromVpnNode(node);
+                        if (!isConfiguredSource)
+                            discoveredConfigLinks.TryAdd(hash, node.OriginalLink);
                         var configuration = new PipelineConfiguration(
                             hash,
                             node.Protocol,
@@ -65,22 +148,50 @@ public sealed class PipelineCommands
                         configurations.TryAdd(hash, configuration);
                     }
                 });
+
+            foreach (var sourceId in recoveredSources.Keys)
+                failures.TryRemove(sourceId, out _);
+            await sourceStateStore.SaveAsync(failures.Values, cancellationToken);
+            await WriteSourceReportsAsync(
+                urls, discovery.SourceUrls, allSources, discoveredConfigLinks, failures, cancellationToken);
+
+            var sourceCoverage = urls.Count == 0
+                ? 1.0
+                : (double)configuredSourceSuccesses / urls.Count;
+            successfulSourceCount = successfulSources;
+            if (sourceCoverage < options.MinimumSourceCoverage)
+            {
+                Console.WriteLine(
+                    $"[Pipeline Collect] Source coverage {sourceCoverage:P2} is below the required " +
+                    $"{options.MinimumSourceCoverage:P2}; the queue was not written.");
+                return 1;
+            }
+        }
+
+        if (configurations.IsEmpty)
+        {
+            Console.WriteLine("[Pipeline Collect] Aborting: no valid configurations were collected.");
+            return 1;
         }
 
         var workerCount = ReadInt("VPN_WORKER_COUNT", 100, 1, 256);
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
             ?? Guid.NewGuid().ToString("N");
+        var orderedConfigurations = configurations.Values
+            .OrderBy(configuration => configuration.ConfigHash, StringComparer.Ordinal)
+            .ToList();
         var queue = new PipelineQueue(
             1,
             runId,
             workerCount,
-            configurations.Values
-                .OrderBy(configuration => configuration.ConfigHash, StringComparer.Ordinal)
-                .ToList());
+            orderedConfigurations,
+            sourceCount,
+            successfulSourceCount);
 
         await new PipelineQueueStore().SaveAsync(queue, cancellationToken);
         Console.WriteLine(
-            $"[Pipeline Collect] run={runId} configurations={queue.Configurations.Count} worker_count={workerCount}");
+            $"[Pipeline Collect] run={runId} configurations={queue.Configurations.Count} " +
+            $"worker_count={workerCount}");
         return 0;
     }
 
@@ -142,7 +253,12 @@ public sealed class PipelineCommands
                     workerId,
                     null,
                     configuration.OriginalLink,
-                    configuration.Name);
+                    configuration.Name,
+                    configuration.Country,
+                    configuration.CountryCode,
+                    configuration.CountryFlag,
+                    configuration.Address,
+                    configuration.Port);
                 records.Add(processing);
 
                 var (isAlive, latency) = mockValidation
@@ -203,6 +319,12 @@ public sealed class PipelineCommands
     public async Task<int> AggregateAsync(CancellationToken cancellationToken)
     {
         var queue = await new PipelineQueueStore().LoadAsync(cancellationToken);
+        if (queue.Configurations.Count == 0)
+        {
+            Console.WriteLine("[Pipeline Aggregate] Aborting: queue contains no configurations.");
+            return 1;
+        }
+
         var workerCount = queue.WorkerCount;
         var artifacts = new List<ValidationArtifact>();
         var missing = new List<string>();
@@ -225,7 +347,16 @@ public sealed class PipelineCommands
 
             try
             {
-                artifacts.Add(await artifactStore.LoadAsync(path, cancellationToken));
+                var artifact = await artifactStore.LoadAsync(path, cancellationToken);
+                if (!string.Equals(artifact.WorkerId, workerId, StringComparison.Ordinal) ||
+                    !artifact.Completed)
+                {
+                    Console.WriteLine(
+                        $"[Pipeline Aggregate] Artifact identity/completion mismatch: {path}");
+                    missing.Add(workerId);
+                    continue;
+                }
+                artifacts.Add(artifact);
             }
             catch (Exception ex) when (ex is IOException or JsonException or InvalidDataException)
             {
@@ -245,8 +376,28 @@ public sealed class PipelineCommands
         var checkpoint = new PipelineAggregator().Merge(
             queue.PipelineRunId,
             artifacts,
-            queue.Configurations);
-        await new PipelineCheckpointStore().SaveAsync(checkpoint, cancellationToken);
+            queue.Configurations,
+            queue.WorkerCount) with
+        {
+            SourceCount = queue.SourceCount,
+            SuccessfulSourceCount = queue.SuccessfulSourceCount
+        };
+        if (ReadBool("VPN_PIPELINE_MOCK_VALIDATION", false))
+        {
+            await new PipelineCheckpointStore().SaveAsync(checkpoint, cancellationToken);
+        }
+        else
+        {
+            var outputWriter = new PipelineOutputWriter();
+            var outputResult = await outputWriter.PrepareAndWriteAsync(
+                checkpoint,
+                new UpdaterOptions(),
+                cancellationToken);
+            checkpoint = outputResult.Checkpoint;
+            await new PipelineCheckpointStore().SaveAsync(checkpoint, cancellationToken);
+            if (!outputResult.Publishable)
+                return 1;
+        }
 
         var healthyCount = checkpoint.Records.Count(record =>
             record.Status == ValidationStatus.Healthy);
@@ -273,6 +424,84 @@ public sealed class PipelineCommands
         return 0;
     }
 
+    public async Task<int> PublishAsync(bool publishAllTested, CancellationToken cancellationToken)
+    {
+        var checkpoint = await new PipelineCheckpointStore().LoadAsync(cancellationToken);
+        if (checkpoint is null)
+        {
+            Console.WriteLine("[Pipeline Publish] No checkpoint found.");
+            return 1;
+        }
+
+        var healthyOnly = checkpoint.Records.Where(record =>
+            record.Status == ValidationStatus.Healthy);
+        var recordsToPublish = publishAllTested
+            ? checkpoint.Records.Where(record => record.Status is ValidationStatus.Healthy or
+                ValidationStatus.Unhealthy or ValidationStatus.Failed or ValidationStatus.Timeout)
+            : healthyOnly;
+        var nodes = recordsToPublish.Select(record => new VpnNode
+        {
+            Protocol = record.Protocol,
+            Address = record.Address,
+            Port = record.Port,
+            OriginalLink = record.OriginalLink ?? "",
+            Name = record.Name ?? "",
+            Country = record.Country,
+            CountryCode = record.CountryCode,
+            CountryFlag = record.CountryFlag,
+            IsAlive = record.Status == ValidationStatus.Healthy,
+            PingMs = record.LatencyMs ?? 0,
+            PingType = "VPN RTT"
+        }).ToList();
+
+        var notifier = new TelegramNotifier();
+        if (!notifier.IsConfigured)
+        {
+            Console.WriteLine("[Pipeline Publish] Telegram secrets are not configured.");
+            return 1;
+        }
+        if (!await notifier.VerifyAsync(cancellationToken))
+        {
+            Console.WriteLine("[Pipeline Publish] Telegram verification failed.");
+            return 1;
+        }
+
+        return await notifier.PublishAsync(
+            nodes,
+            cancellationToken,
+            includeHealthStatus: publishAllTested,
+            totalSources: checkpoint.SuccessfulSourceCount,
+            totalNodes: checkpoint.Records.Count)
+            ? 0
+            : 1;
+    }
+
+    public async Task<int> RunLocalAsync(
+        bool publishAllTested,
+        CancellationToken cancellationToken)
+    {
+        var collectResult = await CollectAsync(cancellationToken);
+        if (collectResult != 0)
+            return collectResult;
+
+        var queue = await new PipelineQueueStore().LoadAsync(cancellationToken);
+        foreach (var workerId in WorkerPartitioner.GenerateWorkerIds(queue.WorkerCount))
+        {
+            var result = await ValidateAsync(workerId, cancellationToken);
+            if (result != 0)
+                return result;
+        }
+
+        var aggregateResult = await AggregateAsync(cancellationToken);
+        if (aggregateResult != 0)
+            return aggregateResult;
+
+        var notifier = new TelegramNotifier();
+        return notifier.IsConfigured
+            ? await PublishAsync(publishAllTested, cancellationToken)
+            : 0;
+    }
+
     private static int ReadInt(string name, int defaultValue, int minimum, int maximum)
     {
         var value = Environment.GetEnvironmentVariable(name);
@@ -289,5 +518,113 @@ public sealed class PipelineCommands
         if (string.IsNullOrWhiteSpace(value))
             return defaultValue;
         return bool.TryParse(value, out var parsed) ? parsed : defaultValue;
+    }
+
+    private static DateTimeOffset GetNextRetryAt(SourceFailureType failureType, int attemptCount)
+    {
+        var maximumSeconds = failureType is SourceFailureType.Timeout or
+            SourceFailureType.Network or SourceFailureType.HttpTransient or
+            SourceFailureType.RunBudgetExceeded ? 3600 : 86400;
+        var baseSeconds = failureType is SourceFailureType.Timeout or
+            SourceFailureType.Network or SourceFailureType.HttpTransient or
+            SourceFailureType.RunBudgetExceeded ? 60 : 3600;
+        var delay = Math.Min(maximumSeconds, baseSeconds * Math.Pow(2, Math.Min(attemptCount - 1, 10)));
+        var jitter = Random.Shared.NextDouble() * 0.5 + 0.75;
+        return DateTimeOffset.UtcNow.AddSeconds(Math.Min(maximumSeconds, delay * jitter));
+    }
+
+    private static async Task WriteSourceReportsAsync(
+        IReadOnlyList<string> configuredSources,
+        IReadOnlyList<string> discoveredSources,
+        IReadOnlyList<string> allSources,
+        IReadOnlyDictionary<string, string> discoveredConfigLinks,
+        IReadOnlyDictionary<string, FailedSourceRecord> failures,
+        CancellationToken cancellationToken)
+    {
+        await WriteLinesAtomicallyAsync(
+            "github-discovered-sources.txt",
+            discoveredSources.OrderBy(url => url, StringComparer.OrdinalIgnoreCase)
+                .Prepend("# GitHub candidate files discovered in the latest updater run."),
+            cancellationToken);
+        await WriteLinesAtomicallyAsync(
+            "github-discovered-configs.txt",
+            discoveredConfigLinks.Values.OrderBy(link => link, StringComparer.Ordinal).Take(5000),
+            cancellationToken);
+
+        var sourceById = allSources
+            .GroupBy(SourceRetryStateStore.GetSourceId, StringComparer.Ordinal)
+            .ToDictionary(group => group.Key, group => group.First(), StringComparer.Ordinal);
+        var rows = new List<string>
+        {
+            "source_type,source_url,failure_type,error_code,attempt_count,next_retry_at_utc"
+        };
+        foreach (var failure in failures.Values.OrderBy(record => record.SourceId, StringComparer.Ordinal))
+        {
+            if (!sourceById.TryGetValue(failure.SourceId, out var source))
+                continue;
+            var sourceType = configuredSources.Contains(source, StringComparer.Ordinal)
+                ? "configured"
+                : "github";
+            rows.Add(string.Join(",", Csv(sourceType), Csv(source), Csv(failure.FailureType.ToString()),
+                Csv(failure.ErrorCode), failure.AttemptCount.ToString(
+                    System.Globalization.CultureInfo.InvariantCulture), Csv(failure.NextRetryAtUtc.ToString("O"))));
+        }
+        await WriteLinesAtomicallyAsync("source-failures.csv", rows, cancellationToken);
+
+        const int minimumAttemptsToDisable = 4;
+        var disabledSources = configuredSources
+            .Select(source => (Source: source, Id: SourceRetryStateStore.GetSourceId(source)))
+            .Where(entry => failures.TryGetValue(entry.Id, out var failure) &&
+                failure.AttemptCount >= minimumAttemptsToDisable &&
+                failure.FailureType is SourceFailureType.HttpPermanent or
+                    SourceFailureType.InvalidContent or SourceFailureType.EmptyContent)
+            .ToDictionary(entry => entry.Id, entry => entry.Source, StringComparer.Ordinal);
+        if (disabledSources.Count == 0 || !File.Exists("urls.txt"))
+            return;
+
+        var lines = await File.ReadAllLinesAsync("urls.txt", cancellationToken);
+        var changed = false;
+        for (var i = 0; i < lines.Length; i++)
+        {
+            var source = lines[i].Trim();
+            var sourceId = SourceRetryStateStore.GetSourceId(source);
+            if (source.Length == 0 || source.StartsWith("#", StringComparison.Ordinal) ||
+                !disabledSources.TryGetValue(sourceId, out var configuredSource) ||
+                !string.Equals(source, configuredSource, StringComparison.Ordinal) ||
+                !failures.TryGetValue(sourceId, out var failure))
+                continue;
+
+            lines[i] = $"# disabled by updater sourceId={sourceId} attempts={failure.AttemptCount} " +
+                $"reason={failure.FailureType}/{failure.ErrorCode} url={configuredSource}";
+            changed = true;
+        }
+
+        if (changed)
+            await WriteLinesAtomicallyAsync("urls.txt", lines, cancellationToken);
+    }
+
+    private static string Csv(string value) =>
+        $"\"{value.Replace("\"", "\"\"", StringComparison.Ordinal)}\"";
+
+    private static async Task WriteLinesAtomicallyAsync(
+        string path,
+        IEnumerable<string> lines,
+        CancellationToken cancellationToken)
+    {
+        var temporaryPath = path + ".tmp";
+        try
+        {
+            await File.WriteAllLinesAsync(
+                temporaryPath,
+                lines,
+                new System.Text.UTF8Encoding(encoderShouldEmitUTF8Identifier: false),
+                cancellationToken);
+            File.Move(temporaryPath, path, overwrite: true);
+        }
+        finally
+        {
+            if (File.Exists(temporaryPath))
+                File.Delete(temporaryPath);
+        }
     }
 }

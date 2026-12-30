@@ -38,16 +38,25 @@ public sealed record ValidationRecord(
     string? WorkerId,
     string? ErrorCategory,
     string? OriginalLink,
-    string? Name);
+    string? Name,
+    string Country = "Unknown",
+    string CountryCode = "",
+    string CountryFlag = "🌍",
+    string Address = "",
+    int Port = 0);
 
 public sealed record PipelineCheckpoint(
     int Version,
     DateTimeOffset UpdatedAtUtc,
     string PipelineRunId,
-    List<ValidationRecord> Records);
+    List<ValidationRecord> Records,
+    int SourceCount = 0,
+    int SuccessfulSourceCount = 0);
 
 public sealed record PipelineQueue(
     int Version,
     string PipelineRunId,
     int WorkerCount,
-    List<PipelineConfiguration> Configurations);
+    List<PipelineConfiguration> Configurations,
+    int SourceCount = 0,
+    int SuccessfulSourceCount = 0);

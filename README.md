@@ -30,10 +30,11 @@ dotnet run
 
 ## GitHub Actions
 
-The workflow in `.github/workflows/Update.yaml`:
+The production workflow in `.github/workflows/Validate.yaml`:
 
-- installs Xray
-- runs the updater with bounded concurrency, health-checks up to `VPN_HEALTH_CHECK_MAX_NODES` unique nodes (default 1,000,000), and uses a configurable internal budget (default 350 minutes)
+- runs Pipeline V2 on pushes to `main`, every six hours, and on manual dispatch
+- collects all unique configurations from configured feeds and bounded GitHub discovery, then validates them through a 100-worker matrix (no 100-configuration cap)
+- installs Xray and sing-box so VLESS, VMess, Trojan, Shadowsocks, Hysteria2, and TUIC are validated by their protocol runtimes
 - commits subscription outputs when at least 95% of configured sources succeed and output-quality checks pass; failed-source retry state can be committed separately
 - searches GitHub on each run; repository search works without a token, while code search requires the optional `GH_SEARCH_TOKEN` Actions secret
 - runs every six hours, after commits to `main`, or on demand through `workflow_dispatch`
@@ -48,19 +49,18 @@ Automatic publishing is enabled when these repository Actions secrets are config
 - `TELEGRAM_BOT_TOKEN` → bot token from BotFather
 - `TELEGRAM_CHAT_ID` → public channel username such as `@vpn_free_iranin`, or the numeric chat ID for a private channel
 
-Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after all configured sources are collected and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
+Add them under **GitHub repository → Settings → Secrets and variables → Actions → New repository secret**. Do not put the bot token in source files, `appsettings.json`, workflow YAML, or commit history; a private repository is not a substitute for a secret store. Add the bot to the channel as an administrator with permission to post and delete messages. Each scheduled or manually dispatched workflow run validates the nodes and synchronizes the channel: only newly healthy configs are posted in compact name-and-link batches, configs already in the channel are not reposted, and configs that fail validation in a later run are removed from their message or deleted when no configs remain in it. The previous run's summary and subscription files are replaced only after at least 95% of configured sources succeed and the healthy-node quality check passes; incomplete or unexpectedly degraded runs preserve the previous output and channel messages.
 
 To enable GitHub code search, add `GH_SEARCH_TOKEN` as an Actions secret. A token is optional: without it, repository search still discovers candidate repositories, but code search is skipped. Use a read-only token, keep it in Actions secrets, and never commit it. Discovery is bounded to recent search results, at most 15 repositories and 100 candidate files per run; discovered sources are best-effort and do not weaken the coverage gate for the manually configured sources.
 
-The updater's health-check settings can be changed under **Settings → Secrets and variables → Actions → Variables**:
+The pipeline settings can be changed under **Settings → Secrets and variables → Actions → Variables**:
 
-- `VPN_HEALTH_CHECK_MAX_NODES` → optional maximum unique nodes checked in one run (default `2147483647`, supported range `1`–`2147483647`). By default, every unique extracted config is checked; set a lower Actions variable only when you intentionally want a cap.
-- `VPN_RUN_BUDGET_MINUTES` → internal run budget (default `350`, maximum `350`).
 - `VPN_HEALTH_CONCURRENCY` → parallel health checks (default `32`, maximum `64`).
+- `VPN_PROXY_TIMEOUT_SECONDS` → proxy probe timeout (default `15`, maximum `120`).
 
-The workflow gives the job a six-hour timeout. GitHub-hosted jobs cannot be configured for eight hours; scans that cannot finish within six hours need a self-hosted runner or work split across multiple jobs/runs. If the node count exceeds the configured cap or the run budget expires, the updater reports an incomplete health scan and preserves the previous subscription.
+All collected configurations are partitioned over 100 logical workers by default. The workflow matrix allows up to 100 concurrent jobs, and each validation job has a six-hour timeout; actual concurrency depends on runner availability. Incomplete worker results fail aggregation and preserve the prior subscription outputs.
 
-All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. Normal scheduled and push-triggered runs check every unique extracted config by default. For an intentionally bounded diagnostic run, manually start `Update Subscription` with `diagnostic_sample=true` and choose `diagnostic_sample_size` (default 100). The diagnostic sample reports a bounded set of failure categories and preserves the published subscription regardless of its healthy-node ratio; commit-message prefixes do not enable diagnostic sampling. The GitHub-hosted job still has a six-hour limit, so a scan that reaches its configured run budget is reported as incomplete and preserves the previous subscription.
+All health checks run through the protocol client directly; TCP is not used as a precheck or pass/fail gate. Production runs do not apply a configuration-count limit.
 
 The workflow pins Xray to `v26.12.22` and sing-box to `v1.14.12`; update either pin only after validating the generated configs against that release. VLESS (including `nm-vless`), VMess, Trojan, and Shadowsocks use Xray. Hysteria2 (including `hy2://`), Hysteria v1, TUIC, AnyTLS, SOCKS4/4a/5, NaiveProxy (`naive+https://`), complete WireGuard/WARP links, and SSR `origin`/`plain` links use sing-box. Other SSR modes and GitHub-discovered schemes without a compatible adapter are listed in the run logs and are not published as working nodes.
 
@@ -83,16 +83,16 @@ The Telegram bot must be an administrator with permission to post and delete mes
 
 New config posts are grouped into Telegram messages below the API message-size limit to reduce per-message rate-limit delays. The state file maps each config fingerprint to its containing message, allowing the updater to retain or edit a batch when only some of its configs remain healthy.
 
-The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. Health checks include previously published nodes and newly discovered nodes first, then fill remaining capacity by config hash. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
+The displayed `Xray RTT` is the elapsed time for an HTTPS probe through the tested Xray configuration. It is not a guarantee of general VPN performance or availability for other destinations. Every unique collected configuration is health-checked in stable fingerprint order. A small number of transient source failures are recorded and retried; publishing still requires the configured source-coverage threshold and the existing healthy-node quality gate. Permanently unavailable feeds and feeds that contain no supported configs are commented out in `urls.txt` with their failure IDs for auditability.
 
 ## Notes
 
 The project is designed for automated GitHub-hosted updates and periodic validation of live VPN servers.
 
-## Pipeline V2 foundation
+## Pipeline V2 production architecture
 
-The repository also contains an opt-in, resumable Pipeline V2 implementation. The existing
-`dotnet run` behavior remains unchanged; the distributed commands are separate:
+Pipeline V2 is the only production update workflow. Running `dotnet run` locally also uses
+Pipeline V2; the distributed commands are available for orchestrated runs:
 
 ```bash
 dotnet run --configuration Release -- collect
@@ -110,36 +110,35 @@ Pipeline V2 provides:
 - gzip-compressed checkpoint shards for Git persistence, each kept below GitHub's 100 MB per-file limit;
 - processing leases that are recovered by `maintenance`;
 - isolated `worker-results/worker-NN.json` artifacts;
-- aggregation that rejects run mismatches and missing worker artifacts unless an explicit diagnostic override is set;
-- a 100-worker default GitHub Actions matrix in `.github/workflows/Validate.yaml`.
+- aggregation that rejects run mismatches, invalid worker artifacts, and missing worker results;
+- guarded output generation that preserves the last valid subscription when source coverage or healthy-node quality gates fail;
+- a 100-worker production GitHub Actions matrix in `.github/workflows/Validate.yaml`.
 
-The default worker count is 100 (`worker-01` through `worker-100`). Change it with
-`VPN_WORKER_COUNT` or the workflow's `worker_count` dispatch input; worker IDs are generated
-sequentially as `worker-01`, `worker-02`, and so on.
-GitHub Actions capacity is not assumed: configure concurrency and runner availability,
-and do not treat the workflow as a 24/7 server. GitHub-hosted jobs are event-driven and
-scheduled infrastructure with finite execution limits.
+The default worker count is 100 (`worker-01` through `worker-100`). Change only the logical
+worker count with `VPN_WORKER_COUNT` or the manual `worker_count` input; every collected
+configuration is always included. GitHub Actions is event-driven infrastructure, not a
+24/7 server, and actual parallelism depends on runner availability.
 
 The checkpoint stores validation status, latency, test timestamp, validation version,
-failure count, worker lease, and configuration fingerprints. Healthy records retain their
-links for publishing; links are omitted from non-healthy records to reduce durable state size.
+failure count, worker lease, and configuration fingerprints. The in-run checkpoint retains
+links long enough for optional Telegram publication of all tested results; non-healthy links
+are removed from compressed Git-persisted checkpoints to reduce durable state size.
 The queue is transferred as a GitHub Artifact and is not committed to Git. Compressed
 checkpoint chunks are committed instead; `PipelineCheckpointStore` reassembles them when
 loading. Intermediate artifacts expire after seven days.
 
-To run Pipeline V2, trigger **Validate Pipeline V2** manually or push the
-`feature/pipeline-v2-foundation` branch. The workflow uses the existing Xray and sing-box
-pins and creates one immutable queue artifact before starting the configured logical validation jobs.
-The aggregation job verifies all worker result structures and run identifiers before writing
-the checkpoint. Set `PIPELINE_ALLOW_INCOMPLETE=true` only for diagnostics; normal aggregation
-fails safely when a worker artifact is missing.
+The production workflow creates an immutable queue before validation. Configured sources
+are retried and recorded; collection requires at least 95% configured-source coverage.
+Missing or invalid worker results prevent aggregation, and output publication requires a
+non-empty healthy set that has not dropped below the configured healthy-node ratio.
 
-For an end-to-end CI check without connecting to VPN endpoints, trigger
+For an end-to-end orchestration check without connecting to VPN endpoints, trigger
 **Validate Pipeline V2 (Mock)**. It uses synthetic configurations and mock health checks,
-then pushes its checkpoint to a per-run `pipeline-mock-validation-*` branch.
+then pushes its checkpoint to a per-run `pipeline-mock-validation-*` branch. This verifies
+workflow orchestration, not live VPN availability.
 
-To resume only the persistence step from an already completed aggregation, manually run
-**Validate Pipeline V2** on the same feature branch and set `resume_run_id` to the failed
+To resume only checkpoint persistence after aggregation completed but its final commit failed,
+manually run **Update Subscription (Pipeline V2)** on `main` and set `resume_run_id` to that
 run ID and `resume_attempt` to the attempt containing its checkpoint artifact. This mode
 downloads the saved checkpoint and does not re-run collection or validation workers.
 

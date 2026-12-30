@@ -7,42 +7,75 @@ public sealed class PipelineAggregator
     public PipelineCheckpoint Merge(
         string pipelineRunId,
         IEnumerable<ValidationArtifact> artifacts,
-        IEnumerable<PipelineConfiguration> queueConfigurations)
+        IEnumerable<PipelineConfiguration> queueConfigurations,
+        int workerCount = 0)
     {
         var now = DateTimeOffset.UtcNow;
         var merged = new Dictionary<string, ValidationRecord>(StringComparer.Ordinal);
         var runArtifacts = artifacts.ToList();
+        var validWorkerIds = workerCount > 0
+            ? WorkerPartitioner.GenerateWorkerIds(workerCount).ToHashSet(StringComparer.Ordinal)
+            : null;
+        var configurations = queueConfigurations.ToDictionary(
+            configuration => configuration.ConfigHash,
+            StringComparer.Ordinal);
 
         foreach (var artifact in runArtifacts)
         {
+            if (artifact.Version != 1 || !artifact.Completed)
+                throw new InvalidDataException(
+                    $"Artifact worker '{artifact.WorkerId}' is incomplete or has an unsupported version.");
+            if (validWorkerIds is not null && !validWorkerIds.Contains(artifact.WorkerId))
+                throw new InvalidDataException(
+                    $"Artifact worker '{artifact.WorkerId}' is not part of this queue.");
             if (!string.Equals(artifact.PipelineRunId, pipelineRunId, StringComparison.Ordinal))
                 throw new InvalidDataException(
                     $"Artifact worker '{artifact.WorkerId}' belongs to run '{artifact.PipelineRunId}', expected '{pipelineRunId}'.");
 
             foreach (var candidate in artifact.Records)
             {
-                if (!string.Equals(candidate.Protocol, candidate.Protocol, StringComparison.Ordinal))
-                    continue;
+                if (!configurations.TryGetValue(candidate.ConfigHash, out var configuration))
+                    throw new InvalidDataException(
+                        $"Artifact worker '{artifact.WorkerId}' contains a configuration outside the immutable queue.");
+                if (!string.Equals(candidate.Protocol, configuration.Protocol, StringComparison.Ordinal))
+                    throw new InvalidDataException(
+                        $"Artifact worker '{artifact.WorkerId}' has a protocol mismatch for '{candidate.ConfigHash}'.");
+                if (workerCount > 0 &&
+                    !WorkerPartitioner.IsAssigned(candidate.ConfigHash, artifact.WorkerId, workerCount))
+                    throw new InvalidDataException(
+                        $"Artifact worker '{artifact.WorkerId}' contains a configuration assigned to another worker.");
 
-                if (!merged.TryGetValue(candidate.ConfigHash, out var existing))
+                var normalizedCandidate = candidate with
                 {
-                    merged[candidate.ConfigHash] = candidate;
+                    Protocol = configuration.Protocol,
+                    Address = configuration.Address,
+                    Port = configuration.Port,
+                    OriginalLink = configuration.OriginalLink,
+                    Name = configuration.Name,
+                    Country = configuration.Country,
+                    CountryCode = configuration.CountryCode,
+                    CountryFlag = configuration.CountryFlag
+                };
+
+                if (!merged.TryGetValue(normalizedCandidate.ConfigHash, out var existing))
+                {
+                    merged[normalizedCandidate.ConfigHash] = normalizedCandidate;
                     continue;
                 }
 
-                var candidateKey = CandidatePriority(candidate);
+                var candidateKey = CandidatePriority(normalizedCandidate);
                 var existingKey = CandidatePriority(existing);
                 if (candidateKey > existingKey ||
                     (candidateKey == existingKey &&
-                     (candidate.LastTestedAtUtc ?? DateTimeOffset.MinValue) >
+                     (normalizedCandidate.LastTestedAtUtc ?? DateTimeOffset.MinValue) >
                      (existing.LastTestedAtUtc ?? DateTimeOffset.MinValue)))
                 {
-                    merged[candidate.ConfigHash] = candidate;
+                    merged[normalizedCandidate.ConfigHash] = normalizedCandidate;
                 }
             }
         }
 
-        foreach (var configuration in queueConfigurations)
+        foreach (var configuration in configurations.Values)
         {
             if (!merged.ContainsKey(configuration.ConfigHash))
             {
@@ -58,7 +91,12 @@ public sealed class PipelineAggregator
                     null,
                     null,
                     configuration.OriginalLink,
-                    configuration.Name);
+                    configuration.Name,
+                    configuration.Country,
+                    configuration.CountryCode,
+                    configuration.CountryFlag,
+                    configuration.Address,
+                    configuration.Port);
             }
         }
 
@@ -67,9 +105,6 @@ public sealed class PipelineAggregator
             now,
             pipelineRunId,
             merged.Values
-                .Select(record => record.Status == ValidationStatus.Healthy
-                    ? record
-                    : record with { OriginalLink = null, Name = null })
                 .OrderBy(record => record.ConfigHash, StringComparer.Ordinal)
                 .ToList());
     }

@@ -118,6 +118,7 @@ jobs:
       - name: Aggregate and verify synthetic results
         env:
           VPN_PIPELINE_MOCK_CONFIG_COUNT: ${{ github.event_name == 'push' && '100' || inputs.configuration_count }}
+          VPN_PIPELINE_MOCK_VALIDATION: 'true'
         run: |
           set -euo pipefail
           dotnet run --configuration Release -- aggregate
@@ -130,7 +131,7 @@ jobs:
           git restore --worktree -- bin obj
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline-checkpoint.json
+          git add -f pipeline-checkpoint.json
           git commit -m "test: persist mock pipeline checkpoint [skip ci]"
           test_branch="pipeline-mock-validation-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git push origin "HEAD:refs/heads/${test_branch}"

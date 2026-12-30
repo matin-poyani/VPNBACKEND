@@ -97,5 +97,92 @@ public class PipelineTests
 
         Assert.Equal(ValidationStatus.Healthy, checkpoint.Records.Single().Status);
         Assert.Equal(120, checkpoint.Records.Single().LatencyMs);
+        Assert.Equal("example.com", checkpoint.Records.Single().Address);
+        Assert.Equal(443, checkpoint.Records.Single().Port);
+    }
+
+    [Fact]
+    public void Aggregator_RejectsRecordsOutsideImmutableQueue()
+    {
+        var artifact = new ValidationArtifact(
+            1,
+            "run-1",
+            "worker-01",
+            DateTimeOffset.UtcNow,
+            true,
+            new List<ValidationRecord>
+            {
+                new("unexpected", "VLESS", ValidationStatus.Healthy, 10, DateTimeOffset.UtcNow,
+                    1, 0, null, "worker-01", null, "vless://uuid@example.com:443", null)
+            });
+
+        Assert.Throws<InvalidDataException>(() => new PipelineAggregator().Merge(
+            "run-1",
+            new[] { artifact },
+            new[]
+            {
+                new PipelineConfiguration(
+                    "expected", "VLESS", "example.com", 443, "vless://uuid@example.com:443")
+            }));
+    }
+
+    [Fact]
+    public void Aggregator_RetainsUnhealthyLinksUntilOptionalPublication()
+    {
+        var config = new PipelineConfiguration(
+            "hash", "VLESS", "example.com", 443, "vless://uuid@example.com:443", "original");
+        var record = new ValidationRecord(
+            config.ConfigHash, config.Protocol, ValidationStatus.Unhealthy, null,
+            DateTimeOffset.UtcNow, 1, 1, null, "worker-01", null,
+            config.OriginalLink, config.Name);
+        var artifact = new ValidationArtifact(
+            1, "run-1", "worker-01", DateTimeOffset.UtcNow, true, new List<ValidationRecord> { record });
+
+        var checkpoint = new PipelineAggregator().Merge(
+            "run-1",
+            new[] { artifact },
+            new[] { config });
+
+        Assert.Equal(config.OriginalLink, checkpoint.Records.Single().OriginalLink);
+        Assert.Equal(config.Name, checkpoint.Records.Single().Name);
+    }
+
+    [Fact]
+    public async Task OutputWriter_PreservesExistingFilesWhenNoConfigurationsAreHealthy()
+    {
+        var originalDirectory = Environment.CurrentDirectory;
+        var directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(directory);
+        try
+        {
+            Environment.CurrentDirectory = directory;
+            const string priorSubscription = "prior-subscription";
+            const string priorServers = "prior-servers";
+            await File.WriteAllTextAsync("my-sub.txt", priorSubscription);
+            await File.WriteAllTextAsync("valid-servers.txt", priorServers);
+            var checkpoint = new PipelineCheckpoint(
+                1,
+                DateTimeOffset.UtcNow,
+                "run-1",
+                new List<ValidationRecord>
+                {
+                    new("hash", "VLESS", ValidationStatus.Unhealthy, null, DateTimeOffset.UtcNow,
+                        1, 1, null, "worker-01", null, null, null)
+                });
+
+            var result = await new PipelineOutputWriter().PrepareAndWriteAsync(
+                checkpoint,
+                new UpdaterOptions(),
+                CancellationToken.None);
+
+            Assert.False(result.Publishable);
+            Assert.Equal(priorSubscription, await File.ReadAllTextAsync("my-sub.txt"));
+            Assert.Equal(priorServers, await File.ReadAllTextAsync("valid-servers.txt"));
+        }
+        finally
+        {
+            Environment.CurrentDirectory = originalDirectory;
+            Directory.Delete(directory, recursive: true);
+        }
     }
 }
