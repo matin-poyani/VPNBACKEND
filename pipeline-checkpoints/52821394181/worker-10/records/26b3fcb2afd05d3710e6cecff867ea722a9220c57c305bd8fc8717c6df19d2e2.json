@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "26b3fcb2afd05d3710e6cecff867ea722a9220c57c305bd8fc8717c6df19d2e2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:19:58.0228721+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://825f7530-9a27-42da-9007-5491cc4a3c6e@146.75.57.111:443?allowInsecure=0\u0026alpn=h2\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026fp=firefox\u0026host=taco-de3.global.ssl.fastly.net\u0026insecure=0\u0026mode=auto\u0026path=%2F\u0026pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026security=tls\u0026sni=cdn.akamai.steamstatic.com\u0026type=xhttp#https%3A%2F%2Ft.me%2Fallproconf",
+    "name": "https://t.me/allproconf",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.75.57.111",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:19:57.8853197+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:19:58.0229201+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
