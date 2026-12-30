@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0eba955ff67b31da0db5a26422b5ef8ebb5b3fe02bffe254b69338b38b558e98",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:27:09.8185893+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e725656d-7b0f-4b2d-b1a0-88f88e9c2f1d@ru1lab.lni2.edge-connect.uk:443?encryption=none\u0026type=grpc\u0026serviceName=ge2v6-edge-api\u0026mode=gun\u0026authority=ru1lab.lni2.edge-connect.uk\u0026security=tls\u0026sni=ru1lab.lni2.edge-connect.uk\u0026fp=hellofirefox_120\u0026alpn=h2#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20VLESS-grpc%20%7C%20src%3Atg-ffreecoffee",
+    "name": "[\uD83C\uDDE9\uD83C\uDDEA DE] VLESS-grpc | src:tg-ffreecoffee",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru1lab.lni2.edge-connect.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:27:09.0319503+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:27:09.9392845+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
