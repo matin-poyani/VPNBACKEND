@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2cd6f7f4044b59dcb69d61ec1f92d08b60c07abca36357dbbdc0b78617cc0362",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:37:03.6568619+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://NQ26071394@funky-opossum.rooster465.autos:443?security=tls\u0026insecure=0\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026sni=funky-opossum.rooster465.autos#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-cd1827dedc",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-cd1827dedc",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "funky-opossum.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:37:02.4108418+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:37:03.6569448+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
