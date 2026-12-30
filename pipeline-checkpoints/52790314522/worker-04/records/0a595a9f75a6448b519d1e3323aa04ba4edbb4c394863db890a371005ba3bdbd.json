@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0a595a9f75a6448b519d1e3323aa04ba4edbb4c394863db890a371005ba3bdbd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:54:23.1369839+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6dcb725e-947e-4bbe-bb35-903374d57179@rm-us-04.409648.xyz:37735?sni=d1--ov-gotcha07.bilivideo.com\u0026flow=xtls-rprx-vision-udp443\u0026fp=qq\u0026security=tls#4Kian-d80b652a3c",
+    "name": "4Kian-d80b652a3c",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rm-us-04.409648.xyz",
+    "port": 37735,
+    "firstSeenAtUtc": "2026-12-30T17:54:20.494522+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:54:23.2745869+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
