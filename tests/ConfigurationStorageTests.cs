@@ -319,6 +319,56 @@ public sealed class ConfigurationStorageTests
         }
     }
 
+    [Fact]
+    public async Task SynchronizeOutputs_RetainsBoundedValidationHistoryAcrossRuns()
+    {
+        var previousDirectory = Environment.CurrentDirectory;
+        var directory = CreateTemporaryDirectory();
+        try
+        {
+            Environment.CurrentDirectory = directory;
+            var storage = CreateStorage(directory);
+            var healthy = CreateHealthyRecord(
+                "vless://history@server.example:443?encryption=none#history",
+                40);
+
+            await storage.SynchronizeOutputsAsync(
+                new PipelineCheckpoint(1, DateTimeOffset.UtcNow, "history-1", [healthy]));
+            await storage.SynchronizeOutputsAsync(
+                new PipelineCheckpoint(
+                    1,
+                    DateTimeOffset.UtcNow,
+                    "history-2",
+                    [healthy with
+                    {
+                        Status = ValidationStatus.Unhealthy,
+                        LatencyMs = null,
+                        FailureCount = 1,
+                        LastTestedAtUtc = DateTimeOffset.UtcNow
+                    }]));
+            await storage.SynchronizeOutputsAsync(
+                new PipelineCheckpoint(1, DateTimeOffset.UtcNow, "history-3", [healthy]));
+            await storage.SynchronizeOutputsAsync(
+                new PipelineCheckpoint(1, DateTimeOffset.UtcNow, "history-3", [healthy]));
+
+            var stored = (await ReadCatalogAsync(directory)).Records.Single();
+            Assert.Equal(
+                new[]
+                {
+                    ValidationStatus.Healthy,
+                    ValidationStatus.Unhealthy,
+                    ValidationStatus.Healthy
+                },
+                stored.ValidationHistory.Select(sample => sample.Status));
+            Assert.Equal("history-3", stored.LastSeenPipelineRunId);
+        }
+        finally
+        {
+            Environment.CurrentDirectory = previousDirectory;
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
     private static List<string> CreateSupportedLinks()
     {
         var vmessJson = JsonSerializer.Serialize(new

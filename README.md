@@ -167,6 +167,26 @@ are retried and recorded; collection requires at least 95% configured-source cov
 Missing or invalid worker results prevent aggregation, and output publication requires a
 non-empty healthy set that has not dropped below the configured healthy-node ratio.
 
+### Scaling characteristics and current boundaries
+
+Worker checkpoint writes and resume lookups use the fingerprint-derived record path
+directly; saving one result no longer reloads every earlier result for that worker.
+Validation also avoids keeping a second in-memory dictionary of all prior worker results.
+When a worker is marked complete, its expected records are checked one at a time against
+the durable files. Android catalog files are written line-by-line, and fast-start/chunk
+sizes are positive configurable values rather than hard-coded catalog ceilings.
+
+These changes reduce repeated checkpoint I/O and avoid buffering rendered subscription
+files as one large string. They do **not** yet make the entire application memory-bounded:
+source collection still retains the deduplicated queue in memory, `pipeline-queue.json`
+and the authoritative `configurations.json` catalog are whole-document JSON, worker
+artifacts and final aggregation materialize records, and Android ranking currently
+materializes eligible candidates and manifest IDs. Consequently, the current code has
+no explicit total-configuration rejection threshold, but millions-scale throughput and
+memory use have not been established. A persistent indexed queue/catalog and streaming
+collection, aggregation, and Android ranking remain necessary before claiming that
+datasets larger than available RAM are supported.
+
 For an end-to-end orchestration check without connecting to VPN endpoints, trigger
 **Validate Pipeline V2 (Mock)**. It uses synthetic configurations and mock health checks,
 then pushes its checkpoint to a per-run `pipeline-mock-validation-*` branch. This verifies
@@ -256,6 +276,112 @@ For example, `storage__maximumConfigurationsPerProtocol__vless=1500` changes the
 VLESS file limit. Limits accept values from 0 through 1,000,000; duplicate removal
 is mandatory, so disabling it is rejected. Configure output paths together so the
 master, protocol files, and metadata remain on persistent storage.
+
+## MATIN VPN Android catalog
+
+After a complete worker aggregation passes the existing source-coverage and healthy-node
+gates, Pipeline V2 publishes an additional catalog under `subscriptions/android/`.
+It does not replace or change the format of `my-sub.txt`, `serversvalid.txt`,
+`valid-servers.txt`, the master subscription, or protocol subscription files.
+
+| Path | Content |
+| --- | --- |
+| `subscriptions/android/manifest.json` | Versioned manifest, actual counts, engine mapping, checksums, protocol counts, and stable IDs aligned with each file's lines. |
+| `subscriptions/android/fast-start.txt` | Up to 300 prioritized raw links; this is a bootstrap subset, not the complete catalog. |
+| `subscriptions/android/chunks/chunk-NNNN.txt` | The complete catalog, in stable fingerprint order, with each eligible configuration appearing in exactly one chunk. |
+
+The default chunk size is 150. Chunks use the configured size, except for the final
+chunk, which may be smaller. The number of chunks grows dynamically with the catalog;
+there is no configured catalog-count ceiling. No per-protocol storage-file
+limit is applied to this catalog.
+
+The initial manifest contract uses `schemaVersion: 1` and the exact `supportedProtocols`
+and `engineRequirements` lists below. `configurationIds` on `fastStart` and each chunk
+are backward-compatible optional fields: each ID is the lowercase SHA-256 configuration
+fingerprint for the link at the same zero-based line position. `protocolCounts` reports
+the actual count for each supported protocol, including zero when no eligible result
+exists for that protocol in the catalog.
+
+```json
+{
+  "schemaVersion": 1,
+  "catalogVersion": "content-version",
+  "generatedAt": "ISO-8601 timestamp",
+  "totalConfigurations": 0,
+  "supportedProtocols": [
+    "vless", "vmess", "trojan", "shadowsocks", "hysteria2", "tuic"
+  ],
+  "engineRequirements": {
+    "xray": ["vless", "vmess", "trojan", "shadowsocks"],
+    "sing-box": ["hysteria2", "tuic"]
+  },
+  "fastStart": {
+    "path": "fast-start.txt",
+    "count": 0,
+    "sha256": "",
+    "configurationIds": []
+  },
+  "chunks": [
+    {
+      "id": "chunk-0001",
+      "path": "chunks/chunk-0001.txt",
+      "count": 0,
+      "sha256": "",
+      "configurationIds": []
+    }
+  ],
+  "protocolCounts": {
+    "vless": 0,
+    "vmess": 0,
+    "trojan": 0,
+    "shadowsocks": 0,
+    "hysteria2": 0,
+    "tuic": 0
+  }
+}
+```
+
+Every text file contains one raw configuration URI per line. A client should fetch the
+manifest first, verify each downloaded file's SHA-256 over its exact UTF-8 bytes, and
+associate line `i` with `configurationIds[i]`. The ID is the backend's existing stable
+configuration fingerprint; chunk IDs and line order are deterministic for the same
+catalog. `catalogVersion` is a SHA-256 content version derived from the file paths and
+checksums, so it does not change when only `generatedAt` changes.
+
+The fast-start ranking considers only successfully runtime-validated, durably stored
+configurations. It uses the backend's measured VPN RTT, up to five persisted validation
+samples, failures in the last seven days, supported engine mapping, last successful
+validation time, and the fingerprint as a deterministic tie-breaker. It seeds the
+fast-start set with the best available entry for each supported protocol before filling
+the remaining slots by rank. Legacy-imported links are not treated as validated; they
+become eligible only after a real backend validation. Client-side network checks remain
+necessary because backend measurements are only an initial priority signal.
+Automated catalog-size tests use synthetic configurations and verify generation only;
+they are not live connectivity tests.
+
+Publication writes and verifies all staged files, including counts, protocol coverage,
+IDs, and checksums, then writes the manifest last. The complete directory is swapped
+with a recoverable backup; an interrupted swap restores the prior valid catalog on the
+next run. The aggregator invokes this only after all worker partitions have been
+verified. Existing subscription files remain the compatibility surface if the Android
+catalog cannot be generated.
+
+The production download URLs are:
+
+- `https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/main/subscriptions/android/manifest.json`
+- `https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/main/subscriptions/android/fast-start.txt`
+- Chunk paths are relative to the manifest directory, for example
+  `https://raw.githubusercontent.com/matin-poyani/VPNBACKEND/main/subscriptions/android/chunks/chunk-0001.txt`.
+
+MATIN VPN integration should treat `fast-start.txt` as an early subset and continue
+fetching chunks for the complete catalog; the same configuration intentionally appears
+in fast-start and in exactly one chunk. Select Xray for VLESS/VMess/Trojan/Shadowsocks
+and sing-box for Hysteria2/TUIC, verify checksums before importing, and test connectivity
+from the user's network independently. `VPN_ANDROID_CATALOG_FAST_START_COUNT` changes
+the fast-start maximum (default `300`, must be positive); `VPN_ANDROID_CATALOG_CHUNK_SIZE`
+changes the chunk size (default `150`, must be positive). Both settings are resource
+trade-offs rather than limits on the total catalog size. The output directory
+can be changed with `androidCatalog:outputDirectory` in `appsettings.json`.
 
 ## Optional Android probe-report API
 

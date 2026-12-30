@@ -68,6 +68,34 @@ public class WorkerCheckpointTests
     }
 
     [Fact]
+    public async Task PersistRecord_DoesNotScanUnrelatedCheckpointFiles()
+    {
+        var directory = CreateTemporaryDirectory();
+        try
+        {
+            var store = new WorkerCheckpointStore(directory);
+            var recordsDirectory = Path.Combine(
+                directory, "run-1", "worker-01", "records");
+            Directory.CreateDirectory(recordsDirectory);
+            await File.WriteAllTextAsync(
+                Path.Combine(recordsDirectory, $"{new string('a', 64)}.json"),
+                "{ invalid json");
+
+            var record = CreateRecord(
+                "vless://id@example.com:443?encryption=none#node",
+                ValidationStatus.Healthy);
+
+            Assert.True(await store.PersistRecordAsync("run-1", "worker-01", record));
+            Assert.True(File.Exists(store.GetRecordPath(
+                "run-1", "worker-01", record.ConfigHash)));
+        }
+        finally
+        {
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
+    [Fact]
     public async Task PersistRecord_SerializesConcurrentWritesAndDeduplicatesFingerprints()
     {
         var directory = CreateTemporaryDirectory();

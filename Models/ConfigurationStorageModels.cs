@@ -24,7 +24,15 @@ public sealed record StoredConfiguration(
     string? LastSeenPipelineRunId,
     bool IsCurrent,
     bool IsLegacyImport,
-    string? RejectionReason);
+    string? RejectionReason)
+{
+    public List<ConfigurationValidationSample> ValidationHistory { get; init; } = [];
+}
+
+public sealed record ConfigurationValidationSample(
+    DateTimeOffset ValidatedAtUtc,
+    ValidationStatus Status,
+    long? LatencyMs);
 
 public sealed record ConfigurationCatalog(
     int Version,

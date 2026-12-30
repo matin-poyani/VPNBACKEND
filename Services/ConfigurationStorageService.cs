@@ -9,6 +9,7 @@ namespace WeaveNode.Services;
 public sealed class ConfigurationStorageService
 {
     private const int StorageVersion = 1;
+    private const int MaximumValidationHistorySamples = 5;
     private static readonly ConcurrentDictionary<string, SemaphoreSlim> Gates =
         new(StringComparer.OrdinalIgnoreCase);
     private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
@@ -53,6 +54,14 @@ public sealed class ConfigurationStorageService
         string workerId,
         CancellationToken cancellationToken = default) =>
         _workerCheckpointStore.LoadRecordsAsync(pipelineRunId, workerId, cancellationToken);
+
+    public Task<ValidationRecord?> LoadWorkerRecordAsync(
+        string pipelineRunId,
+        string workerId,
+        string fingerprint,
+        CancellationToken cancellationToken = default) =>
+        _workerCheckpointStore.LoadRecordAsync(
+            pipelineRunId, workerId, fingerprint, cancellationToken);
 
     public Task<bool> PersistValidatedConfigurationAsync(
         string pipelineRunId,
@@ -146,6 +155,23 @@ public sealed class ConfigurationStorageService
         await using var stream = File.OpenRead(_statisticsPath);
         return await JsonSerializer.DeserializeAsync<ProtocolStorageStatistics>(
             stream, JsonOptions, cancellationToken);
+    }
+
+    public async Task<ConfigurationCatalog> LoadCatalogAsync(
+        CancellationToken cancellationToken = default)
+    {
+        await _gate.WaitAsync(cancellationToken);
+        try
+        {
+            await RecoverPendingTransactionCoreAsync(cancellationToken);
+            return File.Exists(_catalogPath)
+                ? await ReadCatalogAsync(_catalogPath, cancellationToken)
+                : await LoadOrImportCatalogAsync(cancellationToken);
+        }
+        finally
+        {
+            _gate.Release();
+        }
     }
 
     private async Task<ConfigurationCatalog> LoadOrImportCatalogAsync(
@@ -305,15 +331,13 @@ public sealed class ConfigurationStorageService
             {
                 if (records.TryGetValue(record.ConfigHash, out var invalidExisting))
                 {
-                    records[record.ConfigHash] = invalidExisting with
-                    {
-                        Status = record.Status,
-                        LastValidatedAtUtc = record.LastTestedAtUtc,
-                        LastSeenPipelineRunId = checkpoint.PipelineRunId,
-                        IsCurrent = true,
-                        IsLegacyImport = false,
-                        RejectionReason = "invalid-configuration"
-                    };
+                    records[record.ConfigHash] = FromValidationRecord(
+                        record,
+                        "unsupported",
+                        checkpoint.PipelineRunId,
+                        invalidExisting.FirstSeenAtUtc,
+                        "invalid-configuration",
+                        invalidExisting);
                 }
                 else
                 {
@@ -328,7 +352,8 @@ public sealed class ConfigurationStorageService
                 continue;
             }
 
-            var firstSeen = records.TryGetValue(record.ConfigHash, out var prior)
+            records.TryGetValue(record.ConfigHash, out var prior);
+            var firstSeen = prior is not null
                 ? prior.FirstSeenAtUtc
                 : record.FirstSeenAtUtc ?? record.LastTestedAtUtc ?? DateTimeOffset.UtcNow;
             records[record.ConfigHash] = FromValidationRecord(
@@ -336,7 +361,8 @@ public sealed class ConfigurationStorageService
                 protocol,
                 checkpoint.PipelineRunId,
                 firstSeen,
-                rejectionReason: null);
+                rejectionReason: null,
+                prior);
         }
 
         return catalog with
@@ -355,8 +381,24 @@ public sealed class ConfigurationStorageService
         string protocol,
         string pipelineRunId,
         DateTimeOffset firstSeenAtUtc,
-        string? rejectionReason)
+        string? rejectionReason,
+        StoredConfiguration? prior = null)
     {
+        var validationHistory = prior?.ValidationHistory ?? [];
+        if (record.LastTestedAtUtc is { } validatedAt &&
+            record.Status is not (ValidationStatus.Pending or ValidationStatus.Processing or
+                ValidationStatus.RetryPending) &&
+            !string.Equals(prior?.LastSeenPipelineRunId, pipelineRunId, StringComparison.Ordinal))
+        {
+            validationHistory = validationHistory
+                .Append(new ConfigurationValidationSample(
+                    validatedAt,
+                    record.Status,
+                    record.LatencyMs))
+                .TakeLast(MaximumValidationHistorySamples)
+                .ToList();
+        }
+
         return new StoredConfiguration(
             record.ConfigHash.ToLowerInvariant(),
             protocol,
@@ -379,7 +421,10 @@ public sealed class ConfigurationStorageService
             pipelineRunId,
             true,
             false,
-            rejectionReason);
+            rejectionReason)
+        {
+            ValidationHistory = validationHistory
+        };
     }
 
     private async Task CommitCatalogAndOutputsAsync(

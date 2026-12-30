@@ -65,6 +65,28 @@ public sealed class WorkerCheckpointStore
         }
     }
 
+    public async Task<ValidationRecord?> LoadRecordAsync(
+        string pipelineRunId,
+        string workerId,
+        string configHash,
+        CancellationToken cancellationToken = default)
+    {
+        ValidateIdentifier(pipelineRunId, nameof(pipelineRunId));
+        ValidateIdentifier(workerId, nameof(workerId));
+        ValidateConfigHash(configHash);
+
+        await _gate.WaitAsync(cancellationToken);
+        try
+        {
+            return await ReadRecordCoreAsync(
+                pipelineRunId, workerId, configHash, cancellationToken);
+        }
+        finally
+        {
+            _gate.Release();
+        }
+    }
+
     public async Task<bool> PersistRecordAsync(
         string pipelineRunId,
         string workerId,
@@ -78,8 +100,14 @@ public sealed class WorkerCheckpointStore
         await _gate.WaitAsync(cancellationToken);
         try
         {
-            var records = await LoadRecordsCoreAsync(pipelineRunId, workerId, cancellationToken);
-            if (records.TryGetValue(record.ConfigHash, out var existing) && !retryExisting)
+            var recordPath = GetRecordPath(
+                pipelineRunId, workerId, record.ConfigHash.ToLowerInvariant());
+            await RecoverTemporaryRecordAsync(
+                recordPath + ".tmp", pipelineRunId, workerId, cancellationToken);
+            var existing = await ReadRecordCoreAsync(
+                pipelineRunId, workerId, record.ConfigHash, cancellationToken);
+
+            if (existing is not null && !retryExisting)
                 return false;
 
             var now = DateTimeOffset.UtcNow;
@@ -138,16 +166,27 @@ public sealed class WorkerCheckpointStore
         {
             if (completed)
             {
-                var records = await LoadRecordsCoreAsync(pipelineRunId, workerId, cancellationToken);
-                var actual = records.Keys.ToHashSet(StringComparer.Ordinal);
-                if (!actual.SetEquals(expected) ||
-                    records.Values.Any(record =>
-                        record.PersistenceStatus != ValidationPersistenceStatus.Persisted ||
-                        record.Status is ValidationStatus.Pending or ValidationStatus.Processing or
-                            ValidationStatus.RetryPending))
-                {
+                var recordsDirectory = Path.Combine(
+                    _rootDirectory, pipelineRunId, workerId, "records");
+                await RecoverTemporaryRecordsAsync(
+                    recordsDirectory, pipelineRunId, workerId, cancellationToken);
+                var actualCount = Directory.Exists(recordsDirectory)
+                    ? Directory.EnumerateFiles(recordsDirectory, "*.json").LongCount()
+                    : 0;
+                if (actualCount != expected.Count)
                     throw new InvalidDataException(
                         $"Worker '{workerId}' cannot be marked complete: its durable results do not cover the immutable queue.");
+
+                foreach (var hash in expected)
+                {
+                    var record = await ReadRecordCoreAsync(
+                        pipelineRunId, workerId, hash, cancellationToken);
+                    if (record is null ||
+                        record.PersistenceStatus != ValidationPersistenceStatus.Persisted ||
+                        record.Status is ValidationStatus.Pending or ValidationStatus.Processing or
+                            ValidationStatus.RetryPending)
+                        throw new InvalidDataException(
+                            $"Worker '{workerId}' cannot be marked complete: its durable results do not cover the immutable queue.");
                 }
             }
 
@@ -212,26 +251,46 @@ public sealed class WorkerCheckpointStore
         await RecoverTemporaryRecordsAsync(
             recordsDirectory, pipelineRunId, workerId, cancellationToken);
         var records = new Dictionary<string, ValidationRecord>(StringComparer.Ordinal);
-        foreach (var path in Directory.GetFiles(recordsDirectory, "*.json")
-                     .OrderBy(path => path, StringComparer.Ordinal))
+        foreach (var path in Directory.EnumerateFiles(recordsDirectory, "*.json"))
         {
-            var envelope = await ReadJsonWithRecoveryAsync<WorkerCheckpointRecord>(
-                path, cancellationToken);
-            if (envelope is null)
-                continue;
-            if (envelope.Version != 1 ||
-                !string.Equals(envelope.PipelineRunId, pipelineRunId, StringComparison.Ordinal) ||
-                !string.Equals(envelope.WorkerId, workerId, StringComparison.Ordinal))
-                throw new InvalidDataException($"Worker checkpoint record '{path}' has an invalid identity.");
-            ValidateRecord(pipelineRunId, workerId, envelope.Record);
-            var hash = envelope.Record.ConfigHash.ToLowerInvariant();
-            if (!string.Equals(Path.GetFileNameWithoutExtension(path), hash, StringComparison.Ordinal))
-                throw new InvalidDataException($"Worker checkpoint record '{path}' has a fingerprint mismatch.");
-            if (!records.TryAdd(hash, envelope.Record))
+            var hash = Path.GetFileNameWithoutExtension(path);
+            var record = await ReadRecordCoreAsync(
+                pipelineRunId, workerId, hash, cancellationToken)
+                ?? throw new InvalidDataException(
+                    $"Worker checkpoint record '{path}' disappeared while it was being read.");
+            if (!records.TryAdd(record.ConfigHash.ToLowerInvariant(), record))
                 throw new InvalidDataException($"Worker checkpoint contains duplicate fingerprint '{hash}'.");
         }
 
         return records;
+    }
+
+    private async Task<ValidationRecord?> ReadRecordCoreAsync(
+        string pipelineRunId,
+        string workerId,
+        string configHash,
+        CancellationToken cancellationToken)
+    {
+        var recordPath = GetRecordPath(pipelineRunId, workerId, configHash);
+        if (!File.Exists(recordPath))
+            return null;
+
+        var envelope = await ReadJsonAsync<WorkerCheckpointRecord>(
+            recordPath, cancellationToken);
+        if (envelope is null ||
+            envelope.Version != 1 ||
+            !string.Equals(envelope.PipelineRunId, pipelineRunId, StringComparison.Ordinal) ||
+            !string.Equals(envelope.WorkerId, workerId, StringComparison.Ordinal))
+            throw new InvalidDataException(
+                $"Worker checkpoint record '{recordPath}' has an invalid identity.");
+        ValidateRecord(pipelineRunId, workerId, envelope.Record);
+        if (!string.Equals(
+                Path.GetFileNameWithoutExtension(recordPath),
+                envelope.Record.ConfigHash,
+                StringComparison.OrdinalIgnoreCase))
+            throw new InvalidDataException(
+                $"Worker checkpoint record '{recordPath}' has a fingerprint mismatch.");
+        return envelope.Record;
     }
 
     private async Task RecoverTemporaryRecordsAsync(
@@ -240,58 +299,80 @@ public sealed class WorkerCheckpointStore
         string workerId,
         CancellationToken cancellationToken)
     {
+        if (!Directory.Exists(recordsDirectory))
+            return;
+
         foreach (var temporaryPath in Directory.GetFiles(recordsDirectory, "*.json.tmp"))
         {
-            cancellationToken.ThrowIfCancellationRequested();
-            var destinationPath = temporaryPath[..^4];
-            try
-            {
-                var temporary = await ReadJsonAsync<WorkerCheckpointRecord>(
-                    temporaryPath, cancellationToken);
-                if (temporary is null || temporary.Version != 1)
-                    throw new InvalidDataException("Temporary checkpoint record is empty or invalid.");
-                if (!string.Equals(temporary.PipelineRunId, pipelineRunId, StringComparison.Ordinal) ||
-                    !string.Equals(temporary.WorkerId, workerId, StringComparison.Ordinal))
-                    throw new InvalidDataException("Temporary checkpoint identity does not match its directory.");
-                ValidateRecord(pipelineRunId, workerId, temporary.Record);
+            await RecoverTemporaryRecordAsync(
+                temporaryPath, pipelineRunId, workerId, cancellationToken);
+        }
+    }
 
-                WorkerCheckpointRecord? existing = null;
-                if (File.Exists(destinationPath))
-                {
-                    try
-                    {
-                        existing = await ReadJsonAsync<WorkerCheckpointRecord>(
-                            destinationPath, cancellationToken);
-                    }
-                    catch (JsonException)
-                    {
-                        Console.WriteLine(
-                            $"[Checkpoint Recovery] Existing record '{Path.GetFileName(destinationPath)}' is corrupt; trying its temporary replacement.");
-                    }
-                }
-                var temporaryTime = temporary.Record.LastTestedAtUtc ?? DateTimeOffset.MinValue;
-                var existingTime = existing?.Record.LastTestedAtUtc ?? DateTimeOffset.MinValue;
-                if (existing is null || temporaryTime > existingTime)
-                {
-                    File.Move(temporaryPath, destinationPath, overwrite: true);
-                    Console.WriteLine(
-                        $"[Checkpoint Recovery] Recovered interrupted record {temporary.Record.ConfigHash}.");
-                }
-                else
-                {
-                    File.Delete(temporaryPath);
-                }
-            }
-            catch (Exception ex) when (ex is JsonException or InvalidDataException or IOException)
+    private async Task RecoverTemporaryRecordAsync(
+        string temporaryPath,
+        string pipelineRunId,
+        string workerId,
+        CancellationToken cancellationToken)
+    {
+        if (!File.Exists(temporaryPath))
+            return;
+
+        cancellationToken.ThrowIfCancellationRequested();
+        var destinationPath = temporaryPath[..^4];
+        try
+        {
+            var temporary = await ReadJsonAsync<WorkerCheckpointRecord>(
+                temporaryPath, cancellationToken);
+            if (temporary is null || temporary.Version != 1)
+                throw new InvalidDataException("Temporary checkpoint record is empty or invalid.");
+            if (!string.Equals(temporary.PipelineRunId, pipelineRunId, StringComparison.Ordinal) ||
+                !string.Equals(temporary.WorkerId, workerId, StringComparison.Ordinal))
+                throw new InvalidDataException("Temporary checkpoint identity does not match its directory.");
+            ValidateRecord(pipelineRunId, workerId, temporary.Record);
+            if (!string.Equals(
+                    Path.GetFileNameWithoutExtension(destinationPath),
+                    temporary.Record.ConfigHash,
+                    StringComparison.OrdinalIgnoreCase))
+                throw new InvalidDataException("Temporary checkpoint fingerprint does not match its filename.");
+
+            WorkerCheckpointRecord? existing = null;
+            if (File.Exists(destinationPath))
             {
-                Console.WriteLine(
-                    $"[Checkpoint Recovery] Ignoring incomplete temporary record '{Path.GetFileName(temporaryPath)}': {ex.GetType().Name}.");
-                if (File.Exists(destinationPath))
-                    File.Delete(temporaryPath);
-                else
-                    throw new InvalidDataException(
-                        $"Could not recover worker checkpoint '{temporaryPath}'.", ex);
+                try
+                {
+                    existing = await ReadJsonAsync<WorkerCheckpointRecord>(
+                        destinationPath, cancellationToken);
+                }
+                catch (JsonException)
+                {
+                    Console.WriteLine(
+                        $"[Checkpoint Recovery] Existing record '{Path.GetFileName(destinationPath)}' is corrupt; trying its temporary replacement.");
+                }
             }
+
+            var temporaryTime = temporary.Record.LastTestedAtUtc ?? DateTimeOffset.MinValue;
+            var existingTime = existing?.Record.LastTestedAtUtc ?? DateTimeOffset.MinValue;
+            if (existing is null || temporaryTime > existingTime)
+            {
+                File.Move(temporaryPath, destinationPath, overwrite: true);
+                Console.WriteLine(
+                    $"[Checkpoint Recovery] Recovered interrupted record {temporary.Record.ConfigHash}.");
+            }
+            else
+            {
+                File.Delete(temporaryPath);
+            }
+        }
+        catch (Exception ex) when (ex is JsonException or InvalidDataException or IOException)
+        {
+            Console.WriteLine(
+                $"[Checkpoint Recovery] Ignoring incomplete temporary record '{Path.GetFileName(temporaryPath)}': {ex.GetType().Name}.");
+            if (File.Exists(destinationPath))
+                File.Delete(temporaryPath);
+            else
+                throw new InvalidDataException(
+                    $"Could not recover worker checkpoint '{temporaryPath}'.", ex);
         }
     }
 

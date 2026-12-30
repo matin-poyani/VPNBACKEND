@@ -205,13 +205,7 @@ public sealed class ConfigurationPipelineCommands
 
         var queue = await new PipelineQueueStore().LoadAsync(cancellationToken);
         var workerCount = queue.WorkerCount;
-        var assigned = queue.Configurations
-            .Where(configuration =>
-                WorkerPartitioner.IsAssigned(configuration.ConfigHash, workerId, workerCount))
-            .ToList();
         var storage = new ConfigurationStorageService();
-        var priorRecords = await storage.LoadWorkerRecordsAsync(
-            queue.PipelineRunId, workerId, cancellationToken);
         var gitCheckpointPublisher = GitCheckpointPublisher.CreateFromEnvironment();
         if (gitCheckpointPublisher is null)
         {
@@ -219,10 +213,13 @@ public sealed class ConfigurationPipelineCommands
                 "[Pipeline Validate] Git checkpoint branch is not configured; results will be saved locally.");
         }
 
-        var expectedHashes = assigned
+        var expectedHashes = queue.Configurations
+            .Where(configuration =>
+                WorkerPartitioner.IsAssigned(configuration.ConfigHash, workerId, workerCount))
             .Select(configuration => configuration.ConfigHash)
             .OrderBy(hash => hash, StringComparer.Ordinal)
             .ToList();
+        var assignedCount = expectedHashes.Count;
         await storage.SaveWorkerManifestAsync(
             queue.PipelineRunId,
             workerId,
@@ -256,13 +253,11 @@ public sealed class ConfigurationPipelineCommands
                 runtimeOnly: true);
 
         var leaseMinutes = ReadInt("VPN_WORKER_LEASE_MINUTES", 30, 1, 360);
-        var records = new ConcurrentDictionary<string, ValidationRecord>(
-            priorRecords.ToDictionary(pair => pair.Key, pair => pair.Value, StringComparer.Ordinal),
-            StringComparer.Ordinal);
         var completed = 0;
 
         await Parallel.ForEachAsync(
-            assigned,
+            queue.Configurations.Where(configuration =>
+                WorkerPartitioner.IsAssigned(configuration.ConfigHash, workerId, workerCount)),
             new ParallelOptions
             {
                 MaxDegreeOfParallelism = healthConcurrency,
@@ -270,14 +265,16 @@ public sealed class ConfigurationPipelineCommands
             },
             async (configuration, token) =>
             {
-                if (records.TryGetValue(configuration.ConfigHash, out var prior) &&
+                var prior = await storage.LoadWorkerRecordAsync(
+                    queue.PipelineRunId, workerId, configuration.ConfigHash, token);
+                if (prior is not null &&
                     prior.Status == ValidationStatus.Healthy &&
                     prior.PersistenceStatus == ValidationPersistenceStatus.Persisted)
                 {
                     var skippedCount = Interlocked.Increment(ref completed);
-                    if (skippedCount % 10 == 0 || skippedCount == assigned.Count)
+                    if (skippedCount % 10 == 0 || skippedCount == assignedCount)
                         Console.WriteLine(
-                            $"[Pipeline Validate] {workerId}: {skippedCount}/{assigned.Count} " +
+                            $"[Pipeline Validate] {workerId}: {skippedCount}/{assignedCount} " +
                             "(restored from checkpoint)");
                     return;
                 }
@@ -339,19 +336,6 @@ public sealed class ConfigurationPipelineCommands
                         $"result={resultStatus}; retry={result.FailureCount}.");
                 }
 
-                var persisted = result with
-                {
-                    ConfigHash = result.ConfigHash.ToLowerInvariant(),
-                    Protocol = result.Protocol.Trim().ToLowerInvariant(),
-                    WorkerId = workerId,
-                    PersistenceStatus = ValidationPersistenceStatus.Persisted,
-                    FirstSeenAtUtc = prior?.FirstSeenAtUtc ?? result.FirstSeenAtUtc ?? now,
-                    RetryStatus = isAlive
-                        ? ValidationRetryStatus.NotRequired
-                        : ValidationRetryStatus.RetryPending,
-                    NextRetryAtUtc = isAlive ? null : result.LastTestedAtUtc
-                };
-                records[configuration.ConfigHash] = persisted;
                 if (gitCheckpointPublisher is not null)
                 {
                     await gitCheckpointPublisher.QueueCheckpointAsync(
@@ -361,12 +345,11 @@ public sealed class ConfigurationPipelineCommands
                 }
 
                 var count = Interlocked.Increment(ref completed);
-                if (count % 10 == 0 || count == assigned.Count)
-                    Console.WriteLine($"[Pipeline Validate] {workerId}: {count}/{assigned.Count}");
+                if (count % 10 == 0 || count == assignedCount)
+                    Console.WriteLine($"[Pipeline Validate] {workerId}: {count}/{assignedCount}");
             });
 
-        if (completed != assigned.Count ||
-            expectedHashes.Any(hash => !records.ContainsKey(hash)))
+        if (completed != assignedCount)
             throw new InvalidDataException(
                 $"Worker '{workerId}' ended without persisting every assigned configuration.");
 
@@ -406,7 +389,7 @@ public sealed class ConfigurationPipelineCommands
             cancellationToken);
 
         Console.WriteLine(
-            $"[Pipeline Validate] worker={workerId} run={queue.PipelineRunId} assigned={assigned.Count}");
+            $"[Pipeline Validate] worker={workerId} run={queue.PipelineRunId} assigned={assignedCount}");
         return 0;
     }
 
@@ -511,6 +494,11 @@ public sealed class ConfigurationPipelineCommands
             await checkpointStore.SaveAsync(checkpoint, cancellationToken);
             if (!outputResult.Publishable)
                 return 1;
+
+            var catalog = await configurationStorage.LoadCatalogAsync(cancellationToken);
+            await new AndroidSubscriptionCatalogService().GenerateAndPublishAsync(
+                catalog,
+                cancellationToken);
         }
 
         var healthyCount = checkpoint.Records.Count(record =>
@@ -540,12 +528,20 @@ public sealed class ConfigurationPipelineCommands
 
     public async Task<int> RestoreOutputsAsync(CancellationToken cancellationToken)
     {
-        var recoveredStorage = await new ConfigurationStorageService()
-            .RecoverOutputsAsync(cancellationToken);
+        var storage = new ConfigurationStorageService();
+        var recoveredStorage = await storage.RecoverOutputsAsync(cancellationToken);
         var checkpointStore = new PipelineCheckpointStore();
         var checkpoint = await checkpointStore.LoadAsync(cancellationToken);
         if (checkpoint is null)
         {
+            if (recoveredStorage)
+            {
+                var catalog = await storage.LoadCatalogAsync(cancellationToken);
+                await new AndroidSubscriptionCatalogService().GenerateAndPublishAsync(
+                    catalog,
+                    cancellationToken);
+            }
+
             Console.WriteLine(recoveredStorage
                 ? "[Pipeline Output Recovery] Subscription outputs were rebuilt from storage metadata."
                 : "[Pipeline Output Recovery] No durable storage metadata or checkpoint found.");
@@ -564,6 +560,10 @@ public sealed class ConfigurationPipelineCommands
             return 1;
         }
 
+        var restoredCatalog = await storage.LoadCatalogAsync(cancellationToken);
+        await new AndroidSubscriptionCatalogService().GenerateAndPublishAsync(
+            restoredCatalog,
+            cancellationToken);
         Console.WriteLine("[Pipeline Output Recovery] Subscription output files were restored.");
         return 0;
     }
