@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0e34aba2e3058f6d468e7f7d4c7eb7186480f90f5399e9c0f6f4a509ebda047f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:11:58.3379766+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d342d11e-d224-4463-b982-532309285094@162.158.0.1:443?path=%2Ffp%3Dchromefp%3Dchrome\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=ccc.010304.xyz\u0026type=ws\u0026allowInsecure=0\u0026sni=ccc.010304.xyz\u0026alpn=http/1.1\u0026fp=chrome\u0026ech=cloudflare-ech.com\u002Budp://1.1.1.1#%40DeltaKroneckerGithub%20%7C%20ECH",
+    "name": "@DeltaKroneckerGithub | ECH",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.158.0.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:11:43.3247076+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:11:58.3380511+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
