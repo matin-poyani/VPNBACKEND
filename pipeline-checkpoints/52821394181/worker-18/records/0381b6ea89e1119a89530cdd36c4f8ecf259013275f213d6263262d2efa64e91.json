@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "0381b6ea89e1119a89530cdd36c4f8ecf259013275f213d6263262d2efa64e91",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T19:49:55.1428334+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cfed0111-aba5-4a0e-ae81-406bda85d6ee@85.9.97.101:3478?allowInsecure=1\u0026alpn=http/1.1%2Ch2%2Ch3\u0026encryption=none\u0026fp=chrome\u0026security=tls\u0026sni=dibadownload.store\u0026type=grpc#@Ariston_ch",
+    "name": "@Ariston_ch",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.9.97.101",
+    "port": 3478,
+    "firstSeenAtUtc": "2026-12-30T19:49:55.0414656+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T19:49:55.1429103+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
