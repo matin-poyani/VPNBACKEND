@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "066acfc093668c9b693184293ffc4abebe0790d2c8c69b1160c2041174051aef",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:15:57.2804462+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2e19ad3d-133c-4e88-bfc4-2d8b0e9ee43d@147.78.140.247:8080?security=none\u0026type=httpupgrade\u0026host=pivaz-i.plas-nim.org\u0026path=%2F%3Fed%3D2087#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "147.78.140.247",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-30T20:15:57.1786777+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:15:57.2805267+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
