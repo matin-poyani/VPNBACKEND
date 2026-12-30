@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0120efb3cffc37df184a144ede8adc0cf0722f6d649f9056fc11da6acf7fd58a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T19:30:09.7386377+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?alpn=http%2F1.1\u0026encryption=none\u0026fp=random\u0026host=uk.safebridge.ir\u0026path=%2F\u0026security=tls\u0026sni=uk.safebridge.ir\u0026type=ws#4Kian-ef0f9500b6",
+    "name": "4Kian-ef0f9500b6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api2.safebridge.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T19:30:06.3128874+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T19:30:09.7387278+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
