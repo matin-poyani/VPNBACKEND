@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2414129e6bf13139fdcb269e3b502cd3b21bc5f6ac85d2aa4ff8c2ec658061c1",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:08:40.9174229+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@104.20.42.250:443?security=tls\u0026type=ws\u0026host=www.calmloud.com\u0026path=%2Fassignment\u0026sni=www.calmloud.com\u0026fp=ios\u0026allowInsecure=1",
+    "name": "TROJAN 104.20.42.250",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.20.42.250",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:08:40.8159055+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:08:40.9174863+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
