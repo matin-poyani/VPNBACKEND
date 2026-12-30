@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0de62bd225e58eae371d7b37e73bda2588a82565c856f5f2b647287cb5b010b3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:11:35.9495684+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://CF68213490@34.217.29.0:443?sni=balanced-puma.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026path=%2f# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "34.217.29.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:11:20.9368702+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:11:35.9496527+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
