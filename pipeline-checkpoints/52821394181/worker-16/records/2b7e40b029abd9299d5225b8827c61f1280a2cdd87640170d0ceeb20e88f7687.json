@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2b7e40b029abd9299d5225b8827c61f1280a2cdd87640170d0ceeb20e88f7687",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:31:53.8532493+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://OdgHycGphesfLmPMYolUF@172.238.229.254:14051?security=tls\u0026headerType=none\u0026type=tcp\u0026sni=api.avito.ru#@Vip_Sec",
+    "name": "@Vip_Sec",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.238.229.254",
+    "port": 14051,
+    "firstSeenAtUtc": "2026-12-30T23:31:52.2019325+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:31:53.8533217+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
