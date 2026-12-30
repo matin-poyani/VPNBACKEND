@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "25378f966a9b2061e13ed6c21e4908b27d173d38910f8ae1002665661b40e334",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:13:39.614631+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d12caa2-43e0-45d2-8636-08b342615c7b@104.26.13.54:443?path=/\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=clod.pedramhost.shop#104.26.13.54%20-%20By%20q31r",
+    "name": "104.26.13.54 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.13.54",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:13:37.1837128+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:13:39.6146988+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
