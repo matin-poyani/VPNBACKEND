@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "27081e1e9d066f8310e5d3355eddc03712a3e6eac6684c4d7e94e7454ed5cffd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:21:15.0769524+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10525b84-7f6e-43ef-912b-87434df813f4@158.101.214.54:443?security=tls\u0026sni=news5.testsnew.com\u0026type=ws\u0026path=%2Fwss#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "158.101.214.54",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:21:11.7479404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:21:15.0770066+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
