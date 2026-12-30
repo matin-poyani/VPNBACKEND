@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d19a6ff7fe438fce588f6c2aa5b32e69f629c2363ade6f30d261904cc4c04da",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:15:16.5770637+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://95fd8ed6-0c48-41be-ae26-dfea82fa67ad@188.114.98.224:443?path=%2Fdar\u0026security=tls\u0026encryption=none\u0026host=hetzner.rahedarro.com\u0026type=ws\u0026sni=hetzner.rahedarro.com#4Kian-8741",
+    "name": "4Kian-8741",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.224",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:15:14.1406995+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:15:16.804366+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
