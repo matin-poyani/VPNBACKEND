@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0c950381d87c7c172fdd2baeefd1ee81e4dea4ad3d9f45748f8ea7e07cf327ca",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:06:46.0959008+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://73bfcc1c-5814-5f2a-b43a-3ef6af011db8:73bfcc1c-5814-5f2a-b43a-3ef6af011db8@58.152.81.104:443?alpn=h3\u0026sni=54fb07dd-tk7400-toh6wi-jx5r.pccw3.hyhuawei.com\u0026sub_tag=M003-260806\u0026udp=true\u0026congestion_control=cubic\u0026udp_relay_mode=native#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDF10 XX] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "58.152.81.104",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:06:31.0629326+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:06:46.2561076+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
