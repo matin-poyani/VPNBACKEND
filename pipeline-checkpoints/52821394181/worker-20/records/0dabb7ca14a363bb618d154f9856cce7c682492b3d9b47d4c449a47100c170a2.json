@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0dabb7ca14a363bb618d154f9856cce7c682492b3d9b47d4c449a47100c170a2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:07:26.5424228+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f9c8463-8610-3ed8-86c8-a26713067825@104.26.0.221:443?encryption=none\u0026security=tls\u0026sni=dabaius2.sylu.net\u0026insecure=1\u0026type=ws\u0026host=dabaius2.sylu.net\u0026path=%2Fdb10240eb751d6ab#vless-60332",
+    "name": "vless-60332",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.0.221",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:07:11.5153019+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:07:26.5424835+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
