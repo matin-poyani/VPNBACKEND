@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "03019c54ccb4f31e4edd0da75762206ba856a0e7c16c3ec0878e15a5bc7c30c9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T19:45:12.4944942+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@yum.cryo-networks.com:80?encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmA",
+    "name": "VLESS yum.cryo-networks.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "yum.cryo-networks.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T19:45:12.3927271+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T19:45:12.4945661+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
