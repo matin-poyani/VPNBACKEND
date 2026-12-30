@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2bba14701797ac6d8bf01d41f2b7a209f7a00a37ce602aafa48af8032f97ecf4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:38:23.0028745+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://12d67d2b-ae5c-4d56-9f14-d71d96f7826f@104.17.3.81:443?path=%2Fvlessws\u0026security=tls\u0026encryption=none\u0026host=natan.srpcom.cloud\u0026type=ws\u0026sni=natan.srpcom.cloud#AutoAiVPN4441034",
+    "name": "AutoAiVPN4441034",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.3.81",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:38:21.5881321+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:38:23.0029437+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
