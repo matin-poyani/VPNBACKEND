@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0a88a8508fa105c75d6def2e4e289d696fb29fff89e88f83601119fde41999a8",
+    "protocol": "wireguard",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:51:51.0175521+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "wireguard://OEtSgGGYyhgkhwNTtEv7FdXC6OufvfUbo6K9DWEzVnk%3D@[2606:4700:d1:0:1a2f:8448:8b:10e]:2408?wnoise=random\u0026presharedkey=\u0026address=172.16.0.2%2F32\u0026reserved=254%2C149%2C46\u0026keepalive=5\u0026wpayloadsize=5-10\u0026publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D\u0026wnoisedelay=2-5\u0026wnoisecount=5\u0026mtu=1280#@HamyarVpnProxy",
+    "name": "@HamyarVpnProxy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:d1:0:1a2f:8448:8b:10e]",
+    "port": 2408,
+    "firstSeenAtUtc": "2026-12-30T17:51:35.9881801+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:51:51.1259503+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
