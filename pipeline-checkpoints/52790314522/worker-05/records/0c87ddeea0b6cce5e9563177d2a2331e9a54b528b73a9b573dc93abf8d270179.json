@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0c87ddeea0b6cce5e9563177d2a2331e9a54b528b73a9b573dc93abf8d270179",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:09:28.566945+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://37f72dc8-0cac-4cab-a820-9c911d0011f7@copperleaf.gerqix.online:443?fp=firefox\u0026security=tls\u0026serviceName=glush.de4.v1\u0026sni=copperleaf.gerqix.online\u0026type=grpc#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "copperleaf.gerqix.online",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:09:25.736251+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:09:28.6550489+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
