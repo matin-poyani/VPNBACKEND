@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "24302c937ddbf54a876a97cc295421d9222de95169f10824eec76eb63328d13a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:09:07.6691592+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e505ff62-bc60-4113-b922-b40919396462@159.223.76.87:443?allowInsecure=1\u0026sni=sp1.u-n.cz.prod.hosts.ooklaserver.net#%5BTrojan%2026%5D%20%40ResistalProxy",
+    "name": "[Trojan 26] @ResistalProxy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "159.223.76.87",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:09:07.5675592+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:09:07.669227+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
