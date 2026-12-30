@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0879d63ad7be8a5f2031278f3adf670ef0b3aa136f890bf37346ebf3f8e8b04e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:33:14.3748285+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://98b5354b-fbd1-4be0-86aa-65356637aa4c@104.19.59.84:443/?type=grpc\u0026encryption=none\u0026flow=\u0026serviceName=video\u0026security=tls\u0026sni=usg.yunniao.org\u0026allowInsecure=1#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.59.84",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:33:14.2745791+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:33:14.3748951+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
