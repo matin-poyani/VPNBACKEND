@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2a82cd14ed5b6adb0b458f085586b7801bc47012a48105fe27b8d686ab2579ba",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:36:08.5297508+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ce8b8b30ebba45f2a38dd608b85e8628@104.19.159.10:443/?type=tcp\u0026security=tls\u0026sni=jobscareerfortoday.com",
+    "name": "TROJAN 104.19.159.10",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.159.10",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:36:07.3158744+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:36:08.5298133+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
