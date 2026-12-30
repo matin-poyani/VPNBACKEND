@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "11c93f5f4d03d176d63790dfcdbe2dd60af820fee0e5f166a2b8ea1e9c663f83",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:36:39.097224+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e5f8a9f6-f164-479b-b3b5-b90f213c7145@162.159.36.20:2053?allowInsecure=1\u0026encryption=none\u0026host=ir1.airpanel.top\u0026path=%2F\u0026security=tls\u0026sni=ir1.airpanel.top\u0026type=ws#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.36.20",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-30T21:36:38.9958142+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:36:39.0972794+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
