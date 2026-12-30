@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "125a784e7ab86c694aa2f29277ffaad21a013a059aee85058e482869c05e1baa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:36:58.7727352+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://51905fd3-29de-4b4e-b351-83542f1d5390@104.16.148.244:443?path=/\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=biA.ALlhub.LTD\u0026fp=random\u0026type=ws\u0026sni=Bia.alLhub.Ltd#104.16.148.244%20-%20By%20q31r",
+    "name": "104.16.148.244 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.148.244",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:36:56.5643193+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:36:58.7728049+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
