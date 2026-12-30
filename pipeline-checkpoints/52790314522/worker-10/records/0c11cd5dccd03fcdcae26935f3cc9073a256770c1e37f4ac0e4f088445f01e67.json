@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0c11cd5dccd03fcdcae26935f3cc9073a256770c1e37f4ac0e4f088445f01e67",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:07:01.1496913+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://44ddc8a7-27c6-4de8-a232-bcad6d0e66c6@69.46.46.232:443?sni=service-42db13-166272-production.up.railway.app\u0026fp=chrome\u0026alpn=http%2F1.1\u0026type=ws\u0026path=%2Fws%2Ftrojan%2F44ddc8a7-27c6-4de8-a232-bcad6d0e66c6%3Fed%3D2048\u0026host=service-42db13-166272-production.up.railway.app#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.46.46.232",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:07:00.8848407+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:07:01.2462259+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
