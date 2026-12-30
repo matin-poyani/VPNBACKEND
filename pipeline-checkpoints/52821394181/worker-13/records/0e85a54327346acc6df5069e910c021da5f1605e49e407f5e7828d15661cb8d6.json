@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0e85a54327346acc6df5069e910c021da5f1605e49e407f5e7828d15661cb8d6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:15:43.7417649+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b788032a-8e11-492b-bf70-6a1358a05629@190.93.246.158:2083?security=tls\u0026sni=paris.prsico.ir\u0026type=ws\u0026path=/whois?ed=2048\u0026host=paris.prsico.ir\u0026encryption=none#@ToYoTA_PRoXY_1.30",
+    "name": "@ToYoTA_PRoXY_1.30",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "190.93.246.158",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-30T21:15:43.505478+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:15:43.7418156+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
