@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "27d6e3b9dfccc43aa951fb63a7baeba6eb2e3c5d49d484acfbf2d4fe181fc3d0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:24:58.9080353+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@199.232.197.131:80?path=\u0026security=none\u0026encryption=none\u0026host=max-gb1.global.ssl.fastly.net\u0026type=ws#%40IranProxyPlus\u0060",
+    "name": "@IranProxyPlus\u0060",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.197.131",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T23:24:58.8065544+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:24:58.9080856+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
