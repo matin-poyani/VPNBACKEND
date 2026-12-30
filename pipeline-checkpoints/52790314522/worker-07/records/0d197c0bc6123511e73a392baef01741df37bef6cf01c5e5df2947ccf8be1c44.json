@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0d197c0bc6123511e73a392baef01741df37bef6cf01c5e5df2947ccf8be1c44",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:11:13.7623517+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b10e8a5b-82bd-4040-935d-6462eaf4f78e@cfive.trostshield.com:443?encryption=none\u0026type=xhttp\u0026path=%2Fuploadfiles%2F\u0026host=cfive.trostshield.com\u0026mode=packet-up\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fuploadfiles%2F%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D\u0026security=tls\u0026sni=cfive.trostshield.com\u0026fp=chrome\u0026alpn=h3%2Ch2%2Chttp%2F1.1#%F0%9F%87%B7%F0%9F%87%BA%20AetrisVPN",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA AetrisVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cfive.trostshield.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:11:13.5916227+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:11:13.8579186+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
