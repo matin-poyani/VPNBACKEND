@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0932eefd44ed5952082be53a6e63e203957e1c18acea2964a5e2a5013c149e16",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:32:59.4040501+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://25ac78e7-6d1d-4c9a-a450-c01a4871769f@woodgrain.filnex.baby:443?encryption=none\u0026type=ws\u0026security=tls\u0026sni=birchshade.elvano.website\u0026fp=firefox\u0026alpn=http/1.1\u0026path=/api/de2/stream#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "woodgrain.filnex.baby",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:32:46.0414941+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:32:59.4041192+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
