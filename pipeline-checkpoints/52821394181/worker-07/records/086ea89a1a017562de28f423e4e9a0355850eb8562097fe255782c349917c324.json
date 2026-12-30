@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "086ea89a1a017562de28f423e4e9a0355850eb8562097fe255782c349917c324",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:30:35.8890081+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://feab64f1-6a31-44c9-b502-19712d7af318@awshk19-data.amazon-azure.com:443?allowInsecure=1\u0026sni=data.amazon-azure.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "awshk19-data.amazon-azure.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:30:35.7874543+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:30:35.8890966+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
