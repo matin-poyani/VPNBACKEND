@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "069f3d48aade0edb72fca20ca2b8913618e3c276745c529bf610144395ad8e71",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:13:31.2295881+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://43f018bc-10c4-4c01-bbb2-48dd2994583f@46.243.142.89:9443?encryption=none\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/x\u0022,\u0022mode\u0022:\u0022stream-one\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u00220\u0022,\u0022xPaddingObfsMode\u0022:false,\u0022xPaddingKey\u0022:\u0022\u0022,\u0022xPaddingHeader\u0022:\u0022\u0022,\u0022xPaddingPlacement\u0022:\u0022\u0022,\u0022xPaddingMethod\u0022:\u0022\u0022,\u0022uplinkHTTPMethod\u0022:\u0022\u0022,\u0022sessionIDPlacement\u0022:\u0022\u0022,\u0022sessionIDKey\u0022:\u0022\u0022,\u0022sessionIDTable\u0022:\u0022\u0022,\u0022sessionIDLength\u0022:\u00220\u0022,\u0022seqPlacement\u0022:\u0022\u0022,\u0022seqKey\u0022:\u0022\u0022,\u0022uplinkDataPlacement\u0022:\u0022\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:\u00220\u0022,\u0022noGRPCHeader\u0022:false,\u0022noSSEHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:\u00220\u0022,\u0022scMinPostsIntervalMs\u0022:\u00220\u0022,\u0022scMaxBufferedPosts\u0022:0,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022serverMaxHeaderBytes\u0022:0,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u002216-32\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u0022256-512\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u0022900-1500\u0022,\u0022hKeepAlivePeriod\u0022:30},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=firefox\u0026host=ie-1.nodes.ac\u0026mode=stream-one\u0026path=/x\u0026pbk=_uve7RZgs8j4MBdMLSm4Tp0bGJrEI7c02qKHSRXuPy4\u0026security=reality\u0026sid=384c7ae195c4bd0b\u0026sni=ie-1.nodes.ac\u0026type=xhttp#[11178][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[11178][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "46.243.142.89",
+    "port": 9443,
+    "firstSeenAtUtc": "2026-12-30T20:13:16.2150092+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:13:31.2297017+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
