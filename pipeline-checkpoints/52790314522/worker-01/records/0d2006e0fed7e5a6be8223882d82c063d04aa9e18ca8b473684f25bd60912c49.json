@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d2006e0fed7e5a6be8223882d82c063d04aa9e18ca8b473684f25bd60912c49",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:12:26.726786+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cb213db5-803d-49dd-a7e2-46d938af0751@104.18.2.11:2082?encryption=none\u0026host=amiroo-l43dac88-v2.amiroo-d8b.workers.dev\u0026security=none\u0026type=ws#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.2.11",
+    "port": 2082,
+    "firstSeenAtUtc": "2026-12-30T18:12:26.6246947+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:12:26.9050022+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
