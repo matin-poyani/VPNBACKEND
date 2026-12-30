@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0be97a488f0c652a860e694d9faba9bf09f743648b0c7d5c6c91002d4cc8934b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:05:47.0031789+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d7dd3a35-b68b-4992-b319-a85b8a1fc8e5@104.19.35.99:443?security=tls\u0026sni=dns68.putata.eu.org\u0026type=ws\u0026host=dns68.putata.eu.org\u0026path=%2F%3Fed%3D2048\u0026fp=randomized#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.35.99",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:05:38.8782716+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:05:47.0880855+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
