@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "05d2f5e3b2f2198df58ae5981acd358414804f5b32c8b1a828427c05b3cd810e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:09:17.8595795+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e63aa22b-2190-44c0-847b-8cc86e07c2af@core.speedmizban.net:1517?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2F\u0026host=testspeed-foreign.tci.ir#vless-56306",
+    "name": "vless-56306",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "core.speedmizban.net",
+    "port": 1517,
+    "firstSeenAtUtc": "2026-12-30T20:09:17.7582756+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:09:17.8596456+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
