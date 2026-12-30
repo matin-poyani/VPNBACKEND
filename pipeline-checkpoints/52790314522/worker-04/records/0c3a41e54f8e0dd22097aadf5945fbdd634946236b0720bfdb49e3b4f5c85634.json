@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0c3a41e54f8e0dd22097aadf5945fbdd634946236b0720bfdb49e3b4f5c85634",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:11:42.9716998+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.193.56:443?security=tls\u0026type=ws\u0026path=%2F\u0026host=xx.jimobenpao.com\u0026packetEncoding=xudp\u0026alpn=http%2F1.1\u0026sni=xx.jimobenpao.com\u0026fp=chrome#4Kian-a9eefc322a",
+    "name": "4Kian-a9eefc322a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.193.56",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:11:39.9460058+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:11:43.1304204+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
