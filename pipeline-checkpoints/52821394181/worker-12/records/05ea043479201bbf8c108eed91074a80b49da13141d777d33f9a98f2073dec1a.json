@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "05ea043479201bbf8c108eed91074a80b49da13141d777d33f9a98f2073dec1a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:09:19.6448089+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4250b3bb-d1ae-4e77-bf71-4069e0d2c383@220.130.58.136:31102?type=tcp\u0026security=tls\u0026sni=green2.cdntencentmusic.com\u0026allowInsecure=1#trojan-9311",
+    "name": "trojan-9311",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "220.130.58.136",
+    "port": 31102,
+    "firstSeenAtUtc": "2026-12-30T20:09:19.5433556+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:09:19.6448899+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
