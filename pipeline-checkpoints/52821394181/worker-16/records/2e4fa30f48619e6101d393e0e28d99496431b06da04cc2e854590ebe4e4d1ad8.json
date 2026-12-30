@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2e4fa30f48619e6101d393e0e28d99496431b06da04cc2e854590ebe4e4d1ad8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:43:17.3873929+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b882bd2-c282-4480-b748-2b7f64aadc31@instrumentarii.cc:443?encryption=none\u0026type=ws\u0026security=tls\u0026sni=instrumentarii.cc\u0026fp=firefox\u0026alpn=http/1.1\u0026path=/assets/chunk/RK4XPke4GnPL#LTE/5G",
+    "name": "LTE/5G",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "instrumentarii.cc",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:43:16.5027436+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:43:17.3874719+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
