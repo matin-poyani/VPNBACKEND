@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "29dd1f2d2a1aaea16793bfd6987bfd9fd139bc8ed6ec3d7105967a4c89343852",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:31:51.3777058+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0000@masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev:8443?security=tls\u0026sni=masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev\u0026fp=random\u0026type=ws\u0026host=masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev\u0026path=%2F%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T23:31:51.1837785+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:31:51.3777904+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
