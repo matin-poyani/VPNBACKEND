@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2a5f049454d9857a4ed3e02273ba114261930906da999ad849842274c2ea63ff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:57.8656535+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7e6d3409-ea79-43d9-eaa1-e881146017de@172.167.12.228:443?security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026headerType=none\u0026fp=randomized\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=sizdah.dilik.co# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.167.12.228",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:27:42.8505155+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:57.8657289+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
