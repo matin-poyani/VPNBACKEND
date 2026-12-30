@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0ec0743eac2d292f23510b70deb82847f6f1a6dc4f704e7fe68f8aabaa83acef",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:14:52.6322425+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b6a7fe0-206b-4071-9f96-cd397d1ec01a@188.114.98.0:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026path=%2Fapi%2Fde7%2Fsync\u0026mode=auto\u0026host=arbor.elvano.website\u0026sni=arbor.elvano.website\u0026fp=unsafe#client_ecf95f703d441633-115",
+    "name": "client_ecf95f703d441633-115",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:14:51.4786298+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:14:52.6323074+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
