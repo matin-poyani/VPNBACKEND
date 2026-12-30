@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "10ef459c5c6ae4f7bcb3efb361f93c39f31e328437350a4f8f34db52c549bc6e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:35:29.9329499+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ac070cea-12f5-418b-8f13-c373835f83f0@rsvnor.oi6nyeiv51.h1cloud.lol:443?mode=packet-up\u0026path=%2Fapi%2Fv1%2Fbs188248%2Fsync%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B%22xmux%22%3A\u002B%7B%22cMaxReuseTimes%22%3A\u002B%2236-96%22%2C\u002B%22maxConcurrency%22%3A\u002B0%2C\u002B%22maxConnections%22%3A\u002B8%2C\u002B%22hKeepAlivePeriod%22%3A\u002B15%2C\u002B%22hMaxRequestTimes%22%3A\u002B%22320-640%22%2C\u002B%22hMaxReusableSecs%22%3A\u002B%22720-1800%22%7D%2C\u002B%22xPaddingKey%22%3A\u002B%22_t%22%2C\u002B%22uplinkDataKey%22%3A\u002B%22X-Media-Chunk%22%2C\u002B%22xPaddingBytes%22%3A\u002B%2296-1040%22%2C\u002B%22xPaddingHeader%22%3A\u002B%22X-Media-Token%22%2C\u002B%22xPaddingMethod%22%3A\u002B%22tokenish%22%2C\u002B%22uplinkChunkSize%22%3A\u002B4096%2C\u002B%22uplinkHTTPMethod%22%3A\u002B%22GET%22%2C\u002B%22xPaddingObfsMode%22%3A\u002Btrue%2C\u002B%22xPaddingPlacement%22%3A\u002B%22queryInHeader%22%2C\u002B%22scMaxEachPostBytes%22%3A\u002B32768%2C\u002B%22uplinkDataPlacement%22%3A\u002B%22header%22%2C\u002B%22scMinPostsIntervalMs%22%3A\u002B15%7D\u0026insecure=0\u0026host=rsvnor.oi6nyeiv51.h1cloud.lol\u0026fp=chrome\u0026type=xhttp\u0026sni=rsvnor.oi6nyeiv51.h1cloud.lol#4Mohsen-e73f146fc5",
+    "name": "4Mohsen-e73f146fc5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rsvnor.oi6nyeiv51.h1cloud.lol",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:35:14.9171502+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:35:29.9330586+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
