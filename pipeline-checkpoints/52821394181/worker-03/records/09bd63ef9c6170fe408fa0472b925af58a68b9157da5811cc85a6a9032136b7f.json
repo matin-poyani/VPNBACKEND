@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "09bd63ef9c6170fe408fa0472b925af58a68b9157da5811cc85a6a9032136b7f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:41:23.1473779+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://358ca5cf-5406-493d-b872-a344988b2e11@45.130.125.162:8443?security=tls\u0026encryption=none\u0026type=tcp\u0026sni=vi.mojaz-persian-music.ir\u0026fp=chrome\u0026headerType=none\u0026alpn=h2#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.162",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:41:20.9587123+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:41:23.1474453+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
