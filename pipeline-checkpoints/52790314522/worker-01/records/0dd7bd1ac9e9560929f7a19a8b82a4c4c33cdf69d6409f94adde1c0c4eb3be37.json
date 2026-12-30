@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0dd7bd1ac9e9560929f7a19a8b82a4c4c33cdf69d6409f94adde1c0c4eb3be37",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:19:14.297795+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://28beee5e-40ab-3c36-b797-1e4ecf27d0a0@[2401:c080:3800:28d4:5400:6ff:fe43:2774]:443?encryption=none\u0026type=tcp\u0026headerType=\u0026fp=ios\u0026host=s3465.wagahaha.xyz\u0026path=\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=u729792us3465.wagahaha.xyz\u0026serviceName=\u0026mode=\u0026alpn=#[6414][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[6414][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2401:c080:3800:28d4:5400:6ff:fe43:2774]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:19:12.1658931+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:19:14.4234083+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
