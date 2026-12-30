@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "0dc9961f4c18b33a0247f8fb1c02a3d232486146d153f55750a3008150e6662f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:07:52.8220775+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4eb3d390-95d6-4667-bc3f-2e0fa606daa0@129.6.29.86:2053?security=tls\u0026encryption=none\u0026type=xhttp\u0026mode=auto\u0026path=%2F%3Fed%3D2048\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026sni=myopen.tencan.ir#vless-32569",
+    "name": "vless-32569",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "129.6.29.86",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-30T21:07:52.6749984+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:07:52.8221483+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
