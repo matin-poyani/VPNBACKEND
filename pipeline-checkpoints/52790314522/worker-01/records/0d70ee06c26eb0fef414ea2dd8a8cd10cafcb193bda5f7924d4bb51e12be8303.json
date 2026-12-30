@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d70ee06c26eb0fef414ea2dd8a8cd10cafcb193bda5f7924d4bb51e12be8303",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:15:27.3838439+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://JCfvBcDnwyk@178.21.40.95:443?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=zkuraliesuc.znkrnsa.store#%5B%F0%9F%87%AF%F0%9F%87%B5%20JP%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6",
+    "name": "[\uD83C\uDDEF\uD83C\uDDF5 JP] Trojan-tcp | src:sub-654534efa6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "178.21.40.95",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:15:12.3557339+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:15:27.5193319+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
