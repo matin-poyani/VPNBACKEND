@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "249d95c6f463d16dfad32daf9828899fd6d7725433a7fdf763467abc32a536e7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:10:53.8837109+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@45.130.125.162:443?path=%2Fassignment\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026host=www.multiplydose.com\u0026fp=ios\u0026type=ws\u0026sni=www.multiplydose.com# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.162",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:10:52.6609468+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:10:53.8837899+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
