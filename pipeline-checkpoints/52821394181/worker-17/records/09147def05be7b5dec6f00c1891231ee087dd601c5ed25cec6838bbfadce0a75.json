@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "09147def05be7b5dec6f00c1891231ee087dd601c5ed25cec6838bbfadce0a75",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:33:30.0962466+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@188.114.97.6:443?path=%2F\u0026security=tls\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D\u0026insecure=0\u0026host=llm-api.sofurry.dpdns.org\u0026type=ws\u0026allowInsecure=0\u0026sni=llm-api.sofurry.dpdns.org#\u003E\u003E@prrofile_purple",
+    "name": "\u003E\u003E@prrofile_purple",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:33:27.8733493+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:33:30.0963239+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
