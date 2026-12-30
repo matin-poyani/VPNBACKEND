@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "08f3d8e180987d82c1fd470113dac77a8c3c56e0d24dd8ff72bb3c209229df99",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:35:28.1351066+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026path=/kavir\u0026host=dey.lnmarketplace.net\u0026mode=stream-one\u0026extra={\u0022noGRPCHeader\u0022:true,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00226\u0022,\u0022hKeepAlivePeriod\u0022:12},\u0022headers\u0022:{\u0022User-Agent\u0022:\u0022Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/101.0.4951.67Safari/537.36\u0022}}\u0026sni=dey.lnmarketplace.net\u0026alpn=h2\u0026fp#%F0%9F%87%A9%F0%9F%87%AA%20XHTTP-TLS%20%7C%20%40v2ray_configs_pool",
+    "name": "\uD83C\uDDE9\uD83C\uDDEA XHTTP-TLS | @v2ray_configs_pool",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dey.lnmarketplace.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:35:27.9598606+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:35:28.1351808+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
