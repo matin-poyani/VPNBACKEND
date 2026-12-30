@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d5ba5f03d04f61c51de48cfece66ddb916cff7fa5b3d213290e15e3077806f4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:17:56.9207257+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://89dac4a8-550e-404c-a4b7-ebbd776a6e4c@217.13.104.141:8443?type=ws\u0026security=tls\u0026encryption=none\u0026fp=chrome\u0026sni=hu1.morro-settings.ru\u0026host=\u0026alpn=h2%2Chttp/1.1#vless-36942",
+    "name": "vless-36942",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.13.104.141",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T18:17:54.1731212+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:17:57.1785416+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
