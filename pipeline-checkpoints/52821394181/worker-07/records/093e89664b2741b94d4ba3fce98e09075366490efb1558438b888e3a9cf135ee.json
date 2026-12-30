@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "093e89664b2741b94d4ba3fce98e09075366490efb1558438b888e3a9cf135ee",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:54.058734+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://azadnet-trojan@104.21.36.165:443/?type=tcp\u0026security=tls\u0026sni=XN----PmCnaaC0dKn0Rb71NdA.PagES.DeV#[7221][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[7221][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.36.165",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:53.9052244+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:54.0588371+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
