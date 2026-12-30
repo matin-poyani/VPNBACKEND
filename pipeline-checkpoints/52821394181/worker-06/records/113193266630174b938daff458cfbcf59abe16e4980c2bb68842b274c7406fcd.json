@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "113193266630174b938daff458cfbcf59abe16e4980c2bb68842b274c7406fcd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:36:49.3156305+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c94c37a5-98fe-40ac-8651-d894e9c1e53c@188.72.103.3:443/?type=xhttp\u0026encryption=none\u0026flow=\u0026host=tomato.dragonborn.space\u0026path=%2Fresources%2Fapp%2Fvendor-42c1%2F\u0026mode=packet-up\u0026extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%220%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%220%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%220%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%200%2C%0A%20%20%22scStreamUpServerSecs%22%3A%20%220%22%2C%0A%20%20%22uplinkChunkSize%22%3A%20%220%22%2C%0A%20%20%22uplinkHTTPMethod%22%3A%20%22GET%22%2C%0A%20%20%22seqPlacement%22%3A%20%22query%22%2C%0A%20%20%22seqKey%22%3A%20%22chunk_id%22%2C%0A%20%20%22xPaddingObfsMode%22%3A%20true%2C%0A%20%20%22xPaddingKey%22%3A%20%22hash%22%2C%0A%20%20%22xPaddingHeader%22%3A%20%22X-Client-Version%22%2C%0A%20%20%22xPaddingPlacement%22%3A%20%22queryInHeader%22%2C%0A%20%20%22xPaddingMethod%22%3A%20%22tokenish%22%2C%0A%20%20%22serverMaxHeaderBytes%22%3A%200%2C%0A%20%20%22sessionIDPlacement%22%3A%20%22header%22%2C%0A%20%20%22sessionIDKey%22%3A%20%22X-Upload-Token%22%2C%0A%20%20%22sessionIDLength%22%3A%20%220%22%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConcurrency%22%3A%20%2212-24%22%2C%0A%20%20%20%20%22maxConnections%22%3A%20%220%22%2C%0A%20%20%20%20%22cMaxReuseTimes%22%3A%20%22100%22%2C%0A%20%20%20%20%22hMaxRequestTimes%22%3A%20%220%22%2C%0A%20%20%20%20%22hMaxReusableSecs%22%3A%20%220%22%2C%0A%20%20%20%20%22hKeepAlivePeriod%22%3A%200%0A%20%20%7D%2C%0A%20%20%22host%22%3A%20%22%22%2C%0A%20%20%22path%22%3A%20%22%2Fresources%2Fapp%2Fvendor-42c1%2F%22%2C%0A%20%20%22mode%22%3A%20%22%22%0A%7D\u0026security=tls\u0026sni=tomato.dragonborn.space\u0026alpn=h2%2Chttp%2F1.1\u0026fp=edge#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20-%20Dubai%20%7C%20188.72.103.3%3A443%2016",
+    "name": "\uD83C\uDDE6\uD83C\uDDEA United Arab Emirates - Dubai | 188.72.103.3:443 16",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.103.3",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:36:48.7376989+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:36:49.3158439+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
