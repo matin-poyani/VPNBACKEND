@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "09d4c0ca4684e67479bffeaa6efd22b49ace9919d14a55d501171e810b9aca2e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:40.2235894+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c6a566b-4c4a-b8f2-1719-a3096b424141@104.21.5.173:443?security=tls\u0026sni=peekconfigg.vipserver1-39d.workers.dev\u0026type=ws\u0026host=peekconfigg.vipserver1-39d.workers.dev\u0026path=/sync\u0026fp=chrome#\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.21.5.173:443",
+    "name": "\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.21.5.173:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.5.173",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:37.8352144+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:40.2236599+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
