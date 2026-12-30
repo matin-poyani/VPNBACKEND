@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "063dbe62aaccad2da0ca230b96aff68fd65e0b1303c0158281e9aa20ad11bd11",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:13:38.6663905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3e7ad819-03dd-46e1-8292-116fd2cea1c2@bgptru1.cnamazon.sbs:443?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=tcp\u0026headerType=none#trojan-1309",
+    "name": "trojan-1309",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bgptru1.cnamazon.sbs",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:13:37.2401017+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:13:38.6664773+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
