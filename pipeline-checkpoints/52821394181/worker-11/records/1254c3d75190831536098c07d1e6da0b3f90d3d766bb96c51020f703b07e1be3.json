@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1254c3d75190831536098c07d1e6da0b3f90d3d766bb96c51020f703b07e1be3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:35:55.5757247+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@13.158.135.118:443?security=tls\u0026sni=literate-cow.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#4Jadi-fa304c5573",
+    "name": "4Jadi-fa304c5573",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.158.135.118",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:35:40.5611802+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:35:55.5757918+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
