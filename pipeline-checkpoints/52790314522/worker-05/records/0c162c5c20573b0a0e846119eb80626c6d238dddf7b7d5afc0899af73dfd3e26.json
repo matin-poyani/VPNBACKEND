@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0c162c5c20573b0a0e846119eb80626c6d238dddf7b7d5afc0899af73dfd3e26",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:05:39.1810249+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://50032dd1-b59f-4002-9842-b10211e6b9d1:Payande_Iran@tuic3.freelines.net:443/?congestion_control=bbr\u0026udp_relay_mode=native\u0026alpn=h3,spdy/3.1\u0026allow_insecure=1#Tuic",
+    "name": "Tuic",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tuic3.freelines.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:05:24.1550299+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:05:39.2588004+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
