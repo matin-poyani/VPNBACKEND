@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "09a9fdbd6d52383bbd118a68638ff127dc7ad93d11df6896119d7ce54218ac55",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:01.3589634+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@www.shopify.com:443?security=tls\u0026sni=hhcm.hhxaf.cc.cd#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.shopify.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:01.169319+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:01.3590468+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
