@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d353e44ce81ff570c7af9afdab3221060198ce92b1e10e79c77906e9c0c906c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:13:28.5720418+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03790b11-e3d9-4966-859b-4e524bb04645@104.24.196.20:443?path=/vl/DfvlLmSkjWX3nTYInEaKodZ33E4cvX?ed=2560\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00220\u0022,\u0022104\u0022]}}]}\u0026insecure=0\u0026host=vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev#104.24.196.20%20-%20By%20q31r",
+    "name": "104.24.196.20 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.24.196.20",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:13:28.3837148+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:13:28.7257105+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
