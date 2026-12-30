@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "05f9589a64fea9467cc4d93607a12f3ef0b428c44b62840e61c0130f2c60f491",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:12:43.9261927+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8f25c591-26cd-48b1-99ff-3fd11ec30e40@panel-germany-1.newsubcenter.com:1001?type=tcp\u0026path=%2F\u0026host=vista.ir\u0026allowInsecure=1#vless-67534",
+    "name": "vless-67534",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "panel-germany-1.newsubcenter.com",
+    "port": 1001,
+    "firstSeenAtUtc": "2026-12-30T20:12:43.8243966+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:12:43.9262621+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
