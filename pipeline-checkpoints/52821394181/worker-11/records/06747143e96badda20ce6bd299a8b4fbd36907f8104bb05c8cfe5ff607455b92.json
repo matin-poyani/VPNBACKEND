@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "06747143e96badda20ce6bd299a8b4fbd36907f8104bb05c8cfe5ff607455b92",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:11:45.8401174+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3ca21a1e-5ec3-4724-9890-8c28e22bdbb2@167.82.79.164:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026alpn=h3,h2\u0026fp=chrome\u0026type=xhttp\u0026sni=google.com\u0026mode=auto\u0026path=/\u0026security=tls\u0026encryption=none\u0026extra={\u0022headers\u0022:{\u0022User-Agent\u0022:\u0022Mozilla/5.0\u002B(iPhone;\u002BCPU\u002BiPhone\u002BOS\u002B17_4_1\u002Blike\u002BMac\u002BOS\u002BX)\u002BAppleWebKit/605.1.15\u002B(KHTML,\u002Blike\u002BGecko)\u002BVersion/17.4.1\u002BMobile/15E148\u002BSafari/604.1\u0022}}\u0026insecure=0\u0026host=fcdsxalkkkp.global.ssl.fastly.net\u0026allowInsecure=0#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.79.164",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:11:45.7051526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:11:45.8401943+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
