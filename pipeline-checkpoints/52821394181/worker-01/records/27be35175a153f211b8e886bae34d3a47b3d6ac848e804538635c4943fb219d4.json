@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "27be35175a153f211b8e886bae34d3a47b3d6ac848e804538635c4943fb219d4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:23:07.9357975+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://95d6261c-b971-4dcb-b02e-93b91fe4765c@dnschecker.org:443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026fp=chrome\u0026type=grpc\u0026serviceName=@ipV2Ray\u0026sni=fm.irandtehran.org#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dnschecker.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:23:05.7703126+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:23:07.9358901+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
