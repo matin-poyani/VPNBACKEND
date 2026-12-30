@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "051753f5a1920f3ffcdb9eefafa131d6f61641e8d6315e8612e2c622e7bd79fd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:06:38.6477142+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://DailyConfigs@104.18.32.47:2087?security=tls\u0026sni=kanale-daily-configs.blackoutconnection.ir\u0026type=ws\u0026host=kanale-daily-configs.blackoutconnection.ir\u0026path=%2F%40Daily_Configs%2C%40Daily_Configs%3Fed%3D2560\u0026fp=randomized# TR-WS-TLS  NA-104.18.32.47:2087",
+    "name": " TR-WS-TLS  NA-104.18.32.47:2087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.32.47",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-30T20:06:38.5131201+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:06:38.6477975+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
