@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "096eab2d98f1d0b6123991bcba64d9824505fea147fc2cc570de20fe7364a70a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:40:56.8161011+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://70f2cc0a-a633-40aa-b5a8-28d608101e9e@cdn-ams.edgeptr.org:443?path=%2F\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026host=cdn-ams.edgeptr.org\u0026fp=chrome\u0026type=ws\u0026sni=cdn-ams.edgeptr.org#AutoAiVPN2459794",
+    "name": "AutoAiVPN2459794",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn-ams.edgeptr.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:40:56.0880272+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:40:56.8161889+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
