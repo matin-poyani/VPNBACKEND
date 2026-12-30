@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0618c2ec42c41370cdc087e53a3bd9f51f892a3194ba86c1b13304bee940cb8f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:14:58.5439331+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://305e23a9-2fcc-4810-bb23-2ac36148ffff@snapp.ir:80?type=ws\u0026encryption=none\u0026security=none\u0026sni=ss3.limitless-cloud.ir\u0026alpn=http%2F1.1\u0026fp=chrome\u0026path=%2Fgraphql%3Fed%3D2560\u0026host=ss3.limitless-cloud.ir#vless-723",
+    "name": "vless-723",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "snapp.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T17:14:58.4422955+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:14:58.5988787+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
