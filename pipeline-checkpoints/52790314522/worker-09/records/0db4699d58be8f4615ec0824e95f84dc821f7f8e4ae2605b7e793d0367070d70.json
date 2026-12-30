@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0db4699d58be8f4615ec0824e95f84dc821f7f8e4ae2605b7e793d0367070d70",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:13:33.3144039+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@[2a06:98c1:3101::6812:202f]:443?path=/assignment\u0026security=tls\u0026alpn=http/1.1\u0026insecure=0\u0026host=www.pleadcourt.org\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=www.pleadcourt.org#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a06:98c1:3101::6812:202f]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:13:32.1754719+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:13:33.4628113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
