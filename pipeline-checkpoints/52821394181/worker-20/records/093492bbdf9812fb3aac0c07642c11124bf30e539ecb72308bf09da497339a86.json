@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "093492bbdf9812fb3aac0c07642c11124bf30e539ecb72308bf09da497339a86",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:23.0751678+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@44.246.163.102:443?security=tls\u0026sni=fleet-bonefish.rooster465.autos#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "44.246.163.102",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:36:08.0475386+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:23.0752337+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
