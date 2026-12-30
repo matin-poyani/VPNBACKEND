@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "05bf156e34e4788a859888378455f00158125056ec07bfb3618a4851639fcf68",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:08:00.9557653+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://645089d5-283c-4904-aaa5-774e01667df7@201.24.125.35:443?security=tls\u0026sni=camille.fastly-cdn.org\u0026alpn=h2\u0026fp=firefox\u0026type=grpc\u0026serviceName=lk.v1.AccountService\u0026allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%2347%20%7C%20TCP%2071ms",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA \u0420\u043E\u0441\u0441\u0438\u044F \u0411\u0421 #47 | TCP 71ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "201.24.125.35",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:08:00.0396241+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:08:00.9558476+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
