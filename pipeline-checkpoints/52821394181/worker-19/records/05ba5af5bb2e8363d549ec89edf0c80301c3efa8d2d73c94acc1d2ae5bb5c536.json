@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "05ba5af5bb2e8363d549ec89edf0c80301c3efa8d2d73c94acc1d2ae5bb5c536",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:09:37.5795552+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@162.159.253.41:443?path=%2Fassignment\u0026security=tls\u0026insecure=0\u0026host=www.calmlunch.com\u0026type=ws\u0026allowInsecure=0\u0026sni=www.calmlunch.com#vpnowl-186",
+    "name": "vpnowl-186",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.253.41",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:09:34.9624159+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:09:37.5796349+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
