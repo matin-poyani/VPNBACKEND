@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0ef2b0f184d428f14b17ec138c7f4de94cd4c4c270be7f2d949b2e2af7800b74",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:13.618664+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f122a83b-dfb3-46f4-9c51-5194077e5b94@185.143.233.235:443?security=tls\u0026type=ws\u0026headerType=\u0026path=%2Fvoip\u0026host=s2.pishparda.ir\u0026sni=s2.pishparda.ir\u0026fp=chrome\u0026allowInsecure=1#vless-2369",
+    "name": "vless-2369",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.233.235",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:13.5171379+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:13.6187336+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
