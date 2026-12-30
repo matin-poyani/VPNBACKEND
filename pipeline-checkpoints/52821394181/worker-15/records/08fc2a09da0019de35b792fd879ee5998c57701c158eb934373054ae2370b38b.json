@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "08fc2a09da0019de35b792fd879ee5998c57701c158eb934373054ae2370b38b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:32:19.2206815+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://82d9d304-09c3-4bc7-bb17-06faf0260703@free-sg.vpnkey.dev:443?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision#VPNKEY-Singapore",
+    "name": "VPNKEY-Singapore",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-sg.vpnkey.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:32:16.7646122+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:32:19.2207611+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
