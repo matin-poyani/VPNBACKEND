@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0fad0091531d98cf6ed1b8e8ed00587646a7addad031da25173555023e6f5a90",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:19:28.8962969+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d3e6808-d105-4ee4-b904-1f6ed8417f4d@nl5.safepass.click:443?encryption=none\u0026extra={  \u0022noGRPCHeader\u0022 : false,  \u0022scMaxConcurrentPosts\u0022 : 100,  \u0022scMaxEachPostBytes\u0022 : 1000000,  \u0022scMinPostsIntervalMs\u0022 : 30,  \u0022xPaddingBytes\u0022 : \u0022100-1000\u0022}\u0026fp=chrome\u0026mode=auto\u0026packetEncoding=xudp\u0026pbk=ELp9PUvVnkoFJYiscWrbnPXRnsYdELSCbIz9wNmMRRw\u0026security=reality\u0026sni=www.samsung.com\u0026type=xhttp#0073 - Unknown @CID_VPN",
+    "name": "0073 - Unknown @CID_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nl5.safepass.click",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:19:13.8827633+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:19:28.8963887+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
