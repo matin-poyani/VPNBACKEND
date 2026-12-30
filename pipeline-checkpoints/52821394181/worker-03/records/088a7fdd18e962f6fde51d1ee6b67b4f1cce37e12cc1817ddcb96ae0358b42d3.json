@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "088a7fdd18e962f6fde51d1ee6b67b4f1cce37e12cc1817ddcb96ae0358b42d3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:31:26.3170849+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://de9e93dc-9ce2-4c8f-839c-f6f3a58a10bb@sport-shop-gw01.cyberscaler.net:6068?security=\u0026fp=chrome\u0026type=tcp\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026headerType=http\u0026host=v10.events.data.microsoft.com\u0026encryption=none#vless-20515",
+    "name": "vless-20515",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sport-shop-gw01.cyberscaler.net",
+    "port": 6068,
+    "firstSeenAtUtc": "2026-12-30T20:31:26.2159547+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:31:26.3171497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
