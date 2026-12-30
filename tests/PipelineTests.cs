@@ -106,6 +106,47 @@ public class PipelineTests
     }
 
     [Fact]
+    public async Task CollectMockConfigurations_UsesCanonicalFingerprintsAndAutomaticWorkers()
+    {
+        var originalDirectory = Environment.CurrentDirectory;
+        var directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));
+        var previousMockCount = Environment.GetEnvironmentVariable("VPN_PIPELINE_MOCK_CONFIG_COUNT");
+        var previousWorkerCount = Environment.GetEnvironmentVariable("VPN_WORKER_COUNT");
+        var previousParallelLimit = Environment.GetEnvironmentVariable("VPN_MAX_PARALLEL_WORKERS");
+        var previousRunId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID");
+        Directory.CreateDirectory(directory);
+        try
+        {
+            Environment.CurrentDirectory = directory;
+            Environment.SetEnvironmentVariable("VPN_PIPELINE_MOCK_CONFIG_COUNT", "5");
+            Environment.SetEnvironmentVariable("VPN_WORKER_COUNT", "auto");
+            Environment.SetEnvironmentVariable("VPN_MAX_PARALLEL_WORKERS", "3");
+            Environment.SetEnvironmentVariable("VPN_PIPELINE_RUN_ID", "test-run");
+
+            Assert.Equal(0, await new ConfigurationPipelineCommands()
+                .CollectAsync(CancellationToken.None));
+            var queue = await new PipelineQueueStore().LoadAsync();
+
+            Assert.Equal(5, queue.Configurations.Count);
+            Assert.Equal(3, queue.WorkerCount);
+            Assert.All(queue.Configurations, configuration =>
+                Assert.Equal(
+                    ConfigurationFingerprint.FromCanonicalText(
+                        ConfigurationFingerprint.Canonicalize(configuration.OriginalLink)),
+                    configuration.ConfigHash));
+        }
+        finally
+        {
+            Environment.SetEnvironmentVariable("VPN_PIPELINE_MOCK_CONFIG_COUNT", previousMockCount);
+            Environment.SetEnvironmentVariable("VPN_WORKER_COUNT", previousWorkerCount);
+            Environment.SetEnvironmentVariable("VPN_MAX_PARALLEL_WORKERS", previousParallelLimit);
+            Environment.SetEnvironmentVariable("VPN_PIPELINE_RUN_ID", previousRunId);
+            Environment.CurrentDirectory = originalDirectory;
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
+    [Fact]
     public async Task CheckpointStore_UsesAtomicReplacement()
     {
         var directory = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N"));

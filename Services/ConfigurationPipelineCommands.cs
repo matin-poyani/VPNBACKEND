@@ -20,9 +20,11 @@ public sealed class ConfigurationPipelineCommands
             foreach (var index in Enumerable.Range(1, mockConfigurationCount))
             {
                 var name = $"synthetic-{index:D4}";
-                var hash = ConfigurationFingerprint.FromCanonicalText($"mock-vless://{name}");
+                var link = $"mock-vless://{name}";
+                var hash = ConfigurationFingerprint.FromCanonicalText(
+                    ConfigurationFingerprint.Canonicalize(link));
                 configurations.TryAdd(hash, new PipelineConfiguration(
-                    hash, "VLESS", "127.0.0.1", 1, $"mock-vless://{name}", name));
+                    hash, "VLESS", "127.0.0.1", 1, link, name));
             }
         }
         else
