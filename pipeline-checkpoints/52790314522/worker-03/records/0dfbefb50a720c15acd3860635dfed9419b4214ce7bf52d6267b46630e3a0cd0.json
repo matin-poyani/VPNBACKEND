@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0dfbefb50a720c15acd3860635dfed9419b4214ce7bf52d6267b46630e3a0cd0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:18:15.182542+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e7a9fe3b-c10f-4a67-8f7b-e22c9c246d8d@104.26.14.85:443?type=ws\u0026path=%2F%3Fed%3D443\u0026host=germany.pahlevancompani.com\u0026sni=germany.pahlevancompani.com\u0026fp=chrome\u0026alpn=http%252F1.1\u0026allowInsecure=1#vless-72507",
+    "name": "vless-72507",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.14.85",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:18:15.0814118+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:18:15.2828388+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
