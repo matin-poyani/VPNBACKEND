@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "26706440ee60fe04d12ef70f7d966f1e5a754c5e298ce6fef6e446f47f8296df",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:18:20.4933534+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4807b8ab-d74a-445e-9556-45a7ace4f6d6@cf.dalazhi.eu.org:443?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026alpn=h2\u0026fp=chrome\u0026type=grpc\u0026serviceName=puijtrojangrpc\u0026mode=gun#trojan-1369",
+    "name": "trojan-1369",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cf.dalazhi.eu.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:18:18.947332+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:18:20.4934248+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
