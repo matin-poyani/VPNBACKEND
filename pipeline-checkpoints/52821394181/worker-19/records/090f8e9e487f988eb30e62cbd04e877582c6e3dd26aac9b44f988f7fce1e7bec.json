@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "090f8e9e487f988eb30e62cbd04e877582c6e3dd26aac9b44f988f7fce1e7bec",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:34:29.0399022+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fdfca0ba-1cb0-4369-a77c-92bb06d7528b@rud.cdn.stemstep.cloud:443?type=xhttp\u0026security=reality\u0026encryption=none\u0026fp=chrome\u0026pbk=k1qEUO-w94GzjHTWFKhTyVcYYMSklSAA7P1HLmC-OyY\u0026sid=b6e42d9a\u0026sni=mobile-appinapp-static-prod.cdn-tinkoff.ru\u0026path=%2F\u0026mode=auto\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22headers%22%3A%7B%7D%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#vless-42551",
+    "name": "vless-42551",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rud.cdn.stemstep.cloud",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:34:28.8874326+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:34:29.0399791+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
