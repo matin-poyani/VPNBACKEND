@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "123887eb27513ee43ede63db753924bc22f149cf40c6dffe93e5bf748bc945f9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:40:08.5917408+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9825355a-0ede-4a70-a85d-fbede272ff38@150.241.73.113:4443?mode=auto\u0026amp;path=%2Fapi%2Fv3%2Ftelemetry%2Fbatch\u0026amp;security=reality\u0026amp;encryption=none\u0026amp;extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%223-8%22%2C%22maxConcurrency%22%3A%228-24%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%222400-4200%22%7D%2C%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1200000%2C%22scMinPostsIntervalMs%22%3A%2275-140%22%7D\u0026amp;pbk=Zd11zGZ5igqmLXBmor-qB345adystLSwiFCXe1F_TUM\u0026amp;fp=firefox\u0026amp;spx=%2F\u0026amp;type=xhttp\u0026amp;sni=lake-124pw.lockhit.tech\u0026amp;sid=5462ee05#%40ConfigV2RayNG",
+    "name": "@ConfigV2RayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "150.241.73.113",
+    "port": 4443,
+    "firstSeenAtUtc": "2026-12-30T21:40:08.4902626+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:40:08.5918196+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
