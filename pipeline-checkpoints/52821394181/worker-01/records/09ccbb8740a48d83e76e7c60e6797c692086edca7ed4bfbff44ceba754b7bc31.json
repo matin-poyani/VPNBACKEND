@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "09ccbb8740a48d83e76e7c60e6797c692086edca7ed4bfbff44ceba754b7bc31",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:41:42.5152947+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0a7bd70c-9e81-417c-ae73-5fcc14ee8e4d@141.133.182.232:8443?type=xhttp\u0026security=tls\u0026fp=chrome\u0026sni=net2us.fllly.ru\u0026path=/api-test/\u0026host=141.133.182.232\u0026mode=stream-up\u0026extra={\u0022noGRPCHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:1000000,\u0022scMaxConcurrentPosts\u0022:8,\u0022scMinPostsIntervalMs\u0022:0,\u0022scMaxBufferedPosts\u0022:30,\u0022xPaddingBytes\u0022:\u002232-64\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022state\u0022,\u0022xProxyRole\u0022:\u0022main\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022xPaddingPlacement\u0022:\u0022cookie\u0022,\u0022sessionPlacement\u0022:\u0022header\u0022,\u0022sessionKey\u0022:\u0022X-Correlation-ID\u0022,\u0022sessionIDPlacement\u0022:\u0022header\u0022,\u0022sessionIDKey\u0022:\u0022X-Correlation-ID\u0022,\u0022seqPlacement\u0022:\u0022cookie\u0022,\u0022seqKey\u0022:\u0022rid\u0022,\u0022uplinkDataKey\u0022:\u0022X-Data\u0022,\u0022uplinkChunkSize\u0022:8192}",
+    "name": "VLESS 141.133.182.232",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.133.182.232",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:41:41.8289169+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:41:42.5153816+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
