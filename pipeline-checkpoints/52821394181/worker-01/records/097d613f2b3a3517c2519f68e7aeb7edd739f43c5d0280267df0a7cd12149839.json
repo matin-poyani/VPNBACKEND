@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "097d613f2b3a3517c2519f68e7aeb7edd739f43c5d0280267df0a7cd12149839",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:39:58.7160333+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2f380b9d-36f3-4c71-9150-3b4fe5782136@aafc22.lizardshop.org:2095?encryption=none\u0026security=none\u0026type=httpupgrade\u0026host=fr0.lizardshop.org\u0026path=%2Fmammadali#vless-59385",
+    "name": "vless-59385",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "aafc22.lizardshop.org",
+    "port": 2095,
+    "firstSeenAtUtc": "2026-12-30T20:39:58.6143628+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:39:58.7161166+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
