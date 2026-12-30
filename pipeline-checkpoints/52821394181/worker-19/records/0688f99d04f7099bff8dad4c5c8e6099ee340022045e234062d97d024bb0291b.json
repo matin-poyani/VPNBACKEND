@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0688f99d04f7099bff8dad4c5c8e6099ee340022045e234062d97d024bb0291b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:15:24.9320613+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd5bbbac-adc3-4b23-d3ac-8506694c0ef9@k2.cloud--vpn.site:443?security=tls\u0026fp=firefox\u0026sni=ssl.fastly.com\u0026type=ws\u0026path=%2F\u0026host=c12.com#4FreeIran-e26e7d10c3",
+    "name": "4FreeIran-e26e7d10c3",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "k2.cloud--vpn.site",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:15:21.5686769+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:15:24.9321341+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
