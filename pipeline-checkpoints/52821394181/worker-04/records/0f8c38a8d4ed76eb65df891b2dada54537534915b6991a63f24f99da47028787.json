@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0f8c38a8d4ed76eb65df891b2dada54537534915b6991a63f24f99da47028787",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:19:29.8160964+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ee6774c0-9b19-4ff1-8b30-2da4b71977e2@damien.ns.cloudflare.com:443?encryption=none\u0026security=tls\u0026sni=edgc.aimercc.dpdns.org\u0026alpn=h3\u0026fp=random\u0026allowInsecure=1\u0026type=ws\u0026host=edgc.aimercc.dpdns.org\u0026path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw#[41447][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[41447][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "damien.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:19:29.7148395+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:19:29.8161679+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
