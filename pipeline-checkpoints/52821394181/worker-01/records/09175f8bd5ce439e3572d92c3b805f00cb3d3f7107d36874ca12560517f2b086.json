@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "09175f8bd5ce439e3572d92c3b805f00cb3d3f7107d36874ca12560517f2b086",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:37:29.9243886+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://5t6i121em5lkmsmk@130.94.19.95:57277?security=tls\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026sni=us001.zestapp778.com#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-881",
+    "name": "[OpenRay] \uD83C\uDDFA\uD83C\uDDF8US-881",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "130.94.19.95",
+    "port": 57277,
+    "firstSeenAtUtc": "2026-12-30T20:37:14.9052903+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:37:29.9244643+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
