@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1fd43fb2820893aec67356983963577b144f3ea63aef5cee6ad2ad7894d0cc06",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T22:49:55.4684076+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc71fffb-3743-4cfe-9edb-c8cb513e9146@199.232.245.208:443?path=%2F\u0026amp%3Bsecurity=tls\u0026amp%3Bencryption=none\u0026amp%3Binsecure=0\u0026amp%3Bhost=bazaryabab.global.ssl.fastly.net\u0026amp%3Btype=ws\u0026amp%3BallowInsecure=0\u0026amp%3Bsni=default.ssl.fastly.net#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] VLESS | src:sub-1df06b94c6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.245.208",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T22:49:55.3669559+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T22:49:55.4684811+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
