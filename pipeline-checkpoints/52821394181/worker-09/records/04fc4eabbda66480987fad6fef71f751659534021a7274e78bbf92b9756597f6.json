@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "04fc4eabbda66480987fad6fef71f751659534021a7274e78bbf92b9756597f6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:02:16.8756641+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://E236E279-7C1B-4A20-9AD6-DA0E067D0082@prem-n1.go-cdn.dev:34038?security=tls\u0026flow=xtls-rprx-vision\u0026fp=chrome\u0026sni=prem.pythoncdn.com\u0026type=tcp\u0026headerType=none\u0026host=prem-n1.go-cdn.dev\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-0f67e9280e",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-0f67e9280e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "prem-n1.go-cdn.dev",
+    "port": 34038,
+    "firstSeenAtUtc": "2026-12-30T20:02:16.0747662+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:02:16.8757379+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
