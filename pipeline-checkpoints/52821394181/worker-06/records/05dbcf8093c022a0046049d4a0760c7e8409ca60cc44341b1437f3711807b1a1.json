@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "05dbcf8093c022a0046049d4a0760c7e8409ca60cc44341b1437f3711807b1a1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:12:56.5174395+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a844204b-1151-49e4-961b-eb95efc2eb03@188.72.112.1:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=cached.cat-cat-cat.pro\u0026fp=qq\u0026alpn=h2%2Chttp/1.1\u0026path=/api/uploadFile/\u0026host=cached.cat-cat-cat.pro\u0026mode=packet-up\u0026extra=%7B%22path%22%3A%22/api/uploadFile/%22%2C%22xmux%22%3A%7B%22cMaxLifetimeMs%22%3A300000%2C%22cMaxReuseTimes%22%3A100%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22seqKey%22%3A%22chunk_id%22%2C%22xPaddingKey%22%3A%22hash%22%2C%22seqPlacement%22%3A%22query%22%2C%22uplinkDataKey%22%3A%22Request-id-probe%22%2C%22xPaddingHeader%22%3A%22X-Client-Version%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22uplinkDataPlacement%22%3A%22header%22%7D\u0026allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20188.72.112.1%3A443%207",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 188.72.112.1:443 7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.112.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:12:41.5016649+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:12:56.517547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
