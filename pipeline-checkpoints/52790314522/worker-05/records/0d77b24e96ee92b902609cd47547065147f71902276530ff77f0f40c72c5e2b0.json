@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0d77b24e96ee92b902609cd47547065147f71902276530ff77f0f40c72c5e2b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:16:57.149373+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@[2606:4700:3036:ef:db9e:eecc:caef:9d4a]:443?encryption=none\u0026security=tls\u0026sni=cv.ylka.dpdns.org\u0026alpn=h3\u0026fp=random\u0026allowInsecure=1\u0026type=ws\u0026host=cv.ylka.dpdns.org\u0026path=%2F%3Fed%3D2560#[1613][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[1613][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:3036:ef:db9e:eecc:caef:9d4a]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:16:57.0480648+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:16:57.2943389+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
