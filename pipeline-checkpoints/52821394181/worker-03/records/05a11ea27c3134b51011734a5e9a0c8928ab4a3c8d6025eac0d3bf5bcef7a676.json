@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "05a11ea27c3134b51011734a5e9a0c8928ab4a3c8d6025eac0d3bf5bcef7a676",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:09:50.639105+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://8b799c06-b581-4798-8f12-ac343946e897@104.25.33.15:443/?type=ws\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=xxx.66500-280b-471c-b2b8-d68b7f9960003.workers.dev",
+    "name": "SS 104.25.33.15",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.33.15",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:09:50.5378181+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:09:50.639185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
