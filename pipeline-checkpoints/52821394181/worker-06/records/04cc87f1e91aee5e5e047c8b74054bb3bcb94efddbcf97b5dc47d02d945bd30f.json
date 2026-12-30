@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "04cc87f1e91aee5e5e047c8b74054bb3bcb94efddbcf97b5dc47d02d945bd30f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:03:46.9633664+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da587398-b8bd-4edb-b3b3-5eef00988809@62.60.159.75:443?security=tls\u0026sni=am.komanserver.ir.\u0026type=httpupgrade\u0026fp=chrome\u0026alpn=h3,h2,http/1.1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "62.60.159.75",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:03:31.947646+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:03:46.9634466+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
