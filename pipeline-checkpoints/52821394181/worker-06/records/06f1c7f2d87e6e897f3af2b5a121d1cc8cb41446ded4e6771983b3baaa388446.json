@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "06f1c7f2d87e6e897f3af2b5a121d1cc8cb41446ded4e6771983b3baaa388446",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:21:51.7596084+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://XG59623478@concise-buck.rooster465.autos:443?security=tls\u0026insecure=0\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026sni=concise-buck.rooster465.autos#[218635]",
+    "name": "[218635]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "concise-buck.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:21:49.8109572+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:21:51.759683+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
