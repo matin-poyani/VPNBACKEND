@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0922a422151ce68a29de2f7dc0a402993ff449b331c226611bb1fa30f3dbdff8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:36:05.7274254+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0d30e81c-ee27-46dd-aa3d-7796da838b75@perl.org:80?type=ws\u0026path=%2Fcontainers%2Ffi\u0026host=lexeu.global.ssl.fastly.net\u0026allowInsecure=1#vless-57780",
+    "name": "vless-57780",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "perl.org",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-30T20:36:05.6256665+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:36:05.7275114+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
