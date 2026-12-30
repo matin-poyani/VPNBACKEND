@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "094d612d16f4087be3b93caf2baaf5a4bf896806d598d8dd1db2d836220e14d7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:33:26.6567678+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MMjwHiwqGh@47.245.158.221:34309?security=tls\u0026insecure=1\u0026headerType=none\u0026type=tcp\u0026allowInsecure=1\u0026sni=zula.ir#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "47.245.158.221",
+    "port": 34309,
+    "firstSeenAtUtc": "2026-12-30T20:33:26.5550217+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:33:26.6568338+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
