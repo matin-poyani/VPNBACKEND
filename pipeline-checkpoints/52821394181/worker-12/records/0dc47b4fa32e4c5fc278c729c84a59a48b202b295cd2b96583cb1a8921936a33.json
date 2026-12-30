@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0dc47b4fa32e4c5fc278c729c84a59a48b202b295cd2b96583cb1a8921936a33",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:08:32.5350062+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0b1371aa-649d-41dc-9126-338c87936500@95.164.33.62:443?type=ws\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026allowInsecure=1\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026host=se1.trojanvpn.de#trojan-843",
+    "name": "trojan-843",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.164.33.62",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:08:32.4335705+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:08:32.5350719+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
