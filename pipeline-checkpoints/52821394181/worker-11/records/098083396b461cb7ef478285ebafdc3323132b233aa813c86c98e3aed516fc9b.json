@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "098083396b461cb7ef478285ebafdc3323132b233aa813c86c98e3aed516fc9b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:34:25.6035392+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc\u0026security=tls\u0026fp=firefox\u0026sni=store-s73x.sagereef.org\u0026serviceName=mobile.api.Event#@OutlineReleasedKey | 129ms",
+    "name": "@OutlineReleasedKey | 129ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "store-s73x.sagereef.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:34:24.8331243+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:34:25.603622+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
