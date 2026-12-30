@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0e2c2ab4989f26155881c949977e7509d41d6c94a42804d6359cf9d909f4c794",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:50.414755+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cefffd1d-cc58-4560-b4d1-44f1af528f30@[2a04:4e42::144]:443?security=tls\u0026sni=GOV.UK\u0026type=ws\u0026host=k.kp\u0026fp=chrome#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a04:4e42::144]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:48.2949879+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:50.4150089+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
