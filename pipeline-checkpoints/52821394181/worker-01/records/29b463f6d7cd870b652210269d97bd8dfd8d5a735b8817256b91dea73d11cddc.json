@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "29b463f6d7cd870b652210269d97bd8dfd8d5a735b8817256b91dea73d11cddc",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:31:14.1604763+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://cf8c51d3-e692-46a6-b351-4c5ef0b5efc3@[2409:8754:10:4:c000:0:1:a4]:13017?security=tls\u0026sni=cloudflare.node-ssl.cdn-alibaba.com\u0026allowInsecure=1\u0026fp=chrome\u0026type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDE8\uD83C\uDDF3 CN] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2409:8754:10:4:c000:0:1:a4]",
+    "port": 13017,
+    "firstSeenAtUtc": "2026-12-30T23:31:14.0584666+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:31:14.1607546+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
