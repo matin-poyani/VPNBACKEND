@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "27f382c8b28990f76b9f15fed71c3b8f7cc4f06179bd07cb144ab58ab190d0b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:25:33.1051008+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://77534396-dead-4a6c-8761-03939cd4fdc8@172.64.149.54:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=my.vulmart.ir\u0026type=ws\u0026allowInsecure=0\u0026sni=my.vulmart.ir#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.149.54",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:25:30.8894842+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:25:33.1051763+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
