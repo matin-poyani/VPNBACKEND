@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "28ada969d368d59aad626d35a88df6735812c4b1a4d5d62f2cab6e99a7621ec6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:37.1940051+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2F094845-E2BD-EBF7-DEB7-995992436FAF@89.185.85.162:30086?security=tls\u0026sni=node.napsternetv.com\u0026type=tcp\u0026headerType=none#mianfeifq%2B330",
+    "name": "mianfeifq\u002B330",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.185.85.162",
+    "port": 30086,
+    "firstSeenAtUtc": "2026-12-30T23:27:22.1736841+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:37.1941005+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
