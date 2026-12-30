@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "062fec8c286d60b035637a4ab8f710d3da8da84d1861a885e53fc21767c09d10",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:11:19.4339938+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d1c08c6b-6a37-488b-873e-1bbe1ac879f0@188.114.97.6:443?encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%221%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22maxSplit%22%3A%220%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%2C%7B%22settings%22%3A%7B%22delay%22%3A%221%22%2C%22delays%22%3A%5B%221%22%5D%2C%22length%22%3A%221%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22maxSplit%22%3A%2211%22%2C%22packets%22%3A%221-1%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026fp=unsafe\u0026host=majid123.iranhony.dpdns.org\u0026path=%2Fws\u0026security=tls\u0026sni=majid123.iranhony.dpdns.org\u0026type=ws#[\uD83C\uDDE8\uD83C\uDDE6]t.me/ConfigsHub",
+    "name": "[\uD83C\uDDE8\uD83C\uDDE6]t.me/ConfigsHub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:11:16.8927461+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:11:19.4340963+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
