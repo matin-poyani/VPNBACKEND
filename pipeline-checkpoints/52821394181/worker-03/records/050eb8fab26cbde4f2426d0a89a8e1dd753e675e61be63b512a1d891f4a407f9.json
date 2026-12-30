@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "050eb8fab26cbde4f2426d0a89a8e1dd753e675e61be63b512a1d891f4a407f9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:04:54.2259975+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f6bb0390-4ee6-48ce-d5a7-34dd2c2502fc@mci.bluemoien.space:2096/?type=grpc\u0026encryption=none\u0026flow=\u0026serviceName=%40Polproxy\u0026security=tls\u0026sni=mci.Polproxy.sbs\u0026alpn=h2%2Chttp%2F1.1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mci.bluemoien.space",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-30T20:04:52.0972249+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:04:54.2260728+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
