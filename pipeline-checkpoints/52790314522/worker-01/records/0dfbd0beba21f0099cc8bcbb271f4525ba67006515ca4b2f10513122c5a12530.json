@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0dfbd0beba21f0099cc8bcbb271f4525ba67006515ca4b2f10513122c5a12530",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:21:07.1056074+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://62df51fd-eb86-461e-bec1-240af8c9b7bd@austria.mazraedaran-datel.ir:8443?security=\u0026encryption=none\u0026host=www.varzesh3.com\u0026headerType=http\u0026type=tcp#vless-34964",
+    "name": "vless-34964",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "austria.mazraedaran-datel.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T18:21:07.0042311+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:21:07.2488987+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
