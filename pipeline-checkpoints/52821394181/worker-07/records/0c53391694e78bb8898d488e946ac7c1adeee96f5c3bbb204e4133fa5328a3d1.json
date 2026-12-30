@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0c53391694e78bb8898d488e946ac7c1adeee96f5c3bbb204e4133fa5328a3d1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:57:58.4919858+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b6a7fe0-206b-4071-9f96-cd397d1ec01a@gain.novacelestia.live:443?type=xhttp\u0026security=tls\u0026sni=gain.novacelestia.live\u0026fp=firefox\u0026alpn=h2%2Chttp%2F1.1\u0026path=%2Fapi%2Fapi_v2%2Fmediaupload_process\u0026host=gain.novacelestia.live\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22128-256%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hMaxRequestTimes%22%3A%221200-2400%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22seqKey%22%3A%22segment%22%2C%22noSSEHeader%22%3Afalse%2C%22xPaddingKey%22%3A%22cacheVersion%22%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22media_session%22%2C%22uplinkDataKey%22%3A%22data%22%2C%22xPaddingBytes%22%3A%2264-320%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22xPaddingHeader%22%3A%22Referer%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%2222-30%22%2C%22uplinkChunkSize%22%3A%224096-6144%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxBufferedPosts%22%3A512%2C%22scMaxEachPostBytes%22%3A%2220480-24576%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A%222-3%22%2C%22serverMaxHeaderBytes%22%3A262144%7D#megavpn_@vpnsmegabot",
+    "name": "megavpn_@vpnsmegabot",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gain.novacelestia.live",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:57:57.3646963+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:57:58.4920743+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
