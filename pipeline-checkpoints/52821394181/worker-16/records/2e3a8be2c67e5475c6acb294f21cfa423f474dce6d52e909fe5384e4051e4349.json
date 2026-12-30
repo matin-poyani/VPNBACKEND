@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2e3a8be2c67e5475c6acb294f21cfa423f474dce6d52e909fe5384e4051e4349",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:42:47.8412027+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@render.com:443?security=tls\u0026sni=www.ignitelimit.com\u0026type=ws\u0026path=%2Fassignment\u0026Host=www.ignitelimit.com#[9261][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[9261][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "render.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:42:45.6332397+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:42:47.8412965+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
