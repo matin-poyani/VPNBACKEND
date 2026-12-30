@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "0fc294772bc1e1b857a1f4cf654ba126e507863e93e73c5987b4206c43b46678",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:19:41.2812328+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://jina@4.182.217.232:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=jina-4182217232-direct.yektanet.co\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none#vless-42670",
+    "name": "vless-42670",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "4.182.217.232",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:19:26.252381+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:19:41.2813165+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
