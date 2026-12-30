@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "065fdf777b1fd339b3ebe8c44dc83306222d985d3c829d582ae7ba43a3c05f2f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:11:25.5358918+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7319bf14-2694-4656-bb6b-d631a0eb2460@31.76.230.12:8443?type=xhttp\u0026security=reality\u0026fp=firefox\u0026pbk=ssTK2ZGSzOApCNRmshpuOprEnZ49PEO3aEZrnFnucms\u0026sid=a2fbd78225b1d008\u0026sni=gw-fe72.strixedge.cc\u0026path=/edge/fbaf5b1811e6/\u0026host=gw-fe72.strixedge.cc\u0026mode=auto\u0026extra={\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:0,\u0022maxConcurrency\u0022:0,\u0022maxConnections\u0022:3,\u0022hKeepAlivePeriod\u0022:20,\u0022hMaxRequestTimes\u0022:0,\u0022hMaxReusableSecs\u0022:\u00221300-3500\u0022},\u0022xPaddingBytes\u0022:\u0022100-300\u0022,\u0022scMaxEachPostBytes\u0022:\u0022300000-400000\u0022,\u0022scMinPostsIntervalMs\u0022:\u002210-20\u0022}",
+    "name": "VLESS 31.76.230.12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.76.230.12",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T20:11:24.791624+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:11:25.5359622+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
