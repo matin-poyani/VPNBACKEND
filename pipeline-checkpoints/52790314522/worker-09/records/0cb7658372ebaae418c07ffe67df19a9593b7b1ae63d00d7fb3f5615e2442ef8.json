@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0cb7658372ebaae418c07ffe67df19a9593b7b1ae63d00d7fb3f5615e2442ef8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:05:51.9761759+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?mode=packet-up\u0026path=/assets/api/v1/metrics\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026insecure=0\u0026host=alvetris.shtoralink.com\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=alvetris.shtoralink.com#VLESS%20%7C%20%40PulseConfigs%20%7C%209bdd9c",
+    "name": "VLESS | @PulseConfigs | 9bdd9c",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.86.86.145",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T18:05:36.9461759+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:05:52.1077348+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
