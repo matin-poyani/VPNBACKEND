@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0ed0494aeeae2bcb5ef80c3dce22e143514ed9e3be742ab4b2cb4ddb44bc3178",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:16:43.5464332+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0f677eb7-bd99-4939-9327-a5d0334d4e04@188.114.97.84:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026alpn=h3%2Ch2\u0026host=xxx.66500-280b-471c-b2b8-d68b7f9960006.workers.dev\u0026fp=chrome\u0026type=ws\u0026sni=xxx.66500-280b-471c-b2b8-d68b7f9960006.workers.dev#Qconfig",
+    "name": "Qconfig",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.84",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:16:43.3981353+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:16:43.5465085+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
