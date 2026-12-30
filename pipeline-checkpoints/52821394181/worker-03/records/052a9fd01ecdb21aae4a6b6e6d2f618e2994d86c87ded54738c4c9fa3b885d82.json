@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "052a9fd01ecdb21aae4a6b6e6d2f618e2994d86c87ded54738c4c9fa3b885d82",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:05:48.631643+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a03d30d7-76a7-415b-8058-75af687e911f@de1.ltylte.shop:7990?security=none\u0026encryption=none\u0026type=tcp\u0026headerType=http\u0026path=/XIXVPN?ed=2560\u0026host=hdde.ltylte.shop#vless-68464",
+    "name": "vless-68464",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de1.ltylte.shop",
+    "port": 7990,
+    "firstSeenAtUtc": "2026-12-30T20:05:48.5303949+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:05:48.6317054+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
