@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24c5270dca689d04aef75d060e643ae47b58cf8927011229818c95fa47e74f9d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:10:34.7862139+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c04f1f5b-1a49-4146-b20c-6e1c82abec7c@212.193.153.93:443?type=ws\u0026security=tls\u0026encryption=none\u0026path=%2Fv1%2Fdata%2Fsync%2F\u0026sni=cdn-discover.truesight.store\u0026fp=chrome\u0026alpn=http%2F1.1\u0026headerType=none# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.193.153.93",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:10:31.3485091+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:10:34.7862882+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
