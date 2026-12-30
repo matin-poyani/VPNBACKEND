@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "151678a3468ac093ec2adce9ca7c4515b31c1870408ede3b9bb5ed4fcb9b36a6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:56:54.9440338+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b3ad86e-1818-49bb-949d-4e85d137a16d@172.64.80.1:443?type=ws\u0026path=%2F\u0026host=mianfeijiedianscp.buzz\u0026sni=mianfeijiedianscp.buz\u0026allowInsecure=1#vless-57691",
+    "name": "vless-57691",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.80.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:56:54.8426386+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:56:54.9441095+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
