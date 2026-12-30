@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "07d8606bec47eaf465a340b2321bcfa08422143a0c8cd0d702459356689d7057",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T17:30:23.667737+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls\u0026insecure=0\u0026sni=171.22.183.158#@v2FreeHub | \uD83C\uDDF5\uD83C\uDDF1",
+    "name": "@v2FreeHub | \uD83C\uDDF5\uD83C\uDDF1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.211.27.231",
+    "port": 42848,
+    "firstSeenAtUtc": "2026-12-30T17:30:08.6430976+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T17:30:23.7215483+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
