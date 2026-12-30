@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "28e9916ffcf4368ba1ff57fdf487f303689c87e418dfb98305faeda6bf6757b4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:28:31.8302297+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0_Oms89nH82l_Ki813_Nxmw81_Rbt_Jq190Kl_m@167.150.100.133:450?security=tls\u0026sni=grape-power-sg.roxa.org\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#4Kian-3070",
+    "name": "4Kian-3070",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.150.100.133",
+    "port": 450,
+    "firstSeenAtUtc": "2026-12-30T23:28:16.81247+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:28:31.8302993+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
