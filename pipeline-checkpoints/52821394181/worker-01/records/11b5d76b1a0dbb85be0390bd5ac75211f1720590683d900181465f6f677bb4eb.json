@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "11b5d76b1a0dbb85be0390bd5ac75211f1720590683d900181465f6f677bb4eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:34:33.4710063+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://89b04fc4-7c2d-4629-9454-f977b3002082@osn.takovpn.ru:443?security=reality\u0026type=tcp\u0026sni=google.com\u0026fp=chrome\u0026sid=54c71eb172a3\u0026pbk=ihtXyG0UidSbXjvCJXUhABwZGCCB62DUsVBFn_qVd3g\u0026encryption=none#vless-54144",
+    "name": "vless-54144",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "osn.takovpn.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:34:29.9045705+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:34:33.4710884+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
