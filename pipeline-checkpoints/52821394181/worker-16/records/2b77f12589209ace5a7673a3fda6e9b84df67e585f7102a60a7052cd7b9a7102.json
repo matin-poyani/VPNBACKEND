@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2b77f12589209ace5a7673a3fda6e9b84df67e585f7102a60a7052cd7b9a7102",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:31:49.6251729+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.musinsa.com:443?encryption=none\u0026security=tls\u0026sni=xx.jimobenpao.com\u0026fp=chrome\u0026alpn=http%2F1.1\u0026type=ws\u0026host=xx.jimobenpao.com\u0026path=%2F\u0026insecure=0#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.musinsa.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:31:47.0730109+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:31:49.6252552+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
