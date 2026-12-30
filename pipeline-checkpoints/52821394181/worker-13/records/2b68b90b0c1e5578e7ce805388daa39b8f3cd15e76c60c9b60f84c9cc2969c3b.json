@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2b68b90b0c1e5578e7ce805388daa39b8f3cd15e76c60c9b60f84c9cc2969c3b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:41:07.9952448+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ON38567014@dynamic-grubworm.rooster465.autos:443?security=tls\u0026sni=dynamic-grubworm.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026path=/\u0026allow_insecure=1#4Mohsen-5026",
+    "name": "4Mohsen-5026",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dynamic-grubworm.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:40:52.962164+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:41:07.9953109+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
