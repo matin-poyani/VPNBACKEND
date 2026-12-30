@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52790314522",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0c54e171e90a0e203c7a55bbacd19d811ab731e9a2cad2056e0be9cb16f43509",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T18:05:36.7296317+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.66.102.11:443?path=%2F\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=d21u9742rrz9nv.cloudfront.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=d21u9742rrz9nv.cloudfront.net#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.66.102.11",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T18:05:33.7282872+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T18:05:36.8168657+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
