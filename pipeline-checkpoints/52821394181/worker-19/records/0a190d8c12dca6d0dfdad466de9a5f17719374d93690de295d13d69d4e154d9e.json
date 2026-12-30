@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0a190d8c12dca6d0dfdad466de9a5f17719374d93690de295d13d69d4e154d9e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:41:00.5417096+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://shefelnak@88.150.137.177:443?allowInsecure=1\u0026peer=content-provider4.cdn-delivery.akamaicd.com\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "88.150.137.177",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:41:00.4401597+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:41:00.5417761+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
