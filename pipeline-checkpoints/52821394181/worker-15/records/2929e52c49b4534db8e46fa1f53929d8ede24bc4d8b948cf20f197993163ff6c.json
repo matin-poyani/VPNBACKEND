@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2929e52c49b4534db8e46fa1f53929d8ede24bc4d8b948cf20f197993163ff6c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:27:43.3294941+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a22ab08f-7c86-45db-9e76-7bf0f8f6a227@172.67.71.160:8443?security=tls\u0026sni=morq.asve.ir\u0026type=ws\u0026host=MORQ.asve.IR\u0026fp=chrome\u0026alpn=http/1.1#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.71.160",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-30T23:27:41.1071653+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:27:43.3295887+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
