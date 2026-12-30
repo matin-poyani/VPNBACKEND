@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "09c82a866907f99ecd2b6c30d8af056d297d09aeea2e6e5df6fecc3009341371",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:39:40.1885906+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://46c50b7a-8d20-4d13-8e28-8d34db265f34@104.16.89.121:443?security=tls\u0026allowInsecure=0\u0026encryption=none\u0026type=ws\u0026host=www.comoiran.ir\u0026path=/api/v1/flights/dest-de/price-stream\u0026sni=www.comoiran.ir\u0026fp=chrome\u0026alpn=http/1.1#%F0%9F%87%A8%F0%9F%87%A6%20WS-TLS%20%7C%20%40v2ray_configs_pool",
+    "name": "\uD83C\uDDE8\uD83C\uDDE6 WS-TLS | @v2ray_configs_pool",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.89.121",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T20:39:39.344558+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:39:40.188687+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
