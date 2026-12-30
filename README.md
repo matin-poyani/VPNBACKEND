@@ -126,10 +126,16 @@ Pipeline V2 provides:
 - guarded output generation that preserves the last valid subscription when source coverage or healthy-node quality gates fail;
 - a configurable production GitHub Actions matrix in `.github/workflows/Validate.yaml`.
 
-The default worker count is 10 (`worker-01` through `worker-10`). Change only the logical
-worker count with `VPN_WORKER_COUNT` or the manual `worker_count` input; every collected
-configuration is always included. GitHub Actions is event-driven infrastructure, not a
-24/7 server, and actual parallelism depends on runner availability.
+Worker count defaults to `auto`: the queue creates no more workers than configurations
+and caps the count at `VPN_MAX_PARALLEL_WORKERS` (default `20`). The validation matrix
+runs at the same configured cap, avoiding workers beyond the requested matrix
+parallelism. GitHub may still queue jobs when the account's available concurrency is
+lower than this cap. For manual dispatch, `worker_count=0` selects automatic mode; a positive
+value overrides the count up to the configured parallel cap. Set the repository Actions
+variable `VPN_MAX_PARALLEL_WORKERS` to tune both the auto cap and matrix parallelism
+(valid range `1`–`256`). This is a requested concurrency limit: GitHub plan and runner
+availability may still lower actual simultaneous jobs. GitHub Actions is event-driven,
+not a 24/7 server, and a higher cap can increase runner consumption/cost.
 
 Worker checkpoints are keyed by the configuration's stable SHA-256 fingerprint, not by a
 queue index. Each record stores protocol, validation result, first-seen and last-tested times,
@@ -143,8 +149,9 @@ The workflow reserves a configurable execution budget below the six-hour validat
 timeout. Relevant repository Actions variables are:
 
 - `VPN_RUN_BUDGET_MINUTES` → worker execution budget (default `330`, maximum `350`); collection and aggregation use smaller fixed budgets.
+- `VPN_MAX_PARALLEL_WORKERS` → automatic worker cap and validation matrix parallelism (default `20`, range `1`–`256`). Automatic worker count is `min(configuration count, cap)`. The host's GitHub Actions concurrency allowance may be lower.
 - `VPN_CHECKPOINT_MAX_CONFIGS_BETWEEN_PUSHES` → validated configurations between Git pushes (default `1`, maximum `500`). Each result is first flushed locally; the default then pushes it before moving on, minimizing the runner-loss window. Raising this value reduces commits but means results since the last successful push are not recoverable if the runner itself is lost.
-- `VPN_HEALTH_CONCURRENCY` → health checks per worker (default `32`, maximum `64`).
+- `VPN_HEALTH_CONCURRENCY` → health checks per worker (default derived from `VPN_MAX_PARALLEL_WORKERS` to keep aggregate default concurrency at or below about `320` probes, maximum `64`).
 - `VPN_PROXY_TIMEOUT_SECONDS` → proxy probe timeout (default `15`, maximum `120`).
 
 On a GitHub job retry, the previous attempt's immutable queue is restored and uploaded for

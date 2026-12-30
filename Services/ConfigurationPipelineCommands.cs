@@ -174,7 +174,18 @@ public sealed class ConfigurationPipelineCommands
             return 1;
         }
 
-        var workerCount = ReadInt("VPN_WORKER_COUNT", 10, 1, 256);
+        var maximumParallelWorkers = ReadInt(
+            "VPN_MAX_PARALLEL_WORKERS",
+            WorkerPartitioner.DefaultMaximumParallelWorkers,
+            1,
+            WorkerPartitioner.MaximumWorkerCount);
+        var workerCount = WorkerPartitioner.ResolveWorkerCount(
+            configurations.Count,
+            Environment.GetEnvironmentVariable("VPN_WORKER_COUNT"),
+            maximumParallelWorkers);
+        Console.WriteLine(
+            $"[Pipeline Collect] selected {workerCount} worker(s) for {configurations.Count} configuration(s); " +
+            $"parallel_worker_limit={maximumParallelWorkers}.");
         var runId = Environment.GetEnvironmentVariable("VPN_PIPELINE_RUN_ID")
             ?? Guid.NewGuid().ToString("N");
         var orderedConfigurations = configurations.Values
@@ -235,7 +246,14 @@ public sealed class ConfigurationPipelineCommands
                 cancellationToken);
         }
 
-        var healthConcurrency = ReadInt("VPN_HEALTH_CONCURRENCY", 32, 1, 64);
+        var maximumParallelWorkers = ReadInt(
+            "VPN_MAX_PARALLEL_WORKERS",
+            WorkerPartitioner.DefaultMaximumParallelWorkers,
+            1,
+            WorkerPartitioner.MaximumWorkerCount);
+        var defaultHealthConcurrency = Math.Max(1, Math.Min(32, 320 / maximumParallelWorkers));
+        var healthConcurrency = ReadInt(
+            "VPN_HEALTH_CONCURRENCY", defaultHealthConcurrency, 1, 64);
         var proxyTimeoutSeconds = ReadInt("VPN_PROXY_TIMEOUT_SECONDS", 15, 1, 120);
         var mockValidation = ReadBool("VPN_PIPELINE_MOCK_VALIDATION", false);
         if (mockValidation && queue.Configurations.Any(configuration =>

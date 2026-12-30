@@ -79,6 +79,32 @@ public class PipelineTests
         Assert.Equal(100, workerIds.Distinct(StringComparer.Ordinal).Count());
     }
 
+    [Theory]
+    [InlineData(8, "auto", 20, 8)]
+    [InlineData(1000, "auto", 20, 20)]
+    [InlineData(1000, "0", 20, 20)]
+    [InlineData(1000, "auto", 100, 100)]
+    [InlineData(8, "100", 20, 8)]
+    [InlineData(1000, "5", 20, 5)]
+    public void ResolveWorkerCount_UsesConfigurationCountAndParallelLimit(
+        int configurationCount,
+        string requestedWorkerCount,
+        int maximumParallelWorkers,
+        int expectedWorkerCount)
+    {
+        Assert.Equal(
+            expectedWorkerCount,
+            WorkerPartitioner.ResolveWorkerCount(
+                configurationCount, requestedWorkerCount, maximumParallelWorkers));
+    }
+
+    [Fact]
+    public void ResolveWorkerCount_RequiresManualCountToFitParallelLimit()
+    {
+        Assert.Throws<InvalidOperationException>(() =>
+            WorkerPartitioner.ResolveWorkerCount(1000, "21", 20));
+    }
+
     [Fact]
     public async Task CheckpointStore_UsesAtomicReplacement()
     {

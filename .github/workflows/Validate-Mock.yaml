@@ -9,9 +9,9 @@ on:
         default: 100
         type: number
       worker_count:
-        description: Number of logical workers (1-256; default 10)
+        description: Logical workers (0 selects automatic count; set VPN_MAX_PARALLEL_WORKERS to tune the parallel limit)
         required: false
-        default: 10
+        default: 0
         type: number
   push:
     branches:
@@ -40,13 +40,13 @@ jobs:
         env:
           VPN_PIPELINE_RUN_ID: mock-${{ github.run_id }}-${{ github.run_attempt }}
           VPN_PIPELINE_MOCK_CONFIG_COUNT: ${{ github.event_name == 'push' && '100' || inputs.configuration_count }}
-          VPN_WORKER_COUNT: ${{ github.event_name == 'push' && '100' || inputs.worker_count }}
+          VPN_WORKER_COUNT: ${{ inputs.worker_count || 'auto' }}
+          VPN_MAX_PARALLEL_WORKERS: ${{ vars.VPN_MAX_PARALLEL_WORKERS || '20' }}
       - name: Build worker matrix
         id: worker-matrix
-        env:
-          VPN_WORKER_COUNT: ${{ github.event_name == 'push' && '100' || inputs.worker_count }}
         run: |
           set -euo pipefail
+          VPN_WORKER_COUNT="$(jq -r '.workerCount' pipeline-queue.json)"
           if ! [[ "$VPN_WORKER_COUNT" =~ ^[0-9]+$ ]] || (( VPN_WORKER_COUNT < 1 || VPN_WORKER_COUNT > 256)); then
             echo "::error::VPN_WORKER_COUNT must be between 1 and 256"
             exit 1
@@ -67,7 +67,7 @@ jobs:
     timeout-minutes: 10
     strategy:
       fail-fast: false
-      max-parallel: 100
+      max-parallel: ${{ fromJSON(vars.VPN_MAX_PARALLEL_WORKERS || '20') }}
       matrix:
         worker_id: ${{ fromJSON(needs.collect.outputs.worker_ids) }}
     steps:

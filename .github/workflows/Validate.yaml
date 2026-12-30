@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       worker_count:
-        description: Logical validation workers (1-256; default 10)
+        description: Logical workers (0 selects automatic count; set VPN_MAX_PARALLEL_WORKERS to tune the parallel limit)
         required: false
-        default: 10
+        default: 0
         type: number
       publish_all_tested:
         description: Also send failed and unhealthy configurations to Telegram
@@ -92,7 +92,8 @@ jobs:
         env:
           GH_SEARCH_TOKEN: ${{ secrets.GH_SEARCH_TOKEN }}
           VPN_PIPELINE_RUN_ID: ${{ github.run_id }}
-          VPN_WORKER_COUNT: ${{ inputs.worker_count || '10' }}
+          VPN_WORKER_COUNT: ${{ inputs.worker_count || 'auto' }}
+          VPN_MAX_PARALLEL_WORKERS: ${{ vars.VPN_MAX_PARALLEL_WORKERS || '20' }}
           VPN_SOURCE_CONCURRENCY: '16'
           VPN_SOURCE_TIMEOUT_SECONDS: '15'
           VPN_SOURCE_MAX_ATTEMPTS: '2'
@@ -140,7 +141,7 @@ jobs:
     timeout-minutes: 360
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: ${{ fromJSON(vars.VPN_MAX_PARALLEL_WORKERS || '20') }}
       matrix:
         worker_id: ${{ fromJSON(needs.collect.outputs.worker_ids) }}
     steps:
@@ -220,6 +221,7 @@ jobs:
           VPN_PROXY_TIMEOUT_SECONDS: ${{ vars.VPN_PROXY_TIMEOUT_SECONDS || '15' }}
           VPN_CHECKPOINT_MAX_CONFIGS_BETWEEN_PUSHES: ${{ vars.VPN_CHECKPOINT_MAX_CONFIGS_BETWEEN_PUSHES || '1' }}
           VPN_RUN_BUDGET_MINUTES: ${{ vars.VPN_RUN_BUDGET_MINUTES || '330' }}
+          VPN_MAX_PARALLEL_WORKERS: ${{ vars.VPN_MAX_PARALLEL_WORKERS || '20' }}
           VPN_RUNTIME_ONLY: 'true'
         run: dotnet run --configuration Release -- validate --worker-id "${VPN_WORKER_ID}"
       - name: Upload isolated worker result
