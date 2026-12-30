@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "05536d939b12d3a65097bd95523069e3e1261fef4d32e52ef0e12d18a0bbd2b0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T20:08:29.0659723+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c7a2f96d-2559-4897-851d-c7dc51117c98@v602.xsaym.com:54357?type=tcp\u0026security=tls\u0026sni=www.volcengine.com\u0026allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "v602.xsaym.com",
+    "port": 54357,
+    "firstSeenAtUtc": "2026-12-30T20:08:28.9629634+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T20:08:29.0660224+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
