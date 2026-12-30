@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0f7c6d335d2cdf7564eb9056edb16e4c950880eda1da031f2adbd1936d71c992",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T21:17:11.3476741+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://usa@69.46.46.1:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=node-8025482792-69cde2-production.up.railway.app\u0026path=/ws/usa\u0026sni=node-8025482792-69cde2-production.up.railway.app\u0026fp=chrome\u0026alpn=http/1.1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.46.46.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T21:17:08.8647771+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T21:17:11.3477557+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
