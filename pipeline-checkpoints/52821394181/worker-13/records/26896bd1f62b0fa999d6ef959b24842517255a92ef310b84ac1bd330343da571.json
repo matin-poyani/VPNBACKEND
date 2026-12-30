@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "26896bd1f62b0fa999d6ef959b24842517255a92ef310b84ac1bd330343da571",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-30T23:18:51.5023216+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@162.159.198.1:443?path=%2Ffp%3Dchrome\u0026security=tls\u0026encryption=none\u0026host=fs.qicai99.com\u0026type=ws\u0026sni=fs.qicai99.com#RELAY\uD83D\uDEA9 | fs.qicai99.com-443 | 27.68ms",
+    "name": "RELAY\uD83D\uDEA9 | fs.qicai99.com-443 | 27.68ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.198.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-30T23:18:48.8926931+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-30T23:18:51.5023829+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
