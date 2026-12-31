@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1154654b480da6c84b553247cc8a48a558d358a963bfd2c11f2b1c5b646cbf27",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:13:41.693232+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1d46250c-f015-439d-a7fd-c4d9e2a4c63d@212.113.116.181:443?sni=de.oncloudvpn.com\u0026alpn=h2\u0026type=grpc\u0026serviceName=grpc\u0026fp=chrome\u0026security=tls#\u003E\u003E@v2nodes",
+    "name": "\u003E\u003E@v2nodes",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.113.116.181",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:13:40.9457815+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:13:41.6933012+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
