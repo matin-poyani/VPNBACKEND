@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0853a1350b01523a27985cc3a5dc7f01f7e9bc7b9d78c08aea6316580c76a345",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:59:10.0804549+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://97eb1943-1e91-4f63-bc13-f6e914be46b1@cdn01.xn--gwt061a.com:443?encryption=none\u0026security=tls\u0026sni=hk01.562233.xyz\u0026fp=ios\u0026insecure=0\u0026allowInsecure=0\u0026type=grpc\u0026authority=\u0026serviceName=audio\u0026mode=gun#vless-37663",
+    "name": "vless-37663",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn01.xn--gwt061a.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T20:59:07.8932303+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:59:10.0805287+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
