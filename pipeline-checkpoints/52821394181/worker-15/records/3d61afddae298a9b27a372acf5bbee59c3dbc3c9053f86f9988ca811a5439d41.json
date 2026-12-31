@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "3d61afddae298a9b27a372acf5bbee59c3dbc3c9053f86f9988ca811a5439d41",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:51:45.782143+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://260f19e2-41c2-4f0c-870f-ab7e28e72ef6@ip.shakhle.ir:2083?type=ws\u0026security=tls\u0026host=ipv4.yasharteam.com\u0026path=/\u0026fp=chrome\u0026sni=ipv4.yasharteam.com\u0026alpn=h2,http/1.1#vless-49978",
+    "name": "vless-49978",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip.shakhle.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T00:51:42.4000715+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:51:45.7822333+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
