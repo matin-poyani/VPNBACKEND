@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "125eeb41b6d6145413327094e049efaad5e9dd72603796ebee28c1c4fa6733de",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:07:23.7768228+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://600421cf-11d7-429f-a65b-c30397f1bc03@113.20.12.98:443?security=tls\u0026sni=ca.freeguard.org\u0026type=tcp\u0026allowInsecure=0#\uD83D\uDD12 TR-TCP-TLS \uD83C\uDDFA\uD83C\uDDF8 US-113.20.12.98:443",
+    "name": "\uD83D\uDD12 TR-TCP-TLS \uD83C\uDDFA\uD83C\uDDF8 US-113.20.12.98:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "113.20.12.98",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:07:23.3887532+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:07:23.7768811+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
