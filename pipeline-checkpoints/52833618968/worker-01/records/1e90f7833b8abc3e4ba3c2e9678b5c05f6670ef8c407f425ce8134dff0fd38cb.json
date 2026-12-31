@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1e90f7833b8abc3e4ba3c2e9678b5c05f6670ef8c407f425ce8134dff0fd38cb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:11:29.4337455+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2b44a7c2-82da-4ef1-a275-319f7956f4fd@fr6.mobileemdad.top:42542?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http\u0026path=/\u0026host=amp-api-edge.apps.apple.com#4Nika-c2525d19d7",
+    "name": "4Nika-c2525d19d7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fr6.mobileemdad.top",
+    "port": 42542,
+    "firstSeenAtUtc": "2026-12-31T04:11:29.3322361+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:11:29.433842+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
