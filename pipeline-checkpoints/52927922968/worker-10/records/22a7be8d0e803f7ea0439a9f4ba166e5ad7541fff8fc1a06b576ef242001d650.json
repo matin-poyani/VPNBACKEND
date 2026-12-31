@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "22a7be8d0e803f7ea0439a9f4ba166e5ad7541fff8fc1a06b576ef242001d650",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:14:59.666912+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da8c941e-a215-4bba-ac4a-63d9cba71624@140.248.128.40:443?security=tls\u0026type=ws\u0026headerType=\u0026path=/XIXVPN?ed=2560\u0026host=parsianmobilebank.ir\u0026sni=default.ssl.fastly.net\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1#vless-71388",
+    "name": "vless-71388",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "140.248.128.40",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:14:59.0410882+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:14:59.6669969+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
