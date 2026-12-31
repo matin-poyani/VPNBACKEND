@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "108986debe9b6e267bf4d145ef24f0dda8102831bbb362b9c264b8ce8d1e8d24",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:00:48.2696829+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MiTiVPN@151.101.1.194:443?path=%2Fed%3Dmitivpn\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=mitivpn-s2.global.ssl.fastly.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=global.fastly.com#\u003E\u003E@prrofile_purple",
+    "name": "\u003E\u003E@prrofile_purple",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.1.194",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:00:48.1681895+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:00:48.2697625+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
