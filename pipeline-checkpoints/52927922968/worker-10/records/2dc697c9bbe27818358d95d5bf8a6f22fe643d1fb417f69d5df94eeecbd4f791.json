@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2dc697c9bbe27818358d95d5bf8a6f22fe643d1fb417f69d5df94eeecbd4f791",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:09:18.8755105+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@104.20.198.59:443?sni=ta.promote.icu#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.20.198.59",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:09:03.8415404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:09:18.8755676+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
