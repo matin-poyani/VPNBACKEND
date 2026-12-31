@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "111494cf7a09775714102f367d279290bb30354c6882b4419c771b3aac647cc8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:03:33.1945467+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://NISHIKUITAN111@172.67.230.64:443?security=tls\u0026sni=zb.ylks.xyz\u0026type=ws\u0026host=zb.ylks.xyz\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.230.64",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:03:32.0208089+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:03:33.194608+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
