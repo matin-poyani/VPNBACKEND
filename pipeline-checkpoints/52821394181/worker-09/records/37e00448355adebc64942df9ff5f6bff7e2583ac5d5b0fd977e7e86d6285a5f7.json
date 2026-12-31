@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "37e00448355adebc64942df9ff5f6bff7e2583ac5d5b0fd977e7e86d6285a5f7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:36:05.6171339+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da26bb64-8035-46d5-642c-f2d5eec9c655@fullnet.julan.info:531?type=tcp\u0026host=ehbo.divarcdn.com\u0026security=none\u0026sni=fullnet.julan.info\u0026alpn=\u0026path=/\u0026headerType=http#vless-71372",
+    "name": "vless-71372",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fullnet.julan.info",
+    "port": 531,
+    "firstSeenAtUtc": "2026-12-31T00:36:05.5152291+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:36:05.6171995+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
