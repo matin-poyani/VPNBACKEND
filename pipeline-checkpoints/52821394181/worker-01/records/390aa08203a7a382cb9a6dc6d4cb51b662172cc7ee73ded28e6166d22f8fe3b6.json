@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "390aa08203a7a382cb9a6dc6d4cb51b662172cc7ee73ded28e6166d22f8fe3b6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:25.9486446+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d75fd271-f66e-4254-a946-c03b728a20d8@181.215.205.150:443?type=tcp\u0026security=reality\u0026pbk=Gy0oFGb2U2ZrCqwa-NB5hk7nwVq8drkN8Ief0unfElo\u0026fp=chrome\u0026sni=google.com\u0026sid=dcc54853\u0026spx=%2F#UAE",
+    "name": "UAE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "181.215.205.150",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:35:10.9301418+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:25.9487151+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
