@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "075049a09b5d601ecdebf69c60e13ab22746a379d0a5a5bf34bc274298c31c4d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T02:01:28.2687162+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://00b3198e-71cc-7c66-4457-b4c52aa2c2c4@service-d4e4ae-6699c5-production.up.railway.app:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=service-d4e4ae-6699c5-production.up.railway.app\u0026path=/ws/00b3198e-71cc-7c66-4457-b4c52aa2c2c4\u0026sni=service-d4e4ae-6699c5-production.up.railway.app\u0026fp=chrome\u0026alpn=http/1.1#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "service-d4e4ae-6699c5-production.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T02:01:25.2603393+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T02:01:28.2687869+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
