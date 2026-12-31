@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "16894e16a71a0c5bc6456c554eb5ef582162428107ac623b5ffd253f16aac817",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:42:43.3035755+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://21aead02-698e-4164-906d-7ef82b46d205@dns5.golden-ping.ir:56149?security=none\u0026encryption=none\u0026host=telewebion.com\u0026headerType=http\u0026type=tcp#vless-6736",
+    "name": "vless-6736",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dns5.golden-ping.ir",
+    "port": 56149,
+    "firstSeenAtUtc": "2026-12-31T22:42:43.2021314+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:42:43.3036546+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
