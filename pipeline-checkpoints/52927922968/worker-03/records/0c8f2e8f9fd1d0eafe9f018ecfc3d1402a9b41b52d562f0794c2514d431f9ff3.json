@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0c8f2e8f9fd1d0eafe9f018ecfc3d1402a9b41b52d562f0794c2514d431f9ff3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:55:16.5213671+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://622cd467-ae00-4afe-b7ee-15dca6b9649a@k2.cloud--vpn.site:443?path=%2F\u0026amp;security=tls\u0026amp;alpn=h2\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;host=c12.com\u0026amp;fp=firefox\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=ssl.fastly.com#[4797][GB][0][VLESS][None][nofiltering2][2026-09-24][2026-12-31 04:05]",
+    "name": "[4797][GB][0][VLESS][None][nofiltering2][2026-09-24][2026-12-31 04:05]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "k2.cloud--vpn.site",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:55:16.4207932+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:55:16.5214445+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
