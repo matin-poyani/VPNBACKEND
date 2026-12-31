@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "32d2d47c74a29518b14660d60af789da2ae439079763e25a2b97dbd64459c732",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:38:41.4957161+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8cc4e5fa-943c-4bd7-93f1-02309c0a6b96@151.101.35.82:443?encryption=none\u0026type=ws\u0026host=bazaryabab.global.ssl.fastly.net\u0026path=%2F\u0026security=tls\u0026sni=ssl.fastly.com# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.35.82",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:38:39.2730541+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:38:41.4957755+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
