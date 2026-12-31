@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0b7c719005f39b2a281a69168b4243cb15f63ebaaaf4167fc312758dfb621771",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:42:07.3273496+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@45.80.110.224:443?security=tls\u0026sni=bpb.my79801.com\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20TR-TCP-TLS%20%F0%9F%87%AA%F0%9F%87%AA%20EE-45.80.110.224%3A443",
+    "name": "\uD83D\uDD12 TR-TCP-TLS \uD83C\uDDEA\uD83C\uDDEA EE-45.80.110.224:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.80.110.224",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:42:07.169247+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:42:07.3274055+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
