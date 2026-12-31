@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1e1a340cbab21275a5db61df9ab330648c24d5329047a21e026f41db49a8eb2c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:26:09.7517176+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://87fd990d-ca93-440a-bbd4-e8281c4a0910@87.58.201.170:443?security=tls\u0026alpn=h2\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=grpc\u0026serviceName=vlgrpc\u0026allowInsecure=0\u0026sni=d3-nl1.cloud-cdn.xyz#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20VLESS-grpc%20%7C%20src%3Asub-ea35dcb436",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] VLESS-grpc | src:sub-ea35dcb436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.58.201.170",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:26:07.5278649+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:26:09.7517748+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
