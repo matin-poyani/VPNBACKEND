@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "37d04b0bd9cb3f3e20abb9fccaf1e7955c524e9c659e5333295c42f8cc97c678",
+    "protocol": "socks4",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:30:08.8004782+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "socks4://216.68.128.121:4145#%F0%9F%8C%90%20%7C%20SOCKS4%2BTCP%20%7C%20297ms%20%7C%20UP%20%7C%20NATIVE-dbbcf2",
+    "name": "\uD83C\uDF10 | SOCKS4\u002BTCP | 297ms | UP | NATIVE-dbbcf2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "216.68.128.121",
+    "port": 4145,
+    "firstSeenAtUtc": "2026-12-31T00:30:07.6157078+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:30:08.8005526+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
