@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1d325401caeffa1b55a5394af127090bdd323039b88c89fa4d971406b9f95ead",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:31:44.3755004+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d4d0e4a4-630c-4439-b8da-f8dd80490648@nl1.cowjuice.me:443?type=tcp\u0026security=reality\u0026sni=nu.nl\u0026fp=chrome\u0026flow=xtls-rprx-vision\u0026pbk=O9DMPpwicRcMofaplcvpQStNRogPS_HJY0s5_4EaKQc#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nl1.cowjuice.me",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:31:40.9010177+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:31:44.3755691+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
