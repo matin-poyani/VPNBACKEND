@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3d495aebd702b17b9b23c5f359b6fc3b8223001bcc02f87f5866e54c0a0ee420",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:23:06.0242986+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://18a720415df07a92@[2400:8a20:113:36::]:64321?insecure=1\u0026sni=www.bing.com",
+    "name": "HY2 [2400:8a20:113:36::]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2400:8a20:113:36::]",
+    "port": 64321,
+    "firstSeenAtUtc": "2026-12-31T06:23:05.8901667+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:23:06.0243702+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
