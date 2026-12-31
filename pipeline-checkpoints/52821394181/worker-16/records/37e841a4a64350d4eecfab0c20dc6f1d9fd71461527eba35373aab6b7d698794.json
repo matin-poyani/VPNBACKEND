@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "37e841a4a64350d4eecfab0c20dc6f1d9fd71461527eba35373aab6b7d698794",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:20:00.3438035+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03707fb7-0990-440f-88f6-b0e0f7242a38@104.16.75.251:443?\u0026security=tls\u0026fp=chrome\u0026alpn=http/1.1\u0026sni=germany-2.ariyuz.org\u0026type=ws\u0026headerType=none\u0026host=germany-2.ariyuz.org\u0026path=/#4Kian-5027",
+    "name": "4Kian-5027",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.75.251",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:19:58.1680932+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:20:00.3438801+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
