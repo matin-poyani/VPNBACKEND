@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "04996f285aba803ffdea4850a9debba1622ea8146835c9d8a0c99a11bff9dd00",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:45:05.1385137+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6d1d8c68-b316-43ec-8793-0aa5fd202f4e@172.67.197.53:443?security=tls\u0026sni=leader.torobgate.ir\u0026type=ws\u0026host=lead.torobgate.ir\u0026path=/\u0026fp=chrome#AutoAiVPN362907",
+    "name": "AutoAiVPN362907",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.197.53",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T07:45:02.9330494+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:45:05.1385833+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
