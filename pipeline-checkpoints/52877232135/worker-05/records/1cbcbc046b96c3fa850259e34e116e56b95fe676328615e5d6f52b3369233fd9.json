@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1cbcbc046b96c3fa850259e34e116e56b95fe676328615e5d6f52b3369233fd9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:29:33.2290684+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@104.27.51.6:443?sni=www.gossipglove.com\u0026alpn=http%2F1.1\u0026type=ws\u0026path=%2Fassignment\u0026host=www.gossipglove.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.27.51.6",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:29:32.015018+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:29:33.2291465+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
