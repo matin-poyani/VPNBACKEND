@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1813b7dd990d4c5310312a890e227a95c5b88453c9a76a772aaee207f9b70465",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:40:50.3160042+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bVhfAPS7f_tagBb-G79z0zWB6L1yK84H@ru2.x8lab.org:9443?security=tls\u0026sni=ru2.x8lab.org\u0026fp=\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-184e6c9568",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-184e6c9568",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru2.x8lab.org",
+    "port": 9443,
+    "firstSeenAtUtc": "2026-12-31T22:40:49.7100286+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:40:50.3160905+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
