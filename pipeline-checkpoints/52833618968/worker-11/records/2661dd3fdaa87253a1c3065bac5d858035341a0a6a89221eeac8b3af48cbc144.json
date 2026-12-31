@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2661dd3fdaa87253a1c3065bac5d858035341a0a6a89221eeac8b3af48cbc144",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:45:36.6216262+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3820468d-579a-4ac8-b885-1c96d30f3d67@185.15.59.224:8080?encryption=none\u0026security=tls\u0026sni=shop.wikipedia.org\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026type=grpc\u0026serviceName=eEHwEyE\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.15.59.224",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T04:45:29.4830984+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:45:36.6216887+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
