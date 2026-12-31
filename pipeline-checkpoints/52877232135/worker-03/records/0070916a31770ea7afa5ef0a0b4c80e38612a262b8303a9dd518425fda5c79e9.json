@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0070916a31770ea7afa5ef0a0b4c80e38612a262b8303a9dd518425fda5c79e9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:09:08.675655+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?security=tls\u0026sni=blog.discovergreatjobsandadvanceyourcareer.com\u0026fp=\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-184e6c9568",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-184e6c9568",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "66.163.118.203",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T07:09:07.1097105+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:09:08.6757628+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
