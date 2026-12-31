@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3331a0b8eb48471660d74b94342d3b028f82b5a136a76fad314fd4903675b784",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:13:54.8502556+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://498e608a-7efa-4108-97f3-665c0f84f43b@other.binguo.link:10844?security=tls\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-1406",
+    "name": "trojan-1406",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "other.binguo.link",
+    "port": 10844,
+    "firstSeenAtUtc": "2026-12-31T00:13:53.6189424+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:13:54.8503018+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
