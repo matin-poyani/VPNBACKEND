@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "35bb677502001933db4a3dcc1cb0a02ff9ccdce1a5cdbe5fe5f633ac95c742b7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:25:56.1395656+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://45e6cc1d-fc2e-4c97-8633-b33caa28e130@jazzghost.com:8443?type=tcp\u0026security=tls\u0026encryption=none\u0026sni=jazzghost.com\u0026fp=chrome\u0026alpn=http%2F1.1\u0026headerType=none# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jazzghost.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T00:25:55.8543883+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:25:56.139636+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
