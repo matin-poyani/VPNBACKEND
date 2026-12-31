@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "10754a3e91c1685b8ee83edc5265f2a84942fb89f68a23e4c7a4dce17b81d278",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:12:32.8991171+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0cc6b4268dea0ba8@118.163.200.38:443?allowInsecure=0\u0026sni=TG.WangCai2#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "118.163.200.38",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:12:30.1363391+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:12:32.899198+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
