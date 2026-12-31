@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "285d77a1753b7cc370ac761ff4dc5ccafa1e44506942f09471f53b284df1da18",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:50:16.0489086+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://caAKTPGfioWGyKp@91.98.29.182:2096?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=qlF.cxpyq.space#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.98.29.182",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T17:50:14.3204619+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:50:16.048989+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
