@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1dfbf4aff886e3e9a3363d4a9068248d77bc25a368879ef4a5604d88289ca723",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:33:30.3712888+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9100bc54-e58f-49fe-bd2d-e3d3dc1beb95@api.yandex-dev.org:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=reality\u0026sni=api.yandex-dev.org\u0026fp=qq\u0026pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0\u0026sid=122218f4c1f172e4\u0026type=tcp\u0026headerType=none#[24335][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[24335][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.yandex-dev.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:33:26.9804352+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:33:30.3713869+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
