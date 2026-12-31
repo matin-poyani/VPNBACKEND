@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "38e67d239a6eb870422bf648f56d5f2691b25fdb92c3a796f483d145c2d66ee3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:38:40.6504387+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4824193-4f54-453b-d037-88368e85ef0e@all.tellmethetrue.shop:443/?type=grpc\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=pqh30v5.carwashipdir.shop\u0026alpn=h2\u0026path=/XIXVPN?ed=2560#vless-72190",
+    "name": "vless-72190",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "all.tellmethetrue.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:38:38.4481573+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:38:40.6504983+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
