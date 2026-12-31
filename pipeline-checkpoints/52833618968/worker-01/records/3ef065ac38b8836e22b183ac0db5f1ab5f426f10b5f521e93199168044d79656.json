@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3ef065ac38b8836e22b183ac0db5f1ab5f426f10b5f521e93199168044d79656",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:30:24.7299752+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2da0412a-627e-4491-90f7-ad79f349eec1@66.90.115.132:443?allowInsecure=1\u0026sni=www.apple.com\u0026flow=xtls-rprx-vision\u0026fp=chrome\u0026security=tls#%E9%A6%99%E6%B8%AF_123105032",
+    "name": "\u9999\u6E2F_123105032",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "66.90.115.132",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:30:24.6286925+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:30:24.7300566+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
