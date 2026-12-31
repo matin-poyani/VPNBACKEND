@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0d510eb57250648d2b4fe2b364d9338f1d8b512645f44d17415ea9d8fbad809c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T02:44:06.2250745+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://215c11b8-6524-4398-9a9c-ebbd16313964@op.morafest.com:26507?security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026fp=firefox\u0026type=tc",
+    "name": "VLESS op.morafest.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "op.morafest.com",
+    "port": 26507,
+    "firstSeenAtUtc": "2026-12-31T02:44:06.1236595+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T02:44:06.2251673+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
