@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0de0fcf41d3902e8abe615ecafd054204188d24154b750477ef48a9d44df63b1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T21:40:33.9305401+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f65b5a08-089d-4b82-b8c1-bb7e613d13ee@[2606:4700:4408::ac40:9bd1]:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=us.koude.win\u0026path=%2Fwarp\u0026sni=us.koude.win\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%2C%20%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%2243%22%5D%2C%20%22delays%22%3A%20%5B%2230%22%5D%2C%20%22maxSplit%22%3A%20%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026ech=AEX%2BDQBBYgAgACCEll6QTBGDUxH3G6Co60pPrUtV3KoLQuei2ZDcZ55vbwAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D#IPv6%20oob%20hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%20%7C%206cae68",
+    "name": "IPv6 oob hamedp71::\uD83C\uDFF4\u200D\u2620\uFE0F | 6cae68",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T21:40:31.8091707+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T21:40:33.9306555+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
