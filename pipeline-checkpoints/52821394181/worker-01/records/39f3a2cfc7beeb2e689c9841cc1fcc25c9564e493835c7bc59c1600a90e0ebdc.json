@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "39f3a2cfc7beeb2e689c9841cc1fcc25c9564e493835c7bc59c1600a90e0ebdc",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:38:37.4223692+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://amclubs@154.83.2.125:2087/?type=tcp\u0026security=tls\u0026sni=tran.amclubstest.nyc.mn#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%20-%20Unknown%20%7C%20154.83.2.125%3A2087",
+    "name": "\uD83C\uDDF8\uD83C\uDDE8 Seychelles - Unknown | 154.83.2.125:2087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "154.83.2.125",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T00:38:37.26257+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:38:37.422442+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
