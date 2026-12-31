@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "296f25bbeb89f9de85d4e654965481c3e4756e27f26a3ef473b6f9384ce47cbc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:48:23.1456057+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://84760d4f-5bbe-4f12-8371-6b035761fb4e@snapp.ir:443?type=xhttp\u0026encryption=none\u0026path=%2F\u0026host=s01.apanch.ir\u0026mode=auto\u0026x_padding_bytes=100-1000\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%7D\u0026security=tls\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026sni=s01.apanch.ir#\u003E\u003E@v2rayngvpn",
+    "name": "\u003E\u003E@v2rayngvpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "snapp.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:48:08.113625+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:48:23.1456709+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
