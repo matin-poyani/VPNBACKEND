@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "02b5fc6e2a0c73730a8cd476d44c8d610d1b1497821205cca7f814cca1546a30",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:25:46.4733193+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e8b1500b-e9e8-5492-8312-f4eadf7d0767@nasnet-162191099-direct.mbghalibaf.com:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=nasnet-162191099-direct.mbghalibaf.com\u0026type=tcp#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nasnet-162191099-direct.mbghalibaf.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:25:31.4460118+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:25:46.4733884+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
