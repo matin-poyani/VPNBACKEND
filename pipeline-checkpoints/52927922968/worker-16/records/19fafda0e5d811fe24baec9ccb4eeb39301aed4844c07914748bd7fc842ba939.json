@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "19fafda0e5d811fe24baec9ccb4eeb39301aed4844c07914748bd7fc842ba939",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T16:20:44.7745237+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7ac49a893e0bd10c@139.162.84.183:3306?security=tls\u0026sni=vkvd127.mycdn.me\u0026type=ws\u0026host=139.162.84.183\u0026path=/gateway/connect\u0026fp=chrome\u0026alpn=http/1.1\u0026allowInsecure=1# TR-WS-TLS  JP-139.162.84.183:3306",
+    "name": " TR-WS-TLS  JP-139.162.84.183:3306",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "139.162.84.183",
+    "port": 3306,
+    "firstSeenAtUtc": "2026-12-31T16:20:44.6732537+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T16:20:44.7745921+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
