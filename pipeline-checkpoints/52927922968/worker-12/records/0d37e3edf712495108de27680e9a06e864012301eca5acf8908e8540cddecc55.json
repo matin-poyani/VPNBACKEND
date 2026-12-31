@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0d37e3edf712495108de27680e9a06e864012301eca5acf8908e8540cddecc55",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:57:27.0229221+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e221699d-e705-4664-9162-a75a82aa3997@104.18.100.43:443?path=/700gvl-kr3\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026type=ws\u0026allowInsecure=0\u0026sni=sg2-xr.zgrelay.com#AutoAiVPN1106954",
+    "name": "AutoAiVPN1106954",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.100.43",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:57:24.6712761+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:57:27.0229908+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
