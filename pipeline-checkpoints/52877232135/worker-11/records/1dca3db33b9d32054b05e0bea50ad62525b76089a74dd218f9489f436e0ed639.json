@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1dca3db33b9d32054b05e0bea50ad62525b76089a74dd218f9489f436e0ed639",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:29:28.5428861+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1d399c5a-1c32-4fff-a4d0-d78fd3328a4c@162.159.152.169:443?security=tls\u0026sni=pages.teasalo.cloudns.org\u0026type=ws\u0026host=pages.teasalo.cloudns.org\u0026path=%2F%3Fed%3D2560\u0026fp=random\u0026alpn=h3#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.169",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:29:28.3995772+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:29:28.5429644+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
