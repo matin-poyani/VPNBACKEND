@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0a4c7344b420f91151e44cc263ec3adb9aea5b21560d9c203677a1b9e3d7d92e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:28:52.181636+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@90.98.8.171:443?security=tls\u0026fp=chrome\u0026sni=google.com\u0026type=tcp#MTMVPN%231",
+    "name": "MTMVPN#1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "90.98.8.171",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T08:28:49.9920352+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:28:52.1816939+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
