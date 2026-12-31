@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "027337666c64baef7b2264f81f64a09346e4d662a31faa0c87a5d9b8952316a8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:19:22.9027968+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://13c169be-8592-4eaa-94cb-69c859e7d987@ubu.okaoclax.me:443?path=/trojan-ws\u0026%3Bsecurity=tls\u0026%3Bhost=ubu.okaoclax.me\u0026%3Btype=ws\u0026%3Bsni=ubu.okaoclax.me#trojan-5435",
+    "name": "trojan-5435",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ubu.okaoclax.me",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:19:21.4459813+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:19:22.9028588+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
