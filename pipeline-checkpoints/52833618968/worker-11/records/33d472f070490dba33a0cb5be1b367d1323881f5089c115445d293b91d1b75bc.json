@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "33d472f070490dba33a0cb5be1b367d1323881f5089c115445d293b91d1b75bc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:42:55.0231926+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e6cc4788-3c45-4df1-94f3-8303504a65bf@104.17.247.68:443?security=tls\u0026type=ws\u0026path=/sync\u0026host=khoda.ak-khoda.workers.dev\u0026sni=khoda.ak-khoda.workers.dev\u0026fp=chrome#4Mohsen-10687",
+    "name": "4Mohsen-10687",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.247.68",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:42:52.7047317+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:42:55.0232502+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
