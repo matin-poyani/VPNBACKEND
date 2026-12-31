@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3d07f6251f3052748f6701c4e013153bcf5af27d374c9bddd755907829fb559d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:51:46.3275623+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://lowTwMaZDKqZ@10.3.77.118:2096?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=ib.ebanksepah.ir#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "10.3.77.118",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T00:51:31.3046934+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:51:46.3276517+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
