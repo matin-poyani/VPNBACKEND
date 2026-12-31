@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0022f3181a1d1b3d6c7c141ff089fe4673760cf4f099bbf7e7dda017b3fa6831",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:08:19.3224323+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://67face2a-6606-451b-ac55-25b6333e169d@45.76.91.5:443?security=none\u0026encryption=none\u0026headerType=http\u0026type=tcp#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.76.91.5",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:08:18.8800171+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:08:19.3226143+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
