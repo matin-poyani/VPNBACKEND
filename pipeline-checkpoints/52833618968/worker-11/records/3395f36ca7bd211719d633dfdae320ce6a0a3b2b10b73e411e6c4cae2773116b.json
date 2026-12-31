@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3395f36ca7bd211719d633dfdae320ce6a0a3b2b10b73e411e6c4cae2773116b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:41:55.5125224+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2ee2a715-d541-416a-8713-d66567448c2e@91.98.193.27:443?type=grpc\u0026encryption=none\u0026flow=\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.98.193.27",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:41:55.4101104+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:41:55.512619+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
