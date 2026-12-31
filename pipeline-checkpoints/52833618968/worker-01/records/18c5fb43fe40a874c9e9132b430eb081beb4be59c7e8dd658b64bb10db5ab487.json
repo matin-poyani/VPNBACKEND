@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "18c5fb43fe40a874c9e9132b430eb081beb4be59c7e8dd658b64bb10db5ab487",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:45:28.1995335+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://399b6b23-cc40-4831-a494-61948e2df133@jp.sofast.live:52683?encryption=none\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-02f36a4da7",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-02f36a4da7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jp.sofast.live",
+    "port": 52683,
+    "firstSeenAtUtc": "2026-12-31T03:45:28.0982465+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:45:28.1996157+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
