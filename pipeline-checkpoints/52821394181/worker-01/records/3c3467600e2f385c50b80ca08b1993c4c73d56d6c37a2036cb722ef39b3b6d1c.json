@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c3467600e2f385c50b80ca08b1993c4c73d56d6c37a2036cb722ef39b3b6d1c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:47:44.929406+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc7d2cfe-f5ef-40c8-a848-a0bdc11f6349@104.21.0.1:443?security=tls\u0026sni=vpn.cintaku.qzz.io\u0026type=ws\u0026headerType=none\u0026host=vpn.cintaku.qzz.io\u0026path=%2Fvlessws\u0026alpn=http/1.1\u0026fp=chrome\u0026ech=cloudflare-ech.com\u002Budp://1.1.1.1#%40DeltaKroneckerGithub%20%7C%20ECH",
+    "name": "@DeltaKroneckerGithub | ECH",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.0.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:47:39.9793009+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:47:44.9294801+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
