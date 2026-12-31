@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "12d36f5e1f321da09e0e9a4574df2c2c4f8551f895db1bbd6f0375e6307df4eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:10:22.2430445+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://94a03e9a-74d5-4036-95e9-563cc19355de@lvcdn4.suio.me:443?encryption=none\u0026security=tls\u0026sni=lvcdn4.suio.me\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none\u0026host=lvcdn4.suio.me#vless-37524",
+    "name": "vless-37524",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lvcdn4.suio.me",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:10:19.7276299+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:10:22.2431056+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
