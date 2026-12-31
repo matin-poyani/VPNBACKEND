@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "15d5c7da1f74963c32027b3271c68f190154962ee57b82d9ba61d1feba633e35",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:44:27.0303817+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4aec4e7f8cf8454ea4613659822e1a61@104.16.159.112:443/?type=tcp\u0026security=tls\u0026sni=jobscareertoday.com#[876][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[876][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.159.112",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:44:25.7954575+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:44:27.0304516+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
