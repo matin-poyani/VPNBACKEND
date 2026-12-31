@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "06df66ca6cc93d94ce78e8485d97fabc6f031d896517aca4607e1a94a1e1fdd1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:12:34.7114051+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?security=tls\u0026sni=pl01.importmsk.org\u0026alpn=http%2F1.1\u0026fp=chrome\u0026type=ws\u0026host=pl01.importmsk.org\u0026path=%2Fapi%2Fv2%2Fstream#%5B%F0%9F%87%B5%F0%9F%87%B1%20PL%5D%20VLESS-ws%20%7C%20src%3Asolispirit-all",
+    "name": "[\uD83C\uDDF5\uD83C\uDDF1 PL] VLESS-ws | src:solispirit-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "80.47.13.5",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T14:12:34.0405613+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:12:34.7114951+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
