@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0fcff5e38aaea645cc3d9a46d30a8e3922a3553b2504e8effb3e8841e7dc2c18",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:08:57.0879487+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?security=tls\u0026obfs=salamander\u0026obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE\u0026insecure=0\u0026sni=portal-702s5.tokmods.top#@HamyarVpnProxy",
+    "name": "@HamyarVpnProxy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "179.254.186.152",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T09:08:42.0536837+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:08:57.0880313+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
