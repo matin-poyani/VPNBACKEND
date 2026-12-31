@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "12d9f5f4c331365e45fa761fab4d28967de2e0599f238769132241738148aeea",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:11:11.7646226+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://xhl549341@104.18.42.98:443?alpn=h3\u0026host=tro.baiyi.cloudns.org\u0026path=%2F%3Fed%3D2560\u0026security=tls\u0026sni=tro.baiyi.cloudns.org\u0026type=ws\u0026fp=edge",
+    "name": "TROJAN 104.18.42.98",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.42.98",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:11:11.5986814+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:11:11.7647018+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
