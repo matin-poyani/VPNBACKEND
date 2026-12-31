@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "04c526fac439edfc9d5117053dd1aa0062717395e4446312d61c845088f73cda",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:29:14.8066703+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b1d4308d-c96a-5972-9c86-bb79fd6cc561@v-03.artemis-vpn.org:80?security=none\u0026amp;encryption=none\u0026amp;headerType=http\u0026amp;type=tcp#vless-17611",
+    "name": "vless-17611",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "v-03.artemis-vpn.org",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T20:29:14.7055481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:29:14.8067389+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
