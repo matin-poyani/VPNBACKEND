@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3401f98d16c8fcd4e30a466324ceb997596008dc09d65088a7f38d2b6c74cedb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:44:55.5769907+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://CF68213490@52.221.255.155:443?sni=summary-lemming.rooster465.autos\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "52.221.255.155",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:44:40.5456539+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:44:55.5770432+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
