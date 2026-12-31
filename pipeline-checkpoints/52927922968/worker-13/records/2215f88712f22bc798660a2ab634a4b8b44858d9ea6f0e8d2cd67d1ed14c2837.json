@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2215f88712f22bc798660a2ab634a4b8b44858d9ea6f0e8d2cd67d1ed14c2837",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:07:57.9961877+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://547c0d9e-9bb5-4e83-b6e7-09953bc6004b@95.163.232.165:443?alpn=http/1.1\u0026encryption=none\u0026fp=edge\u0026host=cloudflare.vhub.pro\u0026path=/websocket?ed=2560\u0026security=tls\u0026sni=cloudflare.vhub.pro\u0026type=ws#4Mohsen-8414",
+    "name": "4Mohsen-8414",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.163.232.165",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:07:42.9823695+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:07:57.9962613+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
