@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2dd792a26bc92f016b4508f965d0252dc46df88a71a8bce8581a513591329d1b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:19:10.1027526+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://24ae739f-e7b7-45df-bd55-12ac982c5649@104.21.78.128:8080?security=none\u0026type=ws\u0026path=/\u0026host=zeus-panel-2vxg7a.kingworkerpeekconfig.workers.dev\u0026packetEncoding=xudp#4Nika-6240",
+    "name": "4Nika-6240",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.78.128",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T05:19:10.0004481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:19:10.1028391+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
