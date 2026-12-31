@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "17d868ba8e79a7001f5556ea62d7645fbde30362d11adcd8f861e2c8ed42ce91",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:41:18.6082065+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2ee85121-31de-4581-a492-eb00f606e392@192.3.107.252:443?security=tls\u0026headerType=\u0026type=tcp\u0026sni=rc8.freeguard.org#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Atepo80-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:tepo80-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "192.3.107.252",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:41:18.3498593+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:41:18.6082859+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
