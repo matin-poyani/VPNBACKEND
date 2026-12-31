@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "113b6e2e30ceb86a8db9c367f6a6566c7ebe766a0a029747c9658e1becb5b69d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:17:53.6004548+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cefffd1d-cc58-4560-b4d1-44f1af528f30@www.arizona.edu:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026host=fraud.chase\u0026type=ws\u0026sni=www.Arizona.edu#ID%28%40Outline_Vpn%29\u002B1101",
+    "name": "ID(@Outline_Vpn)\u002B1101",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.arizona.edu",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:17:53.4134042+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:17:53.6005208+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
