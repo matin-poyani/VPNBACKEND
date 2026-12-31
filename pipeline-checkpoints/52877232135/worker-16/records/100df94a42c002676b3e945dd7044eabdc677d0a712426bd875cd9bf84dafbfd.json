@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "100df94a42c002676b3e945dd7044eabdc677d0a712426bd875cd9bf84dafbfd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:08:04.2182685+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c9ec6f4c-bb9b-4b45-a5d3-58d726e6e894@1.salemibuy.ir:443?mode=packet-up\u0026path=%2Fgraphql%3Fquery%3DgetUserData\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22headers%22%3A%7B%22User-Agent%22%3A%22Mozilla%2F5.0%28iPhone%3BCPUiPhoneOS17_3_1likeMacOSX%29AppleWebKit%2F605.1.15%28KHTML%2ClikeGecko%29Version%2F17.3.1Mobile%2F15E148Safari%2F604.1%22%7D%7D\u0026insecure=0\u0026host=ROute1.AtAVEySI.SHop\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=ROute1.AtAVEySI.SHop#vless-70481",
+    "name": "vless-70481",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "1.salemibuy.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:08:03.9207404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:08:04.2183627+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
