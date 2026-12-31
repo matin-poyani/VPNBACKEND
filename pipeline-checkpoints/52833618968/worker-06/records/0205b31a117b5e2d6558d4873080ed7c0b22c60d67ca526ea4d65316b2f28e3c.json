@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0205b31a117b5e2d6558d4873080ed7c0b22c60d67ca526ea4d65316b2f28e3c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:20:55.6638635+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.21.235:8443/?type=ws\u0026encryption=none\u0026host=t1s1.rittbo.kdns.fr\u0026path=%2F\u0026security=tls\u0026sni=t1s1.rittbo.kdns.fr\u0026fp=chrome",
+    "name": "VLESS 162.159.21.235",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.21.235",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T01:20:53.3890526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:20:55.663929+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
