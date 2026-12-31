@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "168e1ae3508b001fe79bc8ea02540317acf668fca4433039ad57cad0ebebe093",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:40:52.2375482+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6e03fdbe-256d-4c34-9838-7fd7d06570a8@pypi.org:80?encryption=none\u0026security=none\u0026type=xhttp\u0026host=melowasheredebot.global.ssl.fastly.net\u0026path=/XIXVPN?ed=2560\u0026mode=auto#vless-24092",
+    "name": "vless-24092",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pypi.org",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:40:52.1362098+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:40:52.2376264+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
