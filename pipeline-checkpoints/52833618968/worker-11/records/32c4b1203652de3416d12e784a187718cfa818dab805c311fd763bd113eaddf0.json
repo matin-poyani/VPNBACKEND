@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "32c4b1203652de3416d12e784a187718cfa818dab805c311fd763bd113eaddf0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:38:24.2722742+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ae5bc00a-56a5-4394-8ce5-f9a2f302ab27@s1.rexine.ir:80?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2F\u0026host=mir-data-54.myket.ir#vless-54962",
+    "name": "vless-54962",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s1.rexine.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T05:38:24.1667497+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:38:24.2723308+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
