@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "15406d1eccf4a1a3f9990407944f1944e1f588ba5db9e85a91ae8c4f054caf31",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:31:32.2772513+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@199.232.78.160:443?path=@bored_vpn\u0026security=tls\u0026alpn=http/1.1\u0026insecure=0\u0026host=mitivpn---us--s---mitivpn-11.global.ssl.fastly.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ssl.fastly.com#@bored_vpn #\uD83C\uDF10\u0633\u0631\u0648\u0631 3814 | Meh-08 | MTSRVRS",
+    "name": "@bored_vpn #\uD83C\uDF10\u0633\u0631\u0648\u0631 3814 | Meh-08 | MTSRVRS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.160",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:31:31.1030736+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:31:32.2773236+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
