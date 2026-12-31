@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "242de0378abe5f43f0e780c43c4f9ea25023fe25014f9ce221348916ea24e7b4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:39:12.0436411+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4d794980-54c0-4fcb-8def-c2beaecadbad@172.66.44.81:2083?path=/\u0026security=tls\u0026encryption=none\u0026type=ws\u0026sni=azadnet05.pages.dev#vless-44571",
+    "name": "vless-44571",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.44.81",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T04:39:09.6214041+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:39:12.0437031+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
