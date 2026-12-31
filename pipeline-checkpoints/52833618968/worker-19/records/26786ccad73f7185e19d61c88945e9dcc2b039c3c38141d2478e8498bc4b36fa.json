@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "26786ccad73f7185e19d61c88945e9dcc2b039c3c38141d2478e8498bc4b36fa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:53:30.8214478+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls\u0026type=ws\u0026path=%2F\u0026host=xx.jimobenpao.com\u0026packetEncoding=none\u0026alpn=http%2F1.1\u0026sni=xx.jimobenpao.com\u0026fp=chrome",
+    "name": "VLESS quasarzone.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "quasarzone.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:53:28.3954118+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:53:30.8215144+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
