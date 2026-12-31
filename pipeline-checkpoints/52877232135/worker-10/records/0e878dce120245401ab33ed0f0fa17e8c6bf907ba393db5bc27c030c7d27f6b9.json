@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0e878dce120245401ab33ed0f0fa17e8c6bf907ba393db5bc27c030c7d27f6b9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:00:50.5378614+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7feec880-56f0-4425-9313-e2e340206284@raverno.online:443?encryption=none\u0026fp=chrome\u0026security=tls\u0026serviceName=raverno.grpc2\u0026sni=raverno.online\u0026type=grpc#AutoAiVPN2005600",
+    "name": "AutoAiVPN2005600",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "raverno.online",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:00:43.403532+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:00:50.5379218+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
