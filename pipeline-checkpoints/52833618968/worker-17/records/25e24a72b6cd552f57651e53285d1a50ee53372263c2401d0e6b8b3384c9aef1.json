@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "25e24a72b6cd552f57651e53285d1a50ee53372263c2401d0e6b8b3384c9aef1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:43:17.4082336+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@85.192.30.162:443?security=tls\u0026sni=vertex.yoopiyo.ru\u0026type=xhttp\u0026host=vertex.yoopiyo.ru\u0026path=%2Fapi%2Fcart%2Fsync%2F\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A3%7D%7D\u0026fp=android",
+    "name": "VLESS 85.192.30.162",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.192.30.162",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:43:16.4878801+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:43:17.4083007+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
