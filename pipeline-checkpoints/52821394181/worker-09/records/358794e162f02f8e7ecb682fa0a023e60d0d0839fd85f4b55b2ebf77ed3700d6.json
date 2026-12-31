@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "358794e162f02f8e7ecb682fa0a023e60d0d0839fd85f4b55b2ebf77ed3700d6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:26:41.8677119+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://1710442808@127.0.0.1:40443?allowInsecure=1\u0026host=subb.nrshop198.workers.dev\u0026path=%2F\u0026sni=subb.nrshop198.workers.dev\u0026type=ws#%F0%9F%8C%90%20WS-TLS%20%7C%20%40mtproto_proserver",
+    "name": "\uD83C\uDF10 WS-TLS | @mtproto_proserver",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "127.0.0.1",
+    "port": 40443,
+    "firstSeenAtUtc": "2026-12-31T00:26:41.7661403+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:26:41.8677742+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
