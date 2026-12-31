@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "33d758839ccc67cba81cb4b5ea16ecccc0be66cd21a312856991f9af7fcbde7e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:16:38.8704674+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51@45.130.125.209:80?path=%2Fhttp\u0026security=\u0026encryption=none\u0026host=de.vpnbase.net\u0026type=ws",
+    "name": "VLESS 45.130.125.209",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.209",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T00:16:38.768404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:16:38.8705152+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
