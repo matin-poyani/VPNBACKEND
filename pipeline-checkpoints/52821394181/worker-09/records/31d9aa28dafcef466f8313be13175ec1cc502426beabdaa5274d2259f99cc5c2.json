@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "31d9aa28dafcef466f8313be13175ec1cc502426beabdaa5274d2259f99cc5c2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:08:55.8074953+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://288ef73b-3490-487a-a59a-f872908bde96@172.67.66.177:443?security=tls\u0026type=ws\u0026path=%2Fstream%2F289e698e-ba46-42e9-a8e2-4e06490368d2%3Fed%3D2560\u0026host=jinx-production-96436bcd.up.railway.app\u0026sni=jinx-production-96436bcd.up.railway.app\u0026fp=firefox\u0026alpn=http%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-1df06b94c6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.66.177",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:08:55.6554323+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:08:55.8075734+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
