@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "39efc947b356fce9af419b7868b56d9c37b9489918adea5e6ea398022e7619cf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:38:33.5446526+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://884f9b2c-f0c5-44dd-a68e-3e39ce93bb39@3324.outline-vpn.cloud:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026host=cf-wkrs-pages-vless-aoy.pages.dev\u0026type=ws\u0026sni=cf-wkrs-pages-vless-aoy.pages.dev#%40vmess_vless_v2rayng",
+    "name": "@vmess_vless_v2rayng",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3324.outline-vpn.cloud",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:38:33.3702554+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:38:33.5447443+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
