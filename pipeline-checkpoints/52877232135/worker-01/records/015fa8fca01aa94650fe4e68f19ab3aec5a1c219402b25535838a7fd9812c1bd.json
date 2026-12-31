@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "015fa8fca01aa94650fe4e68f19ab3aec5a1c219402b25535838a7fd9812c1bd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:16:36.8123937+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dbacac09-9ee8-400c-b53b-745a769c220a@5.42.103.238:8443?type=xhttp\u0026security=reality\u0026path=%2Fauth%2Fsignin\u0026mode=auto\u0026extra=%7B%22mode%22%3A%22auto%22%2C%22path%22%3A%22%2Fauth%2Fsignin%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2210-20%22%2C%22maxConcurrency%22%3A%228-16%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22100-200%22%2C%22hMaxReusableSecs%22%3A%22300-600%22%7D%2C%22xPaddingBytes%22%3A%22200-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2210-50%22%2C%22scStreamUpServerSecs%22%3A%2230-60%22%7D\u0026sni=www.max.ru\u0026pbk=3uP4mHF95XRARg5hFCngxmoBwdekkN6JZtn6Kg9rhVY\u0026sid=ef47baae\u0026fp=qq\u0026encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20VLESS%20Reality%20XHTTP%20%C2%B7%20%D0%91%D0%A1%20%C2%B7%2012399",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA VLESS Reality XHTTP \u00B7 \u0411\u0421 \u00B7 12399",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.42.103.238",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T07:16:21.7987194+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:16:36.8124953+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
