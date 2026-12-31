@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "111687216d29eef5d91c549659a42e554d3172edc8e7732a1b4388348c9801c9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:03:41.5418193+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3828095943467868160@194.62.99.56:443?security=tls\u0026sni=main-bee.dolphin109.quest\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20TR-TCP-NA%20%F0%9F%87%AA%F0%9F%87%B8%20ES-194.62.99.56%3A443",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDEA\uD83C\uDDF8 ES-194.62.99.56:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "194.62.99.56",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:03:39.8798572+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:03:41.5418797+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
