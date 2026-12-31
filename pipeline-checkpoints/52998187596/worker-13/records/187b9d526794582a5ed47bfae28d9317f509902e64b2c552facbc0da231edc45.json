@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "187b9d526794582a5ed47bfae28d9317f509902e64b2c552facbc0da231edc45",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:52:50.3043985+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06d915ff-ce0d-4c76-a6e5-efb54efd4e12@ConfigforVPN-mci.ddns.net:2096?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=@ConfigforVPN\u0026sni=P12.configforvpn.cfd#%40configforVPN\u002B%7C\u002BMCI",
+    "name": "@configforVPN\u002B|\u002BMCI",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "configforvpn-mci.ddns.net",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T22:52:48.1535033+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:52:50.3044864+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
