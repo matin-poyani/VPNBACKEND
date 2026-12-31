@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "003d97a3ead21a665e76858a35cc83d188bce469862623e9322eb014396b4fc4",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:07:23.505636+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://0768f4c8-8aaa-4f69-aff7-dcc462b93320@bgp2.abyssvpn.com:31159?sni=bgp2.abyssvpn.com\u0026insecure=1#4Mohsen-971d9cf56b",
+    "name": "4Mohsen-971d9cf56b",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bgp2.abyssvpn.com",
+    "port": 31159,
+    "firstSeenAtUtc": "2026-12-31T01:07:22.8149956+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:07:23.5058036+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
