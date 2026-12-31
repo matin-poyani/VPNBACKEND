@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "118b3831846efaeabf10bb951eac92274b7de9a721081f2a987f119b2f462dfe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:10:05.8520162+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://83ef6244-404a-4ce4-a01e-f79e696540c4@pivaz.fastly80.hosting-ip.com:80?mode=auto\u0026security=none\u0026encryption=none\u0026extra={#[21867][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[21867][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pivaz.fastly80.hosting-ip.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T03:10:05.7506029+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:10:05.8521087+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
