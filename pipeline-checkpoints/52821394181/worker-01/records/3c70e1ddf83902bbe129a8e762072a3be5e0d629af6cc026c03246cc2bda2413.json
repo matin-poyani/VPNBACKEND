@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c70e1ddf83902bbe129a8e762072a3be5e0d629af6cc026c03246cc2bda2413",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:49:04.2507038+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6dba391-9247-4a51-9e9b-eae045378b90@fox.chocolatemango.live:443?security=reality\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=max.ru\u0026pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#TCP,",
+    "name": "TCP,",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fox.chocolatemango.live",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:48:54.1642472+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:49:04.2507811+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
