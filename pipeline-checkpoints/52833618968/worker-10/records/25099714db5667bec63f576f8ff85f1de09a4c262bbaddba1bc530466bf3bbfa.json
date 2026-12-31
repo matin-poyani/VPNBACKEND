@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "25099714db5667bec63f576f8ff85f1de09a4c262bbaddba1bc530466bf3bbfa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:43:22.7597863+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f2564bb4-9960-4ccb-8017-bc02802f768a@104.21.61.58:443?flow=\u0026fp=chrome\u0026host=white-snowflake-e65e.queenmahsan1.workers.dev\u0026path=%2F\u0026security=tls\u0026sni=white-snowflake-e65e.queenmahsan1.workers.dev\u0026type=ws#0042",
+    "name": "0042",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.61.58",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:43:20.3621682+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:43:22.7598959+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
