@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3d2e80b71d07cfb066bc8ccdbcc46dd3a0d128947b8675d06fefab018d58fff4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:52:00.2533438+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6ef1b079-e936-4c37-b4b4-8e59baf31eb8@31.59.40.204:443?type=ws\u0026path=%2Fproxyip%3DProxyIP.Oracle.cmliussss.net\u0026host=yxk.longlivecpc.dpdns.org\u0026sni=yxk.longlivecpc.dpdns.org\u0026fp=random\u0026allowInsecure=1#vless-65724",
+    "name": "vless-65724",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.59.40.204",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:52:00.1515734+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:52:00.2534267+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
