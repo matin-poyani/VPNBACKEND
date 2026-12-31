@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "29e9bda72d2b1d6873bfda35e41751946090da6c0d72d41aec71249bff7823f5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:08:24.008885+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://486169a3-ce5f-4d93-8d01-f619d4443e5d@cp.so.rezzip.com:443?type=ws\u0026security=tls\u0026path=/XIXVPN?ed=2560\u0026host=pandura.lat\u0026sni=pandura.lat\u0026alpn=h2\u0026fp=firefox\u0026encryption=none#vless-24609",
+    "name": "vless-24609",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cp.so.rezzip.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:08:23.838439+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:08:24.0089645+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
