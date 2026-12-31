@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "28872c56d5dce8095110c4299ab5e4c27ca7fe25ec8b180ea39d67749cc31ed4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:37:29.0253784+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1f619326-cd93-4d6b-aebe-e0b5f8831d02@link.meshbeat.online:8444?security=tls\u0026type=ws\u0026path=%2Fapi%2Fv1%2Fdevices%2Fff3c56308c%2Ftelemetry\u0026host=link.meshbeat.online\u0026packetEncoding=xudp\u0026alpn=http%2F1.1\u0026sni=link.meshbeat.online\u0026fp=firefox#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Apawdroid-sub-en",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:pawdroid-sub-en",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "link.meshbeat.online",
+    "port": 8444,
+    "firstSeenAtUtc": "2026-12-31T17:37:14.0103055+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:37:29.0254655+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
