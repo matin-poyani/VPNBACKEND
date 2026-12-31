@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "229a196a06c8474cafdf446deb5e75d7a2c495075720dec5d30e09ba1d157168",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:11:32.5888968+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e328f428-5aa5-497e-a645-3779f36898e4@104.16.75.207:8443?security=tls\u0026type=xhttp\u0026path=/api/pattern-to-decode\u0026host=node4.cdarvph.ir\u0026packetEncoding=xudp\u0026sni=cdarvph.ir\u0026fp=chrome\u0026mode=auto\u0026extra={\u0022xPaddingBytes\u0022:\u0022100-1000\u0022,\u0022xmux\u0022:{\u0022maxConnections\u0022:\u00220\u0022,\u0022maxConcurrency\u0022:\u002216-32\u0022,\u0022cMaxReuseTimes\u0022:\u0022200-300\u0022,\u0022hMaxRequestTimes\u0022:\u0022600-900\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-3000\u0022,\u0022hKeepAlivePeriod\u0022:0}}\u0026encryption=mlkem768x25519plus.native.0rtt.4x5QlEc3P410wiqAVOpw7ryWVlDM7nsnjr2i-c96B0k# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.75.207",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:11:32.2888093+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:11:32.5889712+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
