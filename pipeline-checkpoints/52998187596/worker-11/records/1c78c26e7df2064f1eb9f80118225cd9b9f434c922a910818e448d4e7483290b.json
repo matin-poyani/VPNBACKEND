@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1c78c26e7df2064f1eb9f80118225cd9b9f434c922a910818e448d4e7483290b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:13:37.9871528+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86208db7-8bbc-42c2-9eb2-ffe5675502c3@add.oneoker.com:443?sni=add.oneoker.com\u0026type=grpc\u0026serviceName=api.v1.StreamService\u0026fp=chrome\u0026security=tls# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "add.oneoker.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:13:35.8080653+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:13:37.9872107+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
