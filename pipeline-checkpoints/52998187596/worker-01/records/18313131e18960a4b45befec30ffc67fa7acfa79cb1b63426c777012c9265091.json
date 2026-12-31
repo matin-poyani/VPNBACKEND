@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "18313131e18960a4b45befec30ffc67fa7acfa79cb1b63426c777012c9265091",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:53:20.8310723+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc625795-792d-4d9d-9d38-bffe59467d2d@usa.visa.com:443?encryption=none\u0026security=tls\u0026sni=daluan.eu.org\u0026fp=randomized\u0026type=ws\u0026host=daluan.eu.org\u0026path=%2F%3Fed%3D2560#vless-56793",
+    "name": "vless-56793",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "usa.visa.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:53:20.651258+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:53:20.8311371+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
