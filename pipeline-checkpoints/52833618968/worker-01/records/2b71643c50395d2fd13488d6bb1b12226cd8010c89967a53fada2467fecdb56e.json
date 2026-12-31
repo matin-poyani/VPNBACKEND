@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2b71643c50395d2fd13488d6bb1b12226cd8010c89967a53fada2467fecdb56e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:08:49.6949779+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://irconfiig@188.114.97.6:443?path=%2F720f09dba195249b423f771661162528%2Fworkers%2Fservices%2Fview%2Fmitivpn%2Fproduction%2Fsettings\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=cdn.linkman1.ir\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=cdn.linkman1.ir#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:08:49.5928138+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:08:49.6950399+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
