@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "13516450dc35bad869f61315af38743ab00015078931426e51e861c8da6a587b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:12:38.0036409+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7b9fae19-a4f4-49b9-ad90-0e9d25cffa0b@45.15.157.58:4444?type=tcp\u0026path=%2F\u0026host=discord.com\u0026headerType=http#vpn_proxy_custom%E2%9C%85-",
+    "name": "vpn_proxy_custom\u2705-",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.15.157.58",
+    "port": 4444,
+    "firstSeenAtUtc": "2026-12-31T22:12:37.902341+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:12:38.003731+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
