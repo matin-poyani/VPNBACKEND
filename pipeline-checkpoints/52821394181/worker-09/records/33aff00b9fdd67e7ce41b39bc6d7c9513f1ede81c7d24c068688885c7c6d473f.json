@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "33aff00b9fdd67e7ce41b39bc6d7c9513f1ede81c7d24c068688885c7c6d473f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:17:33.4499553+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://40af9131-d540-448a-bc56-5bba147a1dc3@213.111.148.137:443?sni=proxy-1cu.pages.dev\u0026type=ws\u0026host=proxy-1cu.pages.dev\u0026path=/fp%3Dandroid\u0026security=tls#Ukraine",
+    "name": "Ukraine",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "213.111.148.137",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:17:18.4336002+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:17:33.4500324+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
