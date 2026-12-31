@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "16e85e2974f009114357af712a53c8c6539521b0c4f1099ed7fbbe88ceedc1ad",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:38:02.4044383+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dcce2ead-cd2d-46b4-9293-b1dbc2968205@instxrpt.samanidempire.org:443?type=ws\u0026encryption=none\u0026path=/5a7200cd\u0026host=instxrpt.samanidempire.org\u0026security=tls\u0026fp=\u0026alpn=http%2F1.1#vless-56048",
+    "name": "vless-56048",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "instxrpt.samanidempire.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:37:59.8112854+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:38:02.4045048+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
