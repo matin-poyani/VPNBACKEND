@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "290d83140280dc54d09817de62b6377012c208b9ad8095e590e1b4b243751386",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:45:52.3689326+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://401374e6-df77-41fb-f638-dad8184f175b@all.tellmethetrue.shop:443?encryption=none\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026alpn=h2\u0026type=grpc\u0026host=pqh30v2.hiddendom.shop#vless-8851",
+    "name": "vless-8851",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "all.tellmethetrue.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:45:50.1842798+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:45:52.3689942+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
