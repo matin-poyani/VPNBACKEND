@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "30a2caf194742a8d827c10a273f0f62a6ebe761435fd662d333648ae5856843c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:29:36.9429936+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5d16ac22-6eea-426f-b778-6f4c2961faef@176.108.244.219:9882?encryption=none\u0026security=reality\u0026sni=dl.google.com\u0026pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU\u0026type=grpc\u0026serviceName=grpc-tunnel\u0026fp=firefox#AetrisVPN",
+    "name": "AetrisVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "176.108.244.219",
+    "port": 9882,
+    "firstSeenAtUtc": "2026-12-31T05:29:29.8007231+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:29:36.943061+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
