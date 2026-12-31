@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2467025e74fcf1ba869f289efeb8a521890f8f91d1939a03061097e1c3e3037b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:18:28.0185724+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a43294ea-9d28-45a4-a59d-e998c7c91998@AK111.amirak.cfd:25679/?type=tcp\u0026path=%2F\u0026host=cloudflare.com\u0026headerType=http\u0026security=none#@meli_proxyy\u0060",
+    "name": "@meli_proxyy\u0060",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ak111.amirak.cfd",
+    "port": 25679,
+    "firstSeenAtUtc": "2026-12-31T17:18:27.9162891+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:18:28.0186537+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
