@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "2bfc6960252b0ec2961fce4e05a8cc1f839c4ddbe25242ec4e346ee42b0ef57c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:17:51.9012138+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c822d9b9-ad72-42ea-b454-a7d94ad95216@151.101.1.194:80?encryption=none\u0026security=none\u0026type=xhttp\u0026host=tignaltofan.global.ssl.fastly.net\u0026path=%2FTignaliSWithYou\u0026mode=auto#vless-3636",
+    "name": "vless-3636",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.1.194",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T05:17:51.8000743+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:17:51.9012778+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
