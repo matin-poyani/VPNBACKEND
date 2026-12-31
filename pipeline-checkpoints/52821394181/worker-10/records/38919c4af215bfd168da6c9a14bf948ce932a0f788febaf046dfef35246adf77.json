@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "38919c4af215bfd168da6c9a14bf948ce932a0f788febaf046dfef35246adf77",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:14.0282199+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b976f215-3def-4271-8baa-511c4087cf17@sv1.provps.fun:443?type=tcp\u0026headerType=http\u0026host=skyroom.online\u0026path=/\u0026security=none#[31514][IR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[31514][IR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sv1.provps.fun",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:35:13.9266448+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:14.0282669+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
