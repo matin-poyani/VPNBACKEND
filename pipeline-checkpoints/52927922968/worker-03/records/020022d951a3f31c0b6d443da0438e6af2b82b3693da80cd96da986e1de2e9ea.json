@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "020022d951a3f31c0b6d443da0438e6af2b82b3693da80cd96da986e1de2e9ea",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:31:47.3748869+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://eG92F3gh09@51.15.86.181:1935?security=tls\u0026headerType=none\u0026type=tcp\u0026sni=x1ams-scaleway.devefun.net#[8221][NL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[8221][NL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.15.86.181",
+    "port": 1935,
+    "firstSeenAtUtc": "2026-12-31T13:31:32.345683+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:31:47.3749497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
