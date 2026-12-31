@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0160ce7006b2d9ba2b92f38c84188b5407aca6a9dffb06aa1bf6f9c4d9f0a17a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:32:53.9415161+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e083f546-007c-41af-a076-b7ae3366cb1d@192.99.158.243:2096?encryption=none\u0026security=tls\u0026sni=store.speedtest.com\u0026alpn=h2%2Chttp%2F1.1\u0026fp=android\u0026type=grpc\u0026serviceName=store.speedtest.com\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "192.99.158.243",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T13:32:46.8011352+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:32:53.9415801+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
