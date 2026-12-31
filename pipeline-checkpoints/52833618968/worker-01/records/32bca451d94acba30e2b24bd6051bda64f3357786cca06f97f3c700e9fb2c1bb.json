@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32bca451d94acba30e2b24bd6051bda64f3357786cca06f97f3c700e9fb2c1bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:39:43.4524478+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cfbd6802-a516-4269-8972-8c44c623cb41@Amsterdam.irandata.space:8080?encryption=none\u0026type=tcp\u0026headerType=http\u0026host=play.google.com\u0026security=none#vless-55743",
+    "name": "vless-55743",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "amsterdam.irandata.space",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T05:39:43.3498846+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:39:43.4524996+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
