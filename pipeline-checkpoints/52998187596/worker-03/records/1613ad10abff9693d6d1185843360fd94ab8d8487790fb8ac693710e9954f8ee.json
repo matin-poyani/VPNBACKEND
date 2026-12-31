@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "1613ad10abff9693d6d1185843360fd94ab8d8487790fb8ac693710e9954f8ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:36:21.5184225+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?mode=gun\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;fp=chrome\u0026amp;type=grpc\u0026amp;serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F\u0026amp;allowInsecure=0\u0026amp;sni=slotsecondary.cleanfoodshop.org#[8752][DE][0][VLESS][None][rxv2ray][2026-12-08][2026-12-31 04:05] | 120ms",
+    "name": "[8752][DE][0][VLESS][None][rxv2ray][2026-12-08][2026-12-31 04:05] | 120ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "179.254.166.7",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:36:21.4170371+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:36:21.5184948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
