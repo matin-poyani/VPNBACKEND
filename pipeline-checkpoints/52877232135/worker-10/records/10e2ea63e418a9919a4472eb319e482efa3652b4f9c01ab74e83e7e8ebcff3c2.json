@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "10e2ea63e418a9919a4472eb319e482efa3652b4f9c01ab74e83e7e8ebcff3c2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:16:34.0255468+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://40ec65b6-8d67-4dc4-a96c-2784a2ef86c7@172.66.44.97:443?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=ws\u0026host=channel-mosiv2.pages.dev\u0026fp=randomized\u0026alpn=h2%2Chttp%2F1.1#vless-8913",
+    "name": "vless-8913",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.44.97",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:16:31.7005078+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:16:34.0256162+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
