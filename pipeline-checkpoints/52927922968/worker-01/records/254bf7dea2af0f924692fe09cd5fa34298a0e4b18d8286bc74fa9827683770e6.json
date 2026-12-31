@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "254bf7dea2af0f924692fe09cd5fa34298a0e4b18d8286bc74fa9827683770e6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:35:09.1156931+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2c8ad48a-aaa9-49fd-b2f2-2aaad8467335@fastly3.hamrahflow.ir:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=Valsiin.com\u0026type=ws\u0026allowInsecure=0\u0026sni=default.ssl.fastly.net#vless-26288",
+    "name": "vless-26288",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fastly3.hamrahflow.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:35:05.926497+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:35:09.1157946+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
