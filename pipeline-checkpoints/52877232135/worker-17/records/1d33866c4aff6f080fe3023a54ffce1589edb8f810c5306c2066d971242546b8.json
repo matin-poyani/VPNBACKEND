@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1d33866c4aff6f080fe3023a54ffce1589edb8f810c5306c2066d971242546b8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:32:13.8285836+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://NISHIKUITAN222@162.159.138.47:443?type=tcp\u0026security=tls\u0026fp=random\u0026allowInsecure=1#trojan-6272",
+    "name": "trojan-6272",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.138.47",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:32:13.7272852+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:32:13.8286513+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
