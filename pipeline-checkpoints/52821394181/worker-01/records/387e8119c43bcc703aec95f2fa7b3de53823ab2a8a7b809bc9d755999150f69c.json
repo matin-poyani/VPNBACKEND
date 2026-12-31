@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "387e8119c43bcc703aec95f2fa7b3de53823ab2a8a7b809bc9d755999150f69c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:33:12.5480199+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cbf73250-e228-4fc8-95a1-3804176354be@ipwit1.fastspeedx4.info:443?type=xhttp\u0026mode=auto\u0026host=Afrspeedtest.global.ssl.fastly.net\u0026path=/dl?ed%3D2560\u0026security=tls\u0026sni=default.ssl.fastly.net#vless-55667",
+    "name": "vless-55667",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ipwit1.fastspeedx4.info",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:33:12.3258905+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:33:12.5481019+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
