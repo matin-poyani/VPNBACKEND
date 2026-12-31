@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2e27792cd21bc728193bccf92bddff854c774e900b0e614f5feddb13ca4d29fa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:17:34.6929905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://022ebc35-c9b6-153f-0202-ddeb8b564989@69.46.46.31:443?path=/ws/022ebc35-c9b6-153f-0202-ddeb8b564989\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026host=gentle-horizon-d088-production.up.railway.app\u0026fp=chrome\u0026type=ws\u0026sni=gentle-horizon-d088-production.up.railway.app#1 #\uD83C\uDF10\u0633\u0631\u0648\u0631 3870 | Meh-08 | MTSRVRS",
+    "name": "1 #\uD83C\uDF10\u0633\u0631\u0648\u0631 3870 | Meh-08 | MTSRVRS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.46.46.31",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:17:30.4911583+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:17:34.6930916+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
