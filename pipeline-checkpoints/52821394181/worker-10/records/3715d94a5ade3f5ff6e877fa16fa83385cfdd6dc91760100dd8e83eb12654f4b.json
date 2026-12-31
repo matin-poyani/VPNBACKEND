@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3715d94a5ade3f5ff6e877fa16fa83385cfdd6dc91760100dd8e83eb12654f4b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:29:39.3402196+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://tg-dns68@cf.090227.xyz:443?path=%2F%3Fed%3D2560\u0026security=tls\u0026alpn=h3\u0026host=vip.putata.eu.org\u0026fp=randomized\u0026type=ws\u0026sni=vip.putata.eu.org# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cf.090227.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:29:38.7656893+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:29:39.3402668+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
