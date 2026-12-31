@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2e1432cb51a7fc8e258cc56a77998a08214f6116e1d59d0c6ea501d2e3d8dd40",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:10:31.1200134+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2dfe8693-e821-4f97-b2bc-764bef218fe0@104.31.16.14:2096?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=sshocean\u0026sni=0x657331es1.havenabank.de# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.31.16.14",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T18:10:28.9624964+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:10:31.1200854+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
