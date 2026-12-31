@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "17c16100924dca650c93a3f6190231403d26893bbcb3c5a2041836d89af9230b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:39:54.9310766+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8b7efacf-8e83-4e51-ab55-1263baccd4b2@104.17.148.22:443/?type=ws\u0026encryption=none\u0026host=7f905f51.garywelch.pages.dev\u0026path=%2F\u0026security=tls\u0026sni=7f905f51.garywelch.pages.dev\u0026alpn=h3\u0026fp=randomized#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.148.22",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:39:52.4502164+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:39:54.9311389+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
