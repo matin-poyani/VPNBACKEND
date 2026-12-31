@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0d3f1d6310122fd7457755652d2c4edf9c9f4142c67b35b26552e013f70eb612",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:57:57.1498086+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cefffd1d-cc58-4560-b4d1-44f1af528f30@www.arizona.edu:443?path=/\u0026security=tls\u0026encryption=none\u0026host=fraud.chase\u0026fp=chrome\u0026type=ws\u0026sni=www.Arizona.edu#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.arizona.edu",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:57:54.4198119+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:57:57.1498923+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
