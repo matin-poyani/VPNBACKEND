@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0e9aeeb8da28c444777b6e9a776219419f6ccd91ec97d184ebb4ee5f7c125eda",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T21:54:33.6244102+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b7a4531-8724-400f-87d8-68990f3116d5@188.72.112.1:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=yccdn.cloud.yandex.net\u0026fp=firefox\u0026alpn=h2%2Chttp/1.1\u0026path=/api/v1/bs177410/sync/\u0026host=lte75877c.vbmt7taril.h1cloud.lol\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2236-96%22%2C%22maxConcurrency%22%3A0%2C%22maxConnections%22%3A8%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%7D%2C%22xPaddingKey%22%3A%22_t%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkChunkSize%22%3A4096%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxEachPostBytes%22%3A32768%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A15%7D#LTE/5G \u0412\u0441\u0435 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u044B \uD83C\uDDEA\uD83C\uDDFA",
+    "name": "LTE/5G \u0412\u0441\u0435 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u044B \uD83C\uDDEA\uD83C\uDDFA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.112.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T21:54:32.9509462+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T21:54:33.6244951+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
