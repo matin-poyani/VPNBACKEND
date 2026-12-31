@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "334f729a497c92b86bb9938bc2daf21545e4cb9687e94198bf77bd05439b893a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:48:14.7081472+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e2d39fa2-77c5-4043-8533-f19c0639351c@104.16.75.207:443?alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A6%7D%7D\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%221%22%2C%22maxSplit%22%3A%22%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026fp=chrome\u0026host=v.sub1vpn.dpdns.org\u0026mode=auto\u0026path=%2Fapi\u0026security=tls\u0026sni=v.sub1vpn.dpdns.org\u0026type=xhttp\u0026x_padding_bytes=100-1000#4Kian-10520",
+    "name": "4Kian-10520",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.75.207",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:48:14.5506371+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:48:14.7082245+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
