@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1186ec4dd65e89eeb0ab779ae43ac9ce4b21d3feb6bd8b099cdf414d3f92757c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:10:51.6990187+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0F22D008-24D4-4DFE-947B-8D2FD64CD24C@www.visa.com.sg:2053?type=tcp\u0026security=tls\u0026sni=t.hongkong6.qzz.io\u0026allowInsecure=1#trojan-5560",
+    "name": "trojan-5560",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.visa.com.sg",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T03:10:51.5977352+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:10:51.6991125+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
