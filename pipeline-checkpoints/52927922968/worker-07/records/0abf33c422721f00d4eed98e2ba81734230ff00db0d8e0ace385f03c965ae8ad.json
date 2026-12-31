@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0abf33c422721f00d4eed98e2ba81734230ff00db0d8e0ace385f03c965ae8ad",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:43:13.6920564+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://965f5b8b-b762-4281-bb45-60fb1e346c94@104.16.6.70:8443?mode=packet-up\u0026path=/home/novinser/public_html/my/modules/servers/cdnserver/cdnserver.php\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=cdd4.solidesign.uk#[25095][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[25095][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.6.70",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T14:43:13.5427126+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:43:13.6921124+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
