@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "16af5aaf93ce95d40ec7908f66157163b07d5d91862d70b3bb2c384e046e9896",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:41:20.335121+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://xhl549341@172.64.145.158:443?sni=tro.baiyi.cloudns.org\u0026type=ws\u0026path=%2F%3Fed%3D2560\u0026alpn=h3\u0026fp=chrome#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.145.158",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:41:20.1059338+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:41:20.335181+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
