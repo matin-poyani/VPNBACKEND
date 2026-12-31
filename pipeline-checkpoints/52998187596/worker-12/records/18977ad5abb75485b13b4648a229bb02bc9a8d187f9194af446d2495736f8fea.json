@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "18977ad5abb75485b13b4648a229bb02bc9a8d187f9194af446d2495736f8fea",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:50:46.2501707+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4d706727-996f-4427-930d-60f3bd414cf9@104.18.118.51:443?security=tls\u0026sni=c2mk.ciscocdn1.live\u0026allowInsecure=1\u0026type=tcp#4Mohsen-3361",
+    "name": "4Mohsen-3361",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.118.51",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:50:46.1486887+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:50:46.2502716+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
