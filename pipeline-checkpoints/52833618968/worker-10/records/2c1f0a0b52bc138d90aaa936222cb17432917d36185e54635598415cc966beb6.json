@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2c1f0a0b52bc138d90aaa936222cb17432917d36185e54635598415cc966beb6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:15:50.5217025+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://34b3a7bc-ef17-aceb-9145-7a00bd2873b3@wsmux.jingo.wallett.4b3app.com:9090?path=%2Fws%3Fed%3D80\u0026security=none\u0026encryption=none\u0026host=soft98.ir\u0026type=ws#vless-59754",
+    "name": "vless-59754",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "wsmux.jingo.wallett.4b3app.com",
+    "port": 9090,
+    "firstSeenAtUtc": "2026-12-31T05:15:50.4200554+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:15:50.5217742+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
