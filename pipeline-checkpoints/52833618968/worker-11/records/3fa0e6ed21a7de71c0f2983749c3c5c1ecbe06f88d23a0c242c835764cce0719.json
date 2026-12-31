@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3fa0e6ed21a7de71c0f2983749c3c5c1ecbe06f88d23a0c242c835764cce0719",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:29:18.1959687+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://3141739e-cf0e-4606-ae62-a6546ccce427@alipay-api-hk-a-1.testred.xyz:443?insecure=1\u0026sni=alipay-api-hk-a-1.testred.xyz#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:morpheus-hysteria2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "alipay-api-hk-a-1.testred.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:29:03.1631163+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:29:18.1960367+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
