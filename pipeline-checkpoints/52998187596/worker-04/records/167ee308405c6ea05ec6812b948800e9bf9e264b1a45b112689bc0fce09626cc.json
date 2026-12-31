@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "167ee308405c6ea05ec6812b948800e9bf9e264b1a45b112689bc0fce09626cc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:49:13.1212194+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a75cf6f3-10fb-461b-a5a5-a934f6039cce@cdn.halazzon.ir:443/?type=ws\u0026encryption=none\u0026flow=\u0026host=afrcloud4.c01.kr\u0026path=%2F36.95.152.58%3D12137\u0026security=tls\u0026sni=afrcloud4.c01.kr#%40OnNetX | 243ms",
+    "name": "@OnNetX | 243ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn.halazzon.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:49:10.4296677+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:49:13.1212793+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
