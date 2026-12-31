@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "010320777123371c8cf04ef2512e618ded141c0a7074c6cb0daac48c67912114",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:25:06.2064766+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://68835c56-e57e-4a3c-910a-52961b3161fe@srv2.hamedgeek.sbs:2096?path=%2F\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=kingoo.hamedgeek.sbs\u0026fp=chrome\u0026type=ws\u0026sni=kingoo.hamedgeek.sbs# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "srv2.hamedgeek.sbs",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T13:25:03.8852305+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:25:06.2065472+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
