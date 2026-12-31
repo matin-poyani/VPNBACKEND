@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1e37532344879ad61c543b57627b46fc53c20adc52f812310c7397127f4edcd8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:31:29.0448777+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://303050c3-cd8a-408b-a438-e6a3cfaa0b48@95.164.68.37:443?security=tls\u0026fp=chrome\u0026sni=sourceforge.net\u0026type=grpc\u0026serviceName=grpc#RELAY%F0%9F%9A%A9%235",
+    "name": "RELAY\uD83D\uDEA9#5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.164.68.37",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:31:21.9101338+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:31:29.0449685+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
