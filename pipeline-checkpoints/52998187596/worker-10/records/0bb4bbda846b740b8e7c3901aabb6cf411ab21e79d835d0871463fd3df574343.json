@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0bb4bbda846b740b8e7c3901aabb6cf411ab21e79d835d0871463fd3df574343",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T21:25:42.3241969+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://682f13ec-421f-4a71-b116-60c45d6dc1ed@trailers.sv1.cdn.yoozmovie.com:16771?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http\u0026host=google.com#vless-2712",
+    "name": "vless-2712",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "trailers.sv1.cdn.yoozmovie.com",
+    "port": 16771,
+    "firstSeenAtUtc": "2026-12-31T21:25:42.222922+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T21:25:42.324269+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
