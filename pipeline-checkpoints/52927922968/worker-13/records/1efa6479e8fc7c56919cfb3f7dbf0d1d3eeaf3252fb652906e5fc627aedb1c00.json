@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1efa6479e8fc7c56919cfb3f7dbf0d1d3eeaf3252fb652906e5fc627aedb1c00",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T16:49:57.9055328+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://dba20dcb635e430fa4d3bfc303a149d2@104.19.171.4:443?type=tcp\u0026security=tls\u0026sni=jobscareertoday.com\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.171.4",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T16:49:56.66439+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T16:49:57.9056062+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
