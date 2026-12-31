@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3f48da3e8e6babb21786a26c7f3eda3eb266eccac9006d6062f27d08b1612d1c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:33:05.9305889+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e6df2095-a73c-4043-8693-8d5a03686870@188.114.97.6:443?path=/cart/docs/www/proxyip\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026insecure=0\u0026host=lucasjow.us.ci\u0026fp=chrome\u0026ech=cloudflare-ech.com%2Budp://1.1.1.1\u0026type=ws\u0026allowInsecure=0\u0026sni=lucasjow.us.ci#RELAY\uD83D\uDEA9 | lucasjow.us.ci-443 | 2.74ms",
+    "name": "RELAY\uD83D\uDEA9 | lucasjow.us.ci-443 | 2.74ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:33:03.5810536+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:33:05.930663+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
