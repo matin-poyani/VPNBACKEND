@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "10241ec83ce732ec8e5d616d0833e1188ff7971fe61f241a49f4a11822ceed9a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:10:45.3375626+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@172.66.44.139:8443?type=tcp\u0026security=tls\u0026sni=AZaDneT-Hwt.pAGES.dev\u0026path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.44.139",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T09:10:45.1980896+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:10:45.337632+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
