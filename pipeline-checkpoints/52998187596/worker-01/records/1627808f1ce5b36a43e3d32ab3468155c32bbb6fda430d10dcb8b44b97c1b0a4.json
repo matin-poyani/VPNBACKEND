@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1627808f1ce5b36a43e3d32ab3468155c32bbb6fda430d10dcb8b44b97c1b0a4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:39:37.2277704+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://482a784f-2960-40b6-977f-36933429242a@mci.farsnews.fun:80?mode=auto\u0026path=%2F\u0026security=\u0026encryption=none\u0026host=2savnetwork.global.ssl.fastly.net\u0026type=xhttp#vless-61390",
+    "name": "vless-61390",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mci.farsnews.fun",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:39:37.126765+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:39:37.2278334+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
