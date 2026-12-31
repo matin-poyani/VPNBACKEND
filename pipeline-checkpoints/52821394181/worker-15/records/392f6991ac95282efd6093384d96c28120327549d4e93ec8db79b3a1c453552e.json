@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "392f6991ac95282efd6093384d96c28120327549d4e93ec8db79b3a1c453552e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:34:52.2752451+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26052074-f2a5-4335-b602-fe34633c71b1@lva.tunnelguard.ru:443?encryption=none\u0026security=tls\u0026sni=lva.tunnelguard.ru\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=xhttp\u0026host=lva.tunnelguard.ru\u0026path=%2F\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D#vless-30299",
+    "name": "vless-30299",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lva.tunnelguard.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:34:51.8225468+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:34:52.2753272+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
