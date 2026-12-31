@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "29508ce278299521bc25561ab56adcb4b27d26bb7c33269a16bf134330823f3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:47:09.2506603+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b7de6495-819c-4bfa-8191-6f26bc23b4a6@91.215.41.52:443?pcs=c71d60d0e5fe1dd623e7f289472ec092a991e6fa47a5fc516511f40d6bcc3fdc\u0026alpn=http%2F1.1%2Ch2\u0026fm=%7B%22quicParams%22%3A%7B%7D%7D\u0026fp=edge\u0026type=xhttp\u0026sni=hls.rtbcdn.ru\u0026mode=stream-up\u0026path=%2Fxhttp\u0026security=tls\u0026encryption=none\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A4%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A20%2C%22hMaxRequestTimes%22%3A0%2C%22hMaxReusableSecs%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026insecure=0\u0026host=hls.rtbcdn.ru\u0026allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%2390%20%7C%20TCP%2077ms",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA \u0420\u043E\u0441\u0441\u0438\u044F \u0411\u0421 #90 | TCP 77ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.215.41.52",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:47:08.9398735+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:47:09.2507609+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
