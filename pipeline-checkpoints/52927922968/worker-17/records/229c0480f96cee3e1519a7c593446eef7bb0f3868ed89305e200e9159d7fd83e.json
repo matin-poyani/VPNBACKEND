@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "229c0480f96cee3e1519a7c593446eef7bb0f3868ed89305e200e9159d7fd83e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:07:51.1719269+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://NISHIKUITAN222@172.67.200.209:443?type=tcp\u0026security=tls\u0026allowInsecure=1\u0026path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.200.209",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:07:51.0704327+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:07:51.1720096+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
