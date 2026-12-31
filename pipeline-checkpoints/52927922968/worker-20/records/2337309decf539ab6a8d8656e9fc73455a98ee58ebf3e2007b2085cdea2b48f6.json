@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "2337309decf539ab6a8d8656e9fc73455a98ee58ebf3e2007b2085cdea2b48f6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:17:03.0932073+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://19636da6-ddaf-483c-8aa0-d32cc3feeae0@89.39.105.26:2083?encryption=none\u0026security=tls\u0026sni=pvz.gCWQUCOprZMQ.sbs\u0026alpn=h2%2Chttp%2F1.1\u0026fp=edge\u0026type=grpc\u0026serviceName=pvz.gCWQUCOprZMQ.sbs\u0026mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDE6\uD83C\uDDFF AZ] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.39.105.26",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T17:17:00.7734411+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:17:03.0932778+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
