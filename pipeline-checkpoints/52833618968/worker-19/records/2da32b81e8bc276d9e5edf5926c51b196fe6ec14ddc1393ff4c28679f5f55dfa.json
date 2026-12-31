@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2da32b81e8bc276d9e5edf5926c51b196fe6ec14ddc1393ff4c28679f5f55dfa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:25:30.781027+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://55b3fd10-3658-40a2-8951-ec90932d1d30@104.18.32.47:8443?path=%2F\u0026security=tls\u0026encryption=none\u0026fm=%7B%0A%2B%2B%22tcp%22%3A%2B%5B%0A%2B%2B%2B%2B%7B%22type%22%3A%2B%22fragment%22%2C%2B%22settings%22%3A%2B%7B%22packets%22%3A%2B%22tlshello%22%2C%2B%22lengths%22%3A%2B%5B%220%22%2C%2B%22104%22%2C%2B%221%22%5D%2C%2B%22delays%22%3A%2B%5B%220%22%5D%2C%2B%22maxSplit%22%3A%2B%220%22%7D%7D%2C%0A%2B%2B%2B%2B%7B%22type%22%3A%2B%22fragment%22%2C%2B%22settings%22%3A%2B%7B%22packets%22%3A%2B%22%221-1%22%2C%2B%22lengths%22%3A%2B%5B%22114%22%2C%2B%221%22%5D%2C%2B%22delays%22%3A%2B%5B%221%22%5D%2C%2B%22maxSplit%22%3A%2B%2211%22%7D%7D%0A%2B%2B%5D%0A%7D\u0026insecure=0\u0026fp=unsafe\u0026type=xhttp\u0026allowInsecure=0\u0026sni=sinavm2.soft10.ir#AutoAiVPN6334804",
+    "name": "AutoAiVPN6334804",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.32.47",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T05:25:15.753761+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:25:30.7810968+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
