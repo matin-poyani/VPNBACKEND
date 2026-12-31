@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "29956c0d5506e707961c0c76104ee5ac51eb79dd3f3730b8750662c3112d7cc4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:45:21.8496625+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03360a7d-bdb1-42a5-aedf-d0f14249be48@104.16.174.159:2096?alpn=h2,http/1.1\u0026encryption=none\u0026mode=multi\u0026security=tls\u0026serviceName=slips.stepson.ir\u0026sni=slips.stepson.ir\u0026type=grpc#4Mohsen-6450",
+    "name": "4Mohsen-6450",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.174.159",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T17:45:21.647952+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:45:21.8497308+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
