@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "31b93456349cbc9364c78c409b71e97e20f9e38ea4535d1cd14dd30fbfb082c8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:38:59.06197+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Trevely@172.64.33.110:443?security=tls\u0026sni=trojan.trevely.us.kg\u0026type=ws\u0026host=trojan.trevely.us.kg# TR-WS-TLS  NA-172.64.33.110:443",
+    "name": " TR-WS-TLS  NA-172.64.33.110:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.33.110",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:38:57.8388598+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:38:59.062037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
