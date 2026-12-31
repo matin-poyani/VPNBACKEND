@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "030a2b28593e723e160177680572df4533086dcef1199c3ab9f5ffa96f687e17",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:27:22.8930558+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1ec1cd07-48df-49aa-a852-c65aa5ddee80@67.159.11.170:443?type=xhttp\u0026security=tls\u0026fp=chrome\u0026sni=atw-1.avito.business\u0026path=/api/v2/upload/8a3f1c5be24d2854\u0026mode=stream-one",
+    "name": "VLESS 67.159.11.170",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "67.159.11.170",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:27:22.0350107+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:27:22.8931212+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
