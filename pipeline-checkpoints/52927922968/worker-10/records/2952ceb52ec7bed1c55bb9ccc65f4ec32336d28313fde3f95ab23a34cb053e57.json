@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2952ceb52ec7bed1c55bb9ccc65f4ec32336d28313fde3f95ab23a34cb053e57",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:47:22.5429407+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://x79svebo1f7b@104.17.163.123:8443?path=%2F%3Fed%3D2560\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=5m2b654fvfrv.zjde5.de5.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=5m2b654fvfrv.zjde5.de5.net#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.163.123",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:47:22.4408143+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:47:22.543004+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
