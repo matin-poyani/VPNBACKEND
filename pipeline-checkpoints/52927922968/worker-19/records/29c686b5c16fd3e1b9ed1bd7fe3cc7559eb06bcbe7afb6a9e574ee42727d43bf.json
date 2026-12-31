@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "29c686b5c16fd3e1b9ed1bd7fe3cc7559eb06bcbe7afb6a9e574ee42727d43bf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:46:27.1339357+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:8443?security=tls\u0026sni=SC-TheNetherlands2.09vpn.com\u0026type=ws\u0026path=%2Fvless%2F\u0026allowInsecure=1#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "163.172.213.174",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:46:27.0321068+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:46:27.133998+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
