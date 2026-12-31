@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2fc064752027f38272dec818b13da5e47c3052390aa9e1b032b71da4541c86c3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:27:07.4546348+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://52199cb4-6715-49ec-a120-c314be6acf58@all.richscale.io:443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026fp=firefox\u0026type=grpc\u0026serviceName=omegapro\u0026sni=pro.richscale.io#%F0%9F%94%A5%40OmegaVP",
+    "name": "\uD83D\uDD25@OmegaVP",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "all.richscale.io",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:27:05.2945405+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:27:07.4547323+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
