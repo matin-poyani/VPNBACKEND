@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "040cb7a28901cdd55faa3f76cbe6b6342112f610440d0da2152d960d814b1ad8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:42:11.0827356+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d84665c37878196ecf983cf6910e3b44@18.167.173.1:2511?security=tls\u0026sni=www.nintendogames.net#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.167.173.1",
+    "port": 2511,
+    "firstSeenAtUtc": "2026-12-31T07:41:56.0507548+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:42:11.0827971+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
