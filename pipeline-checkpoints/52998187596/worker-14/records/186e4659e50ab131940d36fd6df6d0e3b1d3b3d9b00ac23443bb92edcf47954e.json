@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "186e4659e50ab131940d36fd6df6d0e3b1d3b3d9b00ac23443bb92edcf47954e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:46:29.6307747+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5538eaaa-ac3d-4414-a1f5-280212949ed9@152.53.168.133:443?encryption=none\u0026security=tls\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=specs.chaos-control.app\u0026fp=firefox\u0026alpn=http%2F1.1#eric-us|||14050724|wxdy666|V2rayCh",
+    "name": "eric-us|||14050724|wxdy666|V2rayCh",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "152.53.168.133",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:46:14.6157365+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:46:29.6308649+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
