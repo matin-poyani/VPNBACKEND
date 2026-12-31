@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0680c543f9f281d29fb2d4cd268fab3749f94f0570c074549c10128fd730ae2c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:43:24.6339554+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0a79b7d7-b991-4577-afb3-715d718f5cce@www.vidboxco.ir:443?mode=auto\u0026path=/cloudapi\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra={\u0022scMaxEachPostBytes\u0022: 1000000, \u0022scMaxConcurrentPosts\u0022: 100, \u0022scMinPostsIntervalMs\u0022: 30, \u0022xPaddingBytes\u0022: \u0022100-1000\u0022, \u0022noGRPCHeader\u0022: false}\u0026insecure=0\u0026host=dl.mobileemdad.top\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=dl.mobileemdad.top#@NEW_MTProxi",
+    "name": "@NEW_MTProxi",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.vidboxco.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T20:43:24.2775339+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:43:24.6340242+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
