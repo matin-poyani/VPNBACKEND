@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2f2bbfe2c4226a5e2ffff0a3510b82bfa6bfe7b6bd747131bfce6552fa43e833",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:23:42.2070887+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7034fp5o0u65@104.17.163.123:8443?path=%2F%3Fed%3D2560\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=0\u0026host=t62aknb085psk3hpzceg7r6f6bwbfqjjrxifr4r9.zjde5.de5.net\u0026type=ws\u0026allowInsecure=0\u0026sni=t62aknb085psk3hpzceg7r6f6bwbfqjjrxifr4r9.zjde5.de5.net#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.163.123",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T18:23:42.0468975+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:23:42.2071765+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
