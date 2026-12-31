@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2794a0b15cdcfb79dac885c11899ab1f0fa3f4edaee43332dca359262f09b722",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:50:11.3011368+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@185.132.55.139:443?security=tls\u0026sni=185.132.55.139\u0026type=xhttp\u0026host=185.132.55.139\u0026path=%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll\u0026mode=packet-up\u0026extra=%7B#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.132.55.139",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:50:10.8892952+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:50:11.3012019+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
