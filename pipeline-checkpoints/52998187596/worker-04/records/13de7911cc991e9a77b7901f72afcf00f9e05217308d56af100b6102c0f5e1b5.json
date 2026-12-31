@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "13de7911cc991e9a77b7901f72afcf00f9e05217308d56af100b6102c0f5e1b5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:31:14.7956284+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SoftNetConnect@185.204.169.164:8443?security=reality\u0026pbk=5FGOl7H4K-VOCZ48lIoizknLgL3Vn5FADs8bsCXKPW4\u0026headerType=none\u0026fp=chrome\u0026spx=%2F\u0026type=tcp\u0026sni=www.yahoo.com\u0026sid=ca14e14437#@vpnclashfa",
+    "name": "@vpnclashfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.204.169.164",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:31:14.6930549+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:31:14.7956953+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
