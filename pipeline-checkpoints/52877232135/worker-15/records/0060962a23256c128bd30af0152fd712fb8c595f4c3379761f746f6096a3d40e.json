@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0060962a23256c128bd30af0152fd712fb8c595f4c3379761f746f6096a3d40e",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:10:18.1408702+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://4fddfe0e-fddc-4032-b4c8-09c6d811fed0@152.53.1.170:443?\u0026security=tls\u0026flow=xtls-rprx-vision\u0026fp=chrome\u0026alpn=h2,http/1.1\u0026sni=node-au.neverlock.uk\u0026type=tcp\u0026headerType=none\u0026path=/#AutoAiVPN5137681",
+    "name": "AutoAiVPN5137681",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "152.53.1.170",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T07:10:18.0387436+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:10:18.1409839+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
