@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "342274af98c1b58e4cb34981e57c552e8acd54f2083655db6dbf75953750300d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:19:40.3899905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://389996aa-a5cc-4b5a-b8bd-ab57b8cf18e2@free-nl.vpnkey.dev:443?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision#%E8%8D%B7%E5%85%B0_070609244",
+    "name": "\u8377\u5170_070609244",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-nl.vpnkey.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:19:37.9244333+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:19:40.3900664+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
