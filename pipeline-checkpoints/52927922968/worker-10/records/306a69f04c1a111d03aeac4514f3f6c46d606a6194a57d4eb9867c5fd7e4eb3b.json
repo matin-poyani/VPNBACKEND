@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "306a69f04c1a111d03aeac4514f3f6c46d606a6194a57d4eb9867c5fd7e4eb3b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:22:01.4524295+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://your_password@43.206.127.212:443?security=tls\u0026sni=aws-jp-tokyo-1.f1rocketnode.com\u0026allowInsecure=1\u0026type=tcp#4Mohsen-5000",
+    "name": "4Mohsen-5000",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "43.206.127.212",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:22:01.3512431+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:22:01.4524848+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
