@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "28f6891e7bad5b3d3074082a2ad92409f798d652e26b3c2d073c89700f6a0fc5",
+    "protocol": "wireguard",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:59:22.8648213+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "wireguard://6NbkwvilV1nueGkAyELC7dR6W%2BwhWznKcudjCsNi9Vk%3D@162.159.195.5:4500?address=172.16.0.2%2F32\u0026reserved=43%2C37%2C208\u0026publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D\u0026mtu=1280\u0026keepalive=5\u0026wnoise=random\u0026wnoisecount=5\u0026wnoisedelay=2-5\u0026wpayloadsize=5-10#%5B%F0%9F%8C%90%20XX%5D%20WireGuard%20%7C%20src%3Asub-6432c37b15",
+    "name": "[\uD83C\uDF10 XX] WireGuard | src:sub-6432c37b15",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.195.5",
+    "port": 4500,
+    "firstSeenAtUtc": "2026-12-31T04:59:07.8298355+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:59:22.864882+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
