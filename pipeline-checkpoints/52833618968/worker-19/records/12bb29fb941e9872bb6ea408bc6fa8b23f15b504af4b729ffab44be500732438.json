@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "12bb29fb941e9872bb6ea408bc6fa8b23f15b504af4b729ffab44be500732438",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:13:52.3931272+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5f3e43b0-6678-4c2c-a3b0-77e1e2ed9c28@185.143.234.235:80?path=%2F\u0026security=none\u0026encryption=none\u0026host=vixon.portab.org\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Atg-filter_breaker",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:tg-filter_breaker",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.234.235",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T03:13:52.2917469+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:13:52.3931933+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
