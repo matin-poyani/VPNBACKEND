@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3904222b6407f313225f494b60440a46580b39d7ab8c70fb27f9a8f83e9f3eca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:04.4249362+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://df0680ca-e43c-498d-ed86-8e196eedd012@138.199.175.221:8880?mode=gun\u0026security=none\u0026encryption=none\u0026type=grpc#yarafvr",
+    "name": "yarafvr",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "138.199.175.221",
+    "port": 8880,
+    "firstSeenAtUtc": "2026-12-31T00:35:04.3233934+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:04.4250029+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
