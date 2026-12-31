@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "07fd497ddec8a5312f26b40d988b7997d17f600a79c5363c982381962a54ed28",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:57:12.6409643+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c63f43f-f526-49bb-b5c8-2be26e11ef00@statue.lnmarketplace.net:443?alpn=h2\u0026encryption=none\u0026host=statue.lnmarketplace.net\u0026mode=stream-one\u0026path=/statue\u0026security=tls\u0026sni=statue.lnmarketplace.net\u0026type=xhttp#vless-45898",
+    "name": "vless-45898",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "statue.lnmarketplace.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T20:57:12.4728047+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:57:12.6410162+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
