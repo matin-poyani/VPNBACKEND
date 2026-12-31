@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c2ee12fd32703f3f86e9464189b2fe56037206564d96ea64d36e86a231fa672",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:47:28.4843853+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@31.77.100.67:8443?flow=xtls-rprx-vision\u0026security=tls\u0026sni=edge.yoopiyo.ru\u0026alpn=http%2F1.1\u0026fp=firefox#4Nika-6c76952b73",
+    "name": "4Nika-6c76952b73",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.77.100.67",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T00:47:28.083253+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:47:28.4844564+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
