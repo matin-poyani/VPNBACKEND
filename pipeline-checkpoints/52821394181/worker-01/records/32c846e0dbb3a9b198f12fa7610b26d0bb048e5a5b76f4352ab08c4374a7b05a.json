@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32c846e0dbb3a9b198f12fa7610b26d0bb048e5a5b76f4352ab08c4374a7b05a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:09:10.2498916+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eab915bc-d2df-73d1-47d0-6eb240497055@fn.fifapes.monster:2090?encryption=none\u0026security=none\u0026fp=chrome\u0026type=tcp\u0026headerType=none\u0026host=fn.fifapes.monster#4Kian-10827",
+    "name": "4Kian-10827",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fn.fifapes.monster",
+    "port": 2090,
+    "firstSeenAtUtc": "2026-12-31T00:09:10.1483015+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:09:10.2499647+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
