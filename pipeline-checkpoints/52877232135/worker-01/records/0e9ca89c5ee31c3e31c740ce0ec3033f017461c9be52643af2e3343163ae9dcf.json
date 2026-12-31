@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0e9ca89c5ee31c3e31c740ce0ec3033f017461c9be52643af2e3343163ae9dcf",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:00:26.5870741+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://sharecentrepro@210.231.184.93:4433?peer=jpntt2.sharecentre.online\u0026obfs=none#SCP2",
+    "name": "SCP2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "210.231.184.93",
+    "port": 4433,
+    "firstSeenAtUtc": "2026-12-31T09:00:26.5864302+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:00:26.5871244+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
