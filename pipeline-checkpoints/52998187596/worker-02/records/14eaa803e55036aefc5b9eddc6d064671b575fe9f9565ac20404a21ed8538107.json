@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "14eaa803e55036aefc5b9eddc6d064671b575fe9f9565ac20404a21ed8538107",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:21:32.3782448+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://04c808e2-0b59-47b0-a54b-32fc7ef1c902@www.gov.se:443?security=tls\u0026type=ws\u0026path=/?ed=2560fp=random\u0026host=misaka.cndyw.ggff.net\u0026packetEncoding=xudp\u0026sni=misaka.cndyw.ggff.net\u0026fp=chrome#104.18.27.94%20-%20By%20q31r",
+    "name": "104.18.27.94 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.gov.se",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:21:29.2631305+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:21:32.3783196+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
