@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1251b27ba691cca8637d931829ee901dad239d8023fe38b1bf981f99d930444d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:13:45.7219803+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@104.18.13.229:8443?security=tls\u0026sni=azadnet-5uh.pages.dev\u0026allowInsecure=1\u0026fp=chrome\u0026type=ws\u0026path=/?ed%3D2560\u0026host=azadnet-5uh.pages.dev\u0026packetEncoding=xudp\u0026encryption=none",
+    "name": "VLESS 104.18.13.229",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.13.229",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T03:13:45.6201973+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:13:45.7220709+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
