@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "217c8a8a44a97b85434abb049a4aa3ddcd85d099382e80d9dd435ec2208a96b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:15:42.2846749+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://96d9bcb0-9ad2-48be-85a2-a9ab3a005261@8.6.112.0:2083/?type=ws\u0026encryption=none\u0026flow=\u0026host=ds1-mx-fn154-protection.iranlease.com\u0026path=/?ed=2560\u0026security=tls\u0026sni=ds1-mx-fn154-protection.iranlease.com\u0026allowInsecure=1#vless-46422",
+    "name": "vless-46422",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8.6.112.0",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T17:15:42.1825382+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:15:42.2847519+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
