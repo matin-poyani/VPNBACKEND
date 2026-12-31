@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "101cb3acf146fdd4c4094c1329adb5fc44e2b978b04520950049488c53280f74",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:10:24.8078402+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.7:52014?encryption=none\u0026amp;flow=xtls-rprx-vision\u0026amp;fp=\u0026amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s\u0026amp;security=reality\u0026amp;sid=d4b7e8c1a9f2b3e5\u0026amp;sni=cloudflare.com\u0026amp;type=tcp#[5872][GB][0][VLESS][None][oneclickvpnkeys][2026-12-21][2026-12-28 03:42]",
+    "name": "[5872][GB][0][VLESS][None][oneclickvpnkeys][2026-12-21][2026-12-28 03:42]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "82.110.60.7",
+    "port": 52014,
+    "firstSeenAtUtc": "2026-12-31T09:10:24.7064903+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:10:24.8079548+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
