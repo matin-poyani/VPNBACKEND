@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "259419666c55e3e84934ddd8b38087044f39d0e1f869406143914949fd4fe148",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:45:44.4348759+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7cd28316-d91f-4eeb-a61a-98a0195199bc@118.253.184.131:25881?security=tls\u0026sni=my01.ckcloud.info\u0026allowInsecure=1\u0026fp=chrome\u0026type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDE8\uD83C\uDDF3 CN] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "118.253.184.131",
+    "port": 25881,
+    "firstSeenAtUtc": "2026-12-31T04:45:44.3334929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:45:44.4349631+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
