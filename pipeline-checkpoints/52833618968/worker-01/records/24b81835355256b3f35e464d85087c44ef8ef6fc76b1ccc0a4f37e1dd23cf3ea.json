@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24b81835355256b3f35e464d85087c44ef8ef6fc76b1ccc0a4f37e1dd23cf3ea",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:40:35.9438048+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9825355a-0ede-4a70-a85d-fbede272ff38@13.143.192.184:4443?encryption=none\u0026type=xhttp\u0026path=%2Fapi%2Fv3%2Ftelemetry%2Fbatch\u0026mode=auto\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%223-8%22%2C%22maxConcurrency%22%3A%228-24%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%222400-4200%22%7D%2C%22noGRPCHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A1200000%2C%22scMinPostsIntervalMs%22%3A%2275-140%22%7D\u0026security=reality\u0026sni=field-jy3ei.lockhit.tech\u0026fp=firefox\u0026pbk=vIAy8Zcx2aNzDm-cShaLzZco252E4qrvkWGvfcP83EE\u0026sid=cf8f2e46#%5B%F0%9F%8C%90%20XX%5D%20VLESS-Reality%20%7C%20src%3Asub-4dea008b8e",
+    "name": "[\uD83C\uDF10 XX] VLESS-Reality | src:sub-4dea008b8e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.143.192.184",
+    "port": 4443,
+    "firstSeenAtUtc": "2026-12-31T04:40:20.9110251+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:40:35.943893+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
