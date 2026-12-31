@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "25f06f8b9643460baa145c469af257bd5da1db506d1dd0b7dd41bf80ea245f47",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:46:20.2037893+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d55cc19-530a-440c-8dd1-6002e980f742@S3.FASTSPEEDS.IR:2083?mode=multi\u0026security=tls\u0026encryption=none\u0026authority=itw.digishopcenter.ir\u0026type=grpc\u0026serviceName=Love\u0026sni=itw.digishopcenter.ir\u0026path=/XIXVPN?ed=2560#vless-66486",
+    "name": "vless-66486",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s3.fastspeeds.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T04:46:17.8530813+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:46:20.2038489+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
