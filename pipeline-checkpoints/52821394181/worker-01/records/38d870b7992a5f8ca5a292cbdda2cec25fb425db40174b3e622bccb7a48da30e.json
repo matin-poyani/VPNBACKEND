@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "38d870b7992a5f8ca5a292cbdda2cec25fb425db40174b3e622bccb7a48da30e",
+    "protocol": "vless",
+    "status": "Healthy",
+    "latencyMs": 123,
+    "lastTestedAtUtc": "2026-12-31T00:34:33.801349+00:00",
+    "validationVersion": 1,
+    "failureCount": 0,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": null,
+    "originalLink": "vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@188.114.98.0:443?encryption=none\u0026security=tls\u0026sni=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev\u0026fp=unsafe\u0026alpn=http%2F1.1\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22maxSplit%22%3A%220%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%2C%7B%22settings%22%3A%7B%22delays%22%3A%5B%221%22%5D%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22maxSplit%22%3A%2211%22%2C%22packets%22%3A%221-1%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026type=ws\u0026host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev\u0026path=%2Fef76a487a3a6a1fb#188.114.98.0%20-%20By%20q31r",
+    "name": "188.114.98.0 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:34:33.559572+00:00",
+    "retryStatus": "NotRequired",
+    "nextRetryAtUtc": null,
+    "persistenceStatus": "Persisted"
+  }
+}
