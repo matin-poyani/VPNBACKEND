@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "20d22e08686039c06165340e9b42b3a0ee6a491de7aba52b80dcb7a5353e71ab",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:12:11.8683296+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@craig.ns.cloudflare.com:443?allowInsecure=1\u0026sni=tb.promote.icu\u0026ws=1\u0026wspath=%2F%3Fed%3D2560#[7659][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[7659][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "craig.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:12:11.7665408+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:12:11.8684115+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
