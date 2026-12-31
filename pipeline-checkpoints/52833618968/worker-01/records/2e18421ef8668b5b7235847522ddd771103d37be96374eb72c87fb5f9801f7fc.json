@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2e18421ef8668b5b7235847522ddd771103d37be96374eb72c87fb5f9801f7fc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:20:31.5104737+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fef4a93d-eb4f-4657-b56b-32a0dc060045@104.21.40.34:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=dev.twistsparrow.xyz\u0026type=ws\u0026sni=dev.twistsparrow.xyz#\u003E\u003E@outline_vpn",
+    "name": "\u003E\u003E@outline_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.40.34",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:20:29.3307514+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:20:31.5105282+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
