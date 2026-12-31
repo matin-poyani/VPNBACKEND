@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0e435d5a02465b8495db57f1365d4fb509b675ca47ea9baf7fa25cc8b8db5ae7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:00:32.1609488+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://250fe25d-439d-4359-a8de-d5cbc68ac705@5.188.115.69:443?alpn=http/1.1\u0026encryption=none\u0026fp=safari\u0026path=/ws\u0026security=tls\u0026sni=amogus.razkur.dev\u0026type=ws#4Mohsen-7202",
+    "name": "4Mohsen-7202",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.188.115.69",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:00:17.1465733+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:00:32.1610204+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
