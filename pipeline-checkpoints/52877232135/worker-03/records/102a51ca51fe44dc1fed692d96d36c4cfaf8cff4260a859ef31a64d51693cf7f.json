@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "102a51ca51fe44dc1fed692d96d36c4cfaf8cff4260a859ef31a64d51693cf7f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:10:55.2425477+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e999db7a-1b17-4da6-bc37-c9fa24af2e93@best.cdniran.info:443?path=/\u0026security=tls\u0026alpn=h3,h2\u0026encryption=none\u0026host=smart.trevanda.info\u0026fp=chrome\u0026type=ws\u0026sni=smart.trevanda.info#@trand_farsi",
+    "name": "@trand_farsi",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "best.cdniran.info",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:10:53.0420661+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:10:55.2426188+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
