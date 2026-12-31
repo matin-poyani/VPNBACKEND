@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1240cd5dfb21328c368161f361585ea2f9e0319c76fdfc10e16af993c929a551",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:11:36.165675+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://8e107680-6844-11f1-a5dc-1239d0255272@news.microsoft.com:443?path=%2Fhowdy\u0026amp%3Bsecurity=tls\u0026amp%3Binsecure=0\u0026amp%3Bhost=uk1.test3.net\u0026amp%3Btype=ws\u0026amp%3BallowInsecure=0\u0026amp%3Bsni=uk1.test3.net#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan%20%7C%20src%3Asub-1df06b94c6",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan | src:sub-1df06b94c6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "news.microsoft.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:11:36.0066929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:11:36.165754+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
