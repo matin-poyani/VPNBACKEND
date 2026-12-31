@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "36197a440d071c948630f28a3a7b0ac10f9eabe9bad3e5de2e3bfb56100e34c1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:22:51.663029+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b738db04-c73c-4551-b6f2-9041e93914d4@de2.sanzone.ir:4040?security=\u0026encryption=none\u0026host=soft98.ir\u0026headerType=http\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-1236bdffcd",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-1236bdffcd",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de2.sanzone.ir",
+    "port": 4040,
+    "firstSeenAtUtc": "2026-12-31T00:22:51.5614108+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:22:51.6636485+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
