@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "14d95d2e72d1e3c64a530dcd43c3aa42bc7050771d674042931929f1ab90e099",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:30:41.5949955+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://827545b9-5e1d-4e29-a97f-46b388891f57@[::ffff:50.7.85.220]:80?security=none\u0026type=ws\u0026host=hello-world-twilight-lake-386e.yijiled513.workers.dev#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[::ffff:50.7.85.220]",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:30:41.4935242+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:30:41.5961749+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
