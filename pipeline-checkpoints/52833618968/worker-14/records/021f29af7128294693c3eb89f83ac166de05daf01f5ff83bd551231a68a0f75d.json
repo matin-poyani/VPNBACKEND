@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "021f29af7128294693c3eb89f83ac166de05daf01f5ff83bd551231a68a0f75d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:22:02.9941619+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://32af488a-d881-429f-8006-2b7d52902d3c@speed.cloudflare.com:2096?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@VPNCUSTOMIZE,@VPNCUSTOMIZE\u0026sni=cloudflare.TrV2ray.cfd#%40vpn_go67",
+    "name": "@vpn_go67",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "speed.cloudflare.com",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T01:22:00.85703+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:22:02.994228+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
