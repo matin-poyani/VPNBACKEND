@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2d166ab46b0f44b9dd6906aa3f95524e284589f8b15fcf8f7619cfda52382d23",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:20:07.7840521+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6b279ab4-10e8-4e66-fb5d-9092c6709a1e@proxy.rahmancloud.ir:8443?security=tls\u0026type=ws\u0026path=%2F\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026sni=proxy.rahmancloud.ir\u0026fp=chrome\u0026encryption=none#vless-35403",
+    "name": "vless-35403",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "proxy.rahmancloud.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T05:20:04.6966238+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:20:07.7841238+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
