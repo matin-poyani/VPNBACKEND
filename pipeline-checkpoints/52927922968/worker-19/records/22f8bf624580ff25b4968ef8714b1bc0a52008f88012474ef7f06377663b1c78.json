@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "22f8bf624580ff25b4968ef8714b1bc0a52008f88012474ef7f06377663b1c78",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:14:02.4589415+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://849e736f-1ebf-4e5c-8134-86bc006ea10f@51.75.86.63:443/?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026sni=www.flightradar24.com\u0026alpn=http%2F1.1\u0026fp=edge\u0026security=reality\u0026pbk=UDABcxpKzAYkuyE4pmST0OSzEUJpQNuSgYIKcgppeh8\u0026sid=d73382b02fa94fc2#[21931][FR][0][VLESS][None][freeconfigv2][2023-10-07][2026-08-16 00:34]",
+    "name": "[21931][FR][0][VLESS][None][freeconfigv2][2023-10-07][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.75.86.63",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:13:47.4362857+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:14:02.4590069+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
