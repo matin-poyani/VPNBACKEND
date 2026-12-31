@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "276e9aec3b61cd0d0e04a323172a3d94c689fd99941a99592063f02d33902978",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:45:35.3756876+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4cf1a3a0-7360-41ff-84ae-b621001e8376@172.64.80.1:443?allowInsecure=1\u0026alpn=http%2F1.1\u0026encryption=none\u0026host=usa.correctcosette.workers.dev\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=ws#vless-9835",
+    "name": "vless-9835",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.80.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:45:35.2737163+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:45:35.3757701+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
