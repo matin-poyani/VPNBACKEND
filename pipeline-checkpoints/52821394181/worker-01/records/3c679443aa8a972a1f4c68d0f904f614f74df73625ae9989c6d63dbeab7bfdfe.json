@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c679443aa8a972a1f4c68d0f904f614f74df73625ae9989c6d63dbeab7bfdfe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:48:44.5022205+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d342d11e-d424-4583-b36e-524ab1f0afa4@172.67.152.183:443?security=tls\u0026sni=wd.vovo.pp.ua\u0026type=ws\u0026host=wd.vovo.pp.ua\u0026path=%2F%3Fed%3D2560\u0026fp=random\u0026allowInsecure=1#\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.152.183:443",
+    "name": "\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.152.183:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.152.183",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:48:44.4007811+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:48:44.5022912+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
