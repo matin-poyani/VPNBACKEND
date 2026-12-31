@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "0e14340c4040dc10b92b497d4b3a32fe1ed369bda980c7d3af66cc7e645c1bdb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:55:42.8319475+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f0a44f8f-c01f-490c-a6eb-29106a2509a4@3.143.235.221:32252?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=www.bing.com\u0026sni=3.143.235.221#vless-56551",
+    "name": "vless-56551",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.143.235.221",
+    "port": 32252,
+    "firstSeenAtUtc": "2026-12-31T08:55:35.7002634+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:55:42.8320164+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
