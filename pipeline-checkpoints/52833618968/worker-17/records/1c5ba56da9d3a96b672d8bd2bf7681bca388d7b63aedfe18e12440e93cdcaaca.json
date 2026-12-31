@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1c5ba56da9d3a96b672d8bd2bf7681bca388d7b63aedfe18e12440e93cdcaaca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:58:11.9781434+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?encryption=none\u0026security=tls\u0026sni=argo-n507-p20000.carolyn123.com\u0026insecure=1\u0026allowInsecure=1\u0026type=ws\u0026host=argo-n507-p20000.carolyn123.com\u0026path=/ws#AutoAiVPN5840490",
+    "name": "AutoAiVPN5840490",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cf.cnno.de",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:58:11.8761363+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:58:11.9782075+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
