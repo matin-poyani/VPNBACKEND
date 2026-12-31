@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3960389992bdb2b5f40756796d912d3914cb149d85dcde5904ef20ba90172831",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:03:31.257578+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://510d1634-6118-4639-8ba3-66d8d838b74d@firan.dtgoldservices.com:8443?security=tls\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026sni=firan.dtgoldservices.com#vless-27248",
+    "name": "vless-27248",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "firan.dtgoldservices.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T06:03:28.9573104+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:03:31.2576416+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
