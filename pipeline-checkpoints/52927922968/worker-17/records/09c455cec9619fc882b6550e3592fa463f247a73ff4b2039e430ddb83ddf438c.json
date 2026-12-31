@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "09c455cec9619fc882b6550e3592fa463f247a73ff4b2039e430ddb83ddf438c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:23:36.8101102+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c07e7a66-fc43-4958-a50b-16d619d754f5@87.107.146.184:15804?security=none\u0026type=tcp\u0026host=host:nasa.gov\u0026headerType=http#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.107.146.184",
+    "port": 15804,
+    "firstSeenAtUtc": "2026-12-31T14:23:36.7066456+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:23:36.8101925+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
