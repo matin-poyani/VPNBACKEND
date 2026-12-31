@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "08500e0c312bf35468116d1552d6dcaf8218aab7074beef2b94771a7aac408fb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:59:05.2167942+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f3b8c2a1-9d4e-4b7f-a6c5-2e8d1f0b4a93@188.114.97.6:8443?security=tls\u0026type=ws\u0026path=/\u0026host=srv75.perfectbulk.info\u0026packetEncoding=xudp\u0026sni=srv75.perfectbulk.info\u0026fp=chrome\u0026encryption=none#4Nika-13220",
+    "name": "4Nika-13220",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T20:59:02.3915192+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:59:05.2168533+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
