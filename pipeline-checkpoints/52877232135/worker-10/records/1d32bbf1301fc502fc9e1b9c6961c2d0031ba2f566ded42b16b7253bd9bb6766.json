@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1d32bbf1301fc502fc9e1b9c6961c2d0031ba2f566ded42b16b7253bd9bb6766",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:33:49.7921329+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f24d9ff-842e-4bcc-879e-45aa5fa651ca@185.178.208.176:443?alpn=h3,h2\u0026encryption=none\u0026fp=chrome\u0026host=founders-blog.online\u0026path=/stream/615428/socket\u0026security=tls\u0026sni=founders-blog.online\u0026type=ws# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.178.208.176",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:33:46.4434387+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:33:49.7922157+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
