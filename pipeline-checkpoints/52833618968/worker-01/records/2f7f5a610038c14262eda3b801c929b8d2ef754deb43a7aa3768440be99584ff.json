@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2f7f5a610038c14262eda3b801c929b8d2ef754deb43a7aa3768440be99584ff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:26:33.0539221+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d2900c83-c946-4022-91cc-662b808ee186@proxysudochannel.ddns.net:8443?type=grpc\u0026security=reality\u0026sni=instructure.com\u0026fp=safari\u0026pbk=QIYQ18dVZZ4H3sseAPw34I2glJNfXTwM9OHRUSm-Uxw\u0026sid=b6b63505#XX",
+    "name": "XX",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "proxysudochannel.ddns.net",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T05:26:30.9080641+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:26:33.0539638+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
