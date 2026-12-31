@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0219ff569d1b905f71408ff27348a6726abae5220d407a8e286cdb6a901a6b10",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:32:17.4740101+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@104.21.88.153:443?security=tls\u0026sni=abbas.ab841vpn.workers.dev\u0026type=ws\u0026host=abbas.ab841vpn.workers.dev\u0026path=%2F%3Fed%3D2560\u0026fp=randomized#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.88.153",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T13:32:17.2756674+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:32:17.4740829+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
