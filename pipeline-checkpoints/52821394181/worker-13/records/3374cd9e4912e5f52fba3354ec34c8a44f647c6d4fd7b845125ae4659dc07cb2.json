@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3374cd9e4912e5f52fba3354ec34c8a44f647c6d4fd7b845125ae4659dc07cb2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:16:28.9612439+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://37f72dc8-0cac-4cab-a820-9c911d0011f7@marigold.gerqix.online:443?fp=firefox\u0026security=tls\u0026serviceName=glush.de5.v1\u0026sni=marigold.gerqix.online\u0026type=grpc#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "marigold.gerqix.online",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:16:21.820235+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:16:28.9612991+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
