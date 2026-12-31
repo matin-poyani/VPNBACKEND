@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0b641314148a8ba13ca401bc1b33e38f080288a7161007c9e1b6f1b2542e5abd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:45:41.3017336+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@172.66.45.2:443?allowInsecure=0\u0026sni=dcf741e8.epeius-2gy.pages.dev\u0026ws=1#%40VIProxys",
+    "name": "@VIProxys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.45.2",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:45:41.1412434+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:45:41.3017986+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
