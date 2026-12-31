@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "326cd025c63f29c276fb37940ef4453a7693b2c0dc78e70d412124b7d2be5756",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:41:33.1831621+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://12345678-1234-1234-1234-123456789123@74.49.215.61:2096?path=%2Fsnippets\u0026security=tls\u0026encryption=none\u0026host=vless.hubp.de\u0026fp=chrome\u0026type=ws\u0026sni=vless.hubp.de#SiNAVM%20|%20VLESS%20|%20#59",
+    "name": "SiNAVM | VLESS | #59",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "74.49.215.61",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T05:41:30.8960976+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:41:33.1832543+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
