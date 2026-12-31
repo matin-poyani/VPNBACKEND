@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "27e2e05fbc054f55d909b37ea9145e78043d1dd78c119ea710759eb55add7bd6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:47:57.2009246+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://20700b40-8837-45d0-e449-e2095a9f5145@66.33.22.70:443?path=%2Fws%2F20700b40-8837-45d0-e449-e2095a9f5145\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=daring-tenderness-production-4fba.up.railway.app\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=daring-tenderness-production-4fba.up.railway.app#[5164][US][0][VLESS][None][free1_vpn][2026-08-11][2026-08-16 00:34]",
+    "name": "[5164][US][0][VLESS][None][free1_vpn][2026-08-11][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "66.33.22.70",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:47:54.4521345+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:47:57.2010116+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
