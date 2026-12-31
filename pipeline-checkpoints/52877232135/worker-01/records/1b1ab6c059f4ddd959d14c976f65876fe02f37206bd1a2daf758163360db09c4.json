@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1b1ab6c059f4ddd959d14c976f65876fe02f37206bd1a2daf758163360db09c4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:21:41.8849928+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8487a7b7-0e3f-0065-bfe7-7d7bdf200ddb@auto.mustgate.ru:443?security=\u0026encryption=none\u0026type=grpc\u0026serviceName=%40V2RAYNGRAISI%2C%40V2RAYNGRAISI%2C%40V2RAYNGRAISI#vless-36579",
+    "name": "vless-36579",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "auto.mustgate.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:21:41.783824+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:21:41.8850659+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
