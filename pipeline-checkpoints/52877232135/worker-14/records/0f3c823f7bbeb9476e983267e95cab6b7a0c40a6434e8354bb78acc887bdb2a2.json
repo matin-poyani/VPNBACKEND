@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0f3c823f7bbeb9476e983267e95cab6b7a0c40a6434e8354bb78acc887bdb2a2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:02:23.2826178+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0bd23096-2be5-4dfb-ab14-aca43bed7a5b@178.214.113.18:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=edge.max-s3.chat\u0026fp=firefox\u0026alpn=h2\u0026path=/api/uploadFile/\u0026host=edge.max-s3.chat\u0026mode=stream-one\u0026extra=%7B%22mode%22%3A%22stream-one%22%2C%22path%22%3A%22/api/uploadFile/%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22xPaddingKey%22%3A%22_dc%22%2C%22noGRPCHeader%22%3Afalse%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxEachPostBytes%22%3A262144%2C%22scMinPostsIntervalMs%22%3A80%7D#4Sarina-604c77b611 | 134ms",
+    "name": "4Sarina-604c77b611 | 134ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "178.214.113.18",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:02:22.8416447+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:02:23.2826863+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
