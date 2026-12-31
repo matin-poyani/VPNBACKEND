@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "16f31c34ed8c3a7f2f650ffc2eee2bae58c46472d7bf9454684eafd8ab1532a0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:52:55.7135473+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://195573b7-ea63-485e-b2a5-58dd7bbfc9f7@plb.tunnelguard.ru:443?encryption=none\u0026security=tls\u0026sni=plb.tunnelguard.ru\u0026fp=firefox\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=xhttp\u0026host=plb.tunnelguard.ru\u0026path=%2F\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D#vless-29436",
+    "name": "vless-29436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "plb.tunnelguard.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:52:55.2299325+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:52:55.7136258+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
