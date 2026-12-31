@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0fdc054b41b6dbc028a4340130412a132318d6677e7f002cbf590ff343bd0232",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:09:36.0455909+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://18f71148-a3c7-40c7-b02a-be04da72efe3@2.26.79.22:443?type=tcp\u0026security=reality\u0026encryption=none\u0026fp=firefox\u0026pbk=AAZjVvbC7AwPKot_1ygO5VMpN7XYifCA7lG0RNR5sEk\u0026sni=pro-se.emrata.top#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "2.26.79.22",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:09:31.9979708+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:09:36.045665+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
