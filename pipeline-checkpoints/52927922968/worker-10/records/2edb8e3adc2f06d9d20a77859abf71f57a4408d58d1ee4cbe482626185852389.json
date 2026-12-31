@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2edb8e3adc2f06d9d20a77859abf71f57a4408d58d1ee4cbe482626185852389",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:14:00.2689407+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://6a60356a-0875-40d9-81f3-3ef82cede767@tr.node1link.xyz:23001/?type=tcp\u0026security=tls\u0026sni=75.yuanul.com#[1314][UnResolvedDomains][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[1314][UnResolvedDomains][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tr.node1link.xyz",
+    "port": 23001,
+    "firstSeenAtUtc": "2026-12-31T18:13:58.3102325+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:14:00.2690279+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
