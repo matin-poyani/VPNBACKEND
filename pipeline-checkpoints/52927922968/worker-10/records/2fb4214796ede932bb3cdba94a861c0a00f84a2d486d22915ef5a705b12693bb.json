@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2fb4214796ede932bb3cdba94a861c0a00f84a2d486d22915ef5a705b12693bb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:18:26.1206492+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0000@masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev:8443?security=tls\u0026sni=masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev\u0026fp=chrome\u0026type=ws\u0026host=masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev\u0026path=/?ed=2560#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "masterserver1-masterserver1-masterserver1-masterserver1.wrdzl.workers.dev",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T18:18:25.8992282+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:18:26.1210388+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
