@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "35cd2a5b5ba2c1429d8d3e618b872885ab99dee906c890fd5d56e9d864c9a959",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:20:38.3560799+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9fef2cfa-e855-40ff-a6a6-f569c470c7f3@ru.kravis.host:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=ru.kravis.host\u0026fp=chrome\u0026path=/video/download\u0026mode=packet-up\u0026extra=%7B%22path%22%3A%22/video/download%22%2C%22seqKey%22%3A%22chunk%22%2C%22xPaddingKey%22%3A%22_ts%22%2C%22seqPlacement%22%3A%22cookie%22%2C%22sessionIDKey%22%3A%22visitor_id%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingHeader%22%3A%22X-Cache-Status%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkChunkSize%22%3A4096%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxBufferedPosts%22%3A100%2C%22scMaxEachPostBytes%22%3A24576%2C%22sessionIDPlacement%22%3A%22cookie%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A10%2C%22serverMaxHeaderBytes%22%3A65536%7D#4FreeIran-b905d2925e",
+    "name": "4FreeIran-b905d2925e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru.kravis.host",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:20:36.6463184+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:20:38.3561948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
