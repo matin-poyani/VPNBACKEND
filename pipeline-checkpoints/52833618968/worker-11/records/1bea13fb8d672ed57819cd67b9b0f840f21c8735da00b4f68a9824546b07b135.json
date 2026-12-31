@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1bea13fb8d672ed57819cd67b9b0f840f21c8735da00b4f68a9824546b07b135",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:56:02.682042+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e250d63d-5125-42de-98ce-0bfa85c38eed@140.248.158.132:80/?mode=auto\u0026path=%2F\u0026security=none\u0026encryption=none\u0026host=barcodevpn.global.ssl.fastly.net\u0026type=xhttp%40freenettir#vless-56136",
+    "name": "vless-56136",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "140.248.158.132",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T03:56:02.577348+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:56:02.6821372+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
