@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "099a52d6e77c78d90ecef520078ccf90da6e00a56d233d1abaff8f43f031974e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:23:17.8254594+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://db19fc68-c027-4641-a8eb-eed3e1065c8a@146.70.158.111:443?security=tls\u0026sni=amin.karkas1.ir\u0026type=grpc\u0026serviceName=6vuNVgOFnqUEvj0rcXIcStL#@Alirewa-S2-39",
+    "name": "@Alirewa-S2-39",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.70.158.111",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:23:11.7017931+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:23:17.8255501+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
