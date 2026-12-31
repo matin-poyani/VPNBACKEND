@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "02fc1684a79b107f8dc973a660afe87a83c4ccbd8e2d9d38e1a81ef81a30132d",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:23:58.0792607+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://dfb54e674104158210fdfcac45e5679d@193.122.104.200:50160?insecure=1\u0026sni=193-122-104-200.liao.kdns.fr\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:vestranet-mix-b64",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.122.104.200",
+    "port": 50160,
+    "firstSeenAtUtc": "2026-12-31T01:23:43.0556511+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:23:58.0793174+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
