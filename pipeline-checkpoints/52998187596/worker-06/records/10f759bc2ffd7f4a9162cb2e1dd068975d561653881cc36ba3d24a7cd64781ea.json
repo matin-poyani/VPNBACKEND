@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "10f759bc2ffd7f4a9162cb2e1dd068975d561653881cc36ba3d24a7cd64781ea",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:11:29.1724466+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6ff581e0-4622-4af2-9b57-37dbcd6dee1e@fs.cedriklorenz.ir:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=geroijji.global.ssl.fastly.net\u0026type=ws\u0026sni=speedtest.net#vless-3196",
+    "name": "vless-3196",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fs.cedriklorenz.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:11:25.6856465+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:11:29.172505+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
