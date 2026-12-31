@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3f047c36c0ede2477d3f8ab95c356e476a1828f1fbe8e33c0f531eeafe0448c0",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:31:54.947182+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://sharecentrepro@us.sharecentrepro.link:4433?insecure=1\u0026sni=#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us.sharecentrepro.link",
+    "port": 4433,
+    "firstSeenAtUtc": "2026-12-31T06:31:54.8015811+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:31:54.9472622+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
