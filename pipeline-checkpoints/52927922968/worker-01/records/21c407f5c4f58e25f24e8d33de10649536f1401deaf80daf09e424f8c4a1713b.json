@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "21c407f5c4f58e25f24e8d33de10649536f1401deaf80daf09e424f8c4a1713b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:17:14.6234222+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@27.50.49.242:8443?type=tcp\u0026security=tls\u0026sni=acepo.ambercc.filegear-sg.me\u0026allowInsecure=1\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "27.50.49.242",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:17:14.5214372+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:17:14.6235064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
