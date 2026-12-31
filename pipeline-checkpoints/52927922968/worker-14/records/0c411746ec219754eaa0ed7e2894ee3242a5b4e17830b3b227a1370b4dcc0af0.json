@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0c411746ec219754eaa0ed7e2894ee3242a5b4e17830b3b227a1370b4dcc0af0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:57:18.923538+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b95bbbd9-ed74-4118-ad96-fe7364752109@3.139.190.233:8880?type=tcp\u0026encryption=none\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.139.190.233",
+    "port": 8880,
+    "firstSeenAtUtc": "2026-12-31T14:57:18.822587+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:57:18.9236031+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
