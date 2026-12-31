@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1981712b34b9442f2390859f80d849f5f80cfd732d28d5809e78fba072f56e42",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:08:51.1717932+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls\u0026sni=us.node.aleque-cdn.net\u0026alpn=h2%2Chttp%2F1.1\u0026type=ws\u0026host=us.node.aleque-cdn.net\u0026path=%2Fentry%2Faleque%2Fus\u0026fp=ios#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] VLESS-ws | src:ewecrow78-whitelist1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.233.80.106",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:08:36.1533797+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:08:51.1718688+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
