@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "391a8b3b26b31b7c2150c45e201693dfbd0844365227ff503851d4da47966a46",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:28.1703323+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b0e6a2c9-e667-4e42-9cb3-77d7db3e736b@172.67.166.119:443?security=tls\u0026sni=bypassfilter.nuktsv.workers.dev\u0026type=ws\u0026host=bypassfilter.nuktsv.workers.dev\u0026path=%2F@bypass_filter%2F%3Fed%3D2048#\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.166.119:443 | 2ms",
+    "name": "\uD83D\uDD12 VL-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.166.119:443 | 2ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.166.119",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:35:27.9929844+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:28.1704144+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
