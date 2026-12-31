@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3a2fbd3b251c42349484b639a28faff04fb33d6db01fc34f4eb60c4bef877d49",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:45:30.0579728+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://faf56d1f-573a-4ac0-8067-8145eeca2d2c@buffer.play.stream-stars.org:443?type=ws\u0026security=tls\u0026fp=chrome\u0026sni=buffer.play.stream-stars.org\u0026host=buffer.play.stream-stars.org#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "buffer.play.stream-stars.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:45:23.666956+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:45:30.0580518+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
