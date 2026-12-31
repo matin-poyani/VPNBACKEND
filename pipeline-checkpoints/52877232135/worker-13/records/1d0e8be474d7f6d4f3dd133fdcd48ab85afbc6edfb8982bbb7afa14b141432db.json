@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1d0e8be474d7f6d4f3dd133fdcd48ab85afbc6edfb8982bbb7afa14b141432db",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:30:33.0007999+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0ca855d9-7c03-40eb-929b-919f934abdc3@amirvpn.amirhm00100.workers.dev:80?encryption=none\u0026security=none\u0026type=ws\u0026host=amirvpn.amirhm00100.workers.dev\u0026path=%2F%3Fed%3D2048#vless-49418",
+    "name": "vless-49418",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "amirvpn.amirhm00100.workers.dev",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T10:30:32.8999924+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:30:33.0008752+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
