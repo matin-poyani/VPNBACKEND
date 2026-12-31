@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1a10ff17621de9f1e37f2ee0cb9ad2cc02eb317eace2c0e59e62175cd9747367",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:05:29.7079462+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://77718c86-89ed-4275-b867-308b5825b8f4@188.245.114.208:15080?security=none\u0026encryption=none\u0026host=play.google.com\u0026headerType=http\u0026type=tcp#[4211][DE][0][SS][None][Capoit][2026-07-25][2026-08-16 00:34]",
+    "name": "[4211][DE][0][SS][None][Capoit][2026-07-25][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.245.114.208",
+    "port": 15080,
+    "firstSeenAtUtc": "2026-12-31T23:05:29.6058307+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:05:29.7080123+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
