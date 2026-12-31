@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3bd1e99fca0194232abfdf2c0f4aa84b95fff46967cfa6605431d3824c5427f5",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:45:56.2008612+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@[2a0c:4ac1:8::121]:35000/?insecure=1\u0026sni=api.kermanshahi.org\u0026obfs=salamander\u0026obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi#hy2-23",
+    "name": "hy2-23",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a0c:4ac1:8::121]",
+    "port": 35000,
+    "firstSeenAtUtc": "2026-12-31T00:45:56.0737169+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:45:56.2009582+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
