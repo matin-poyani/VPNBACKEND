@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0fbca98f28b9240445b194abf6df8c18459c7d697d1357b0f66b954145275b16",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:01:16.5967211+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://44eae030-290b-4083-8102-6f8bab05701b@104.21.63.28:443?path=/\u0026security=tls\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00220\u0022,\u0022104\u0022,\u00221\u0022],\u0022delays\u0022:[\u00220\u0022],\u0022maxSplit\u0022:\u00220\u0022}},{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u00221-1\u0022,\u0022lengths\u0022:[\u0022114\u0022,\u00221\u0022],\u0022delays\u0022:[\u00221\u0022],\u0022maxSplit\u0022:\u002211\u0022}}]}\u0026insecure=0\u0026host=cfvvv-ev1.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=cfvvv-ev1.pages.dev#\uD83D\uDD25Join\u002BTelegram:@Farah_VPN\uD83D\uDFE3",
+    "name": "\uD83D\uDD25Join\u002BTelegram:@Farah_VPN\uD83D\uDFE3",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.63.28",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:01:14.2705426+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:01:16.5968187+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
