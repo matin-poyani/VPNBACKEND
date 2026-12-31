@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "26fc9783e16e96b0b2333962437055bbd642b88c3807768290df7372c915a310",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:36:01.8739433+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://f0ee7e4a-a550-3283-ba18-13cb6bbb7836@43.206.140.0:443/?type=tcp\u0026security=tls\u0026sni=fastly.cdn.steampipe.steamcontent.com\u0026allowInsecure=1#jp",
+    "name": "jp",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "43.206.140.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:36:01.7726829+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:36:01.8740129+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
