@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "22a389e6e4f5998b8e49d2644a1a15b92cc33fb97484a1d9161366d6fd59790c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:14:13.6988958+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86b471e4-8f6b-47c6-b21e-cc6f6b40dc12@deltawerf.top:443?alpn=h2\u0026fp=firefox\u0026security=tls\u0026serviceName=3e99d50d5740985d\u0026sni=deltawerf.top\u0026type=grpc#4Jadi-d59ce87d93 | 267ms",
+    "name": "4Jadi-d59ce87d93 | 267ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "deltawerf.top",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:14:13.1038759+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:14:13.6989546+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
