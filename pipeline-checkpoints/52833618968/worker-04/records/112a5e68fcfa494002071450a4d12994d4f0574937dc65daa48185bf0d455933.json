@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "112a5e68fcfa494002071450a4d12994d4f0574937dc65daa48185bf0d455933",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:08:21.5531704+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ceffeae2-facc-4ce9-a7ee-554db02e619d@singapore.artunnel57.host:443?sni=singapore.artunnel57.host\u0026peer=singapore.artunnel57.host\u0026security=tls#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:sub-654534efa6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "singapore.artunnel57.host",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:08:20.3023043+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:08:21.5532344+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
