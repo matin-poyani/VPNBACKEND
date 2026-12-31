@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "109c4a8dbcc0085bb122cae93cdf252d021fd451e689e9aceb5c7aab87baf35c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:00:53.9729685+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@185.146.173.158:443?peer=esetsecuritylicense.bwnsmv.workers.dev\u0026plugin=obfs-local;obfs=websocket;obfs-host=esetsecuritylicense.bwnsmv.workers.dev;obfs-uri=#Sweden",
+    "name": "Sweden",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.146.173.158",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:00:52.777967+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:00:53.9730397+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
