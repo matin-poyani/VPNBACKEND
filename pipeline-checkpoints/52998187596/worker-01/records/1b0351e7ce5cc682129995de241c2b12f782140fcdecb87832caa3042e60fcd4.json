@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1b0351e7ce5cc682129995de241c2b12f782140fcdecb87832caa3042e60fcd4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:11:21.617628+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f64216af-00df-4967-9fc1-a6022346fc9c@france11.parsi.sbs:15601?security=none\u0026encryption=none\u0026host=rubika.ir\u0026headerType=http\u0026type=tcp\u0026path=/XIXVPN?ed=2560#vless-3440",
+    "name": "vless-3440",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "france11.parsi.sbs",
+    "port": 15601,
+    "firstSeenAtUtc": "2026-12-31T23:11:21.516526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:11:21.6176827+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
