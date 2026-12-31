@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "022e22ef6d927821c03d057d6909e36ca433031567cfefa0c68acb48a5328143",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:31:08.3916485+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@balanced-stag.rooster465.autos:443?security=tls\u0026headerType=\u0026type=tcp\u0026sni=balanced-stag.rooster465.autos#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "balanced-stag.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T13:31:06.4842742+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:31:08.3916957+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
