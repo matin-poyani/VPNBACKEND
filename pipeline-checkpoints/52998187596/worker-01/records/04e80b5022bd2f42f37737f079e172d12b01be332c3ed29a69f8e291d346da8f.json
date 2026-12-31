@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "04e80b5022bd2f42f37737f079e172d12b01be332c3ed29a69f8e291d346da8f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:30:15.6126778+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SoftNetConnect@83.228.230.226:42549?security=tls\u0026insecure=1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=1\u0026sni=www.speedtest.net# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "83.228.230.226",
+    "port": 42549,
+    "firstSeenAtUtc": "2026-12-31T20:30:15.5115033+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:30:15.6127558+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
