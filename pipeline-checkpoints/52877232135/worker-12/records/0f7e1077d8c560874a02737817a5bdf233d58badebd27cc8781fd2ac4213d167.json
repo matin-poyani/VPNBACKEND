@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0f7e1077d8c560874a02737817a5bdf233d58badebd27cc8781fd2ac4213d167",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:06:07.8435943+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://182602e4-b3d2-461d-b880-1bf10b7f82de@108.162.193.212:443/?type=grpc\u0026encryption=none\u0026flow=\u0026serviceName=%40ConfigTell%2C%254...\u0026security=tls\u0026sni=www.felafel.org",
+    "name": "VLESS 108.162.193.212",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.162.193.212",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:06:05.7036647+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:06:07.8436643+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
