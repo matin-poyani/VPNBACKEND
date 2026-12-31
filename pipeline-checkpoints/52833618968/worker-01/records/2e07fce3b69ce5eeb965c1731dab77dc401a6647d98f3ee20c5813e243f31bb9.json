@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2e07fce3b69ce5eeb965c1731dab77dc401a6647d98f3ee20c5813e243f31bb9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:20:32.2471142+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://05f0c31f-d127-4a4e-a43c-b040ba8e42d0@sg.connect-opengate.cv:8443?security=reality\u0026encryption=none\u0026pbk=oudoaW_d0OpRTxVsWEJJf1BVZ5_R9Y9SCSl8pwRx5yE\u0026headerType=\u0026fp=qq\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=hello.opengate.tech\u0026sid=30531914bddc70c8#vless-25886",
+    "name": "vless-25886",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sg.connect-opengate.cv",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T05:20:17.2135792+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:20:32.2471744+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
