@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "106b7c45105cf2e958448413fb2d2c16e771abc24fcf1151d346b7a7e45f73f9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:12:35.1597473+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ac100002-80ae-11f1-9abc-0242773215cf@37.128.165.172:443?encryption=none\u0026security=tls\u0026sni=bonus00-02.uiu.fyi\u0026alpn=h2%2Ch3\u0026type=xhttp\u0026path=%2Fapi%2Fv2%2F\u0026host=bonus00-02.uiu.fyi\u0026mode=auto\u0026extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D\u0026fp=android#%F0%9F%87%B5%F0%9F%87%B1%20VLESS%20TLS%20XHTTP%20%C2%B7%20%D0%A7%D0%A1%20%C2%B7%203309",
+    "name": "\uD83C\uDDF5\uD83C\uDDF1 VLESS TLS XHTTP \u00B7 \u0427\u0421 \u00B7 3309",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.128.165.172",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:12:34.2912867+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:12:35.1598394+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
