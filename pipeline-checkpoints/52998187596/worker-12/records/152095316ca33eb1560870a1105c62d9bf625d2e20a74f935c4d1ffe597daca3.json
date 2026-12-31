@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "152095316ca33eb1560870a1105c62d9bf625d2e20a74f935c4d1ffe597daca3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:27:09.868803+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c65dbe85-354d-4892-909d-2b288830ee37@141.101.120.15:2053/?type=grpc\u0026serviceName=m3u8\u0026security=tls\u0026sni=1744156312.speed.baxsab.china.nicchina.pp.ua",
+    "name": "TROJAN 141.101.120.15",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.101.120.15",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T22:27:08.7146394+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:27:09.868873+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
