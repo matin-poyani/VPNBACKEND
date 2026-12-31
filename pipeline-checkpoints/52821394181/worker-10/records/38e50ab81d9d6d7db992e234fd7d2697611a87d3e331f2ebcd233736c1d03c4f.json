@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "38e50ab81d9d6d7db992e234fd7d2697611a87d3e331f2ebcd233736c1d03c4f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:36:22.2863291+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9b4b232a-578a-4e27-b219-57acec5e0a0d@mx.tehrantolidi.ir:80?mode=auto\u0026path=/\u0026security=\u0026encryption=none\u0026extra={\u0022scMaxEachPostBytes\u0022: 1000000, \u0022scMaxConcurrentPosts\u0022: 100, \u0022scMinPostsIntervalMs\u0022: 30, \u0022xPaddingBytes\u0022: \u0022100-1000\u0022, \u0022noGRPCHeader\u0022: false}\u0026host=3savnetwork.global.ssl.fastly.net\u0026type=xhttp#vless-37798",
+    "name": "vless-37798",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mx.tehrantolidi.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T00:36:22.1841835+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:36:22.2863794+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
