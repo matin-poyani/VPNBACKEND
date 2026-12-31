@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0b58a1194d2867173a5e5de517fde89d006ce88a29c3980c47a9cd3d2eee376a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:44:53.4305934+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MITIVPN@openai.com:443?type=ws\u0026security=tls\u0026path=/MiTiVPN=Usa\u0026host=us--a.App-Cloud.ir\u0026sni=us--a.App-Cloud.ir\u0026alpn=http/1.1\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "openai.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:44:52.1929219+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:44:53.4306605+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
