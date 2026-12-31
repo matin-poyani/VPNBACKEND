@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2f1a5b0e48eeff2dc7161a4274d856ed10a3b17554c866704bfe3ab30c820282",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:10:18.294741+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://GUGm7DHtpSx7SuPyUD@ee-1.kamediorg.com:443?alpn=h2%2Chttp%2F1.1\u0026type=tcp#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDEA\uD83C\uDDEA EE] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ee-1.kamediorg.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:10:14.3532012+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:10:18.2948248+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
