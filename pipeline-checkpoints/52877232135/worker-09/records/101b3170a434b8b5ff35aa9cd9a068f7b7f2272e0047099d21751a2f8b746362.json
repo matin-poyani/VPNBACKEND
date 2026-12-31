@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "101b3170a434b8b5ff35aa9cd9a068f7b7f2272e0047099d21751a2f8b746362",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:58:29.2267755+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03cc39b9-0b75-4297-b284-8158cfbb959a@ip3.ipspanel.ir:8443?security=tls\u0026type=ws\u0026path=%2F%40TurboVpn10\u0026host=T.panel001.ir\u0026alpn=http%2F1.1\u0026sni=T.panel001.ir\u0026fp=chrome\u0026encryption=none#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip3.ipspanel.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T08:58:25.9467005+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:58:29.2268367+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
