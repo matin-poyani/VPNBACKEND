@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3684af17b16dbc76be64e730c57a06019f52518299ff72da4d365d465bf213d4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:27:19.7673559+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@172.66.44.211:443?path=%2Fassignment\u0026security=tls\u0026insecure=0\u0026host=www.creationlong.org\u0026type=ws\u0026allowInsecure=0\u0026sni=www.creationlong.org#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.44.211",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:27:17.0694569+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:27:19.7674326+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
