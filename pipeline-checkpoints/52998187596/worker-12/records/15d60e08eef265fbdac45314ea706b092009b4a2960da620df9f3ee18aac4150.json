@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "15d60e08eef265fbdac45314ea706b092009b4a2960da620df9f3ee18aac4150",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:32:25.7182797+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-directvpn@63.182.150.196:22223?security=tls\u0026alpn=http/1.1\u0026headerType=none\u0026type=tcp\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha] : @DirectVPN#trojan-4898",
+    "name": "trojan-4898",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "63.182.150.196",
+    "port": 22223,
+    "firstSeenAtUtc": "2026-12-31T22:32:10.6839526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:32:25.7183562+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
