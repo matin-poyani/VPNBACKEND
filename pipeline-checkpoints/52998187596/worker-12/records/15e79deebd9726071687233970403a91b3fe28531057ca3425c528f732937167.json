@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "15e79deebd9726071687233970403a91b3fe28531057ca3425c528f732937167",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:32:43.0727082+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://87d58e85-a4b3-4187-9fb7-6f0a73b21a6b@185.40.154.13:443?encryption=none\u0026security=tls\u0026sni=api.speedload.ru\u0026allowInsecure=true\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026type=xhttp\u0026host=api.speedload.ru\u0026path=%2F\u0026packetEncoding=xudp",
+    "name": "VLESS 185.40.154.13",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.40.154.13",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:32:42.9710634+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:32:43.0727828+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
