@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "33c7de5a14f47a7fec93c4706b552a711741be595be5e77684953ac070a7d86f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:39:04.6975273+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://89b3cbba-e6ac-485a-9481-976a0415eab9@104.156.81.158:443?security=tls\u0026sni=en.mfa.gov.ir\u0026type=ws\u0026host=en.mfa.gov.ir\u0026path=%2FH%3Fed%3D2560\u0026fp=randomized\u0026alpn=h2,http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.156.81.158",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:39:04.5543221+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:39:04.6975902+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
