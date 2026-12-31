@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "369bb6e33dbb59f9dd34564fd395690b216439a9b5d6a902246ca26e7b225a0e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:25:02.0412905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://HC04361579@3.38.101.4:443?sni=peaceful-muskrat.rooster465.autos\u0026allowInsecure=1\u0026type=tcp\u0026fp=chrome#[5209][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[5209][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.38.101.4",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:25:01.9386461+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:25:02.0413948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
