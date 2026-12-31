@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "24832953afdccd3adb2b73172a4b09fe00fec9788687b5048544749af733fa60",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:45:28.2189715+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u0.000000805.kdns.fr:443?encryption=none\u0026security=tls\u0026sni=u0.000000805.kdns.fr\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026type=grpc\u0026authority=u0.000000805.kdns.fr\u0026serviceName=oU0LCTSdmlquh8a\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-ea35dcb436",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-ea35dcb436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "u0.000000805.kdns.fr",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:45:27.8030843+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:45:28.2190569+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
