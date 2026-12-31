@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "24b3526a4d7c99709031977e4a904aea0a4c7316a0c34c35961b40550fac151c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:41:51.5986327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://XpnTeam-151@151.101.57.134:443?encryption=none\u0026type=ws\u0026security=tls\u0026path=%2F\u0026host=Appxdn.global.ssl.fastly.net\u0026sni=default.ssl.fastly.net\u0026alpn=http%2F1.1\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0",
+    "name": "VLESS 151.101.57.134",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.57.134",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:41:48.3470396+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:41:51.5987294+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
