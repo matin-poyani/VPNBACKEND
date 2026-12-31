@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2d0947f466642d2483d93a17fc4e6997488f1ee699c49102277fedac7e2a35da",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:14:01.8512632+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cd3bb7d9-7df3-4644-ac05-c260990ac277@pl3.moritech.net:443?flow=xtls-rprx-vision\u0026encryption=none\u0026security=tls\u0026sni=pl3.moritech.net\u0026alpn=h2\u0026fp=firefox\u0026type=tcp\u0026headerType=none#@vpnclashfa - 1936",
+    "name": "@vpnclashfa - 1936",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pl3.moritech.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:13:46.8181394+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:14:01.8513271+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
