@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "19a75f448410ba91e04200e0f9162cf40b2d0baf8fc2972f1b6170e549eaa86b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T16:23:49.4867626+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://081b4532-255d-4481-9484-b75ceab21b0d@Pinterest.com:80?type=ws\u0026path=%2Fcontainers%2Ffi\u0026host=dojman.global.ssl.fastly.net\u0026allowInsecure=1#vless-57498",
+    "name": "vless-57498",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pinterest.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T16:23:49.3851814+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T16:23:49.4868396+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
