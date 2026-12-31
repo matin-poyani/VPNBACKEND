@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "11568a3d662e6f752adb7fc5630a97b70a6a57fbae7779e6401c1ccdf32db7bf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:05:54.8316491+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e765eb5b-8442-40e3-9532-857ba5ececa7@ipbaz.ping-box.com:443?mode=gun\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026type=grpc\u0026allowInsecure=1\u0026sni=vbox.ping-box.com\u0026path=/XIXVPN?ed=2560#vless-72497",
+    "name": "vless-72497",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ipbaz.ping-box.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:05:54.7302575+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:05:54.8317254+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
