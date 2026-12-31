@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2ee1b4f15cdf12c0c9a9af5e01fcdded479a54fb3102eab94f641af830d9d737",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:24:00.5580634+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fff03d01-86a7-4695-80d9-95f9b16a5f5c@sourceforge.net:443?security=tls\u0026sni=edgetunn-cfm.pages.dev\u0026type=ws\u0026path=%2F\u0026host=edgetunn-cfm.pages.dev#%5B27202%5D",
+    "name": "[27202]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sourceforge.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:23:58.2166383+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:24:00.5581111+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
