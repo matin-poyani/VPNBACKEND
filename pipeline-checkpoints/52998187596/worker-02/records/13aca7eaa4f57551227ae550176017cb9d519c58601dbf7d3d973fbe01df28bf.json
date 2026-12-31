@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "13aca7eaa4f57551227ae550176017cb9d519c58601dbf7d3d973fbe01df28bf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:13:45.8146776+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6f8b0f19-31b3-4917-8b47-9c82de669757@104.248.87.32:8443?security=tls\u0026sni=offlinenet-some1274.aminho3ien.ir\u0026type=grpc\u0026serviceName=OfflineNet-vnpr3-u3ervpn\u0026fp=chrome\u0026alpn=h2,http/1.1#vless-65789",
+    "name": "vless-65789",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.248.87.32",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:13:38.6872211+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:13:45.8147509+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
