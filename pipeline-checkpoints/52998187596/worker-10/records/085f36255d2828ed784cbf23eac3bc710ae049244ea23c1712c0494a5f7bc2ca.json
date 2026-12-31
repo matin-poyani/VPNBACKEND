@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "085f36255d2828ed784cbf23eac3bc710ae049244ea23c1712c0494a5f7bc2ca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:59:22.1542734+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b6198933-aa7b-4e4c-b1eb-6c48ee438481@777.gosru.com:443?alpn=h2\u0026encryption=none\u0026extra=%7B%22noSSEHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%2264-256%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D\u0026host=777.gosru.com\u0026mode=stream-one\u0026path=%2Fstable-in-443%2F\u0026security=tls\u0026sni=777.gosru.com\u0026type=xhttp#AutoAiVPN6719284",
+    "name": "AutoAiVPN6719284",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "777.gosru.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T20:59:21.9723779+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:59:22.1543351+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
