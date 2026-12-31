@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3b202e9c336d02d1d1e8c24d5527aa501b9afbdc6bf42e95fd57a1639c462853",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:49:19.82414+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8aaebfa7-8d05-4fd6-b74f-0cb9512000bf@sonic.shabroo.com:7880?security=none\u0026encryption=none\u0026host=telewebion.com\u0026headerType=http\u0026type=tcp#vless-67252",
+    "name": "vless-67252",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sonic.shabroo.com",
+    "port": 7880,
+    "firstSeenAtUtc": "2026-12-31T00:49:19.7225096+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:49:19.8241973+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
