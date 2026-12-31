@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "11ac1549809094061982c24383fbe7f15383830b5be5bf44098b3206121cc945",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:11:40.107626+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://snow@node-7725453499-e53044-production.up.railway.app:443?sni=node-7725453499-e53044-production.up.railway.app\u0026alpn=http/1.1\u0026type=ws\u0026host=node-7725453499-e53044-production.up.railway.app\u0026path=/ws/IG.Configfp=chrome\u0026security=tls# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "node-7725453499-e53044-production.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:11:37.408609+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:11:40.1076848+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
