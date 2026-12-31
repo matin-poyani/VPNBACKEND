@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "143622b54d4c476fc02acb2e5613755909793f837f220fa6daf4259f47f18909",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:13:22.8400366+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://45cfb99a-1ba2-caed-37c5-0cc6519e383a@inetchnl-production-6101.up.railway.app:443?encryption=none\u0026security=tls\u0026type=xhttp\u0026mode=packet-up\u0026host=inetchnl-production-6101.up.railway.app\u0026path=%2Fxhttp-siz10%2Fpacket-up%2F45cfb99a-1ba2-caed-37c5-0cc6519e383a\u0026sni=inetchnl-production-6101.up.railway.app\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "inetchnl-production-6101.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:13:22.5765202+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:13:22.8401211+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
