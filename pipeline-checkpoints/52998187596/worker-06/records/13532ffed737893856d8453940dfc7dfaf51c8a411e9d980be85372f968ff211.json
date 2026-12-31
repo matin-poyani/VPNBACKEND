@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "13532ffed737893856d8453940dfc7dfaf51c8a411e9d980be85372f968ff211",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:28:40.908584+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@connect.seliora.ru:443?type=xhttp\u0026security=tls\u0026fp=firefox\u0026sni=connect.seliora.ru\u0026path=/wintervpn-direct-de-20260912/\u0026host=connect.seliora.ru\u0026mode=packet-up\u0026extra={\u0022scMaxEachPostBytes\u0022:\u002224000\u0022,\u0022scMinPostsIntervalMs\u0022:\u002220\u0022,\u0022uplinkChunkSize\u0022:\u00224000\u0022,\u0022uplinkDataPlacement\u0022:\u0022header\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:20,\u0022hMaxRequestTimes\u0022:\u0022600-900\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-3000\u0022,\u0022maxConnections\u0022:\u00222\u0022}}#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "connect.seliora.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:28:39.1856913+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:28:40.9086547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
