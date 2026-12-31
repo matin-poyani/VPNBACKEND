@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1e44ca57f9d4aa3ce08d2744924cf4f8faa3538a2ccb9803e9516a9dd1030be1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:06:22.2784595+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://31e19abc-cfda-4368-a80a-ea3429559668@31.76.27.151:8080?encryption=mlkem768x25519plus.native.0rtt.jwCITy03fmTlQVR44240BXT4wiZGbEOM4-j-EC64PQs\u0026extra=%7B%22downloadSettings%22%3A%7B%22address%22%3A%2231.76.27.151%22%2C%22network%22%3A%22xhttp%22%2C%22port%22%3A443%2C%22security%22%3A%22tls%22%2C%22tlsSettings%22%3A%7B%22serverName%22%3A%22monitor.arcconsb.shop%22%7D%2C%22xhttpSettings%22%3A%7B%22headers%22%3A%7B%7D%2C%22host%22%3A%22monitor.arcconsb.shop%22%2C%22path%22%3A%22%2Fxh-5874d659c775%2F%22%2C%22seqKey%22%3A%22X-Seq%22%2C%22seqPlacement%22%3A%22header%22%2C%22sessionIDKey%22%3A%22X-Request-Id%22%2C%22sessionIDPlacement%22%3A%22header%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D%7D%2C%22mode%22%3A%22stream-up%22%2C%22seqKey%22%3A%22X-Seq%22%2C%22seqPlacement%22%3A%22header%22%2C%22sessionIDKey%22%3A%22X-Request-Id%22%2C%22sessionIDPlacement%22%3A%22header%22%2C%22sessionKey%22%3A%22X-Request-Id%22%2C%22sessionPlacement%22%3A%22header%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22%22%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22200-300%22%2C%22maxConcurrency%22%3A%22%22%2C%22maxConnections%22%3A%22%22%7D%7D\u0026host=monitor.arcconsb.shop\u0026mode=stream-up\u0026path=%2Fxh-5874d659c775%2F\u0026security=none\u0026type=xhttp\u0026x_padding_bytes=100-1000#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%2031.76.27.151%20-%20By%20q31r",
+    "name": "\uD83C\uDDE9\uD83C\uDDEA Germany - 31.76.27.151 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.76.27.151",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T04:06:21.9535691+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:06:22.2785564+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
