@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "3b64620863638a4eb35887b4186787b052a43bb60944dab1b184e9c1cd9aa43d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:43:28.9411239+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://rezacanal@config.rezacanal7.workers.dev:443?path=%2F%3Fed%3D2560\u0026security=tls\u0026alpn=h3\u0026insecure=1\u0026host=config.rezacanal7.workers.dev\u0026fp=random\u0026type=ws\u0026allowInsecure=1\u0026sni=config.rezacanal7.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "config.rezacanal7.workers.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:43:28.8381904+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:43:28.9412103+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
