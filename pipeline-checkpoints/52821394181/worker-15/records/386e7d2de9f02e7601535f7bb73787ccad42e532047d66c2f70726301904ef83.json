@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "386e7d2de9f02e7601535f7bb73787ccad42e532047d66c2f70726301904ef83",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:32:29.7039018+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e8d8328d-4c66-4b96-9a4e-e005f4397c75@104.21.28.188:443?security=tls\u0026sni=cloud.kiava.fun\u0026type=ws\u0026host=cloud.kiava.fun\u0026path=/\u0026fp=chrome\u0026alpn=h2#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.28.188",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:32:27.2445706+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:32:29.7039793+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
