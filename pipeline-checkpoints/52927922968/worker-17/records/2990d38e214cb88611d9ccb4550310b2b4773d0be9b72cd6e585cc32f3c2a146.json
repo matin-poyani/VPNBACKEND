@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "2990d38e214cb88611d9ccb4550310b2b4773d0be9b72cd6e585cc32f3c2a146",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:42:37.8621702+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://62cb4a0c-0cc2-42af-8412-cbb1b0691946@kvazimoda.tihiyomutick.ru:443?type=xhttp\u0026security=tls\u0026fp=firefox\u0026sni=kvazimoda.tihiyomutick.ru\u0026path=/api/kvazimoda/\u0026host=kvazimoda.tihiyomutick.ru\u0026mode=packet-up\u0026extra={\u0022host\u0022:\u0022kvazimoda.tihiyomutick.ru\u0022,\u0022mode\u0022:\u0022packet-up\u0022,\u0022path\u0022:\u0022/api/kvazimoda/\u0022,\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:0,\u0022maxConnections\u0022:4,\u0022hKeepAlivePeriod\u0022:30,\u0022hMaxRequestTimes\u0022:\u00226000-9000\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-2400\u0022},\u0022noSSEHeader\u0022:true,\u0022noGRPCHeader\u0022:true,\u0022uplinkDataKey\u0022:\u0022X-Data\u0022,\u0022uplinkChunkSize\u0022:\u00228000-8000\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022scMaxBufferedPosts\u0022:256,\u0022scMaxEachPostBytes\u0022:\u002212000-12000\u0022,\u0022uplinkDataPlacement\u0022:\u0022header\u0022,\u0022scMinPostsIntervalMs\u0022:16,\u0022serverMaxHeaderBytes\u0022:65536}#0276 | \uD83C\uDF10 Unknown | \uD83C\uDFF3\uFE0F CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu",
+    "name": "0276 | \uD83C\uDF10 Unknown | \uD83C\uDFF3\uFE0F CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "kvazimoda.tihiyomutick.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:42:35.8645444+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:42:37.86226+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
