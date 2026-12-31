@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1050de473e34c5b8944cecd9e1a094313abb6dd7b9fc19591419b8fbbd39a76b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:11:48.7707103+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@188.114.96.250:443?encryption=none\u0026security=tls\u0026sni=www.calmloud.com\u0026alpn=http%2F1.1\u0026fp=chrome\u0026type=ws\u0026host=www.calmloud.com\u0026path=%2Fassignment# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.96.250",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:11:47.5779216+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:11:48.7707853+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
