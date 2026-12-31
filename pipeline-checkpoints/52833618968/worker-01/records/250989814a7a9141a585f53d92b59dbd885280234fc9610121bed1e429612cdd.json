@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "250989814a7a9141a585f53d92b59dbd885280234fc9610121bed1e429612cdd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:41:47.9518927+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5b9fa73b-b549-480b-add9-c45e650d236f@162.159.1.183:443?security=tls\u0026type=ws\u0026path=/fp=firefox\u0026host=gddy.hhlfy.de5.net\u0026packetEncoding=xudp\u0026sni=gddy.hhlfy.de5.net\u0026fp=firefox\u0026encryption=none#4Nika-7885",
+    "name": "4Nika-7885",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.1.183",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:41:45.6539417+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:41:47.9519429+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
