@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1085c5d951903962b048e9dd65d4eb31d19c60d1dad194ced08acdec377185ef",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:10:54.2374081+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://37aa544d-c729-4dd8-bebf-376311d3c2cf@cfip2.mamady.ir:8443?type=ws\u0026path=%2F\u0026host=fr1.mamady.ir\u0026sni=fr1.mamady.ir\u0026fp=random\u0026alpn=h2%252Chttp%252F1.1\u0026allowInsecure=1#vless-59889",
+    "name": "vless-59889",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cfip2.mamady.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T09:10:54.1360536+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:10:54.2374723+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
