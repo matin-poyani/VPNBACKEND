@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32a48f6d44bcc72f6d3a5ca395807d0536da091f439cebe8f56e014f926dd324",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:39:17.6026047+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://884f23e9-caab-4775-9ed9-6a3a9cae677f@151.101.69.253:443?alpn=h3\u0026encryption=none\u0026fp=chrome\u0026host=lunex.store\u0026mode=auto\u0026path=%2FLunex\u0026security=tls\u0026sni=accaunt.fastly.com\u0026type=xhttp#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.69.253",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:39:17.2607385+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:39:17.6026625+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
