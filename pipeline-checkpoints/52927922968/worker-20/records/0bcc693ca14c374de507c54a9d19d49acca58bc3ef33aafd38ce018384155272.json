@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0bcc693ca14c374de507c54a9d19d49acca58bc3ef33aafd38ce018384155272",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:50:51.1997903+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://12d32e9b-d41f-4677-aa51-83e21d2837f2@www.visa.com.hk:443?security=tls\u0026fp=random\u0026sni=eu-central.862400.xyz\u0026type=ws\u0026path=%2Fannouncement%3Fed%3D2048\u0026host=eu-central.862400.xyz#4Mohsen-9f0f74bde6",
+    "name": "4Mohsen-9f0f74bde6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.visa.com.hk",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:50:50.6957033+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:50:51.1998472+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
