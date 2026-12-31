@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "14a5b088044004ea8082b9f1953813be0b5cd358325cbc4d14f01b8a199af1d4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:29:32.1368092+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://AlfredConfig@199.232.237.245:443?security=tls\u0026sni=199.232.237.245\u0026type=tcp#vless-199.232.237.245",
+    "name": "vless-199.232.237.245",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.237.245",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:29:29.9130926+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:29:32.1368806+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
