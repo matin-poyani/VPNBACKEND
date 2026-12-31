@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "223a9d5f933a3bcd8a8b0ddb296f007a54678ab5b12fc0ca266ca597ee761028",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:45:39.5328052+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1fe0291e-144e-4a5e-abf7-939deec46a63@club.schoolpanel.sbs:443?type=xhttp\u0026security=reality\u0026fp=edge\u0026pbk=QlWwczN3zLnzb6H5EwO3nZPdkEI1FRN0ElDR0Suzaj0\u0026sid=116abfaf1234a895\u0026sni=club.schoolpanel.sbs\u0026path=/acaa9a/f6ac4b60a9cc\u0026host=club.schoolpanel.sbs\u0026mode=auto\u0026extra={\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:\u002264-128\u0022,\u0022maxConcurrency\u0022:\u00228-16\u0022,\u0022hKeepAlivePeriod\u0022:15,\u0022hMaxRequestTimes\u0022:\u0022600-900\u0022,\u0022hMaxReusableSecs\u0022:\u0022300-600\u0022},\u0022xPaddingBytes\u0022:\u0022100-1000\u0022}#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "club.schoolpanel.sbs",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:45:24.5009367+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:45:39.5328872+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
