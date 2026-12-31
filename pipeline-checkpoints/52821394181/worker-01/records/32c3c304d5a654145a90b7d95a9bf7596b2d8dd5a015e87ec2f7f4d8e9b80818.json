@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32c3c304d5a654145a90b7d95a9bf7596b2d8dd5a015e87ec2f7f4d8e9b80818",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:09:23.6244353+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://22a18c2a-0234-45d1-9d05-e1741cd202b1:JoinTelegram--IP_CF--@192.210.175.113:443?congestion_control=bbr\u0026alpn=h3%2Cspdy%2F3.1\u0026udp_relay_mode=native\u0026allow_insecure=1#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] TUIC | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "192.210.175.113",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:09:08.6059776+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:09:23.624568+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
