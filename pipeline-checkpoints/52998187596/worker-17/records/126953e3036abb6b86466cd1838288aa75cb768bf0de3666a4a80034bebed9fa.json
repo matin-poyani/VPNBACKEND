@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "126953e3036abb6b86466cd1838288aa75cb768bf0de3666a4a80034bebed9fa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:11:43.402819+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://665c11ef-4723-4396-a8a1-45d013e68e6b@103.112.71.228:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=bootnl1.strangerwhale.fun\u0026fp=firefox\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-98da3ccf9a",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-98da3ccf9a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.112.71.228",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:11:40.0526362+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:11:43.4028841+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
