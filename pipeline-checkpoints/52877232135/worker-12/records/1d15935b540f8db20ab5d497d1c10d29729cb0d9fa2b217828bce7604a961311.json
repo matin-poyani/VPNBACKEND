@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1d15935b540f8db20ab5d497d1c10d29729cb0d9fa2b217828bce7604a961311",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:31:39.7683586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c9441434-78c9-413b-ac70-4bbb0d84da3c@sun.tl-germ.ir:8443?mode=auto\u0026path=%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D\u0026insecure=0\u0026type=xhttp\u0026allowInsecure=0\u0026sni=eDgEs.tL-FiTmA.iR#vless-39744",
+    "name": "vless-39744",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sun.tl-germ.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T10:31:39.3794697+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:31:39.7684296+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
