@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2ff846b056f78814ee11dd50924e4974bf28bf12798ebd50ef3bb4c93ba3b037",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:19:56.1746139+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://87d1bfd4-574e-4c96-ad42-0426f27461ff@store.ubi.com:443?path=%2F%3Fed%3D2560\u0026security=tls\u0026fp=chrome\u0026type=ws\u0026sni=_acme\u0026allowInsecure=1#SiNAVM%20|%20TROJAN%20|%20#22",
+    "name": "SiNAVM | TROJAN | #22",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "store.ubi.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:19:56.0734854+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:19:56.1746684+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
