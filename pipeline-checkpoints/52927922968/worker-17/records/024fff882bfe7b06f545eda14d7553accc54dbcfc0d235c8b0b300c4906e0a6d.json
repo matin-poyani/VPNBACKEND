@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "024fff882bfe7b06f545eda14d7553accc54dbcfc0d235c8b0b300c4906e0a6d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:34:11.5714327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://128a854c-13ab-472e-b418-139869e82df6@telegram.vpnazadie.store:443?security=tls\u0026type=ws\u0026path=%2Fvless-tls\u0026host=vpnazadie.store\u0026sni=telegram.vpnazadie.store\u0026fp=chrome\u0026encryption=none#vless-43261",
+    "name": "vless-43261",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "telegram.vpnazadie.store",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T13:34:09.2196331+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:34:11.5715108+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
