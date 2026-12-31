@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1053590eaecdbde7f8df93d0fc3b971f8f7beb71bad42aea681f164d93540211",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:08:28.4079845+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@104.16.10.12:443/?type=ws\u0026host=td.promote.icu\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-3550",
+    "name": "trojan-3550",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.10.12",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:08:27.1813643+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:08:28.4080658+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
