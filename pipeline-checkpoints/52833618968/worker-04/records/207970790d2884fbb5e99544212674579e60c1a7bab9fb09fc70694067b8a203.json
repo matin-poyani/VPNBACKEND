@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "207970790d2884fbb5e99544212674579e60c1a7bab9fb09fc70694067b8a203",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:29:40.7786679+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@82.117.84.74:443?encryption=none\u0026security=tls\u0026sni=vip.freevpn.cloudns.biz\u0026fp=firefox\u0026type=ws\u0026host=vip.freevpn.cloudns.biz\u0026path=%2F0bb8b",
+    "name": "VLESS 82.117.84.74",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "82.117.84.74",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:29:35.7730347+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:29:40.7787364+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
