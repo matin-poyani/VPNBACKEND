@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "22ffa5e77960fab37644793a4e1c011837791cf7b84857e9b6384369ad27e8b0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:31:56.9507647+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://187dda4498be9ac4f28db939d5940185@160.16.124.17:4380?allowInsecure=1\u0026sni=eh.vk.com\u0026insecure=1\u0026type=tcp\u0026security=tls#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5BSNI-RU%5D%20eh.vk.com",
+    "name": "\uD83C\uDDEF\uD83C\uDDF5 Japan [SNI-RU] eh.vk.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "160.16.124.17",
+    "port": 4380,
+    "firstSeenAtUtc": "2026-12-31T04:31:56.8490882+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:31:56.9508602+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
