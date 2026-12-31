@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3f4902cd6458ecd03652de06083261c31d4ca7e9699e993c10f0c1ff8bf0d646",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:27:31.8843619+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fdfca0ba-1cb0-4369-a77c-92bb06d7528b@dea.cdn.stemstep.cloud:443?type=grpc\u0026security=reality\u0026flow=\u0026fp=\u0026pbk=ZlKYQFA9US6B_avwfhkc1Q7HiFeM6Qwk3kavqr_X8SQ\u0026sid=411b07ba270e5cca\u0026sni=dea.cdn.stemstep.cloud\u0026mode=gun\u0026headerType=\u0026serviceName=vless-grpc-dea\u0026authority=#vless-42543",
+    "name": "vless-42543",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dea.cdn.stemstep.cloud",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:27:29.7154241+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:27:31.8844322+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
