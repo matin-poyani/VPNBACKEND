@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "29db0530781a5832df85fce04b9387cdb2dfb2206f82fca7b2539871c4d08213",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:50:14.8316135+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f15cbc5a-e4ad-4464-86e9-7c5e20308190@5.75.208.217:38524?type=grpc\u0026security=reality\u0026sni=cdn.discordapp.com\u0026fp=chrome\u0026pbk=fPC3QNLMUcGmuzyDXO2VGLqDYwarFnK8xGNLEfE5jxU\u0026sid=3978c396#DE",
+    "name": "DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.75.208.217",
+    "port": 38524,
+    "firstSeenAtUtc": "2026-12-31T17:50:07.690769+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:50:14.8316675+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
