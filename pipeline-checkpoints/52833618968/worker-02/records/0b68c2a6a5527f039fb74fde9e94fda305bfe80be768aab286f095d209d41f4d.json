@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0b68c2a6a5527f039fb74fde9e94fda305bfe80be768aab286f095d209d41f4d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T02:29:14.2975811+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mnk8fd@104.21.51.9:443?security=tls\u0026sni=aws-uae-1.f1cflined.com\u0026alpn=http/1.1\u0026fp=chrome\u0026type=ws\u0026path=/f1rocket\u0026host=aws-uae-1.f1cflined.com#4Mohsen-4804",
+    "name": "4Mohsen-4804",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.51.9",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T02:29:13.0716151+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T02:29:14.2976571+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
