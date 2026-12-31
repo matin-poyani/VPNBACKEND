@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "21f7dd4d547a4461684e21052403f23e378d088c81e76ecd2bd0e92d39d09190",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:27:28.5646233+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.digitalocean.com:443?encryption=none\u0026security=tls\u0026sni=xx.jimobenpao.com\u0026alpn=http%2F1.1\u0026type=ws\u0026host=xx.jimobenpao.com\u0026path=%2F\u0026domain=xx.jimobenpao.com#ARISTA%F0%9F%94%A5",
+    "name": "ARISTA\uD83D\uDD25",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.digitalocean.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:27:26.1552257+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:27:28.5647201+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
