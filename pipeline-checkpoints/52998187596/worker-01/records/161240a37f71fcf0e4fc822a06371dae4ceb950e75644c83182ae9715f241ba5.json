@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "161240a37f71fcf0e4fc822a06371dae4ceb950e75644c83182ae9715f241ba5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:39:11.2402763+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://34911a7b-a3d9-47fe-ac0d-e07eeeea4864@162.159.194.86:2087?flow=\u0026type=ws\u0026host=amorix.abresani.com\u0026path=/\u0026security=tls\u0026sni=amorix.abresani.com\u0026fp=chrome\u0026allowInsecure=0#vless-31195",
+    "name": "vless-31195",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.194.86",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T22:39:09.0175247+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:39:11.2403442+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
