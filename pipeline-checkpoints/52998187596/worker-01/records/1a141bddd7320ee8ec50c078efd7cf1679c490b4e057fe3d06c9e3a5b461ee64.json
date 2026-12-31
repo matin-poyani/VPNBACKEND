@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1a141bddd7320ee8ec50c078efd7cf1679c490b4e057fe3d06c9e3a5b461ee64",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:05:37.9350212+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@199.232.78.160:443?allowInsecure=0\u0026sni=community.fastly.steamstatic.com\u0026ws=1\u0026wspath=%2F%3FDailyConfigs--DailyConfigs--DailyConfigs%3Fed%3D2048#%40vpnclashfa%20-%20327",
+    "name": "@vpnclashfa - 327",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.160",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:05:36.7368696+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:05:37.9350908+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
