@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0fe8b1533b7e6978c1a3cd3ad76f9a57c5abe2eb99986637e5fbf13f3f1d22d5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:57:22.4126472+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://394f6981-a782-4779-9a85-e6cf22935d93@143.244.45.50:8443?encryption=none\u0026security=tls\u0026sni=ams1.fromblancwithlove.com\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none#4Nika-6804",
+    "name": "4Nika-6804",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "143.244.45.50",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T08:57:21.9040939+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:57:22.4127109+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
