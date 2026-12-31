@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "365a50f427eb262b159214043cdd10d19152c666826ba7d9068448adbce65390",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:23:49.1559278+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://34a506cf-b373-4cc2-8ed4-3954a234b208@91.228.186.215:8383?mode=auto\u0026path=%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026insecure=0\u0026fp=chrome\u0026ech=AGH%2BDQBdAAAgACBx18Z2tw8dg3y9RdPfeEeT0BYDvku6FrWzjSLuhO6QWAAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADAA45MS4yMjguMTg2LjIxNQAA\u0026type=xhttp\u0026allowInsecure=0\u0026sni=91.228.186.215#[8472][TR][0][VLESS][None][proxy_mtm][2026-08-15][2026-08-16 00:34]",
+    "name": "[8472][TR][0][VLESS][None][proxy_mtm][2026-08-15][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.228.186.215",
+    "port": 8383,
+    "firstSeenAtUtc": "2026-12-31T00:23:48.9087636+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:23:49.1560113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
