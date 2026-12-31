@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "38fc21cec8a434f06845f892a569bc9ec7aff727377804fcbe854bf11736ab0b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:34:55.7023546+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cc880d02-4faf-4d22-bc87-2088256aa4e4@turk.karmatel.ir:2087?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=vs1.karmatel.ir\u0026fp=safari\u0026type=ws\u0026allowInsecure=0\u0026sni=trt.karmatel.ir#Channel%20%3A%20%40proxy_kafee%20",
+    "name": "Channel : @proxy_kafee ",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "turk.karmatel.ir",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T00:34:54.5812448+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:34:55.7024326+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
