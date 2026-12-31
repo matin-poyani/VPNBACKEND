@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "179052cd19a2314aeff2c0fe2a586de0d308dbe7a1cb51406aa1790b5154d70c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:44:34.1656344+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://StableInternet@www.speedtest.net:2053?encryption=none\u0026security=tls\u0026sni=grc.accuratenetworkchecker.ir\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026type=grpc\u0026authority=\u0026serviceName=StableInternet\u0026mode=gun#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.speedtest.net",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T22:44:19.131347+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:44:34.1657035+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
