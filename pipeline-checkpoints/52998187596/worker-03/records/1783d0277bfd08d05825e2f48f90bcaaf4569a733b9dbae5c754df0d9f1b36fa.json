@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "1783d0277bfd08d05825e2f48f90bcaaf4569a733b9dbae5c754df0d9f1b36fa",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:47:55.5066304+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ttfang@45.131.208.216:2096?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=ws\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026Host=ttfang.fange.me#trojan-5193",
+    "name": "trojan-5193",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.131.208.216",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T22:47:54.3084057+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:47:55.5067116+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
