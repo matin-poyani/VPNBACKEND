@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0aced079c3e1cf1dda4576b0f111888913f1208132bd09865fb4faeb76afb1c7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:42:34.7758369+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9ed32655-1644-45a0-b64f-555555555555@ssh.abcwang.online:443?encryption=none\u0026security=tls\u0026sni=ssh.abcwang.online\u0026type=ws\u0026path=/vless\u0026host=ssh.abcwang.online#AutoAiVPN3565442",
+    "name": "AutoAiVPN3565442",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ssh.abcwang.online",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:42:32.4495825+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:42:34.7759192+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
