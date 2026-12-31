@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1b7f2f893c1a594e9c43dd52c8c0ea7c5574ab71d26a314178ec93cfcf5e688d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:04:58.9755462+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://05519058-d2ac-4f28-9e4a-2b2a1386749e@13.39.166.165:22224?type=ws\u0026amp;security=tls\u0026amp;path=%2Ftelegram-channel-vlessconfig\u0026amp;sni=trojan.burgerip.co.uk#@VlessConfig",
+    "name": "@VlessConfig",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.39.166.165",
+    "port": 22224,
+    "firstSeenAtUtc": "2026-12-31T04:04:58.8740812+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:04:58.975635+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
