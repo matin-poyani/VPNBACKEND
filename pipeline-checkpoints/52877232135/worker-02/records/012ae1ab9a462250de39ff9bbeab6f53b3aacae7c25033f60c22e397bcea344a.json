@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "012ae1ab9a462250de39ff9bbeab6f53b3aacae7c25033f60c22e397bcea344a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:15:06.0996293+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@cnm.gafegep.ir:2083?mode=auto\u0026path=%2F\u0026security=tls\u0026alpn=h3%2Ch2\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%222000000%22%2C%22scMinPostsIntervalMs%22%3A%2210%22%2C%22xPaddingBytes%22%3A%2240-400%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%2216%22%2C%22cMaxReuseTimes%22%3A%2216-64%22%2C%22hMaxReusableSecs%22%3A%2260-120%22%2C%22hMaxRequestTimes%22%3A%22100-400%22%7D%7D\u0026insecure=0\u0026host=gateway.altheora.ir\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=cdn.altheora.ir#@Alirewa-S3-75",
+    "name": "@Alirewa-S3-75",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cnm.gafegep.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T07:15:05.4886628+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:15:06.0997064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
