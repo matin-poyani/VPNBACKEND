@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "17c1ea1f59e106aef812ed24c1aa7eaa1aea7c85a822db1ca62a94423e8ff5ea",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:38:59.8070397+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@89.116.250.94:443/?type=tcp\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026allowInsecure=1#trojan-4053",
+    "name": "trojan-4053",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.116.250.94",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:38:59.7054048+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:38:59.8071372+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
