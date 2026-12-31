@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "182134e43163c2ce23885537baebc3679c3c5c37bb2d216b1f61f964aea19e6d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:50:11.0674153+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://65dc1429-1d09-4392-8480-008f72b1a8e2@cdn83.valdino.ir:2083?alpn=h3,h2\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u00221\u0022,\u0022lengths\u0022:[\u002220-29\u0022],\u0022delays\u0022:[\u00221-5\u0022],\u0022length\u0022:\u002220-29\u0022,\u0022delay\u0022:\u00221-5\u0022}}],\u0022udp\u0022:[{\u0022type\u0022:\u0022mkcp-legacy\u0022,\u0022settings\u0022:{\u0022header\u0022:\u0022wechat\u0022}}]}\u0026fp=chrome\u0026type=xhttp\u0026sni=cdn.altheora.ir\u0026mode=auto\u0026path=/\u0026security=tls\u0026encryption=mlkem768x25519plus.native.0rtt.gxuGD0poku24idjpYkv-lzcu_SthsppGEhlBP-T0MHk\u0026extra={\u0022scMaxEachPostBytes\u0022:\u00222000000\u0022,\u0022scMinPostsIntervalMs\u0022:\u002210\u0022,\u0022xPaddingBytes\u0022:\u002240-400\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022POST\u0022,\u0022xmux\u0022:{\u0022maxConnections\u0022:\u002216\u0022,\u0022cMaxReuseTimes\u0022:\u002216-64\u0022,\u0022hMaxReusableSecs\u0022:\u002260-120\u0022,\u0022hMaxRequestTimes\u0022:\u0022100-400\u0022}}\u0026insecure=0\u0026host=cdn.altheora.ir\u0026allowInsecure=0#\uD83D\uDD25Join\u002BTelegram:@Farah_VPN\uD83D\uDFE3",
+    "name": "\uD83D\uDD25Join\u002BTelegram:@Farah_VPN\uD83D\uDFE3",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn83.valdino.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T22:50:10.7004183+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:50:11.0675185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
