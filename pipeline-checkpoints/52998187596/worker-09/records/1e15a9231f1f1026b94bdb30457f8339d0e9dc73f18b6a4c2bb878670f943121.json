@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1e15a9231f1f1026b94bdb30457f8339d0e9dc73f18b6a4c2bb878670f943121",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:18:00.9977463+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://17ebee4e-97ea-4cad-8737-cc228478ca9d@cloudflare-ip.mofashi.ltd:443?type=ws\u0026path=%2F%3Fed%3D2048\u0026host=lively-brook-c471.nedena3319.workers.dev\u0026sni=lively-brook-c471.nedena3319.workers.dev\u0026fp=chrome\u0026allowInsecure=1#vless-58282",
+    "name": "vless-58282",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloudflare-ip.mofashi.ltd",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:18:00.8951466+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:18:00.9978148+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
