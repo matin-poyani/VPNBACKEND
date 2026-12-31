@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "37beeaf50d3a4266517e39825bc5cb5e51ad70b8898965819390655770d1ba6c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:29:55.15385+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ZJU29smXwp@172.67.176.206:2053?type=tcp\u0026security=tls\u0026sni=damn-mci-again-3.danesh-bonyan.Store\u0026path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Aargh73-sub475",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:argh73-sub475",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.176.206",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T00:29:54.9921929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:29:55.1539422+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
