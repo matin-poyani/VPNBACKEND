@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "18d479f673407b420f0dbbf9ebe9f73f54d37326861c9a9f37c5e0108f8bd23d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:45:55.5512164+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f1697fa-78e5-4df6-b0c9-5dc183546d54@static.101.98.98.91.clients.your-server.de:443?encryption=none\u0026flow=xtls-rprx-vision\u0026fp=chrome\u0026security=tls\u0026sni=static.101.98.98.91.clients.your-server.de\u0026type=tcp#4Nika-3036323b78 | 271ms",
+    "name": "4Nika-3036323b78 | 271ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "static.101.98.98.91.clients.your-server.de",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:45:51.4631956+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:45:55.5512772+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
