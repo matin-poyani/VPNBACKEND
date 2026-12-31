@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "20fa1a344d328e14cd1de8ddd0259e10fbca725564bfb439b3576228661d942f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:06:56.7128525+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ce28b030-da63-4dc0-811d-37b7cd3bf4ce@mtn2.iran-ahwaz.ir:8081?security=\u0026encryption=none\u0026host=h.iran-ahwaz.ir\u0026headerType=http\u0026type=tcp#vless-40087",
+    "name": "vless-40087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn2.iran-ahwaz.ir",
+    "port": 8081,
+    "firstSeenAtUtc": "2026-12-31T17:06:56.6099481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:06:56.7129151+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
