@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1b117f4a53412a278683d63c0b8c4820474ecfcca59332b726bffe98a4aa36fc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:59:39.4372214+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@104.18.13.149:2053?security=tls\u0026sni=sni.111000.dynv6.net\u0026type=ws\u0026path=%2F\u0026host=sni.111000.dynv6.net#%40DejavuuVPN",
+    "name": "@DejavuuVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.13.149",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T03:59:37.1893088+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:59:39.4372859+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
