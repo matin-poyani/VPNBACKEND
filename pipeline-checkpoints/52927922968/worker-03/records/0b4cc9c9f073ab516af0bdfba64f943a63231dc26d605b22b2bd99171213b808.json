@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0b4cc9c9f073ab516af0bdfba64f943a63231dc26d605b22b2bd99171213b808",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:42:41.8740985+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1ef034ba-20d5-41b0-a922-d7e6def1a706@104.21.74.97:443?security=tls\u0026sni=dd.limoo.online\u0026type=ws\u0026host=dd.limoo.online\u0026path=%2F%3Fed%3D2048#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.74.97",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:42:41.7276394+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:42:41.8741699+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
