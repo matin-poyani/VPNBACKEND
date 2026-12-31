@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "159b7f7e718d6f1fa7294365da6ee42e6f610f2ba163aaaf5d8a397718254b26",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:30:38.8475617+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://16068e83-af4c-49ba-8048-98fcff3e5e7b@104.26.15.21:443?encryption=none\u0026security=tls\u0026sni=afrcloud22.mmv.kr\u0026type=ws\u0026host=afrcloud22.mmv.kr\u0026path=%2F131.186.26.129#ss-8176",
+    "name": "ss-8176",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.15.21",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:30:38.7462712+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:30:38.8476348+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
