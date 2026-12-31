@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2e3cb320e798de973a3691fd6317444641181dba2851e0d5efd7bda014a2746a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:11:25.621955+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://70186b61-319d-42f2-9807-7df9594aa385@206.238.236.90:2087?security=tls\u0026sni=amedo.esslh.filegear-sg.me\u0026type=ws\u0026host=amedo.esslh.filegear-sg.me\u0026path=%2F%3Fed%3D2560\u0026alpn=http%2F1.1#[47870]",
+    "name": "[47870]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "206.238.236.90",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T18:11:25.4786849+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:11:25.6220195+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
