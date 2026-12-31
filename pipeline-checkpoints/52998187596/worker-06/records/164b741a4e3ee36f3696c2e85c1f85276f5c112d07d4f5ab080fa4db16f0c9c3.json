@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "164b741a4e3ee36f3696c2e85c1f85276f5c112d07d4f5ab080fa4db16f0c9c3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:48:43.60691+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://daf791a2-865a-4ad7-b1e9-f062d9bc13a3@fast3.iranhostpro.ir:80?mode=auto\u0026path=/download\u0026security=none\u0026encryption=none\u0026extra={\u0022xPaddingBytes\u0022:\u0022100-1000\u0022}\u0026host=papet-baz.global.ssl.fastly.net\u0026type=xhttp#vless-40721",
+    "name": "vless-40721",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fast3.iranhostpro.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:48:43.505703+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:48:43.6069784+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
