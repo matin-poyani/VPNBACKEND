@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "415125bd9d8c004ca129e7d39588d15ea347c22b01f40615e26c48a035031987",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:36:24.5695539+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@151.101.2.219:80?allowInsecure=0\u0026sni=max-gb1.global.ssl.fastly.net\u0026type=ws\u0026host=max-gb1.global.ssl.fastly.net\u0026path=/# Join\u002BTelegram:@SolVPN",
+    "name": " Join\u002BTelegram:@SolVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.2.219",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T06:36:24.4663798+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:36:24.5696193+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
