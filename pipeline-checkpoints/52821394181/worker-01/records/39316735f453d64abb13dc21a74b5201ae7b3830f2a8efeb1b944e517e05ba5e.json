@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "39316735f453d64abb13dc21a74b5201ae7b3830f2a8efeb1b944e517e05ba5e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:47.0940735+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://amclubs@154.83.2.125:2087?sni=tran.amclubstest.nyc.mn\u0026allowInsecure=1#\uD83D\uDD12 TR-TCP-NA \uD83C\uDDF5\uD83C\uDDED PH-154.83.2.125:2087",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDF5\uD83C\uDDED PH-154.83.2.125:2087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "154.83.2.125",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T00:35:46.992181+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:47.0941726+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
