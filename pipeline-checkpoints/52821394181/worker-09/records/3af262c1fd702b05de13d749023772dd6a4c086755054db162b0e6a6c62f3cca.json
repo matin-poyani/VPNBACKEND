@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3af262c1fd702b05de13d749023772dd6a4c086755054db162b0e6a6c62f3cca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:48:44.897468+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dc7d45c9-c942-41e3-b880-9a7fd5b64e2f@146.75.59.186:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=copy_az_channel_NUFiLTER_a1i.global.ssl.fastly.net.\u0026type=ws\u0026sni=firefox.com#US\uD83C\uDDFA\uD83C\uDDF8",
+    "name": "US\uD83C\uDDFA\uD83C\uDDF8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.75.59.186",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:48:42.7374064+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:48:44.8975399+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
