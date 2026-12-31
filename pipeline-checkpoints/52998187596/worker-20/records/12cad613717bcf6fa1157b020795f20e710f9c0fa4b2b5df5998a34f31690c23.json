@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "12cad613717bcf6fa1157b020795f20e710f9c0fa4b2b5df5998a34f31690c23",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:05:39.8521751+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fb300475-c36e-426c-b099-91c7ca56e7d6@188.72.112.4:443?type=xhttp\u0026security=tls\u0026sni=fi-cdn.uprvpnlisa.online\u0026path=/api/v2/events/\u0026host=fi-cdn.uprvpnlisa.online\u0026mode=packet-up\u0026extra=%7B%22host%22:%22fi-cdn.uprvpnlisa.online%22,%22mode%22:%22packet-up%22,%22path%22:%22/api/v2/events/%22,%22xmux%22:%7B%22cMaxReuseTimes%22:0,%22maxConcurrency%22:%2216-32%22,%22maxConnections%22:0%7D,%22seqKey%22:%22ev_seq%22,%22sessionKey%22:%22ev_sid%22,%22xPaddingKey%22:%22_ev%22,%22seqPlacement%22:%22cookie%22,%22sessionIDKey%22:%22ev_sid%22,%22uplinkDataKey%22:%22X-Events-Part%22,%22xPaddingBytes%22:%22100-1000%22,%22xPaddingHeader%22:%22X-Events-Token%22,%22xPaddingMethod%22:%22tokenish%22,%22uplinkChunkSize%22:%2216000-20000%22,%22sessionPlacement%22:%22cookie%22,%22uplinkHTTPMethod%22:%22GET%22,%22xPaddingObfsMode%22:true,%22xPaddingPlacement%22:%22queryInHeader%22,%22scMaxEachPostBytes%22:%2240000-44000%22,%22sessionIDPlacement%22:%22cookie%22,%22uplinkDataPlacement%22:%22header%22,%22scMinPostsIntervalMs%22:%222-5%22%7D\u0026encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20188.72.112.4%3A443",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 188.72.112.4:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.112.4",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:05:39.282553+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:05:39.852269+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
