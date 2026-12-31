@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3e0bd4ee5755b6d4b804968f44b3ff5462ba47b1eee89f6fe39d40961eaa7b0b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:26:26.4598074+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://fd2ef3e6-75b7-46cf-bc60-e8899851ed57@70.34.252.233:443?allowInsecure=1\u0026sni=proxmox.com#%E6%B3%A2%E5%85%B0_121320021",
+    "name": "\u6CE2\u5170_121320021",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "70.34.252.233",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:26:26.3586332+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:26:26.4598763+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
