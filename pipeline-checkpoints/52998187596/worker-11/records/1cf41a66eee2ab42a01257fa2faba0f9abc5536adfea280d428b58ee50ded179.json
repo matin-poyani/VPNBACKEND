@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1cf41a66eee2ab42a01257fa2faba0f9abc5536adfea280d428b58ee50ded179",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:17:10.6892189+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3933b072-1c4d-407d-b52a-f2ab336ff031@83.98.128.117:13857?security=reality\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D\u0026pbk=Hw5BJZqX7Q3YV3aV_p1_VaDVVykKKWryt4qxeww3LSE\u0026headerType=none\u0026fp=firefox\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=google.com\u0026sid=935ab4c237bd63b2#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "83.98.128.117",
+    "port": 13857,
+    "firstSeenAtUtc": "2026-12-31T23:17:10.2731618+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:17:10.6892862+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
