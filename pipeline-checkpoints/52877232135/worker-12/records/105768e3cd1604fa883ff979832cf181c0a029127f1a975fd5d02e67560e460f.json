@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "105768e3cd1604fa883ff979832cf181c0a029127f1a975fd5d02e67560e460f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:11:24.140478+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b9ad895b-12ac-40fc-a5ac-a5b2a1285001@104.18.32.47:443?path=/?ed=2048\u0026security=tls\u0026encryption=none\u0026host=3k.pureboy.eu.org\u0026type=ws\u0026sni=3k.pureboy.eu.org#104.18.32.47%20-%20By%20q31r",
+    "name": "104.18.32.47 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.32.47",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:11:23.976373+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:11:24.1405402+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
