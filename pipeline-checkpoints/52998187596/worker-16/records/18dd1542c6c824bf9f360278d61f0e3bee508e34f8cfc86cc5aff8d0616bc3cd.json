@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "18dd1542c6c824bf9f360278d61f0e3bee508e34f8cfc86cc5aff8d0616bc3cd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:55:52.3375492+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://031322@masterserver1-masterserver1-masterserver1-masterserver1.nopere9229.workers.dev:2087?path=%2F%3Fed%3D2560\u0026security=tls\u0026host=masterserver1-masterserver1-masterserver1-masterserver1.nopere9229.workers.dev\u0026fp=chrome\u0026type=ws\u0026sni=masterserver1-masterserver1-masterserver1-masterserver1.nopere9229.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "masterserver1-masterserver1-masterserver1-masterserver1.nopere9229.workers.dev",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T22:55:52.138104+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:55:52.337633+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
