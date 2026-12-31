@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1594d685e4d7661b896d01798f99b61934e34664b6f95eb3e362c36c0bff5dbe",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:44:58.9801261+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@91.199.84.120:443?security=tls\u0026sni=dynamic-grubworm.rooster465.autos\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#[6006][HK][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[6006][HK][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.199.84.120",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:44:43.9433758+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:44:58.9802213+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
