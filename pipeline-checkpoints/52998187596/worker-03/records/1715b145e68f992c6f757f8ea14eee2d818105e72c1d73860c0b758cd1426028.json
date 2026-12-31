@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "1715b145e68f992c6f757f8ea14eee2d818105e72c1d73860c0b758cd1426028",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:44:50.9330253+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f1f47653-d57b-5917-fa47-c80823a8b7f3@rvg-production-8249.up.railway.app:443?encryption=none\u0026security=tls\u0026sni=rvg-production-8249.up.railway.app\u0026fp=chrome\u0026alpn=http%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=rvg-production-8249.up.railway.app\u0026path=%2Fws%2Ff1f47653-d57b-5917-fa47-c80823a8b7f3#%E6%9C%AA%E7%9F%A5%20VLESS-1076%20%7C%20free-nodes | 87ms",
+    "name": "\u672A\u77E5 VLESS-1076 | free-nodes | 87ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rvg-production-8249.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:44:47.3696739+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:44:50.9330872+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
