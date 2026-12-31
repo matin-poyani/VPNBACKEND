@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "134283e241d01db5746aaad92364fca1d337985829bcf147516b968f0b1b8a41",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:11:57.456849+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@131.123.31.161:443?alpn=h2\u0026security=tls\u0026serviceName=media.v2.ObjectService\u0026sni=assets.mediahubcorp.uk\u0026type=grpc#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "131.123.31.161",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:11:56.9406878+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:11:57.4569432+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
