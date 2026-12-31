@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "14f3eaff84b3f5548343485c72e2a69e8a7448b4c8c8b613dae1423639509959",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:31:33.150242+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3a598392-15d7-4785-9e38-388669f7eb20@cdn-node-01.gaford.ru:443?type=xhttp\u0026security=tls\u0026encryption=none\u0026sni=cdn-node-01.gaford.ru\u0026path=%2Fuploadfiles%2F\u0026host=cdn-node-01.gaford.ru\u0026fp=random\u0026mode=packet-up\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22uplinkDataKey%22%3A%22data%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22scMaxEachPostBytes%22%3A4096%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMaxConcurrentPosts%22%3A1%2C%22scMinPostsIntervalMs%22%3A30%7D#4Kian-289567eaeb",
+    "name": "4Kian-289567eaeb",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn-node-01.gaford.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:31:31.8137997+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:31:33.1503256+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
