@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1d65ff97bd81729061ebcb34359f014c2cd5a755d3270e5dad5328f7a21e3154",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:30:36.0231184+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://beaa03e1-b66f-4a38-88a7-705afff3f8aa@s3.cloud--vpn.site:443?path=/\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026insecure=1\u0026host=c12.com\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=ssl.fastly.com#[32187][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "name": "[32187][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s3.cloud--vpn.site",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:30:35.9217011+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:30:36.023177+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
