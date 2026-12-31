@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1741cdfefc88b8a53142c1bbba3fcdb9ea513e052cac4a5e42448f304af5b311",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:35:41.4442266+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6df6ee1-a37a-42ca-8300-8de01e27d350@test.fast.hosting-ip.com:80?mode=auto\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026security=none\u0026encryption=none\u0026host=youmame.global.ssl.fastly.net\u0026type=xhttp#vless-19930",
+    "name": "vless-19930",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "test.fast.hosting-ip.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:35:41.342859+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:35:41.4443049+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
