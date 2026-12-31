@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "10d336a322ee591e5c4219400c2f4348560c3ebf37d70582a6805cf7ede1ed3c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:03:33.7276835+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8f69cc26-b27b-4709-8324-0d9ac47cf6be@188.72.103.3:443?encryption=none\u0026security=tls\u0026sni=yc-nl.quattro-tech.ru\u0026fp=qq\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=yc-nl.quattro-tech.ru\u0026path=%2Fwebsocket#vless-37326",
+    "name": "vless-37326",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.103.3",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:03:18.7128886+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:03:33.7277686+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
