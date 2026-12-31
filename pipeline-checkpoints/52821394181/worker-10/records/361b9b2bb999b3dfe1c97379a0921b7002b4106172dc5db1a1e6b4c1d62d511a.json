@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "361b9b2bb999b3dfe1c97379a0921b7002b4106172dc5db1a1e6b4c1d62d511a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:25:29.5931928+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MiTiVPN@199.232.78.140:443?path=%2FMiTiVPN%3DfL\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=miticonfig.global.ssl.fastly.net\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=ssl.fastly.com#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-ws%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-ws | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.140",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:25:29.4914418+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:25:29.5932468+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
