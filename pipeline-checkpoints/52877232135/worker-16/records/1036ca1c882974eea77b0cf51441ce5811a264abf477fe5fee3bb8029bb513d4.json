@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1036ca1c882974eea77b0cf51441ce5811a264abf477fe5fee3bb8029bb513d4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:09:24.1918193+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://nasnet@digitalocean.com:8443?mode=auto\u0026amp%3Bpath=/nasnet/cdn\u0026amp%3Bsecurity=tls\u0026amp%3Balpn=h2\u0026amp%3Bencryption=none\u0026amp%3Bfp=chrome\u0026amp%3Btype=xhttp\u0026amp%3Bsni=nasnet-5712964102.dilik.co#vless-48853",
+    "name": "vless-48853",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "digitalocean.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T09:09:24.0897248+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:09:24.1918982+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
