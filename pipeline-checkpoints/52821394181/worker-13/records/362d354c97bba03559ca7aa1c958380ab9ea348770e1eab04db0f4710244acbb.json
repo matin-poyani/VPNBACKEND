@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "362d354c97bba03559ca7aa1c958380ab9ea348770e1eab04db0f4710244acbb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:27:53.5179265+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://04bceda2-98aa-4de4-bdf5-868773e552bb@public.external.exit51.eclipsecore.is:443?mode=packet-up\u0026path=%2Fapi%2Fv4%2Fmedia%2Fpromo%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B%22xmux%22%3A\u002B%7B%22cMaxLifetimeMs%22%3A\u002B0%2C\u002B%22cMaxReuseTimes%22%3A\u002B%2236-96%22%2C\u002B%22maxConcurrency%22%3A\u002B%228-32%22%2C\u002B%22maxConnections%22%3A\u002B%220%22%2C\u002B%22hMaxRequestTimes%22%3A\u002B%22320-640%22%2C\u002B%22hMaxReusableSecs%22%3A\u002B%22720-1800%22%7D%2C\u002B%22seqKey%22%3A\u002B%22part_index%22%2C\u002B%22sessionKey%22%3A\u002B%22stream_auth%22%2C\u002B%22xPaddingKey%22%3A\u002B%22_t%22%2C\u002B%22seqPlacement%22%3A\u002B%22cookie%22%2C\u002B%22sessionIDKey%22%3A\u002B%22stream_auth%22%2C\u002B%22uplinkDataKey%22%3A\u002B%22X-Media-Data%22%2C\u002B%22xPaddingBytes%22%3A\u002B%2296-1040%22%2C\u002B%22xPaddingHeader%22%3A\u002B%22X-Media-Token%22%2C\u002B%22xPaddingMethod%22%3A\u002B%22tokenish%22%2C\u002B%22sessionPlacement%22%3A\u002B%22cookie%22%2C\u002B%22uplinkHTTPMethod%22%3A\u002B%22GET%22%2C\u002B%22xPaddingObfsMode%22%3A\u002Btrue%2C\u002B%22xPaddingPlacement%22%3A\u002B%22queryInHeader%22%2C\u002B%22scMaxEachPostBytes%22%3A\u002B%229000%22%2C\u002B%22sessionIDPlacement%22%3A\u002B%22cookie%22%2C\u002B%22uplinkDataPlacement%22%3A\u002B%22header%22%2C\u002B%22scMinPostsIntervalMs%22%3A\u002B%225%22%2C\u002B%22serverMaxHeaderBytes%22%3A\u002B32768%7D\u0026insecure=0\u0026host=public.external.exit51.eclipsecore.is\u0026type=xhttp\u0026allowInsecure=0\u0026sni=public.external.exit51.eclipsecore.is#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20171.22.18.65%20-%20By%20q31r",
+    "name": "\uD83C\uDDE9\uD83C\uDDEA Germany - 171.22.18.65 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "public.external.exit51.eclipsecore.is",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:27:52.7106442+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:27:53.5180277+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
