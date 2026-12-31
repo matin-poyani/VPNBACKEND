@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1617dd48fcf47c794b6dfbe33797a4f684bba1d3ff5e430dce27c02c416c593e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:38:50.788179+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@199.19.111.78:443?security=tls\u0026type=ws\u0026ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query\u0026host=tjsp.hhxaf.cc.cd\u0026fp=chrome\u0026sni=tjsp.hhxaf.cc.cd\u0026path=%2F\u0026encryption=none#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.19.111.78",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:38:49.0778305+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:38:50.7882563+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
