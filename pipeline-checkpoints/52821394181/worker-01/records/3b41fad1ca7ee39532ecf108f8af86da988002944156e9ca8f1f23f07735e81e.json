@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3b41fad1ca7ee39532ecf108f8af86da988002944156e9ca8f1f23f07735e81e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:43:42.6144969+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7f93cf7e-a9bb-4b7b-bf00-87cc5aba33ae@104.21.16.1:2087?security=tls\u0026sni=brand.tickyou.ir\u0026type=ws\u0026host=brand.tickyou.ir\u0026alpn=h2#CF%E4%B8%AD%E8%BD%AC_0706095904",
+    "name": "CF\u4E2D\u8F6C_0706095904",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.16.1",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T00:43:40.2066336+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:43:42.6145713+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
