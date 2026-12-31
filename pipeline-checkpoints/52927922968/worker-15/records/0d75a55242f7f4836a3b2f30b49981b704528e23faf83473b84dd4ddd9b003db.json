@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0d75a55242f7f4836a3b2f30b49981b704528e23faf83473b84dd4ddd9b003db",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:57:50.019437+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FkHILeuXgHZE@185.199.108.153:8080?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=fyonszu.page.xyz#%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDF8\uD83C\uDDEA SE] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.199.108.153",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T14:57:34.9972725+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:57:50.0195119+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
