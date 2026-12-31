@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "155e65da8aee35970a5313d6024f90b0c10629630ea253858aa31bb6c5e0ae06",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:23:22.4215239+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SSorg@172.67.198.184:443/?type=tcp\u0026security=tls\u0026sni=ssjj.esslh.filegear-sg.me\u0026allowInsecure=1",
+    "name": "TROJAN 172.67.198.184",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.198.184",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:23:22.3209277+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:23:22.4215834+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
