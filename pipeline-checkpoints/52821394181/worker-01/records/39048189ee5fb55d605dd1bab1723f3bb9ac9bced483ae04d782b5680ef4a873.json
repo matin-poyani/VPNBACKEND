@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "39048189ee5fb55d605dd1bab1723f3bb9ac9bced483ae04d782b5680ef4a873",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:35:15.4129007+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ce967499-9b55-480f-9d8e-6f2d37bba843@194.116.236.222:4111?mode=gun\u0026security=reality\u0026encryption=none\u0026pbk=DW2C6G0T-udzyIjKtBHiEZFkJT1OE2AcQaGjnpI2pno\u0026fp=qq\u0026type=grpc\u0026serviceName=yourServiceName\u0026sni=www.icloud.com\u0026sid=9e0df5878ac2f3c8#[5820][UnResolvedDomains][0][VLESS][None][shh_proxy][2026-06-18][2026-07-25 02:07]",
+    "name": "[5820][UnResolvedDomains][0][VLESS][None][shh_proxy][2026-06-18][2026-07-25 02:07]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "194.116.236.222",
+    "port": 4111,
+    "firstSeenAtUtc": "2026-12-31T00:35:08.2889905+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:35:15.4129917+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
