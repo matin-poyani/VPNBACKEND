@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1a5d575b1d91254563db63e6f04b886299ea934bc837674f9fe51aafaf5c6f50",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:53:55.357489+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@95.129.236.121:443?security=tls\u0026sni=hub.victoriamet.net\u0026type=ws\u0026host=hub.victoriamet.net\u0026path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588\u0026fp=chrome\u0026alpn=http%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-ea35dcb436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.129.236.121",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:53:51.0305568+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:53:55.3575601+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
