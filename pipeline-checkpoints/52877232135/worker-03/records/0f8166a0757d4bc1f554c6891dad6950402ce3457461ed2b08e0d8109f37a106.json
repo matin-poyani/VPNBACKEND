@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0f8166a0757d4bc1f554c6891dad6950402ce3457461ed2b08e0d8109f37a106",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:06:09.5998753+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e258977b-e413-4718-a3af-02d75492c349@45.130.125.69:443?encryption=none\u0026type=ws\u0026security=tls\u0026path=%2F\u0026host=jp.aniua.qzz.io\u0026sni=jp.aniua.qzz.io\u0026allowInsecure=0\u0026ech=ip.gs%2Budp%3A%2F%2F8.8.8.8",
+    "name": "VLESS 45.130.125.69",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.69",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:06:05.6088175+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:06:09.5999628+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
