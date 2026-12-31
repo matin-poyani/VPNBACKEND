@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "15ddd9b457ec63b03c9a27ba8351ef7fdc600d7cfadbfe2e140f6793e570ab95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:27:39.3539716+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd54c09a-969a-4c83-d5cc-1c58355ef681@s12.digitalcity01.sbs:55979?encryption=none\u0026type=tcp\u0026headerType=http\u0026host=alibaba.ir\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-a49b1bb26c",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-a49b1bb26c",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s12.digitalcity01.sbs",
+    "port": 55979,
+    "firstSeenAtUtc": "2026-12-31T22:27:39.2525971+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:27:39.3540408+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
