@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "02e6213191b6b816e74b08dd176ec62527dd50e899c85fafce6f3565ad006b83",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:28:29.0653306+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b79948e1-a34a-480d-8eb7-260f809e1b6a@45.130.125.162:443?type=xhttp\u0026security=tls\u0026path=/api/v2/feed\u0026alpn=-@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN---@SRCVPN\u0026host=aa.farxmode.ir\u0026mode=packet-up\u0026extra={\u0022headers\u0022:{\u0022User-Agent\u0022:\u0022Mozilla/5.0\u002B(X11;\u002BLinux\u002Bx86_64)\u002BAppleWebKit/537.36\u002B(KHTML,\u002Blike\u002BGecko)\u002BChrome/122.0.0.0\u002BSafari/537.36\u0022},\u0022xPaddingBytes\u0022:\u0022100-1000\u0022}\u0026sni=aa.farxmode.ir\u0026alpn=h2,http/1.1\u0026fp=random# SC | 45.130.125.162",
+    "name": " SC | 45.130.125.162",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.162",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:28:28.9107015+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:28:29.0654088+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
