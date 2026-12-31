@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "10906b72e12fa13973a7bcf2f13ad5d3609ef7cee6edcc9f263855e66c9609b2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:12:55.3952716+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://iwangjie@158.101.11.204:15805?encryption=none\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026fp=chrome\u0026insecure=1\u0026type=ws\u0026host=nodes.830901.xyz\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-4647",
+    "name": "trojan-4647",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "158.101.11.204",
+    "port": 15805,
+    "firstSeenAtUtc": "2026-12-31T09:12:54.0812762+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:12:55.3953547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
