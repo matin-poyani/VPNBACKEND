@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "15195c5cb7252814cfe85cc064d89bb86f21e006767f76dbe680822024da886d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:30:46.7427579+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fef4a93d-eb4f-4657-b56b-32a0dc060045@8.6.112.0:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=dev.qsaas.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=dev.qsaas.dev#\u003E\u003E@mehrosaboran",
+    "name": "\u003E\u003E@mehrosaboran",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8.6.112.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:30:44.2909772+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:30:46.7428674+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
