@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c0f86da690b7b9afd980541f957a75aad7a30254a9f7900cda822904a2512e6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:47:01.2608297+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d314f749-4927-4722-bf97-f95927663479@connect.navard.net:3071?security=none\u0026amp;encryption=mlkem768x25519plus.xorpub.0rtt.tihGqG3J9ZTRcWubjVYNyrHM_15HFjE0Dnphu1JXqQQ\u0026amp;headerType=none\u0026amp;type=tcp#t.me/entryNET",
+    "name": "t.me/entryNET",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "connect.navard.net",
+    "port": 3071,
+    "firstSeenAtUtc": "2026-12-31T00:47:01.1594518+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:47:01.2609143+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
