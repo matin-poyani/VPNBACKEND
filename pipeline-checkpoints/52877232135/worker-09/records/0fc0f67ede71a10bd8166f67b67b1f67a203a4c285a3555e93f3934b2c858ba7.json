@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0fc0f67ede71a10bd8166f67b67b1f67a203a4c285a3555e93f3934b2c858ba7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:56:22.1293656+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f0f36f5-f091-45c5-88c9-4bcc545b922c@norman.ns.cloudflare.com:2096?security=tls\u0026type=ws\u0026path=%2F45.76.183.217%3D49292\u0026host=hetz.x-smm.com\u0026sni=hetz.x-smm.com\u0026fp=chrome\u0026encryption=none#vless-50546",
+    "name": "vless-50546",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "norman.ns.cloudflare.com",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T08:56:19.9053393+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:56:22.1294309+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
