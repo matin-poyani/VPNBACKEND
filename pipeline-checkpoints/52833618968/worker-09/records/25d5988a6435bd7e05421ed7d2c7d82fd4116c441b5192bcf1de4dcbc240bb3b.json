@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "25d5988a6435bd7e05421ed7d2c7d82fd4116c441b5192bcf1de4dcbc240bb3b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:47:01.8469628+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://your_password@3.27.95.146:443?type=tcp\u0026security=tls\u0026sni=aws-aus-sydney-1.f1rocketnode.com\u0026allowInsecure=1\u0026path=%2F#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDE6\uD83C\uDDFA AU] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.27.95.146",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:47:01.7453614+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:47:01.8470357+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
