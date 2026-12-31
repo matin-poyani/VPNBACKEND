@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3dcbb79ca46603bdbf5d88771e6dcdf9133684c5c2f4c267552281e14c602443",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:20:56.0904292+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://63650025-84ff-4272-cfd4-61e7b9ee8834@a2.arshia-nova.ir:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=c12.com\u0026type=ws\u0026sni=ssl.fastly.com#%40v2ray",
+    "name": "@v2ray",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "a2.arshia-nova.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:20:53.0790224+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:20:56.0905023+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
