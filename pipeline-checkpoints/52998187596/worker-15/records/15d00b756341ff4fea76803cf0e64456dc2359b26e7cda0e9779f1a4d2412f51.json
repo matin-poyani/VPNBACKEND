@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "15d00b756341ff4fea76803cf0e64456dc2359b26e7cda0e9779f1a4d2412f51",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:35:07.2294604+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3d442d21-4351-49b3-ab82-1107ec28124e@it-full.privateip.net:443?type=tcp\u0026security=tls\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "it-full.privateip.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:35:05.7481452+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:35:07.2295377+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
