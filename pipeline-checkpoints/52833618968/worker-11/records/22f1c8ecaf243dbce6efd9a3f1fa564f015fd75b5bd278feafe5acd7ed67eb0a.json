@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "22f1c8ecaf243dbce6efd9a3f1fa564f015fd75b5bd278feafe5acd7ed67eb0a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:29:20.9494219+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cf9b375b-0eff-4762-b312-1ed73c051940@172.67.136.139:2083?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=none\u0026fm=%7B%0A\u002B\u002B%22tcp%22%3A\u002B%5B%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22%3A\u002B%2211%22%7D%7D%0A\u002B\u002B%5D%0A%7D\u0026fp=unsafe\u0026host=cf.meiqiu816.top\u0026packetEncoding=xudp\u0026path=%2Fcfws\u0026security=tls\u0026sni=cf.meiqiu816.top\u0026type=ws#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%2011469",
+    "name": "Rose | \uD83C\uDDFA\uD83C\uDDF8 US | VLESS | 11469",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.136.139",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T04:29:05.918146+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:29:20.9495061+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
