@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3472bb93aa71751f6c86d07bb234dd922d33af50a1e33e26e52b33f348bf4930",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:45:18.7050305+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@172.64.32.75:443?security=tls\u0026allowInsecure=0\u0026encryption=none\u0026type=ws\u0026host=octopusss4.com\u0026path=/tsghdws\u0026sni=octopusss4.com\u0026fp=chrome#\uD83D\uDD35@rozhynx",
+    "name": "\uD83D\uDD35@rozhynx",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.32.75",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:45:16.5287159+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:45:18.7050983+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
