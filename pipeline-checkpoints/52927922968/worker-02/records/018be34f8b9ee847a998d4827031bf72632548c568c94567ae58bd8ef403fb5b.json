@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "018be34f8b9ee847a998d4827031bf72632548c568c94567ae58bd8ef403fb5b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T13:27:58.2555436+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@www.ddwhm.com:443/?type=tcp\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026allowInsecure=1#trojan-3867",
+    "name": "trojan-3867",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.ddwhm.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T13:27:58.1538773+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T13:27:58.255647+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
