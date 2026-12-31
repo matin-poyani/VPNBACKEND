@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "18d1af4cf00c693e4d67c3c18e81dcf10bbf78b95eb14809ded820f0d74f9bf5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:06:16.012702+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e9a8144e-5237-488a-afb1-9ca3d8d54c80@ph001.zestapp778.com:15656?security=tls\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026sni=ph001.zestapp778.com#@vpn11_v2\uD83D\uDC9D",
+    "name": "@vpn11_v2\uD83D\uDC9D",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ph001.zestapp778.com",
+    "port": 15656,
+    "firstSeenAtUtc": "2026-12-31T10:06:12.6503424+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:06:16.0127691+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
