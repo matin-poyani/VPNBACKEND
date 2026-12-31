@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3ccaafab4b164b628636260b4d1b0f3f8df92eb00816010d3940cf81f712b870",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:50:34.700857+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cfac6bb3-fb6e-4a1a-a0df-02a095269d86@eco.nexun.ir:80?mode=auto\u0026path=%2FceoHTTP\u0026security=\u0026alpn=http%2F1.1\u0026encryption=none\u0026host=ars.nexun.net\u0026fp=chrome\u0026type=xhttp\u0026sni=ars.nexun.net#vless-70780",
+    "name": "vless-70780",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "eco.nexun.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T00:50:34.5991557+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:50:34.7009514+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
