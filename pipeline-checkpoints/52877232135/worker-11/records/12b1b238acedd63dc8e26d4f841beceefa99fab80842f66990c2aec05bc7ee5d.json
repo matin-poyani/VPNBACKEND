@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "12b1b238acedd63dc8e26d4f841beceefa99fab80842f66990c2aec05bc7ee5d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:18:50.5323735+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://25ac78e7-6d1d-4c9a-a450-c01a4871769f@almanac.filnex.baby:443?encryption=none\u0026type=grpc\u0026security=tls\u0026sni=morningfen.merlano.monster\u0026fp=firefox\u0026alpn=h2\u0026serviceName=glush.de1.v1#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "almanac.filnex.baby",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:18:43.393236+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:18:50.5324419+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
