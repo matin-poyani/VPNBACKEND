@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "022a91b45267704ea1cef181f8ff1ae228fedd0fc886d415a63e1a8978490c23",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:23:06.1596168+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2e655095-7f4e-428d-9c7e-eb2278e153a8@91.99.144.165:3184?type=grpc\u0026security=reality\u0026sni=www.chess.com\u0026fp=chrome\u0026pbk=hLNxB1vjLv1XhgKvh99s9_0f6qHw50Mrf8B109Hd21I#DE",
+    "name": "DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.99.144.165",
+    "port": 3184,
+    "firstSeenAtUtc": "2026-12-31T01:22:59.0229441+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:23:06.159668+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
