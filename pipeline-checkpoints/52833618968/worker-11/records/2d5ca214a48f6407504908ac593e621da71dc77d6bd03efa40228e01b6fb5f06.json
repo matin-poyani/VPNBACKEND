@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2d5ca214a48f6407504908ac593e621da71dc77d6bd03efa40228e01b6fb5f06",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:15:57.1067233+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://237a0397-1cf5-4f2e-9bac-418e7a8b34ce@manage.fastly.com:80?mode=auto\u0026path=%2Fedge%3Fed%3D2048\u0026security=none\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22auto%22%2C%22scMinPostsIntervalMs%22%3A%2250%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-900%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%7D%7D\u0026host=gklawwauncdsk.global.ssl.fastly.net\u0026type=xhttp# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "manage.fastly.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T05:15:57.0020227+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:15:57.1067855+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
