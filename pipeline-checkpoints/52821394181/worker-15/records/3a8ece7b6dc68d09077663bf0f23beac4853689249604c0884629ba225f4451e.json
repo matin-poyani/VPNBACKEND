@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "3a8ece7b6dc68d09077663bf0f23beac4853689249604c0884629ba225f4451e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:39:39.3094662+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e305e0b8-55ae-4873-bf52-18ac5863e85e@104.26.14.85:443?security=tls\u0026amp%3Bsni=meta.maliva.space\u0026amp%3Btype=splithttp\u0026amp%3Bhost=meta.maliva.space\u0026amp%3Bpath=%2Fmma8pvU8i7t6qjYdga\u0026amp%3BheaderType=http\u0026amp%3Bfp=chrome\u0026amp%3Balpn=h3#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.14.85",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:39:38.0800388+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:39:39.3095496+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
