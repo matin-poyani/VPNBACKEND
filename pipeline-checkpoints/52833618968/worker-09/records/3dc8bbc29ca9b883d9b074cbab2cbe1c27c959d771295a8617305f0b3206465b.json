@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3dc8bbc29ca9b883d9b074cbab2cbe1c27c959d771295a8617305f0b3206465b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:36:19.809252+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e8c61352-444f-4154-ba34-9d3141154a8d@104.18.33.45:8443?path=/uploader.php\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=maple.adaspoloandco.com\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=maple.adaspoloandco.com#CDN%20104.18.33.45",
+    "name": "CDN 104.18.33.45",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.33.45",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T06:36:17.4238002+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:36:19.8093181+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
