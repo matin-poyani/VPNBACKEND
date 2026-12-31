@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "343ba8b0bb5117957ae8b0bc8ca2094b425cf20bd8a7367d2b95a1040072fd95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:15:30.1904296+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://68bdc1ee-c6ee-4d91-ab52-35ce0d368302@193.124.46.65:8443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=193.124.46.65\u0026type=tcp\u0026headerType=none#4FreeIran-4816fba8f8",
+    "name": "4FreeIran-4816fba8f8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.124.46.65",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T00:15:15.1713078+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:15:30.1904995+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
