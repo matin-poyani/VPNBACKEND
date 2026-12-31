@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "25b06fb838904528d17e21892cec0176ba365eefb504ef709a8b9f79b22e1822",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:45:14.698746+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://800d3c1e-695b-44b7-b742-f85f39c873da@ci.cloudof1.ir:2053?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ci.cloudof1.ir",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T04:45:14.5969016+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:45:14.698839+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
