@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "0e636d8a50a99e564c27780801c3baeca5ac1bb3cf39874fa8a93f165d2683bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:56:54.4893362+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7f63f25e-ebda-4768-815d-53316d8fba5e@dl.bluemusic.us.ci:2087?alpn=h2,http/1.1,h3\u0026fm={\u0022tcp\u0022:[{\u0022settings\u0022:{\u0022clients\u0022:[[{\u0022delay\u0022:0,\u0022packet\u0022:\u0022uRHFQ4yLmw0cDrNduMQg8Q==\u0022,\u0022type\u0022:\u0022base64\u0022}]],\u0022errors\u0022:[],\u0022servers\u0022:[[{\u0022delay\u0022:1,\u0022packet\u0022:\u0022\u0022,\u0022type\u0022:\u0022str\u0022}]]},\u0022type\u0022:\u0022header-custom\u0022}]}\u0026fp=chrome\u0026ech=AGn\u002BDQBlAAAgACAuBa92sOe2ThetfmHi5AJrOk27hHNsSRHeAsvpiemlLwAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADABZkbC5ibHVlbmV0ZG0uZHBkbnMub3JnAAA=\u0026type=xhttp\u0026sni=dl.bluenetdm.dpdns.org\u0026mode=packet-up\u0026path=/mobile-review/472202-top-2026-camera-phone-blind-test/\u0026security=tls\u0026encryption=mlkem768x25519plus.native.0rtt.aU2L7qYajslrQN0kq2514OTrGnsKKGNEf9E_s4rMfzI\u0026extra={\u0022mode\u0022:\u0022packet-up\u0022,\u0022xPaddingBytes\u0022:\u0022250-1200\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:0,\u0022hKeepAlivePeriod\u0022:0,\u0022hMaxRequestTimes\u0022:\u0022800-1200\u0022,\u0022hMaxReusableSecs\u0022:\u00223200\u0022,\u0022maxConcurrency\u0022:\u002264\u0022,\u0022maxConnections\u0022:0}}\u0026insecure=0\u0026host=dl.bluenetdm.dpdns.org\u0026allowInsecure=0#4Nika-1f6b95e960",
+    "name": "4Nika-1f6b95e960",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl.bluemusic.us.ci",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T08:56:39.4587877+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:56:54.4894293+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
