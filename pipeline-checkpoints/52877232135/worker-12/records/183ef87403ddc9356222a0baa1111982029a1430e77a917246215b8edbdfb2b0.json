@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "183ef87403ddc9356222a0baa1111982029a1430e77a917246215b8edbdfb2b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:02:19.4594496+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f14f0e7d-bcb0-416b-855a-17344b0242b9@vless3.gem-audio2.us.ci:443?encryption=none\u0026security=tls\u0026sni=vless3.gem-audio2.us.ci\u0026type=ws\u0026path=%2Ffp%3Dchrome#104.21.32.1%20-%20By%20q31r",
+    "name": "104.21.32.1 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vless3.gem-audio2.us.ci",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:02:17.0462216+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:02:19.4594982+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
