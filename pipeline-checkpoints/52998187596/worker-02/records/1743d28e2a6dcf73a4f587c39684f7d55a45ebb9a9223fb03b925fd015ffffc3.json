@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "1743d28e2a6dcf73a4f587c39684f7d55a45ebb9a9223fb03b925fd015ffffc3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:36:51.2150079+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://be5851ff-9af5-45ea-b874-a0a035714114@172.64.150.28:8443?path=/admin.php\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026insecure=0\u0026host=ratatouille.adaspoloandco.com\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ratatouille.adaspoloandco.com#172.64.150.28%20-%20By%20q31r",
+    "name": "172.64.150.28 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.150.28",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:36:48.8056433+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:36:51.2150728+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
