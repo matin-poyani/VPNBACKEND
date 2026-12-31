@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "35cb9a7096fd6bddefb932f60f30858bc4de4068d0b94f460d42819c873518ca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:46:20.0678136+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.3.48:443?encryption=none\u0026security=tls\u0026sni=t1s1.rittbo.kdns.fr\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026ech=cloudflare-ech.com#4Kian-11975",
+    "name": "4Kian-11975",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.3.48",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:46:19.9188031+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:46:20.0678641+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
