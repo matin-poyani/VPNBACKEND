@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0fe121a5aa378a9eaa2fc6346cbae7e0cdefe6ff2330733866436a57549c8a0f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:08:48.218525+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4045e84e-5e3c-4f70-8ff5-c1097882a55a@172.66.47.100:443/?type=tcp\u0026security=tls\u0026sni=",
+    "name": "TROJAN 172.66.47.100",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.47.100",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:08:47.0114212+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:08:48.2186005+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
