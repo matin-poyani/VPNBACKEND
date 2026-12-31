@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "290a57271454d385809c503f494848bb0af26a546aa973c341082da12f55b10b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:42:32.1432061+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@chat.openai.com:443?path=%2Fassignment\u0026security=tls\u0026alpn=h2\u0026host=www.calmlunch.com\u0026fp=chrome\u0026type=ws\u0026sni=www.calmlunch.com#trojan-6822",
+    "name": "trojan-6822",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "chat.openai.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:42:29.5252798+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:42:32.1432547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
