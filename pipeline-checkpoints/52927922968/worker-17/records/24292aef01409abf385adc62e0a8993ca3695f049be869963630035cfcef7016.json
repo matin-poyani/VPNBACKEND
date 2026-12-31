@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "24292aef01409abf385adc62e0a8993ca3695f049be869963630035cfcef7016",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:16:08.5540679+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06fa00a3-59b9-481e-adcb-3bd0790eaa0f@tnl15.radnikmax.ir:8098?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http#VL-VIP-tnl15-730",
+    "name": "VL-VIP-tnl15-730",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tnl15.radnikmax.ir",
+    "port": 8098,
+    "firstSeenAtUtc": "2026-12-31T17:16:08.4526485+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:16:08.5541288+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
