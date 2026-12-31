@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3e181f4e03f3f28f7c40f59480cca9be682f44d9856039a0b9959736ebdd3a30",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:22:27.5268295+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1d07b529-16b4-4570-9e16-2512a59ebd24@104.25.60.147:2053?flow=\u0026fm=%257B%250A%2520%2520%2522tcp%2522%2520%3A%2520%255B%250A%2520%2520%2520%2520%257B%250A%2520%2520%2520%2520%2520%2520%2522type%2522%2520%3A%2520%2522fragment%2522%2C%250A%2520%2520%2520%2520%2520%2520%2522settings%2522%2520%3A%2520%257B%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522lengths%2522%2520%3A%2520%255B%250A%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%252210-30%2522%250A%2520%2520%2520%2520%2520%2520%2520%2520%255D%2C%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522delays%2522%2520%3A%2520%255B%250A%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%25225-15%2522%250A%2520%2520%2520%2520%2520%2520%2520%2520%255D%2C%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522length%2522%2520%3A%2520%252210-30%2522%2C%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522delay%2522%2520%3A%2520%25225-15%2522%2C%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522packets%2522%2520%3A%2520%2522tlshello%2522%250A%2520%2520%2520%2520%2520%2520%257D%250A%2520%2520%2520%2520%257D%250A%2520%2520%255D%250A%257D\u0026type=ws\u0026host=cdn.velqarion.ir\u0026path=%2Fe299f0bbdf\u0026security=tls\u0026sni=cdn.velqarion.ir\u0026alpn=http%2F1.1\u0026fp=chrome#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:farid-karimi-vless-iran",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.60.147",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T06:22:25.231925+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:22:27.5269374+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
