@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "02019fa0b3a2b6c33e15310c91d44dcce2d300626b2f2856281d68ea7b82d72b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:24:17.7100319+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@188.114.99.137:443?type=tcp\u0026encryption=none\u0026packetEncoding=none\u0026security=tls\u0026sni=kuruish.org\u0026fp=chrome#243-tcp-tls%20%E2%9C%82%EF%B8%8F%40GheychiAmoozesh",
+    "name": "243-tcp-tls \u2702\uFE0F@GheychiAmoozesh",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.137",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T07:24:15.5158641+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:24:17.7100977+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
