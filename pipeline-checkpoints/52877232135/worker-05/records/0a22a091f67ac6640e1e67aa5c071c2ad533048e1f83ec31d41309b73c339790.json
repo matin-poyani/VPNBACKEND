@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0a22a091f67ac6640e1e67aa5c071c2ad533048e1f83ec31d41309b73c339790",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:28:30.7815091+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2f95d996-e911-4b1b-82b1-1d86bf2c517d@basics.efcloud.cc:50000?security=tls\u0026type=tcp\u0026headerType=none",
+    "name": "TROJAN basics.efcloud.cc",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "basics.efcloud.cc",
+    "port": 50000,
+    "firstSeenAtUtc": "2026-12-31T08:28:15.7647018+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:28:30.7815747+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
