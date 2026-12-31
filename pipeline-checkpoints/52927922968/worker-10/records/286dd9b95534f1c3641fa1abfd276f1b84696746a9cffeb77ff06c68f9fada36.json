@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "286dd9b95534f1c3641fa1abfd276f1b84696746a9cffeb77ff06c68f9fada36",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:43:13.0996255+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@2.144.2.62:40443?path=%2Fassignment\u0026security=tls\u0026insecure=1\u0026host=www.ignitelimit.com\u0026type=ws\u0026allowInsecure=1\u0026sni=www.ignitelimit.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "2.144.2.62",
+    "port": 40443,
+    "firstSeenAtUtc": "2026-12-31T17:43:12.9969488+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:43:13.0997205+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
