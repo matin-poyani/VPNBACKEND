@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "26b2f67307723830356b1f0f423a2f59b010fc1681405185dcd0cf06bf377501",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:50:39.3721701+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6aeba177-ee11-41c0-9d51-5136a3032deb@104.18.33.45:2053?path=/\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=capitalnet.buffalochest.cfd\u0026fp=chrome\u0026type=ws\u0026sni=joinchannel.buffalochest.cfd#104.18.33.45%20-%20By%20q31r",
+    "name": "104.18.33.45 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.33.45",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T04:50:36.9705519+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:50:39.3722679+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
