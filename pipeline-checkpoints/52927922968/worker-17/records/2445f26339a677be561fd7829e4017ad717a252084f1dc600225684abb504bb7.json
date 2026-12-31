@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "2445f26339a677be561fd7829e4017ad717a252084f1dc600225684abb504bb7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:16:39.2278327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4ad0f58ba916627@srwes1-confeg.sbs:56679?security=tls\u0026headerType=none\u0026type=tcp#[875][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "name": "[875][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "srwes1-confeg.sbs",
+    "port": 56679,
+    "firstSeenAtUtc": "2026-12-31T17:16:37.9328099+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:16:39.2279231+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
