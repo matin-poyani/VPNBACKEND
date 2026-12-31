@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "273fb006ddd58346db504d1443f3690e84a841467c18be059d6545b27a58c5b2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:44:27.5658497+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d369eef9-dd45-44ad-842c-4db17eedc759@188.72.112.1:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=cached.cat-cat-cat.pro\u0026fp=qq\u0026alpn=h2%2Chttp/1.1\u0026path=/api/uploadFile/\u0026host=cached.cat-cat-cat.pro\u0026mode=packet-up\u0026extra=%7B%22path%22%3A%22/api/uploadFile/%22%2C%22xmux%22%3A%7B%22cMaxLifetimeMs%22%3A300000%2C%22cMaxReuseTimes%22%3A100%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22seqKey%22%3A%22chunk_id%22%2C%22xPaddingKey%22%3A%22hash%22%2C%22seqPlacement%22%3A%22query%22%2C%22uplinkDataKey%22%3A%22Request-id-probe%22%2C%22xPaddingHeader%22%3A%22X-Client-Version%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22uplinkDataPlacement%22%3A%22header%22%7D#%F0%9F%87%AA%F0%9F%87%BA%20t.me/rghoddoosi%20%D8%B1%D8%B3%D9%88%D9%84%20%D9%82%D8%AF%D9%88%D8%B3%DB%8C%20-%2083",
+    "name": "\uD83C\uDDEA\uD83C\uDDFA t.me/rghoddoosi \u0631\u0633\u0648\u0644 \u0642\u062F\u0648\u0633\u06CC - 83",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.112.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:44:26.9242847+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:44:27.5659514+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
