@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "222321d9266c05ff9e048f4b443ea42c8b8f523206124a02c6c4aff0b8f0e2ea",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:13:33.0510444+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://342cb7a6-f564-4191-90d6-c1ffbfa458a0@iran.configforvpn.online:54106?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026sni=server.configforvpn.online#%40configforVPN",
+    "name": "@configforVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "iran.configforvpn.online",
+    "port": 54106,
+    "firstSeenAtUtc": "2026-12-31T17:13:30.7327731+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:13:33.0511154+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
