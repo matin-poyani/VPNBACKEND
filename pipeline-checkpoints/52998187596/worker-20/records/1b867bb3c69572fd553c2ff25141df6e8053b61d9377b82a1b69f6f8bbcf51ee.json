@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1b867bb3c69572fd553c2ff25141df6e8053b61d9377b82a1b69f6f8bbcf51ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:04:58.3836655+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b75b4a49-0506-4159-b2ec-3e2a5e9406de@104.21.62.144:443?type=xhttp\u0026path=/Sauron/\u0026mode=auto\u0026security=tls\u0026fp=randomized\u0026alpn=h3%2Ch2%2Chttp/1.1\u0026allowInsecure=1\u0026sni=sauron.melkore.ir",
+    "name": "VLESS 104.21.62.144",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.62.144",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:04:58.2822409+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:04:58.3837339+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
