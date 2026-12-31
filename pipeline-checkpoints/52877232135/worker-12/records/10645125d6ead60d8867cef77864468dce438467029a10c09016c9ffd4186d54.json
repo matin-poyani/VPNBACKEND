@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "10645125d6ead60d8867cef77864468dce438467029a10c09016c9ffd4186d54",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:11:59.6545328+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none\u0026security=tls\u0026sni=arma2ra.ru\u0026fp=firefox\u0026type=grpc\u0026mode=gun\u0026authority=\u0026serviceName=Arma2ra#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "77.90.25.145",
+    "port": 8450,
+    "firstSeenAtUtc": "2026-12-31T09:11:52.5313724+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:11:59.654595+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
