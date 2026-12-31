@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3605b5edfcca3d0fceedb7c30b54f38eeb80660b0b9d8d41d0a603901b6e0d06",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:27:26.4448714+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none\u0026security=tls\u0026sni=96c7d0b7.ferrin.uk\u0026fp=firefox\u0026alpn=h2\u0026type=xhttp\u0026path=%2F\u0026mode=auto#c_1457",
+    "name": "c_1457",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.ferrin.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:27:25.8848571+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:27:26.4449315+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
