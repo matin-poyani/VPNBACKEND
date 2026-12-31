@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "08b30650b762315bd6fd09a49a629078bea8bca5f70e3a2adab29a94ab77e532",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T20:56:58.5446242+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://73dbe1e5-35fd-4189-836a-dd8c453752db@ghosts-spasm.quick-cdn.net:443?encryption=none\u0026security=tls\u0026sni=ghosts-spasm.quick-cdn.net\u0026fp=chrome\u0026alpn=http%2F1.1\u0026type=ws\u0026host=ghosts-spasm.quick-cdn.net\u0026path=%2Fws",
+    "name": "VLESS ghosts-spasm.quick-cdn.net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ghosts-spasm.quick-cdn.net",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T20:56:58.2156314+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T20:56:58.5447102+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
