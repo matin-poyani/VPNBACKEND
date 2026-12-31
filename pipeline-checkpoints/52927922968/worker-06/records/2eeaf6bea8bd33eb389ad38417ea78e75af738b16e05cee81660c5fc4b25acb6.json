@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2eeaf6bea8bd33eb389ad38417ea78e75af738b16e05cee81660c5fc4b25acb6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:15:07.4911858+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b@sclass-01.catcat321.com:20186?allowInsecure=1\u0026sni=sclass-01.catcat321.com\u0026type=tcp#4Nika-b28a9d0548 | 37ms",
+    "name": "4Nika-b28a9d0548 | 37ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sclass-01.catcat321.com",
+    "port": 20186,
+    "firstSeenAtUtc": "2026-12-31T18:15:07.3901732+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:15:07.4912497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
