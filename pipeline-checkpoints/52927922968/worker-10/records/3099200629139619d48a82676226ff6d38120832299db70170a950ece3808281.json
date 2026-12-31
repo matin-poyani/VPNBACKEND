@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3099200629139619d48a82676226ff6d38120832299db70170a950ece3808281",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:23:10.4625076+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://560e6ceb-6755-4b9c-b49f-3fdca9f51faa@de1.mehab.me:443?security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026flow=xtls-rprx-vision#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de1.mehab.me",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:23:07.9846747+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:23:10.4625669+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
