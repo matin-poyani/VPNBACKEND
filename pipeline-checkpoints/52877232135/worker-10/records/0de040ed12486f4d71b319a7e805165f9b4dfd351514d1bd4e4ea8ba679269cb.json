@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0de040ed12486f4d71b319a7e805165f9b4dfd351514d1bd4e4ea8ba679269cb",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:56:02.5063178+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.69.6:52446?sni=api.push.apple.com\u0026obfs=salamander\u0026obfs-password=38db7215428a2328ac66f512b3782c7d#@HamyarVpnProxy",
+    "name": "@HamyarVpnProxy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.105.69.6",
+    "port": 52446,
+    "firstSeenAtUtc": "2026-12-31T08:55:47.4768933+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:56:02.5063776+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
