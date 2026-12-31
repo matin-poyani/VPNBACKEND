@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1228a325a92e6229f1415effb3d49944e96e8ed666591b6cd248bf2643f4f0e8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:10:04.7329324+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://19135f1a-4b6b-07d0-9562-aa3050e4ea4d@212.193.153.187:443?allowInsecure=1\u0026encryption=none\u0026host=lk-cdn.deploy-assure.ru\u0026path=%2F%2F\u0026security=tls\u0026sni=lk-cdn.deploy-assure.ru\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.193.153.187",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:10:04.631345+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:10:04.7329971+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
