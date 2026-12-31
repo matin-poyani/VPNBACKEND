@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "33e337b4cba678187df2e5ec9cc294e109693ddbd2e01831ec1a8763e244179e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:18:13.7484588+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7a657573-dbb9-9767-2c4e-d8b795c56871@104.17.143.32:443?path=%2Fstream%2FPANEL_ZEUS%2Fd8b795c56871%2Floc-0\u0026security=tls\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%225%22%2C%2294%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22109%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%22355%22%7D%7D%5D%7D\u0026insecure=0\u0026host=xmzsmqewu75s.nova-4b0ba1.workers.dev\u0026fp=unsafe\u0026type=ws\u0026allowInsecure=0\u0026sni=xmzsmqewu75s.nova-4b0ba1.workers.dev#\u003E\u003E@configV2rayNG",
+    "name": "\u003E\u003E@configV2rayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.143.32",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:18:11.3143572+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:18:13.748536+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
