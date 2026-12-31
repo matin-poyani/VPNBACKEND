@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "26e43168b317c5e578bd1119abd4cb5f016bbf41ec5bba1b0cfda4e27f851e4c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:37:21.4427452+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c82e1b65-8d23-4d2b-9b2d-e1458160466b@151.101.241.242:80/?type=ws\u0026encryption=none\u0026flow=\u0026host=hamrahfor2.global.ssl.fastly.net\u0026path=%2FUpload#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.241.242",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T17:37:21.3416534+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:37:21.4428113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
