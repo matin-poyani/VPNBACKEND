@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "08ce1a025c77171592fa3baddf675df1eb25ac62f31580af54376b9d7c5b8ce9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T02:07:55.1590361+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://252c2daf-9b6f-469c-87ad-2db956c86607@38.55.199.26:50000?allowInsecure=0\u0026peer=hk200m.jiasu.asia\u0026sni=hk200m.jiasu.asia#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:sub-cd1827dedc",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "38.55.199.26",
+    "port": 50000,
+    "firstSeenAtUtc": "2026-12-31T02:07:40.1282351+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T02:07:55.1591137+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
