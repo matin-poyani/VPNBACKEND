@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1611fe13cea09e6a9de1b680740b4d6a1b6dac914be004664049e011c62e572d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:36:51.7327659+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ad6f598-cd8d-4fca-848e-05fc9be15ff3@162.159.38.119:443?path=%2Fsea\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=deicl.redstone-vex.sbs\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=deicl.redstone-vex.sbs",
+    "name": "VLESS 162.159.38.119",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.38.119",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:36:49.5004339+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:36:51.7328338+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
