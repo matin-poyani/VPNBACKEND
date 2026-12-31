@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "25c3037b4dbfff8a92e0483d663ad08a4eb7a7dfe17a2419371be3f83ff0d5b9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:42:34.4953788+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@45.80.215.8:443?security=tls\u0026encryption=none\u0026insecure=0\u0026host=kuruish.org\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026sni=kuruish.org#AutoAiVPN6190470",
+    "name": "AutoAiVPN6190470",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.80.215.8",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:42:31.8357548+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:42:34.4954381+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
