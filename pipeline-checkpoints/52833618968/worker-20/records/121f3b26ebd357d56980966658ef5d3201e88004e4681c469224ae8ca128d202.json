@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "121f3b26ebd357d56980966658ef5d3201e88004e4681c469224ae8ca128d202",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:09:29.1462005+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://d7a967b5-a26b-46f9-bc76-a9e5e082ef91:aleph@[2a01:4f9:c011:a001::1]:443?congestion_control=bbr\u0026alpn=h3%2Cspdy%2F3.1\u0026udp_relay_mode=native\u0026allow_insecure=1#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDDEB\uD83C\uDDEE FI] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a01:4f9:c011:a001::1]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:09:29.0172185+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:09:29.1462789+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
