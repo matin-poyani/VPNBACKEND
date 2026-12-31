@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1cc16bfe9f3a51f6981922ff97a94a942ceee99203658ccbda82f3cb3cd743c1",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T10:23:06.8255838+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@35.86.90.51:443/?type=tcp\u0026security=tls\u0026sni=natural-collie.rooster465.autos\u0026fp=chrome#[5824][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[5824][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "35.86.90.51",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T10:22:51.7995422+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T10:23:06.8256698+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
