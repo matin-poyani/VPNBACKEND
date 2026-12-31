@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "20f1d1d1673842bc455fd5d2a6a7cd6491c2217e76fda618dc93acbecc66634d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:12:58.5312989+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Zye8XSpL5g@95.216.55.226:443?security=tls\u0026sni=s44.hologate.pro\u0026alpn=h2%2Chttp%2F1.1\u0026allowInsecure=1\u0026fp=chrome\u0026type=tcp\u0026path=%2Fp1\u0026headerType=http\u0026host=#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDEB\uD83C\uDDEE FI] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.216.55.226",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:12:58.4289952+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:12:58.5314104+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
