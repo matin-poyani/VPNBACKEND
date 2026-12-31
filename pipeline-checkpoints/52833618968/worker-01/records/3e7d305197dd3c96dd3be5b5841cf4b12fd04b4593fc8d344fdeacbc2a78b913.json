@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3e7d305197dd3c96dd3be5b5841cf4b12fd04b4593fc8d344fdeacbc2a78b913",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:28:28.8049937+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://58d04d0d-e4b1-40d2-81df-d175f030424c@ars2.pingreducer.top:443?security=tls\u0026type=ws\u0026sni=ars2.pingreducer.top\u0026path=/pingreducer\u0026encryption=none\u0026headerType=none#4Kian-7209",
+    "name": "4Kian-7209",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ars2.pingreducer.top",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:28:26.4061215+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:28:28.8050504+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
