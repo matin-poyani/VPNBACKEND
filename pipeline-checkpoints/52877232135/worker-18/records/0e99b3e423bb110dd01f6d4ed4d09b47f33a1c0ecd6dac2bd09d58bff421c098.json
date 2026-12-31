@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "0e99b3e423bb110dd01f6d4ed4d09b47f33a1c0ecd6dac2bd09d58bff421c098",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:58:07.4003436+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7e84660-8f5c-43ba-b635-cc394c5be4b9@www.visa.com:80?encryption=none\u0026security=none\u0026type=ws\u0026host=amita-b17wejf6-v2.amita.workers.dev\u0026path=%2F%3Fed%3D2560\u0026fragment=10-20%2C10-20%2Ctlshello#vless-69070",
+    "name": "vless-69070",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.visa.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T08:58:07.2989475+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:58:07.4004146+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
