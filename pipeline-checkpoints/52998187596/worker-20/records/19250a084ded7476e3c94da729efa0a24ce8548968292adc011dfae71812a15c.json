@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "19250a084ded7476e3c94da729efa0a24ce8548968292adc011dfae71812a15c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:49:27.1089744+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d90f043-ed7f-40c9-ac2f-352987904958@57.129.41.216:80?encryption=none\u0026host=ov-germany1.09vpn.com\u0026path=%2Fvless%2F\u0026security=none\u0026type=ws",
+    "name": "VLESS 57.129.41.216",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "57.129.41.216",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:49:27.0077041+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:49:27.1090344+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
