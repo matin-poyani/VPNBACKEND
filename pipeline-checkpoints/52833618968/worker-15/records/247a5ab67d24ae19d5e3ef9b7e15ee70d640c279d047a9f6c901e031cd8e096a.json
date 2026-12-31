@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "247a5ab67d24ae19d5e3ef9b7e15ee70d640c279d047a9f6c901e031cd8e096a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:41:21.4471194+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b58213a9-8137-4ed1-a901-a3d0de1f3fb8@188.72.112.1:443?mode=packet-up\u0026path=%2Fapi%2Fv2%2Fsync\u0026security=tls\u0026encryption=none\u0026extra=%7B%22mode%22%3A\u002B%22packet-up%22%2C\u002B%22path%22%3A\u002B%22%2Fapi%2Fv2%2Fsync%22%2C\u002B%22scMaxPosts%22%3A\u002B100%2C\u002B%22noSSEHeader%22%3A\u002Bfalse%2C\u002B%22xPaddingKey%22%3A\u002B%22_dc%22%2C\u002B%22uplinkDataKey%22%3A\u002B%22X-Upload%22%2C\u002B%22xPaddingBytes%22%3A\u002B%220-0%22%2C\u002B%22xPaddingHeader%22%3A\u002B%22X-Cache%22%2C\u002B%22xPaddingMethod%22%3A\u002B%22tokenish%22%2C\u002B%22hKeepAlivePeriod%22%3A\u002B30%2C\u002B%22hMaxRequestTimes%22%3A\u002B%22600-900%22%2C\u002B%22hMaxReusableSecs%22%3A\u002B1800%2C\u002B%22uplinkHTTPMethod%22%3A\u002B%22GET%22%2C\u002B%22xPaddingObfsMode%22%3A\u002Btrue%2C\u002B%22xPaddingPlacement%22%3A\u002B%22queryInHeader%22%2C\u002B%22scMaxBufferedPosts%22%3A\u002B60%2C\u002B%22scMaxEachPostBytes%22%3A\u002B%221024-8192%22%2C\u002B%22uplinkDataPlacement%22%3A\u002B%22header%22%2C\u002B%22scMaxConcurrentPosts%22%3A\u002B1%2C\u002B%22scMinPostsIntervalMs%22%3A\u002B%2260-75%22%2C\u002B%22scStreamUpServerSecs%22%3A\u002B%2275-210%22%7D\u0026insecure=0\u0026fp=edge\u0026type=xhttp\u0026allowInsecure=0\u0026sni=yacdn3.omgcloud.ru#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Azikko-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:zikko-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.112.1",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:41:15.7930964+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:41:21.4472124+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
