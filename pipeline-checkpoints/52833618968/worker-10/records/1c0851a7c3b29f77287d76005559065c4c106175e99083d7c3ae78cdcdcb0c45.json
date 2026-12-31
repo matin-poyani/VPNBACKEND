@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1c0851a7c3b29f77287d76005559065c4c106175e99083d7c3ae78cdcdcb0c45",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:59:42.5998667+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8525fe74-67e6-4a55-8a26-95f227bd1384@172.64.189.5:2083?security=tls\u0026sni=calm-smoke-1a21.alvlirm6262.workers.dev\u0026type=ws\u0026host=calm-smoke-1a21.alvlirm6262.workers.dev\u0026path=/\u0026fp=random#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.189.5",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T03:59:40.1894117+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:59:42.5999249+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
