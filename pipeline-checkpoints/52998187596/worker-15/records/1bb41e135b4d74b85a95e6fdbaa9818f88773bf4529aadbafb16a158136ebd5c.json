@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1bb41e135b4d74b85a95e6fdbaa9818f88773bf4529aadbafb16a158136ebd5c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:11:35.1506848+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@45.80.111.7:443?type=ws\u0026path=%2Fassignment\u0026security=tls\u0026fp=chrome\u0026sni=www.calmlunch.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.80.111.7",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:11:32.5328116+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:11:35.1507795+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
