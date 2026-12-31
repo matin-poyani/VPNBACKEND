@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "274656e513a4e0c386fb84cfe66eb7e76f125db0aff8e85ab2c81a6b1cc4c334",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:37:51.8622866+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cd54a584-2aeb-4a81-8558-84822c5e60d1@3.72.15.184:443?type=tcp\u0026security=reality\u0026sni=chatgpt.com\u0026fp=chrome\u0026pbk=J2bRPBQbUXzfoe-sch7fxMlzKqaX2L0kEm4Rcly6Kgo\u0026sid=d0c43a7737#DE",
+    "name": "DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.72.15.184",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:37:36.8298278+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:37:51.8623475+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
