@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "34c16ab14e10479939c0f08d6a72ecce0afe2c2c7198c11829a614d67a39358c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:17:35.2794727+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7272e32b-a3ba-4b0c-8b43-3a0e2ea4c277@ir.radvin1.ir:11890?security=none\u0026encryption=none\u0026host=divarcdn.com\u0026headerType=http\u0026type=tcp#ConfigV2RayNG",
+    "name": "ConfigV2RayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ir.radvin1.ir",
+    "port": 11890,
+    "firstSeenAtUtc": "2026-12-31T00:17:35.1777766+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:17:35.2795408+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
