@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2a2348381ea76a2cdaf56c22e490274d471e548163df57b8fbfdd22e5e5f7b02",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:44:05.7244711+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://20ba0c60-0133-11f1-95ef-1239d0255272@172.64.152.23:443?sni=uk1.test3.net\u0026type=ws\u0026path=%2Fhowdy\u0026host=uk1.test3.net\u0026allowInsecure=1#%40KAFING_2%232",
+    "name": "@KAFING_2#2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:44:05.6227466+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:44:05.7245387+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
