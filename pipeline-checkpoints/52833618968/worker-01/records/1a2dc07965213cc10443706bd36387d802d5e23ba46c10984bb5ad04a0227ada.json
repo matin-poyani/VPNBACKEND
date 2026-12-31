@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1a2dc07965213cc10443706bd36387d802d5e23ba46c10984bb5ad04a0227ada",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:51:46.5026577+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://trojan@104.18.12.229:8443?allowInsecure=0\u0026sni=sunnyfish.pages.dev\u0026ws=1\u0026wspath=%2F#%F0%9F%94%92%20TR-WS-TLS%20%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%20NA-104.18.12.229%3A8443",
+    "name": "\uD83D\uDD12 TR-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.18.12.229:8443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.12.229",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T03:51:46.349496+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:51:46.5027112+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
