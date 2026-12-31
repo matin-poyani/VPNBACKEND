@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0dbad25548ac4c5c89d9437ee21540274ec8d008b4266b543a4209c73a94e884",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:55:14.0556164+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@5.10.245.62:443?sni=b.promote.icu\u0026type=ws\u0026path=%2F%3Fed\u0026host=tb.promote.icu#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.10.245.62",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T08:55:12.7181797+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:55:14.0556804+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
