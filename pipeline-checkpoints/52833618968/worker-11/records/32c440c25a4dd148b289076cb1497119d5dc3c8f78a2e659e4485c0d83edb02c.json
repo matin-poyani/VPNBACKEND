@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "32c440c25a4dd148b289076cb1497119d5dc3c8f78a2e659e4485c0d83edb02c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:38:22.7882359+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4ec2ba13-5518-4514-9e3a-77daf3b3828f@188.114.98.0:443?encryption=none\u0026security=tls\u0026sni=vpnvran.lunarmc.ir\u0026fp=chrome\u0026allowInsecure=1\u0026type=ws\u0026host=vpnvran.lunarmc.ir\u0026path=%2F#vless-62252",
+    "name": "vless-62252",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:38:22.6868063+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:38:22.7883063+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
