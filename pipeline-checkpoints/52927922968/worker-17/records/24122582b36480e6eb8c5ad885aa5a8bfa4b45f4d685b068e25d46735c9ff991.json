@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "24122582b36480e6eb8c5ad885aa5a8bfa4b45f4d685b068e25d46735c9ff991",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:15:45.2399195+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c63c6176-babe-4c03-bfea-87122f686fc1@172.67.180.226:2083?security=tls\u0026sni=dl.tammam.ir\u0026type=ws\u0026host=dl.tammam.ir\u0026path=%2Fws\u0026fp=chrome\u0026alpn=h2,http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.180.226",
+    "port": 2083,
+    "firstSeenAtUtc": "2026-12-31T17:15:43.0755612+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:15:45.2400133+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
