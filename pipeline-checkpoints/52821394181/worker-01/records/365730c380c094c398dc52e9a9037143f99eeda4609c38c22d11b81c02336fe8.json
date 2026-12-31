@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "365730c380c094c398dc52e9a9037143f99eeda4609c38c22d11b81c02336fe8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:23:44.0730091+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://406c333c-5a9b-4807-be84-929f02873d84@212.104.128.82:443?mode=auto\u0026path=%2Fapi\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%226%22%2C%0A%20%20%20%20%22cMaxReuseTimes%22%3A%20%220%22%2C%0A%20%20%20%20%22hMaxRequestTimes%22%3A%20%22600-900%22%2C%0A%20%20%20%20%22hMaxReusableSecs%22%3A%20%221800-3000%22%2C%0A%20%20%20%20%22hKeepAlivePeriod%22%3A%200%0A%20%20%7D%0A%7D\u0026insecure=0\u0026host=mad.sub017.dpdns.org\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=mad.sub017.dpdns.org#%E8%8A%AC%E5%85%B0_123020026",
+    "name": "\u82AC\u5170_123020026",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.104.128.82",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:23:43.8951722+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:23:44.0731201+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
