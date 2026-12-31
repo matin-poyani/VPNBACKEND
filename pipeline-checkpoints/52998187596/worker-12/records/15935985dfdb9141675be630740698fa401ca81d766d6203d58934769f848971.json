@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "15935985dfdb9141675be630740698fa401ca81d766d6203d58934769f848971",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:30:26.7661634+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://600421cf-11d7-429f-a65b-c30397f1bc03@113.20.12.98:443?security=tls\u0026insecure=0\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026sni=ca.freeguard.org#4Jadi-043e7d67ea",
+    "name": "4Jadi-043e7d67ea",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "113.20.12.98",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:30:26.3935553+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:30:26.7662643+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
