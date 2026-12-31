@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "212cac5f86b1c814077327aaf2442f72f0451be87b6b6a84457376b6230938c8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:09:19.1006+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;fp=chrome\u0026amp;type=grpc\u0026amp;serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F\u0026amp;sni=rankbackoff.cleanfoodshop.org",
+    "name": "VLESS 179.254.166.8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "179.254.166.8",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:09:18.9992298+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:09:19.1006674+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
