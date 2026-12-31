@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3b72399fdddaa81fd1222926b87cacf0b9d44326e8e50d1c5a4531697b8001da",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:45:38.4308699+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://91c092f1-1561-445e-8f45-0811f8578e10@yas.usertak.com:443?type=tcp\u0026path=%2F\u0026host=fast.com\u0026allowInsecure=1#vless-67621",
+    "name": "vless-67621",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "yas.usertak.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:45:38.3285736+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:45:38.4309225+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
