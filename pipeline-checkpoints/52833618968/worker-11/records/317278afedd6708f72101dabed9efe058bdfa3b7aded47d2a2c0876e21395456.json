@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "317278afedd6708f72101dabed9efe058bdfa3b7aded47d2a2c0876e21395456",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:32:26.6923353+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@95.38.162.35:40442?security=tls\u0026sni=www.ignitelimit.com\u0026insecure=1\u0026allowInsecure=1\u0026type=ws\u0026host=www.ignitelimit.com\u0026path=%2Fassignment#trojan-79",
+    "name": "trojan-79",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.38.162.35",
+    "port": 40442,
+    "firstSeenAtUtc": "2026-12-31T05:32:26.5892904+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:32:26.692409+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
