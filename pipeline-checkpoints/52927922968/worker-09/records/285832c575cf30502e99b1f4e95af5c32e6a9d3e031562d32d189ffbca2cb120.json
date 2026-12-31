@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "285832c575cf30502e99b1f4e95af5c32e6a9d3e031562d32d189ffbca2cb120",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:35:42.5612586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://17729394-3976-4dbb-afc9-4939d4d4fabf@138.249.18.115:443?security=tls\u0026type=xhttp\u0026path=%2Fsync%2Fv2%2F\u0026packetEncoding=xudp\u0026alpn=h2%2Chttp%2F1.1\u0026sni=sea.eidoslab.cc\u0026fp=firefox\u0026mode=packet-up\u0026extra=%7B%22headers%22%3A%7B%22Accept%22%3A%22application%2Fjson%22%2C%22Accept-Language%22%3A%22ru-RU%2Cru%3Bq%3D0.9%2Cen-US%3Bq%3D0.8%2Cen%3Bq%3D0.7%22%2C%22Cache-Control%22%3A%22no-cache%22%2C%22Pragma%22%3A%22no-cache%22%7D%2C%22xPaddingBytes%22%3A%22300-1500%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22seqPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%220%22%2C%22maxConcurrency%22%3A%222%22%2C%22cMaxReuseTimes%22%3A%228%22%2C%22hKeepAlivePeriod%22%3A30%7D%7D#%E8%8A%AC%E5%85%B0_123120055",
+    "name": "\u82AC\u5170_123120055",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "138.249.18.115",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:35:42.0325973+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:35:42.5613681+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
