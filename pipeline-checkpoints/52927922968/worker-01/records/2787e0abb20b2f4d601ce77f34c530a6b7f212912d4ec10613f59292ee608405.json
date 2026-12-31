@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2787e0abb20b2f4d601ce77f34c530a6b7f212912d4ec10613f59292ee608405",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:46:03.8348139+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ee6774c0-9b19-4ff1-8b30-2da4b71977e2@duke.ns.cloudflare.com:443?encryption=none\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026alpn=h3\u0026fp=random\u0026allowInsecure=1\u0026type=ws\u0026host=edgc.aimercc.dpdns.org\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]#vless-22362",
+    "name": "vless-22362",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "duke.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:46:03.7327423+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:46:03.8349215+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
