@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0211c91c8447c8bd9f5b81c538e06bab0c5f708523312634fa2baff8ef041c59",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:22:17.7302782+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://22aea82d-1894-d89e-514d-c496c41b2c0d@rvg-production-ab3b7.up.railway.app:443?path=%2Fws%2F22aea82d-1894-d89e-514d-c496c41b2c0d\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1%2Ch3\u0026encryption=none\u0026insecure=0\u0026host=rvg-production-ab3b7.up.railway.app\u0026fp=ios\u0026type=ws\u0026allowInsecure=0\u0026sni=rvg-production-ab3b7.up.railway.app# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rvg-production-ab3b7.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:22:15.450865+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:22:17.7303386+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
