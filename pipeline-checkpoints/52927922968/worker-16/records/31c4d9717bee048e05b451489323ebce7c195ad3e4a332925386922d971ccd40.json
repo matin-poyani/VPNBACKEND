@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "31c4d9717bee048e05b451489323ebce7c195ad3e4a332925386922d971ccd40",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:17:38.7494847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1\u0026encryption=none\u0026fp=firefox\u0026path=%2Fmediansk\u0026security=tls\u0026sni=web.max.vapery.ru\u0026type=ws",
+    "name": "VLESS 217.16.29.65",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.16.29.65",
+    "port": 10443,
+    "firstSeenAtUtc": "2026-12-31T18:17:38.0682183+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:17:38.7495508+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
