@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1aa4387f1c2ea125e25920b7bcab56df7a7800ebb9a14d84f17f643401989c43",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:53:49.3659317+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://1@188.114.99.137:88?security=tls\u0026sni=fake_ip_for_sub_link#083-tcp-tls%20%E2%9C%82%EF%B8%8F%40GheychiAmoozesh",
+    "name": "083-tcp-tls \u2702\uFE0F@GheychiAmoozesh",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.137",
+    "port": 88,
+    "firstSeenAtUtc": "2026-12-31T03:53:34.3429748+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:53:49.3660062+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
