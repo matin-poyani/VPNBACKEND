@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3f2b6cd795ff3f18561eab05b420661c7064596f13d435add1b081387a85cd43",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:32:32.2145189+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://906a82b8-2344-4e16-b992-73b8f9b07166@in1.vip2.moonbase.life:31341?sni=www.microsoft.com\u0026allowInsecure=1\u0026type=tcp#%5B%F0%9F%87%AE%F0%9F%87%B3%20IN%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDEE\uD83C\uDDF3 IN] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "in1.vip2.moonbase.life",
+    "port": 31341,
+    "firstSeenAtUtc": "2026-12-31T06:32:32.1123204+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:32:32.2145933+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
