@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "31711ba1795c297b89204669a276e6caea22e5f8648ba4306b18fac49cac9e1e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:37:51.7303111+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://914b24f0-ad36-447a-8807-d6fdff103afb@172.67.223.49:443?security=tls\u0026sni=sudoshark.workers.dev\u0026alpn=http/1.1\u0026type=ws\u0026path=/ADvrAJEsvSViONF5?ed\u0026host=g-r3hlvytx-ct024y-0fdnr0myhnad4i.sudoshark.workers.dev\u0026packetEncoding=xudp\u0026encryption=none#[24352][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[24352][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.223.49",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:37:49.4459647+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:37:51.7303827+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
