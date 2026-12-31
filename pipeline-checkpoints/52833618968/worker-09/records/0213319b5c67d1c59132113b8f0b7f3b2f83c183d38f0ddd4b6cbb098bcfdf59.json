@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0213319b5c67d1c59132113b8f0b7f3b2f83c183d38f0ddd4b6cbb098bcfdf59",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:21:46.8553074+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?alpn=http%2F1.1\u0026fp=edge\u0026host=journal14.pocketfern.top\u0026path=%2Fapi%2Feditions%2Fj14-de\u0026security=tls\u0026sni=journal14.pocketfern.top\u0026type=ws#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "journal14.pocketfern.top",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:21:31.8245374+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:21:46.855384+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
