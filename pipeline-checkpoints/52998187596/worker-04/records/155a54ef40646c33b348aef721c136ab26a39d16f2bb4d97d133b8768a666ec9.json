@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "155a54ef40646c33b348aef721c136ab26a39d16f2bb4d97d133b8768a666ec9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:41:20.9997493+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3488f5ea-47f8-4d6c-b1af-289c010c57cd@de.gy-nt.shop:443?type=tcp\u0026security=reality\u0026sni=miro.com\u0026fp=randomized\u0026flow=xtls-rprx-vision\u0026pbk=B65r_UBsBFSlwq7XbrrWI0SuCxkB8KhQEYaGrB54mTc#US",
+    "name": "US",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de.gy-nt.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:41:18.7399762+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:41:20.9998297+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
