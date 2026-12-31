@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "121c67f8d1c215059b14d5c3d0e1872012b6846c98849a2043a1643d05cfd8f8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:10:36.5399641+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://58fbbc47-237d-4bc2-a8c3-6db623585a1b@104.18.120.34:8443?security=tls\u0026sni=superconducting.turboo-server.space\u0026type=ws\u0026path=%2F\u0026host=superconducting.turboo-server.space#freenet-vt%20",
+    "name": "freenet-vt ",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.120.34",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:10:34.3729139+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:10:36.5400245+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
