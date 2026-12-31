@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "10f4ec8f3e6c9f3bc95272ed2f515c3d3ba9c02164ec65d263eb361de24a27ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:14:10.6000704+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6f995056-7802-4a1d-bff7-61678e626c3f@20.119.0.50:443?security=tls\u0026sni=nnfgrr.azurewebsites.net\u0026type=ws\u0026path=%2F#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "20.119.0.50",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:14:07.5090767+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:14:10.6001404+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
