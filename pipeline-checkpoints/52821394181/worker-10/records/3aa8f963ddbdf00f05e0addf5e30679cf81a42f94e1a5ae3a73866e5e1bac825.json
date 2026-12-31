@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3aa8f963ddbdf00f05e0addf5e30679cf81a42f94e1a5ae3a73866e5e1bac825",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:42:47.393538+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://88b9da00-7a25-45ec-859b-14ad57a6bd2b@91.99.179.201:443?security=none\u0026encryption=none\u0026host=zula.ir\u0026headerType=http\u0026type=tcp#%40aurora_vpn",
+    "name": "@aurora_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.99.179.201",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:42:47.2918692+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:42:47.3935808+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
