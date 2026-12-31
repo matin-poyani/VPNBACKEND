@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "114f4da849e428c1ea0070d05a67b9f69fea5d0110f9269da2da09ed1da60a93",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:03:43.7710948+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06e5f9c4-c04d-48b9-8fd2-571811e2996d@abr185.onlyusers.org:3389?security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=mlkem768x25519plus.native.0rtt.Fon5z21v69c7yAKx95iWpOcHwjnHtU4KcfpdPon3YxQ\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0#[1633][IR][0][VLESS][None][shh_proxy][2026-07-26][2026-08-16 00:34]",
+    "name": "[1633][IR][0][VLESS][None][shh_proxy][2026-07-26][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "abr185.onlyusers.org",
+    "port": 3389,
+    "firstSeenAtUtc": "2026-12-31T22:03:28.7386528+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:03:43.7711649+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
