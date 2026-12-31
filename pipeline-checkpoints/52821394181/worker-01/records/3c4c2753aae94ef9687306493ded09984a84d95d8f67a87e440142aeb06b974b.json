@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c4c2753aae94ef9687306493ded09984a84d95d8f67a87e440142aeb06b974b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:48:11.683297+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://slch2024@104.18.2.150:443?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=ws\u0026host=ocost-dy.wmlefl.cc\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-4750",
+    "name": "trojan-4750",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.2.150",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:48:10.475268+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:48:11.6833834+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
