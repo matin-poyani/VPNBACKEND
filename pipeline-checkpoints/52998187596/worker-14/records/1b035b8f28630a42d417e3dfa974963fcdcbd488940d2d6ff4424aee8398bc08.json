@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1b035b8f28630a42d417e3dfa974963fcdcbd488940d2d6ff4424aee8398bc08",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:02:19.386011+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e818a20d-9bcd-4744-9061-ca51b9c8aeea@snowflake.com:443?encryption=none\u0026security=tls\u0026sni=wallweb-4ez.pages.dev\u0026type=ws\u0026path=%2F\u0026host=wallweb-4ez.pages.dev\u0026fp=edge#4Nika-8b80ad052b | 11ms",
+    "name": "4Nika-8b80ad052b | 11ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "snowflake.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:02:17.000199+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:02:19.3861011+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
