@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2eca9b9af9b030359c23b6700344e1fcd912f9ec96b3a4b91c3cd3b5fdc2610c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:10:01.7377571+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://649291ba-27db-423a-a34b-6ddade44973f@status.capitaloneok.com:443?type=grpc\u0026headerType=none\u0026security=tls\u0026encryption=none\u0026sni=status.capitaloneok.com\u0026fp=firefox\u0026alpn=h2\u0026serviceName=sync.v2.PushService\u0026insecure=0# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "status.capitaloneok.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:10:01.0549625+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:10:01.7378022+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
