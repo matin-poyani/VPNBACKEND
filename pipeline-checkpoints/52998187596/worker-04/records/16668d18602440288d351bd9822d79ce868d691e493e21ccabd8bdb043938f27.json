@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "16668d18602440288d351bd9822d79ce868d691e493e21ccabd8bdb043938f27",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:48:27.5825311+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://41c55d8d-44dd-4437-90ff-4c1eb869a67c@f1.springpaatogh8.store:8443?type=ws\u0026security=tls\u0026host=digikala.sorza.ir\u0026path=/XIXVPN?ed=2560\u0026sni=digikala.sorza.ir\u0026alpn=h2,http/1.1#vless-60588",
+    "name": "vless-60588",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "f1.springpaatogh8.store",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:48:27.4272342+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:48:27.5825959+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
