@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "17b749a052234a6b74cb288cf0df53978d8e8f0064738dd739854410305def7f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:40:09.6298994+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c590dc21-f70e-4fa7-bf35-ec6a0c0b5fec@141.11.187.196:8080?encryption=mlkem768x25519plus.native.0rtt.yEjx9ITtKjBwYnDYrqJhUf81eQ1UWyOKl9g4X9kPq04\u0026security=none\u0026type=tcp#AutoAiVPN2005904",
+    "name": "AutoAiVPN2005904",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.11.187.196",
+    "port": 8080,
+    "firstSeenAtUtc": "2026-12-31T22:40:09.1257771+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:40:09.6299704+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
