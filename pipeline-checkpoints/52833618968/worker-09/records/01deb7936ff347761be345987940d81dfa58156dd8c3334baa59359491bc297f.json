@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "01deb7936ff347761be345987940d81dfa58156dd8c3334baa59359491bc297f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:20:08.9957407+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none\u0026type=grpc\u0026security=tls\u0026mode=gun\u0026sni=pl2.omgcloud.ru\u0026fp=firefox#@vpnclashfa - 1603",
+    "name": "@vpnclashfa - 1603",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.31.171.20",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:20:06.7038149+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:20:08.9958052+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
