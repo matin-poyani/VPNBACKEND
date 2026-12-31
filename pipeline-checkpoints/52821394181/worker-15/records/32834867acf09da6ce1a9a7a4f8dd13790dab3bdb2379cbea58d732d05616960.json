@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "32834867acf09da6ce1a9a7a4f8dd13790dab3bdb2379cbea58d732d05616960",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:07:19.1628422+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@172.66.40.99:443?allowInsecure=1\u0026sni=www.trusteeforward.com\u0026alpn=http%2F1.1\u0026type=ws\u0026host=www.trusteeforward.com\u0026path=%2Fassignment#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.40.99",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:07:19.0605877+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:07:19.1629175+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
