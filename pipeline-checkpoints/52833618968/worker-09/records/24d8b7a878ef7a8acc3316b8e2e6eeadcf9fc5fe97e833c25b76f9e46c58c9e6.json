@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "24d8b7a878ef7a8acc3316b8e2e6eeadcf9fc5fe97e833c25b76f9e46c58c9e6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:42:17.445276+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@wqybut3g.edgecdn.pro:443?encryption=none\u0026security=tls\u0026sni=hotgrain.com\u0026fp=firefox\u0026type=xhttp\u0026host=hotgrain.com\u0026path=%2Fapi%2Fv1%2Fupload\u0026mode=auto\u0026extra=%7B%22extra%22%3Anull%2C%22host%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22path%22%3A%22%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22sessionIDLength%22%3A%220%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%7D%7D#c_1848",
+    "name": "c_1848",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "wqybut3g.edgecdn.pro",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:42:17.2742904+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:42:17.4453497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
