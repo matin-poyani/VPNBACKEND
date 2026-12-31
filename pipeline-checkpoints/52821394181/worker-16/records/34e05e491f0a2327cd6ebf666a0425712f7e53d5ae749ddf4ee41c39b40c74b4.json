@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "34e05e491f0a2327cd6ebf666a0425712f7e53d5ae749ddf4ee41c39b40c74b4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:08:02.3898096+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://181fd3e2-df14-43ba-8a9b-dfb75866fbc1@tun.shadowcx.top:8696?security=none\u0026type=grpc\u0026headerType=\u0026serviceName=200vless\u0026authority=\u0026mode=gun#vless-6222",
+    "name": "vless-6222",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tun.shadowcx.top",
+    "port": 8696,
+    "firstSeenAtUtc": "2026-12-31T00:08:02.2880719+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:08:02.3898894+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
