@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "20e01712d2e8621d2022201cf45be62dd4b9faa27fd10e62c05add159d1213ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:07:35.8751612+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?flow=xtls-rprx-vision\u0026security=tls\u0026sni=api-v2.adhara.gripe\u0026alpn=h2\u0026fp=firefox#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.231.104.218",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:07:20.8445882+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:07:35.8752198+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
