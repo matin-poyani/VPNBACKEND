@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "002359607d57b89d39f684983cdffad6c6af92d922473a1356a501226cb967ed",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:08:19.3801694+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://81c0cf40-d0a3-43f9-845b-785e2791fc3b@146.75.57.111:443?vcn=play.google.com\u0026pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026alpn=h2\u0026fp=chrome\u0026type=xhttp\u0026sni=play.google.com\u0026mode=auto\u0026path=/fast\u0026security=tls\u0026encryption=none\u0026extra={\u0022xPaddingBytes\u0022:\u0022100-1000\u0022}\u0026insecure=0\u0026host=frfrench-sgood-wopd-xn--fhq0la447aac5504dea701axr1g.global.ssl.fastly.net\u0026allowInsecure=0#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.75.57.111",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:08:18.8877024+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:08:19.380339+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
