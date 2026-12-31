@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2160656d0b998aec9222584a73b3e2f477b916f763fb1951409d5e873fbba5f4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:15:18.9304602+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e928d85d-f223-0bb8-a1d2-a56e9fbd50e0@89.208.230.145:443/?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=anti-vpn.ru\u0026alpn=h2%2Chttp%2F1.1\u0026fp=qq#343.%20VLESS%20%7C%20SNI%3A%20anti-vpn.ru%20%7C%20CIDR%3A%20VK%20%7C%20TG%3A%20%40wlrustg",
+    "name": "343. VLESS | SNI: anti-vpn.ru | CIDR: VK | TG: @wlrustg",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.208.230.145",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:15:03.9120208+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:15:18.9305382+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
