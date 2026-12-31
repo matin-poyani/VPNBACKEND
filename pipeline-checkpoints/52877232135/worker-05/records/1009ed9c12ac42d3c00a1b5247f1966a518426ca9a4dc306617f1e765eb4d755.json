@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1009ed9c12ac42d3c00a1b5247f1966a518426ca9a4dc306617f1e765eb4d755",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:11:44.3367416+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://194961c1-97cc-488e-bedb-1d59e81c7079@217.13.104.213:443?type=tcp\u0026security=reality\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026pbk=fhMqHujqxaRsM4oM5MOectW90_nHWj7AEftfbO3Ht0Q\u0026sni=sun6-22.userapi.com#0511",
+    "name": "0511",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.13.104.213",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:11:40.8289181+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:11:44.3368237+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
