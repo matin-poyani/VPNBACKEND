@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "029f6b75e38e286c02aba3f1e6742ae36bf7e8a542b31c2db47cd48ab9933da9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:27:15.530127+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@172.245.64.39:443?\u0026security=tls\u0026fp=random\u0026alpn=http/1.1\u0026sni=snippet.fgfw.de5.net\u0026type=ws\u0026headerType=none\u0026host=snippet.fgfw.de5.net\u0026path=%2Fdanfeng#vless-3427",
+    "name": "vless-3427",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.245.64.39",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:27:13.1281105+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:27:15.5302016+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
