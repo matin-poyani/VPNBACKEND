@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0ac07ce6d3800c8de8b53d4a166ddc899dfba14e0e5deb5bc8d3d00fbd501e83",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:42:05.0559675+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://08acc163-a81f-41e0-b3f9-09c35fe9e5e4@167.99.128.147:443?type=grpc\u0026encryption=none\u0026serviceName=\u0026authority=\u0026security=none#telegram",
+    "name": "telegram",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.99.128.147",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:42:04.954739+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:42:05.0560611+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
