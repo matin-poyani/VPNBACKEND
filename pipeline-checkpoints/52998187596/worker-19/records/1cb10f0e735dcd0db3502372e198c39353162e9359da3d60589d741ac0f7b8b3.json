@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1cb10f0e735dcd0db3502372e198c39353162e9359da3d60589d741ac0f7b8b3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:15:07.0534229+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://97fd035c-1158-47f4-bc36-3f90f4e907fd@139.162.116.131:443?allowInsecure=1\u0026sni=itunes.apple.com\u0026type=ws\u0026host=itunes.apple.com\u0026path=/wsflow=\u0026fp=chrome\u0026security=tls",
+    "name": "VLESS 139.162.116.131",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "139.162.116.131",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:15:06.9520034+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:15:07.053479+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
