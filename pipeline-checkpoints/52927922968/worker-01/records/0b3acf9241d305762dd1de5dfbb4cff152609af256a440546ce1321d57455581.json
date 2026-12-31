@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0b3acf9241d305762dd1de5dfbb4cff152609af256a440546ce1321d57455581",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:51:15.1492816+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://89573ddc-bc74-49d3-a1bf-96c293d07cea@cde.vipvirtualnet.eu:8443?alpn=h2%2Chttp%2F1.1%2Ch3\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026fp=chrome\u0026host=cde.vipvirtualnet.eu\u0026mode=auto\u0026path=%2Fwex-secure\u0026security=tls\u0026sni=del.vipvirtualnet.eu\u0026type=xhttp\u0026x_padding_bytes=100-1000#AutoAiVPN4087869",
+    "name": "AutoAiVPN4087869",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cde.vipvirtualnet.eu",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T14:51:14.6127823+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:51:15.1493638+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
