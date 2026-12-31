@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "22330dd0679022fbd6f722d5191a9a60a490acdd499e47f825758db45d7c1d93",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:38:32.5119552+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5dc83196-dc0b-4998-a811-6e678c2db4f0@5.59.204.247:443/?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=db-2.msk-video-pro.biz",
+    "name": "VLESS 5.59.204.247",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.59.204.247",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:38:31.8493168+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:38:32.5120257+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
