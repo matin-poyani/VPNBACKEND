@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0c89c8e9e236c23a3cccb6cbb9da69584bc4ad4e814eaca715fb0890214ff0eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:57:23.1173122+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bee424c1-b9ca-465e-b73e-cbd8ce7cc57e@arvancloud.ir:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=ai.faloweram.ir\u0026type=ws\u0026allowInsecure=0\u0026sni=ai.faloweram.ir#vless-1756",
+    "name": "vless-1756",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "arvancloud.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:57:18.1799325+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:57:23.117372+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
