@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3ae33f6a17e60dcdbd5339e38e7f2e7031c4409657cd7075b2af4825603ee121",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:42:14.0671925+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ba770083-8e08-453b-a54f-164bda7dd84f@kodama.proxy.rlwy.net:45988?encryption=none\u0026amp;host=\u0026amp;path=%2F\u0026amp;security=none\u0026amp;type=httpupgrade#[103306]",
+    "name": "[103306]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "kodama.proxy.rlwy.net",
+    "port": 45988,
+    "firstSeenAtUtc": "2026-12-31T00:42:13.9655485+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:42:14.0672595+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
