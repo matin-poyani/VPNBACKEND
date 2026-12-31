@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1c38b7d05c7dfb69a4ccbbfb91fbb33d17f21a3bc02d79e8dc956d04b98ba74d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:00:36.6288332+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9a3d22e6-c5fe-433f-a67f-f29ff55fbdd3@62.238.72.208:443?security=tls\u0026amp%3Bencryption=none\u0026amp%3Binsecure=0\u0026amp%3BheaderType=none\u0026amp%3Bfp=chrome\u0026amp%3Btype=tcp\u0026amp%3BallowInsecure=0\u0026amp%3Bflow=xtls-rprx-vision\u0026amp%3Bsni=static.10.218.109.65.clients.your-server.de#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:sub-4dea008b8e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "62.238.72.208",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:00:21.6071489+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:00:36.6289054+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
