@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "39c797664761bbabd1e66215e34fda36350940e85c5aa8728dc7a278d89f67d1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:42:02.103999+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f135709-60a1-4a9b-b31c-78d326d8752a@104.18.152.233:443?security=tls\u0026fp=chrome\u0026sni=www.middle.cc.cd\u0026type=tcp#TEL%3BFather_vpn%2343",
+    "name": "TEL;Father_vpn#43",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.152.233",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:42:01.9059433+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:42:02.1040566+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
