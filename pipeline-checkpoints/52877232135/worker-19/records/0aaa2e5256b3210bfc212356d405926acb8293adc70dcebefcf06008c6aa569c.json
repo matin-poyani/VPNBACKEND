@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0aaa2e5256b3210bfc212356d405926acb8293adc70dcebefcf06008c6aa569c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:24:56.7900896+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://956a0e9f-5354-4e01-a681-353b79b95dd0@cloud.nexun.ir:443?mode=auto\u0026path=/ceoHTTP\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra={\u0022headers\u0022:{\u0022User-Agent\u0022:\u0022Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Safari/605.1.15\u0022,\u0022Pragma\u0022:\u0022no-cache\u0022}}\u0026insecure=0\u0026host=arm.nexun.ir\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=arm.nexun.ir#vless-46379",
+    "name": "vless-46379",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloud.nexun.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T08:24:56.4908174+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:24:56.7901554+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
