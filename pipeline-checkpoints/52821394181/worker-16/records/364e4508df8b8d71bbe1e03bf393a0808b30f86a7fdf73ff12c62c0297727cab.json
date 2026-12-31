@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "364e4508df8b8d71bbe1e03bf393a0808b30f86a7fdf73ff12c62c0297727cab",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:14:08.4682132+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://c12fd04c-2099-4016-a97c-26c0ae2c7d0b:c12fd04c-2099-4016-a97c-26c0ae2c7d0b@38.6.227.43:54009?congestion_control=bbr\u0026udp_relay_mode=native\u0026sni=www.bing.com\u0026alpn=h3\u0026allow_insecure=1\u0026path=%2F#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20TUIC%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDE8\uD83C\uDDEB CF] TUIC | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "38.6.227.43",
+    "port": 54009,
+    "firstSeenAtUtc": "2026-12-31T00:13:53.4509223+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:14:08.4682918+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
