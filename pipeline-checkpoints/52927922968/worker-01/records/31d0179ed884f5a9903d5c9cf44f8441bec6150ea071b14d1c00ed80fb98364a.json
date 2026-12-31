@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "31d0179ed884f5a9903d5c9cf44f8441bec6150ea071b14d1c00ed80fb98364a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:38:09.5972412+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a4256f93-bffe-43e0-81ee-58139264e67f@edge2.amanservice.online:443?type=xhttp\u0026security=tls\u0026fp=firefox\u0026sni=edge2.amanservice.online\u0026path=/storage/bucket/v2/upload/\u0026host=edge2.amanservice.online\u0026mode=packet-up\u0026extra={\u0022mode\u0022:\u0022packet-up\u0022,\u0022path\u0022:\u0022/storage/bucket/v2/upload/\u0022,\u0022scMaxEachPostBytes\u0022:32768,\u0022scMinPostsIntervalMs\u0022:10,\u0022serverMaxHeaderBytes\u0022:3932160,\u0022sessionIDLength\u0022:\u002216-32\u0022,\u0022sessionIDTable\u0022:\u0022Base62\u0022,\u0022uplinkDataKey\u0022:\u00222354\u0022,\u0022uplinkDataPlacement\u0022:\u0022header\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022xPaddingHeader\u0022:\u0022X-Cache\u0022,\u0022xPaddingKey\u0022:\u0022_dc\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022}#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "edge2.amanservice.online",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:38:08.1667464+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:38:09.5973324+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
