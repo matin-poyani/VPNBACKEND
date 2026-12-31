@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0fc7254b6c0e68dedaaef6b78791a736c2fdfbf0f6113c603b830c2899d07deb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:08:03.8145681+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://f108e0e2-5f12-42b6-9e67-1b2f073ffb2b@172.67.219.196:443?sni=CCcvfgt6.852224.dpdns.org\u0026peer=CCcvfgt6.852224.dpdns.org\u0026security=tls#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40Trick_mobil",
+    "name": "\uD83C\uDF10 TCP-TLS | @Trick_mobil",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.219.196",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:08:02.6144866+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:08:03.8146448+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
