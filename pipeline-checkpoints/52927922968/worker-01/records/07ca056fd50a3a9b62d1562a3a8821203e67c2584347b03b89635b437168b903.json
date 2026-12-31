@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "07ca056fd50a3a9b62d1562a3a8821203e67c2584347b03b89635b437168b903",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:19:32.8080052+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6e34f2c5-6c71-4010-c292-10d05ef4a9a2@188.114.97.7:443?path=%2F%3Fed%3D2048\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;host=current.iraniancp.fun\u0026amp;type=ws\u0026amp;sni=current.iraniancp.fun",
+    "name": "VLESS 188.114.97.7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.7",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T14:19:32.7062084+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:19:32.8080861+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
