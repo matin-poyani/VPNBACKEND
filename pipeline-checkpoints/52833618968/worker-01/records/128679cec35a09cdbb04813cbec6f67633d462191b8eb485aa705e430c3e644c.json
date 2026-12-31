@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "128679cec35a09cdbb04813cbec6f67633d462191b8eb485aa705e430c3e644c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:11:41.3253586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f0f36f5-f091-45c5-88c9-4bcc545b922c@clyde.ns.cloudflare.com:2096?path=%2F45.76.183.217%3D49292\u0026security=tls\u0026encryption=none\u0026host=hetz.x-smm.com\u0026type=ws\u0026sni=hetz.x-smm.com#\u003E\u003E@outline_vpn",
+    "name": "\u003E\u003E@outline_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "clyde.ns.cloudflare.com",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T03:11:39.1235881+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:11:41.3254119+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
