@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1a96dae5821500893612d0c5cb4917970f758e3ed7c3a29f8680bd3c93ecdc91",
+    "protocol": "wireguard",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:08:05.5705949+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "wireguard://uPnOVvknUik9L6CCbwL0ilNxlgKLaLC9EC2FVcoGF28=@162.159.195.8:3581?wnoise=quic\u0026presharedkey=\u0026address=172.16.0.2/32\u0026reserved=115,35,212\u0026keepalive=5\u0026wpayloadsize=5-10\u0026publickey=bmXOC\u002BF1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\u0026wnoisedelay=1-2\u0026wnoisecount=15\u0026mtu=1280#Telegram:@config_proxy\u2618\uFE0F",
+    "name": "Telegram:@config_proxy\u2618\uFE0F",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.195.8",
+    "port": 3581,
+    "firstSeenAtUtc": "2026-12-31T23:08:05.4688983+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:08:05.5706808+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
