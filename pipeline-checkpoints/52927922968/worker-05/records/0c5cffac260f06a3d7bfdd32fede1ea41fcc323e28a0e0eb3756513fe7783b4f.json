@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0c5cffac260f06a3d7bfdd32fede1ea41fcc323e28a0e0eb3756513fe7783b4f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:50:35.9947931+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9825355a-0ede-4a70-a85d-fbede272ff38@150.241.73.113:4443?mode=auto\u0026path=%2Fapi%2Fv3%2Ftelemetry%2Fbatch\u0026security=reality\u0026encryption=none\u0026extra=%7B%22xmux%22%3A%20%7B%22cMaxReuseTimes%22%3A%20%223-8%22%2C%20%22maxConcurrency%22%3A%20%228-24%22%2C%20%22maxConnections%22%3A%200%2C%20%22hKeepAlivePeriod%22%3A%200%2C%20%22hMaxRequestTimes%22%3A%20%22800-1200%22%2C%20%22hMaxReusableSecs%22%3A%20%222400-4200%22%7D%2C%20%22noGRPCHeader%22%3A%20true%2C%20%22scMaxEachPostBytes%22%3A%201200000%2C%20%22scMinPostsIntervalMs%22%3A%20%2275-140%22%7D\u0026pbk=Zd11zGZ5igqmLXBmor-qB345adystLSwiFCXe1F_TUM\u0026fp=firefox\u0026spx=%2F\u0026type=xhttp\u0026sni=lake-124pw.lockhit.tech\u0026sid=5462ee05#4Kian-63798dea28",
+    "name": "4Kian-63798dea28",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "150.241.73.113",
+    "port": 4443,
+    "firstSeenAtUtc": "2026-12-31T14:50:35.385383+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:50:35.9948728+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
