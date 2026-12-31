@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "30d05a521b546e58e569fc8bdc730660c9f83af237731d3662e9f80a45022567",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:34:55.8438494+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b4025216-e996-7591-2608-e19e00000001@188.114.98.66:80?security=none\u0026type=ws\u0026path=/sync\u0026host=nahan-core.netizo09.workers.dev\u0026sni=nahan-core.netizo09.workers.dev\u0026encryption=none#4Kian-9591",
+    "name": "4Kian-9591",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.66",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T05:34:55.741998+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:34:55.8439216+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
