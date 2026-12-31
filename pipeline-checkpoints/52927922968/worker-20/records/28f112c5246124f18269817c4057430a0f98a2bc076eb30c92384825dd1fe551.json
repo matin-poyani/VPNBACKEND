@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "28f112c5246124f18269817c4057430a0f98a2bc076eb30c92384825dd1fe551",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:45:29.8079491+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://1234567890@64.188.97.250:8443?security=tls\u0026sni=kfm-bn0.pages.dev\u0026type=ws\u0026host=kfm-bn0.pages.dev\u0026path=%2F#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Trojan-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] Trojan-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "64.188.97.250",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T17:45:14.7775236+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:45:29.8080107+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
