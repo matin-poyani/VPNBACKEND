@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2c87547f6dcc8908c605bfa201513248392be5fe6773c89fd0b8afd55ba6ebea",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:12:50.9562293+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c3388667-987b-40eb-bd28-2540961cab07@141.101.123.72:8443?security=tls\u0026sni=server18.aibox.tv\u0026type=ws\u0026host=server18.aibox.tv\u0026path=%2FTG-AiLuMao%2F\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.101.123.72",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T05:12:48.7859549+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:12:50.9562842+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
