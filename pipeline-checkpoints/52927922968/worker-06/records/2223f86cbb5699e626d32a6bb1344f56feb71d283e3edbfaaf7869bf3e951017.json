@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2223f86cbb5699e626d32a6bb1344f56feb71d283e3edbfaaf7869bf3e951017",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:13:32.7733856+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?type=tcp\u0026security=tls\u0026fp=random\u0026allowInsecure=1#trojan-6128",
+    "name": "trojan-6128",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "official.tokyometropolis.kyiv.ua",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T17:13:32.6718211+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:13:32.7734471+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
