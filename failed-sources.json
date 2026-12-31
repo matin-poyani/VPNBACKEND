@@ -1,68 +1,86 @@
 {
   "version": 1,
-  "updatedAtUtc": "2026-12-30T16:21:37.6257568+00:00",
+  "updatedAtUtc": "2026-12-30T19:21:18.4863231+00:00",
   "failures": [
     {
-      "sourceId": "03EF9782431DB4E820977D02EEB60248EB18B7E47CDEBD8CCB9DD2DE7A337C1D",
+      "sourceId": "0403187C595735025F30627DFB353F0D9DC1906E9D91B74C37FA9A616B958C42",
       "failureType": "InvalidContent",
-      "attemptCount": 3,
-      "firstFailedAtUtc": "2026-12-29T20:06:15.41125+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:13.6422098+00:00",
-      "nextRetryAtUtc": "2026-12-30T16:51:53.9824951+00:00",
-      "errorCode": "NoSupportedConfigs"
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:41.1635163+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:41.1635163+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:17:11.9167154+00:00",
+      "errorCode": "InvalidEncoding"
     },
     {
       "sourceId": "0880D9B1C8C67DF71AC9CEC1C3B6915331C433B5DF6A2550AC034B7F39646A20",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.5144347+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.5144347+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:27:51.2624266+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:17.161127+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:24:20.6352812+00:00",
       "errorCode": "InvalidEncoding"
+    },
+    {
+      "sourceId": "0A93BD9D2F9104317E47F5319AA3B891873B9E11049054825F2E264548D82B5B",
+      "failureType": "Timeout",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:21:11.7263208+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:11.7263208+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:22:04.7001384+00:00",
+      "errorCode": "RequestTimeout"
     },
     {
       "sourceId": "1476B4EDC7099CB776675DEF25C860F0DC753F9B9C5D54544BFBDC015831ABC7",
       "failureType": "InvalidContent",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "firstFailedAtUtc": "2026-12-29T20:06:34.9166291+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:34.3235161+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:27:04.6816755+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:06.1077654+00:00",
+      "nextRetryAtUtc": "2026-12-31T05:18:16.8868569+00:00",
       "errorCode": "NoSupportedConfigs"
+    },
+    {
+      "sourceId": "173369E0F62E4E4BEDEAE9B1A107F6CC3C4ACB2EA277CDC4B0BEFE380F9159E0",
+      "failureType": "EmptyContent",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:25.9041684+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:25.9041684+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:28:31.3801889+00:00",
+      "errorCode": "EmptyContent"
     },
     {
       "sourceId": "178734999D5B1279931CEA80C56CB23EB105DE89127796671C0C31E7C779604E",
       "failureType": "Timeout",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:32.7628649+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:32.7628649+00:00",
-      "nextRetryAtUtc": "2026-12-30T16:22:38.9278726+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:05.4941616+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:23:11.5894932+00:00",
       "errorCode": "RequestTimeout"
     },
     {
       "sourceId": "201EC38C6C393502C2A6A9E212EAAF5079BAD3D478EC7D86308F91C82BC81C5F",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.5360957+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.5360957+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:29:21.9761476+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:17.0286744+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:29:50.4956961+00:00",
       "errorCode": "InvalidEncoding"
     },
     {
       "sourceId": "237B97B805753C65869F89BE5ED334447DB2DBAE5D27271137CCA5B12808581F",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.5688418+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.5688418+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:12:36.0953772+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:17.2187306+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:16:46.2432332+00:00",
       "errorCode": "NoSupportedConfigs"
     },
     {
       "sourceId": "24C171BBEE7206FEDCB66A5E3A097C9C3356AD79F1B282267A4F92F024007239",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.6326693+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.6326693+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:23:43.4214528+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:16.9857506+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:05:15.2834827+00:00",
       "errorCode": "InvalidEncoding"
     },
     {
@@ -77,92 +95,110 @@
     {
       "sourceId": "32B55FD9B6473026046257A618613A5FEDFAA23D537517D069788FBDB946D973",
       "failureType": "Network",
-      "attemptCount": 186,
+      "attemptCount": 187,
       "firstFailedAtUtc": "2026-12-04T17:13:44.0297568+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:20:41.6142492+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:08:14.7554789+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:05.0889622+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:16:15.0086364+00:00",
       "errorCode": "NetworkRequestFailed"
     },
     {
       "sourceId": "39002A08CB58558FC96C15A798316B68BD1B774DF4141EC99ED6733B52A9E28A",
       "failureType": "Network",
-      "attemptCount": 186,
+      "attemptCount": 187,
       "firstFailedAtUtc": "2026-12-04T17:13:44.0291086+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:20:41.587775+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:20:41.5884238+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:05.0197756+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:11:19.1889299+00:00",
       "errorCode": "NetworkRequestFailed"
     },
     {
       "sourceId": "391D63297CA72A246DCF896C1ADB762F1DF47BD36D7CAEF5A7D9BE1931358BC3",
       "failureType": "Network",
-      "attemptCount": 126,
+      "attemptCount": 127,
       "firstFailedAtUtc": "2026-12-16T09:21:12.0759504+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:20:51.8075759+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:20:51.8075906+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:17.8405647+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:20:17.8405804+00:00",
       "errorCode": "NetworkRequestFailed"
+    },
+    {
+      "sourceId": "3CCD3DF173AD498D53DA3F778345FE7A28AA9D0DBC380D89EEF51F7825521DBF",
+      "failureType": "InvalidContent",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:21:04.2348724+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:04.2348724+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:08:40.8400541+00:00",
+      "errorCode": "NoSupportedConfigs"
+    },
+    {
+      "sourceId": "3ECA4CC940A89D5F513C937324A05A3A3613880874706669D93471AB387570BF",
+      "failureType": "InvalidContent",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:21.0892031+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:21.0892031+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:06:33.7667073+00:00",
+      "errorCode": "NoSupportedConfigs"
     },
     {
       "sourceId": "58392A4FDB754A9A48D61BDBCB8059706D327FC96DAECE124F9DDB193E959786",
       "failureType": "Timeout",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:37.6223221+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:37.6223221+00:00",
-      "nextRetryAtUtc": "2026-12-30T16:22:32.8170054+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:14.5799121+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:23:09.994946+00:00",
       "errorCode": "RequestTimeout"
     },
     {
       "sourceId": "6D52B9AAA08B6533C8DAF189C072E5F69C466394244AB51F1FF362295FF7DDD8",
       "failureType": "HttpPermanent",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "firstFailedAtUtc": "2026-12-29T20:06:06.9400848+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:05.9002873+00:00",
-      "nextRetryAtUtc": "2026-12-30T18:08:56.0091177+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:14.1222899+00:00",
+      "nextRetryAtUtc": "2026-12-31T05:00:18.9928874+00:00",
       "errorCode": "Http404"
     },
     {
       "sourceId": "6F2DB4DC3598B7E1DB753837DE653DA0586F2347530CAF068099D85FA53D70B9",
       "failureType": "HttpPermanent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:07.7064303+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:07.7064303+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:28:42.533883+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:47.746437+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:52:16.6424552+00:00",
       "errorCode": "Http404"
     },
     {
-      "sourceId": "7155090E479C0BE4EA9DC466595622DA8122B507DDFE84F48495DE607F5F9AAF",
-      "failureType": "InvalidContent",
-      "attemptCount": 3,
-      "firstFailedAtUtc": "2026-12-29T20:06:15.4110582+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:13.623971+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:38:49.3731318+00:00",
-      "errorCode": "NoSupportedConfigs"
+      "sourceId": "6F4F0C8BC642843ED70AD1170F2FA0CD5E7C92F36FC1FDC25AE5674B4A1CA3C5",
+      "failureType": "Timeout",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:21:12.6580627+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:12.6580627+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:22:06.7823297+00:00",
+      "errorCode": "RequestTimeout"
+    },
+    {
+      "sourceId": "78A6549B966BB2A630B56611C098E9E3E0BAF65C8FECD9C70F61A8374E111937",
+      "failureType": "Timeout",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:56.2006996+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:56.2006996+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:22:09.4957353+00:00",
+      "errorCode": "RequestTimeout"
     },
     {
       "sourceId": "81CFA9BF061CD9498D1EF85FD4666E724A1E3C69B09C829ADC105A8228B324B0",
       "failureType": "EmptyContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:04.8714966+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:04.8714966+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:25:14.7305421+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:41.0484033+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:20:11.4549592+00:00",
       "errorCode": "EmptyContent"
     },
     {
       "sourceId": "8303084000EE73CDB279990E549FC169F768318CE84F2D99CAAB933726ECCF1F",
       "failureType": "HttpPermanent",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "firstFailedAtUtc": "2026-12-29T20:06:27.1885827+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:26.3049139+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:25:54.8019051+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:52.0596078+00:00",
+      "nextRetryAtUtc": "2026-12-31T02:07:17.3561306+00:00",
       "errorCode": "Http404"
-    },
-    {
-      "sourceId": "915CB78D5C0858910F60BD73146FAFB8D7287BAC48F48D9496458222B55088C6",
-      "failureType": "InvalidContent",
-      "attemptCount": 3,
-      "firstFailedAtUtc": "2026-12-29T20:06:15.4103009+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:13.593911+00:00",
-      "nextRetryAtUtc": "2026-12-30T18:27:36.2206855+00:00",
-      "errorCode": "NoSupportedConfigs"
     },
     {
       "sourceId": "920F527FDD65C2B9C01D01F904DD19680BFBCC311BA9AF5ABD0E6965BD387F58",
@@ -183,66 +219,93 @@
       "errorCode": "NoSupportedConfigs"
     },
     {
+      "sourceId": "AFFED155F56BA6DD7946D562CB596CD628097B7EC6B6794D95CA5C7827EC568A",
+      "failureType": "EmptyContent",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:25.9050143+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:25.9050143+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:14:37.5975487+00:00",
+      "errorCode": "EmptyContent"
+    },
+    {
       "sourceId": "B01096A2E02A0E3182EBEB69491206D31F931772725AC611CEF256B56AA933E0",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.5737067+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.5737067+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:27:32.480409+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:17.2549692+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:34:17.1718436+00:00",
       "errorCode": "NoSupportedConfigs"
     },
     {
       "sourceId": "C0E6A08D7B3D819E9FFC16B8F47F5F0486D52E16A9CD1B560773A124D54146BB",
       "failureType": "HttpPermanent",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "firstFailedAtUtc": "2026-12-29T20:06:36.6313596+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:35.9848924+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:46:30.1948701+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:09.0503231+00:00",
+      "nextRetryAtUtc": "2026-12-31T03:22:42.9900413+00:00",
       "errorCode": "Http404"
+    },
+    {
+      "sourceId": "C2B08FE3E47F62ABE89C12CB6A151FF62711FAEE329F622061779A81F46BB92A",
+      "failureType": "Timeout",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:21:14.4760781+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:14.4760781+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:22:26.5451314+00:00",
+      "errorCode": "RequestTimeout"
     },
     {
       "sourceId": "CC18E4DE563ACB2EF38057D7201541D79A3B38235E17E8D5959436131EC04643",
       "failureType": "Network",
-      "attemptCount": 186,
+      "attemptCount": 187,
       "firstFailedAtUtc": "2026-12-04T17:13:44.0136597+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:20:41.6399549+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:06:00.9434301+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:05.0198605+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:08:19.0673697+00:00",
       "errorCode": "NetworkRequestFailed"
     },
     {
       "sourceId": "CF918016868428B8819CCA59F617A50132070E71BAA54441103DE887D6E37BDD",
       "failureType": "Network",
-      "attemptCount": 186,
+      "attemptCount": 187,
       "firstFailedAtUtc": "2026-12-04T17:13:44.0338615+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:20:41.6344615+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:19:39.5261573+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:04.8908784+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:15:41.8655465+00:00",
       "errorCode": "NetworkRequestFailed"
     },
     {
-      "sourceId": "EC55B604C03BC80C8416B7324D2E89DFA267D7A062C555C3788EBC2C3CBECC50",
+      "sourceId": "DDFE3FA3458D43179396171A8839D4861A091D6D2A60235DE4B33E70D7F3090A",
       "failureType": "Timeout",
       "attemptCount": 1,
-      "firstFailedAtUtc": "2026-12-30T16:21:31.5665268+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:31.5665268+00:00",
-      "nextRetryAtUtc": "2026-12-30T16:22:40.5866367+00:00",
+      "firstFailedAtUtc": "2026-12-30T19:20:59.1720956+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:59.1720956+00:00",
+      "nextRetryAtUtc": "2026-12-30T19:21:58.96776+00:00",
       "errorCode": "RequestTimeout"
+    },
+    {
+      "sourceId": "F16BB1C2BA027975C728FDADFAD731857CBE4EDBFF909ECEE9227622FA022F53",
+      "failureType": "InvalidContent",
+      "attemptCount": 1,
+      "firstFailedAtUtc": "2026-12-30T19:20:30.9132566+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:30.9132566+00:00",
+      "nextRetryAtUtc": "2026-12-30T20:26:37.6624765+00:00",
+      "errorCode": "InvalidEncoding"
     },
     {
       "sourceId": "F5E1BF7855C42C7D3575A29B247D284E29AE6AB0F22EF4C86F44FF1FAE0AD55C",
       "failureType": "InvalidContent",
-      "attemptCount": 1,
+      "attemptCount": 2,
       "firstFailedAtUtc": "2026-12-30T16:21:25.5862361+00:00",
-      "lastFailedAtUtc": "2026-12-30T16:21:25.5862361+00:00",
-      "nextRetryAtUtc": "2026-12-30T17:18:03.1973507+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:21:17.0927133+00:00",
+      "nextRetryAtUtc": "2026-12-30T21:13:44.7651008+00:00",
       "errorCode": "NoSupportedConfigs"
     },
     {
       "sourceId": "F68960D8EF1C7799F8DCE0D94EF7D13B485416116172AE8B8F900D211310A594",
       "failureType": "HttpPermanent",
-      "attemptCount": 3,
+      "attemptCount": 4,
       "firstFailedAtUtc": "2026-12-29T20:06:11.0752277+00:00",
-      "lastFailedAtUtc": "2026-12-30T13:44:09.7679656+00:00",
-      "nextRetryAtUtc": "2026-12-30T18:12:22.5590601+00:00",
+      "lastFailedAtUtc": "2026-12-30T19:20:19.888758+00:00",
+      "nextRetryAtUtc": "2026-12-31T02:13:31.740497+00:00",
       "errorCode": "Http404"
     }
   ]
