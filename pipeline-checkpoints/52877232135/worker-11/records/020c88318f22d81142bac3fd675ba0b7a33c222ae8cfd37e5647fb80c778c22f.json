@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "020c88318f22d81142bac3fd675ba0b7a33c222ae8cfd37e5647fb80c778c22f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T07:17:38.2337008+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?path=%2Fray\u0026security=tls\u0026sni=20.94.203.228.nip.io\u0026type=ws#%5BOpenRay%5D%20%F0%9F%8C%90XX-2110",
+    "name": "[OpenRay] \uD83C\uDF10XX-2110",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "20.94.203.228.nip.io",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T07:17:23.2093914+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T07:17:38.2337769+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
