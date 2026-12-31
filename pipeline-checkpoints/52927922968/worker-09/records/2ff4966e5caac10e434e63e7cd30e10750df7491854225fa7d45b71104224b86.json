@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2ff4966e5caac10e434e63e7cd30e10750df7491854225fa7d45b71104224b86",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:10:15.1164984+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fdc48be3-a615-41ac-8bd1-ed844c931048@104.18.33.45:443?path=/fp=chrome\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00220\u0022,\u0022104\u0022]}}]}\u0026insecure=0\u0026host=edgetunnel-4uw.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=edgetunnel-4uw.pages.dev#104.18.33.45%20-%20By%20q31r",
+    "name": "104.18.33.45 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.33.45",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:10:12.8359416+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:10:15.1165803+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
