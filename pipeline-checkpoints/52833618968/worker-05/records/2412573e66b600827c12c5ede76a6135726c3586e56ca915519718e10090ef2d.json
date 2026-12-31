@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "2412573e66b600827c12c5ede76a6135726c3586e56ca915519718e10090ef2d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:43:01.2903388+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://77e69c70-31b4-44ea-af46-4664df9a614c@45.130.125.218:8443?mode=auto\u0026path=%2FDrPing_channel\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026insecure=0\u0026host=app5.dr-ping.com\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=app5.dr-ping.com#\u003E\u003E@freeland8",
+    "name": "\u003E\u003E@freeland8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.218",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T04:43:01.1243789+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:43:01.2904013+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
