@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3a989a06abe4013f802f301b77e3bd6dc463276a5f98cc3f772b421c8ebb8360",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:47:17.6096212+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://turboo-server@cdn.turbooserver.com:80/?type=ws\u0026encryption=none\u0026flow=\u0026host=jone-turboo-server.com\u0026path=%2Fed%3D2056#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn.turbooserver.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T00:47:17.5077145+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:47:17.609684+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
