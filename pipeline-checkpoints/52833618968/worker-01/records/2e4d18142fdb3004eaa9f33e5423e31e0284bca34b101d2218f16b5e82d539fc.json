@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2e4d18142fdb3004eaa9f33e5423e31e0284bca34b101d2218f16b5e82d539fc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:21:39.2655526+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9@us.puflino.com:443?encryption=none\u0026type=tcp\u0026security=tls\u0026sni=us.ruclanoutpost.net\u0026fp=firefox\u0026alpn=h2%2Chttp/1.1#4Kian-d67c072ef2",
+    "name": "4Kian-d67c072ef2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us.puflino.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:21:39.073461+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:21:39.265605+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
