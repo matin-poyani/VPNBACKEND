@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1340eff6f2fc13c47301b0375ae1bbca35481f39780a1a350fb4e71e6dbb81d6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:12:24.4623019+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eab915bc-d2df-73d1-47d0-6eb240497055@h2.garletshopino.com:2096?mode=auto\u0026path=/clud?ed=2048\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026extra={",
+    "name": "VLESS h2.garletshopino.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "h2.garletshopino.com",
+    "port": 2096,
+    "firstSeenAtUtc": "2026-12-31T03:12:22.0868323+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:12:24.4623758+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
