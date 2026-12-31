@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3a2450ff73c7a586f803a165d7d5ef0745bc891a3d2521b9f851ca1bdcefe2d9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:06:25.732035+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3fedbd26-b4da-440e-9f7c-004d2463caec@172.67.204.84:443?security=tls\u0026sni=DisVpn.us.kg\u0026type=ws\u0026host=DisVpn.us.kg\u0026path=/---------DisVpn---------DisVpn---------DisVpn\u0026fp=chrome\u0026alpn=h2,http/1.1#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.204.84",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T06:06:23.5558347+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:06:25.7320924+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
