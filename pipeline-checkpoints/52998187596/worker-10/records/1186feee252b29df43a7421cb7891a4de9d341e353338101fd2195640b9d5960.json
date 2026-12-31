@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1186feee252b29df43a7421cb7891a4de9d341e353338101fd2195640b9d5960",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:07:29.5357573+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://36cd82d2-50b1-400d-b520-2acc9a8a6b40@de.northvale.cloud:443?sni=de.northvale.cloud\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:morpheus-hysteria2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de.northvale.cloud",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:07:29.1839496+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:07:29.5358375+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
