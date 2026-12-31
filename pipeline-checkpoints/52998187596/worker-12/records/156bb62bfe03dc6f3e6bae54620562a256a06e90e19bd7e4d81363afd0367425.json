@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "156bb62bfe03dc6f3e6bae54620562a256a06e90e19bd7e4d81363afd0367425",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:28:53.9200372+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d2698cf9-c47e-455c-8384-12e642cbba15@89.116.180.179:443?security=tls\u0026sni=p6us4.pqjc.buzz\u0026type=ws\u0026path=/pq/us4\u0026host=p6us4.pqjc.buzz#4Sarina-4890",
+    "name": "4Sarina-4890",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.116.180.179",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:28:52.7081939+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:28:53.9201027+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
