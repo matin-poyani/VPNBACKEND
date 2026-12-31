@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "169bb374e7122dad7febf7fd5add59776ad2371b41a9e0f793b07a69b97d730e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:38:13.5368032+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0d12578e-50da-41b9-a913-6c1d8c0dd713@nodec.azurka.org:443?type=grpc\u0026encryption=none\u0026flow=\u0026serviceName=api\u0026security=tls\u0026sni=nodec.azurka.org\u0026alpn=h2%252Chttp%252F1.1\u0026allowInsecure=1\u0026fp=chrome\u0026path=%2F#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-grpc%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDDEC\uD83C\uDDE7 GB] VLESS-grpc | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nodec.azurka.org",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:38:13.4353853+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:38:13.5368817+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
