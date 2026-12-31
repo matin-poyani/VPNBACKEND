@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3d4cd327afc313ba4a4e110ae982317d874b6ed0dae8f3fde3ef75bd4f2cee07",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T06:23:11.7349357+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://TELEGRAM-ServerNett@[2a01:4f8:1c1b:247d::1]:50651?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#TELEGRAM-ServerNett-TELEGRAM-ServerNett1",
+    "name": "TELEGRAM-ServerNett-TELEGRAM-ServerNett1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a01:4f8:1c1b:247d::1]",
+    "port": 50651,
+    "firstSeenAtUtc": "2026-12-31T06:23:11.6337887+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T06:23:11.735186+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
