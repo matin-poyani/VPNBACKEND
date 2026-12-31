@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "087351da2c16f0afdb56299fa14b61b29afa530b79fa8d0ddfdbadb2a4a12841",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:14:36.042905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f81fac6d-88e7-45e3-b19e-084527859fba@104.18.32.47:2053?path=%2Fapi%2Fv1%2Fevents\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=apex.marfanet.com\u0026fp=firefox\u0026type=ws\u0026allowInsecure=0\u0026sni=apex.marfanet.com#vless-26538",
+    "name": "vless-26538",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.32.47",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T14:14:33.8549422+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:14:36.0430013+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
