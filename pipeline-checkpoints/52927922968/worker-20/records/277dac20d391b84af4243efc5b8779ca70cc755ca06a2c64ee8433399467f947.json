@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "277dac20d391b84af4243efc5b8779ca70cc755ca06a2c64ee8433399467f947",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:38:03.7679559+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://UnboundWave@panel-production-c77774d6.up.railway.app:443?encryption=none\u0026security=tls\u0026sni=panel-production-c77774d6.up.railway.app\u0026fp=chrome\u0026alpn=h2\u0026type=ws\u0026host=panel-production-c77774d6.up.railway.app\u0026path=/api#AutoAiVPN3565473",
+    "name": "AutoAiVPN3565473",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "panel-production-c77774d6.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:38:01.4445165+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:38:03.7680202+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
