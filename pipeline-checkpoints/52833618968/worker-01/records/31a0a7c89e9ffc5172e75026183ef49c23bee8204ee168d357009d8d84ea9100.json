@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "31a0a7c89e9ffc5172e75026183ef49c23bee8204ee168d357009d8d84ea9100",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:35:52.7558257+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f2f92ed-3ed2-4ef3-88e4-c12c5be53b1a@files.toriva.click:443?security=tls\u0026alpn=http/1.1\u0026encryption=mlkem768x25519plus.native.0rtt.xiVmE3k1gSJhST4Uf6szW_l5NSQA32CYkZZH-9r0fDY\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026sni=files.toriva.click#[26416][DE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "name": "[26416][DE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "files.toriva.click",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:35:48.5154635+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:35:52.7558833+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
