@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "163d11c76db5a381e42da498dfbf7d92bf2b9af5e8ea41ed87c326c9d86376e4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:40:40.656854+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://91b82c24-d687-4048-89e9-cc8aa198a5bc@ip.linux-panel.com:1517?security=\u0026encryption=none\u0026host=testspeed-foreign.tci.ir\u0026headerType=http\u0026type=tcp#vless-37438",
+    "name": "vless-37438",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip.linux-panel.com",
+    "port": 1517,
+    "firstSeenAtUtc": "2026-12-31T22:40:40.5554705+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:40:40.6569193+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
