@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0873dec28177cdff1614c6f2aeabb6d2de6221816b9ad42a6641eb2ddb2b5ed0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T21:04:19.4904419+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2affb174-dfc7-4d3f-9804-43a8fd5a62c8@portal.fireping.ir:443?type=tcp\u0026sni=yahoo.com\u0026fp=chrome\u0026pbk=xhUiZLkRCdO3b06Sfl4CMAkzwufpHbZcTYhLAA036R8\u0026flow=xtls-rprx-vision\u0026allowInsecure=1#vless-59143",
+    "name": "vless-59143",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "portal.fireping.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T21:04:19.3891236+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T21:04:19.4905314+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
