@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3c95c09a7aa73780ddb500e86afe5e572447100ca3403b184049df86c2dc26fe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:49:47.5376683+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6efaf5c1-e08a-4d07-9ebf-462f238b5e91@new.sordo.store:443?path=%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=new.sordo.store\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=new.sordo.store#vless-2331",
+    "name": "vless-2331",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "new.sordo.store",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:49:32.5169558+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:49:47.5377573+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
