@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2580db4a48d6d211d064d92c547a5ffc36b7240dd9434a52e3fd88e338af3012",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:41:37.5739182+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.17.145.145:2053?encryption=none\u0026security=tls\u0026sni=smallyak.com\u0026fp=chrome\u0026alpn=http%2F1.1\u0026type=ws\u0026host=smallyak.com\u0026path=%2Fapi%2Fv2%2Fevents",
+    "name": "VLESS 104.17.145.145",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.145.145",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T04:41:22.5413886+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:41:37.5739824+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
