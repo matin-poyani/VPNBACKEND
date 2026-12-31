@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "243cac2c167e5bbcdcb42818c915e6837fc99e07bd0f2db5d279fff20e98e137",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:39:46.1546965+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c53647f3153f784b3c695ffbe5fb43c0@203.198.123.249:443?sni=www.baidu.com#%5B%F0%9F%87%AD%F0%9F%87%B0%20HK%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDED\uD83C\uDDF0 HK] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "203.198.123.249",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T04:39:31.131712+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:39:46.1547677+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
