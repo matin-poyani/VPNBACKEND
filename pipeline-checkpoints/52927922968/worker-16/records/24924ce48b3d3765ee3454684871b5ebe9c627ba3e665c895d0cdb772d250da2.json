@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "24924ce48b3d3765ee3454684871b5ebe9c627ba3e665c895d0cdb772d250da2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T17:17:54.6548874+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1235b6fb-7f15-4361-8da3-d1a079bdf484@104.31.16.136:443?path=/%3Fed%3D2560\u0026security=tls\u0026encryption=none\u0026alpn=http/1.1\u0026host=NGINX-H.pages.DEV\u0026fp=randomized\u0026type=ws\u0026sni=NGINX-H.pages.DEV#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.31.16.136",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T17:17:54.4807966+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T17:17:54.6549574+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
