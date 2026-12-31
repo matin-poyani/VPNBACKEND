@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "136c14a81e2a35d93493267ed7878996878951be94f2058b5cd1fbd984f41813",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:11:47.6990773+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://95f85937-7b95-45c4-8d69-95da6a978569@80.47.13.182:443?mode=gun\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=grpc\u0026serviceName=stats.v2.StreamService\u0026allowInsecure=0\u0026sni=dl.megadrishto.com#AutoAiVPN2760602",
+    "name": "AutoAiVPN2760602",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "80.47.13.182",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:11:45.4388862+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:11:47.6991451+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
