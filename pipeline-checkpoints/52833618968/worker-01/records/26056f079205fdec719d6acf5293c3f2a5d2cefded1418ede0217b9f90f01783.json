@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "26056f079205fdec719d6acf5293c3f2a5d2cefded1418ede0217b9f90f01783",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:46:35.5254809+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eade04ea-d9d0-4027-bd17-b9387281cc4f@de-lb.vkproxy.com:50043/?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026sni=sun9-45.userapi.com\u0026fp=chrome\u0026security=reality\u0026pbk=DG904eM7xGecwV_nhjX73c-7g_fGEv8BgjbeAmTE8Bs\u0026sid=505c94b8c65afb0a#vless-72685",
+    "name": "vless-72685",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de-lb.vkproxy.com",
+    "port": 50043,
+    "firstSeenAtUtc": "2026-12-31T04:46:33.1547562+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:46:35.5255386+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
