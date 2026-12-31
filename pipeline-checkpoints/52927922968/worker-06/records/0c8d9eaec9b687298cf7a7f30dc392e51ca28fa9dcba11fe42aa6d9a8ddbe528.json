@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0c8d9eaec9b687298cf7a7f30dc392e51ca28fa9dcba11fe42aa6d9a8ddbe528",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T14:53:19.5853532+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://vpn@45.82.14.144:2025?type=ws\u0026security=tls\u0026path=%2F\u0026host=dns.google.com\u0026allowInsecure=1#trojan-11058",
+    "name": "trojan-11058",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.82.14.144",
+    "port": 2025,
+    "firstSeenAtUtc": "2026-12-31T14:53:19.4832304+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T14:53:19.5854336+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
