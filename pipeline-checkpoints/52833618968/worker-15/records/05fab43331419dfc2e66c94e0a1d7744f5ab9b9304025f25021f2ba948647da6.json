@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "05fab43331419dfc2e66c94e0a1d7744f5ab9b9304025f25021f2ba948647da6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:52:18.4993438+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9983627b-bb13-483d-b789-05024496a239@[2606:4700:4408::ac40:9bd1]:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=tjc.ensf.top\u0026path=%2Fapi%2Fv1%2Ftjc_payment_intent\u0026sni=tjc.ensf.top\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%2C%20%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%2243%22%5D%2C%20%22delays%22%3A%20%5B%2230%22%5D%2C%20%22maxSplit%22%3A%20%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026ech=AEX%2BDQBB0wAgACD6%2BKo1P1SK69GJB61vqL2Nqdnn7hjspLCsXTRMbIcrGAAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D#IPv6%20oob%20CN%20%F0%9F%87%A8%F0%9F%87%B3%20%7C%20%40Raydikalx%20%7C%209530E9%20%7C%203060be",
+    "name": "IPv6 oob CN \uD83C\uDDE8\uD83C\uDDF3 | @Raydikalx | 9530E9 | 3060be",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:52:16.3791156+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:52:18.4996262+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
