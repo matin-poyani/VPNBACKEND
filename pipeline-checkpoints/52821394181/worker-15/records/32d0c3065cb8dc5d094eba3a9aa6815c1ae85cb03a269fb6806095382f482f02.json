@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "32d0c3065cb8dc5d094eba3a9aa6815c1ae85cb03a269fb6806095382f482f02",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:08:42.1208376+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5bc94c61-4786-4b1c-9ab3-6481f3c5b08a@info.ramansaed.ir:443?type=tcp\u0026encryption=none\u0026security=none\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-f8cf64fbe7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "info.ramansaed.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:08:42.0185474+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:08:42.1209162+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
