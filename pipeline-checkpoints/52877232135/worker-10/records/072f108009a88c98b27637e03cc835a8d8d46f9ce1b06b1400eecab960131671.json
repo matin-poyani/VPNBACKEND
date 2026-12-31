@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "072f108009a88c98b27637e03cc835a8d8d46f9ce1b06b1400eecab960131671",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T08:03:37.5265984+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://873a2c71-8f3f-4d66-a450-31b46ac8074e@silenceux.ir:2087?type=tcp\u0026encryption=none\u0026path=%2F\u0026host=fast.com\u0026headerType=http\u0026security=none#silenceux.ir:2087",
+    "name": "silenceux.ir:2087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "silenceux.ir",
+    "port": 2087,
+    "firstSeenAtUtc": "2026-12-31T08:03:37.4252322+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T08:03:37.5266679+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
