@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1638ffe20560d11e74323f726d730033c407c771345252476b080ff2a6cb8236",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:28:11.5508313+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10c3b62f-59da-55cb-b24f-2072ecb4348c@69.46.46.104:443?path=/ws/Default\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026host=net-5307e1-dff579-production.up.railway.app\u0026fp=chrome\u0026type=ws\u0026sni=net-5307e1-dff579-production.up.railway.app#AutoAiVPN954843",
+    "name": "AutoAiVPN954843",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.46.46.104",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:28:08.4459736+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:28:11.5509008+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
