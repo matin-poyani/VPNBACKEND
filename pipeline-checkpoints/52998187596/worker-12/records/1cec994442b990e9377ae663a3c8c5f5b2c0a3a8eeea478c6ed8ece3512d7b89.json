@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1cec994442b990e9377ae663a3c8c5f5b2c0a3a8eeea478c6ed8ece3512d7b89",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:17:37.1555534+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@lewis.ns.cloudflare.com:443/?type=tcp\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-3862",
+    "name": "trojan-3862",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lewis.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:17:35.9489639+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:17:37.1556342+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
