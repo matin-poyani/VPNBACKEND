@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "11c9742fb6316b66496ab9926433a949ec7c8930ad5a167843721ea7b96e62c5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:02:35.0480864+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F\u0026security=tls\u0026insecure=0\u0026host=api.85s.me\u0026type=ws\u0026allowInsecure=0\u0026sni=api.85s.me#@Alirewa-S1-14",
+    "name": "@Alirewa-S1-14",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.31.252.100",
+    "port": 8443,
+    "firstSeenAtUtc": "2026-12-31T22:02:20.0322534+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:02:35.0481632+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
