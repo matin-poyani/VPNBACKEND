@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52927922968",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "302747995541f78090f396353bc4f71e2807101752124bc9c6376fd0886a0da8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T18:16:55.2313557+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6b8011a-c725-435a-9fec-bf6d3530392c@183.214.166.149:443?security=tls\u0026sni=vlee.amclubs.nyc.mn\u0026type=ws\u0026host=vlee.amclubs.nyc.mn\u0026path=%2F%3Fed%3D2560\u0026fp=randomized#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "183.214.166.149",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T18:16:54.6500992+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T18:16:55.2314429+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
