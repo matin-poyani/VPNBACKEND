@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "11819bf4e355c27880189c2019a40b34ad73ce4d4cb77ded3b82c12c36abfe0a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:05:44.1291865+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@172.66.44.53:2053/?type=ws\u0026host=gozargah-eim.pages.dev\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-3986",
+    "name": "trojan-3986",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.44.53",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T03:05:42.9642373+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:05:44.129255+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
