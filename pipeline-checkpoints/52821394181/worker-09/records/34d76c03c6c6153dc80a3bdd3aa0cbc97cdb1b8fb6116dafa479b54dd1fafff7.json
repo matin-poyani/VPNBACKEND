@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "34d76c03c6c6153dc80a3bdd3aa0cbc97cdb1b8fb6116dafa479b54dd1fafff7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:22:58.9501397+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cbf73250-e228-4fc8-95a1-3804176354be@ip2.gptban.com:80?mode=auto\u0026path=%2Fdl%3Fed%3D2560\u0026security=\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%20%221000000%22%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D\u0026host=Osipanel.global.ssl.fastly.net\u0026type=xhttp#vless-55618",
+    "name": "vless-55618",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip2.gptban.com",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T00:22:58.8485633+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:22:58.9502056+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
