@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0227a9f5aac33e17bced836c6110a91322dc00747846f84117359799aa0f276f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:19:40.6722217+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b052df40-d51c-456c-9bd6-57af01a87e4e@172.64.151.120:443?encryption=none\u0026type=ws\u0026host=nl1.cloudbench.app\u0026path=/cdn\u0026security=tls\u0026fp=chrome\u0026sni=nl1.cloudbench.app\u0026alpn=http/1.1#\u003E\u003E@v2nodes",
+    "name": "\u003E\u003E@v2nodes",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.151.120",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:19:38.2583522+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:19:40.6723094+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
