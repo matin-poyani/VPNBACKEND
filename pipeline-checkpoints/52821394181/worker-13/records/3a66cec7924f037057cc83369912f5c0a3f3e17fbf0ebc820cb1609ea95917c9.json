@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3a66cec7924f037057cc83369912f5c0a3f3e17fbf0ebc820cb1609ea95917c9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:44:22.0178369+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?allowInsecure=1\u0026sni=msl-fl-100.marshonet.store\u0026alpn=h2\u0026type=grpc\u0026serviceName=trgrpc#@V2ray_Collector | 453ms",
+    "name": "@V2ray_Collector | 453ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "msl-fl-100.marshonet.store",
+    "port": 8228,
+    "firstSeenAtUtc": "2026-12-31T00:44:21.9148644+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:44:22.0179016+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
