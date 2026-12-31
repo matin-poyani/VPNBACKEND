@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "332cab250993dc66a8b3f72f10076387a5167499cb59c65417591fca376b6d10",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:40:12.7643835+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@upset.nexulio.ir:443?security=tls\u0026sni=upset.nexulio.ir\u0026type=tcp#vless-upset.nexulio.ir",
+    "name": "vless-upset.nexulio.ir",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "upset.nexulio.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:40:12.0075204+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:40:12.7644398+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
