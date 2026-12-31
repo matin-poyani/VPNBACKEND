@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "106d7989ba6d8c5234c1ee29e46aefefc9d4135e47ce934748ee86387c1e70f5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:09:38.7660404+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dee19828-98dd-401d-e8d9-040883c3be15@pxqhkkokwtgf.eu-central-1.clawcloudrun.com:43144?security=tls\u0026encryption=none\u0026insecure=1\u0026headerType=none\u0026type=tcp\u0026allowInsecure=1\u0026flow=xtls-rprx-vision\u0026sni=devblogs.microsoft.com#vless-40913",
+    "name": "vless-40913",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pxqhkkokwtgf.eu-central-1.clawcloudrun.com",
+    "port": 43144,
+    "firstSeenAtUtc": "2026-12-31T09:09:38.6648828+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:09:38.766103+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
