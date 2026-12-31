@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "03523f7e25c9887d68e23eec399c698f321ab0e59ddff418016cb96d92d8acf8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T01:28:51.5453336+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c72b6a8f-2732-45cb-90bf-0f53dc52fe0f@77.72.85.37:443?type=xhttp\u0026security=tls\u0026fp=firefox\u0026sni=eew-2.avito.business\u0026path=/api/v2/upload/8a3f1c5be24d2854\u0026mode=stream-one\u0026extra={\u0022xmux\u0022:{\u0022maxConnections\u0022:\u00222\u0022,\u0022hKeepAlivePeriod\u0022:45,\u0022hMaxRequestTimes\u0022:\u00221200-1800\u0022,\u0022hMaxReusableSecs\u0022:\u00223600-6000\u0022},\u0022noGRPCHeader\u0022:false}",
+    "name": "VLESS 77.72.85.37",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "77.72.85.37",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T01:28:50.3790399+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T01:28:51.5454201+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
