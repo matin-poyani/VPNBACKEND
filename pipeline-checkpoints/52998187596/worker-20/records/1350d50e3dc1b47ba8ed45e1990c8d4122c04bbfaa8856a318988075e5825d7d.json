@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1350d50e3dc1b47ba8ed45e1990c8d4122c04bbfaa8856a318988075e5825d7d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:09:09.98492+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://cefffd1d-cc58-4560-b4d1-44f1af528f30@151.101.3.10:80/?type=ws\u0026host=uni.fi\u0026path=%2F%3Fed%3D2048\u0026security=tls\u0026sni=uni.fi",
+    "name": "TROJAN 151.101.3.10",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.3.10",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T22:09:09.8305512+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:09:09.984981+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
