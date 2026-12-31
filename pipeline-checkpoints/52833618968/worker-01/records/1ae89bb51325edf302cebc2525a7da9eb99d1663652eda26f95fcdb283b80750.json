@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1ae89bb51325edf302cebc2525a7da9eb99d1663652eda26f95fcdb283b80750",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:55:04.5251344+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ce0785c7-7340-4f30-9855-1fcf04ba1900@87.120.106.235:443?security=reality\u0026pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4\u0026fp=chrome\u0026sni=www.samsung.com\u0026flow=xtls-rprx-vision\u0026type=tcp#All%2318",
+    "name": "All#18",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.120.106.235",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T03:55:01.1676051+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:55:04.5251875+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
