@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "17b388a60ddcb0a1e23e43b252bfbd471c230e351e06b2d6d407c9080630512f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:39:59.406942+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3052430f-0ebc-489b-aa29-4846e33afed9@www.germany.amazon.xtondi.com:35689?security=none\u0026encryption=none\u0026host=amp-api-edge.apps.apple.com\u0026headerType=http\u0026type=tcp#vless-50193",
+    "name": "vless-50193",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.germany.amazon.xtondi.com",
+    "port": 35689,
+    "firstSeenAtUtc": "2026-12-31T22:39:59.3055566+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:39:59.4070096+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
