@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2ac7dcd016dfaf13ad608b8b83e911202178402f0ce9126ceddce00fff2076a4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T05:08:51.7380153+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@162.248.166.71:443?security=tls\u0026sni=51.baklajann.ru\u0026fp=chrome\u0026type=xhttp\u0026host=51.baklajann.ru\u0026mode=auto\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D\u0026packetEncoding=xudp\u0026encryption=none#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20VLESS-xhttp%20%7C%20src%3Atg-netfreedom0",
+    "name": "[\uD83C\uDDE9\uD83C\uDDEA DE] VLESS-xhttp | src:tg-netfreedom0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.248.166.71",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T05:08:51.3442065+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T05:08:51.7381137+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
