@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "22e82f5fba198a61b4dfadf6fcc5fb73d4e9cc44ebe6a2217f38901e9abe3c5b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:31:33.8660938+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a4140ffb-49da-45c3-91cc-2c97e6021cbf@45.80.111.1:8880?path=/?ed=2082\u0026security=\u0026encryption=none\u0026host=eitaa.com.postshup.ir\u0026type=httpupgrade#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.80.111.1",
+    "port": 8880,
+    "firstSeenAtUtc": "2026-12-31T04:31:33.7642672+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:31:33.8661569+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
