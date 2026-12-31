@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "14db9223972e92b442ff92e7335f4df3286fb0138313ea4c208f1c808c522e22",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T22:29:22.0952887+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://PQ05174892@fleet-pony.rooster465.autos:443/?type=tcp\u0026security=tls\u0026sni=fleet-pony.rooster465.autos\u0026allowInsecure=1#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fleet-pony.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T22:29:21.9932389+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T22:29:22.0953602+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
