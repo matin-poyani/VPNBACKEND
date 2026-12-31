@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52821394181",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "325a1391ee82aa0985425378b04e6de3d6d62864e72953184dc9760c3b1d456e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T00:10:18.6478435+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6e636204-a839-4c91-81c4-47de161462e6@37.9.4.128:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026host=api1.madapp.cc\u0026path=/api/v2/\u0026mode=packet-up\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022\u0022,\u0022mode\u0022:\u0022packet-up\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u0022100-1000\u0022,\u0022xPaddingObfsMode\u0022:false,\u0022xPaddingKey\u0022:\u0022\u0022,\u0022xPaddingHeader\u0022:\u0022\u0022,\u0022xPaddingPlacement\u0022:\u0022\u0022,\u0022xPaddingMethod\u0022:\u0022\u0022,\u0022uplinkHTTPMethod\u0022:\u0022\u0022,\u0022sessionPlacement\u0022:\u0022\u0022,\u0022sessionKey\u0022:\u0022\u0022,\u0022seqPlacement\u0022:\u0022\u0022,\u0022seqKey\u0022:\u0022\u0022,\u0022uplinkDataPlacement\u0022:\u0022\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:0,\u0022noGRPCHeader\u0022:false,\u0022noSSEHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:\u00220\u0022,\u0022scMinPostsIntervalMs\u0022:\u00220\u0022,\u0022scMaxBufferedPosts\u0022:0,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00228-16\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u002296-192\u0022,\u0022hMaxRequestTimes\u0022:\u0022400-600\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-3000\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=ios\u0026sni=api1.madapp.cc\u0026alpn=h2,http/1.1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.9.4.128",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T00:10:08.3795477+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T00:10:18.6479099+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
