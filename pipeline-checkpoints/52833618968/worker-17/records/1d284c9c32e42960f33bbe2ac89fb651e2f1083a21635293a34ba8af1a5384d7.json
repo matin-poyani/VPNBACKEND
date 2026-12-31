@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1d284c9c32e42960f33bbe2ac89fb651e2f1083a21635293a34ba8af1a5384d7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T04:01:58.0117183+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e309e031-991e-4656-9934-44d10deb8fd8@172.67.74.2:2053?path=%2F0962\u0026security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026insecure=0\u0026host=nimm.mpd.cc.cd.\u0026fp=ios\u0026type=ws\u0026allowInsecure=0\u0026sni=nimm.mpd.cc.cd.#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.74.2",
+    "port": 2053,
+    "firstSeenAtUtc": "2026-12-31T04:01:56.7038928+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T04:01:58.0117948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
