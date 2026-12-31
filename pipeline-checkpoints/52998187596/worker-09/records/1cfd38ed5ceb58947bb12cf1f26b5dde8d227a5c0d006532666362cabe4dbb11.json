@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1cfd38ed5ceb58947bb12cf1f26b5dde8d227a5c0d006532666362cabe4dbb11",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T23:11:27.1915325+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://507753ba-d5f4-4f42-94f1-050b3400410f@172.67.221.2:443?security=tls\u0026sni=god.god-3490e3.workers.dev\u0026type=ws\u0026host=god.god-3490e3.workers.dev\u0026path=%2F%3Fed%3D2048\u0026fp=chrome\u0026alpn=http%2F1.1\u0026allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.221.2",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T23:11:27.0131303+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T23:11:27.1916153+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
