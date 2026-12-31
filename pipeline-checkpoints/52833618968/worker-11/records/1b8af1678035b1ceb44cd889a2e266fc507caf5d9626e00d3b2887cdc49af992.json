@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52833618968",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1b8af1678035b1ceb44cd889a2e266fc507caf5d9626e00d3b2887cdc49af992",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T03:54:45.6964425+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d8b3f1c4-94c7-423e-a03a-bfa7f6af0ea1@104.24.196.20:80?encryption=none\u0026type=ws\u0026host=freekabotar.global.ssl.fastly.net\u0026path=/ws\u0026security=none#104.24.196.20%20-%20By%20q31r",
+    "name": "104.24.196.20 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.24.196.20",
+    "port": 80,
+    "firstSeenAtUtc": "2026-12-31T03:54:45.5951867+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T03:54:45.6965164+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
