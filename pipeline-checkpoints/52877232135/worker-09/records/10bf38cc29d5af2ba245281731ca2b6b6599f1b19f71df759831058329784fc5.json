@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52877232135",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "10bf38cc29d5af2ba245281731ca2b6b6599f1b19f71df759831058329784fc5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2026-12-31T09:03:26.564904+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://f282b878-8711-45a1-8c69-5564172123c1@172.67.181.173:443?type=tcp\u0026security=tls\u0026sni=vpn.stupidworld.web.id\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asbornik-trojan-001",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:sbornik-trojan-001",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.181.173",
+    "port": 443,
+    "firstSeenAtUtc": "2026-12-31T09:03:25.3469548+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2026-12-31T09:03:26.5649799+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
