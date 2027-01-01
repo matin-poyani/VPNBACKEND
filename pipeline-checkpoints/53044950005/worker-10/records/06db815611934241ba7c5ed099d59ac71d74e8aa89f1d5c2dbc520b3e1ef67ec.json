@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "06db815611934241ba7c5ed099d59ac71d74e8aa89f1d5c2dbc520b3e1ef67ec",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:03:33.5609489+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.31.117:443?encryption=none\u0026security=tls\u0026sni=xx.jimobenpao.com\u0026fp=chrome\u0026type=ws\u0026path=%2F\u0026host=xx.jimobenpao.com#4Mohsen-d2a764cbaa",
+    "name": "4Mohsen-d2a764cbaa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.31.117",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:03:31.1450808+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:03:33.5610161+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
