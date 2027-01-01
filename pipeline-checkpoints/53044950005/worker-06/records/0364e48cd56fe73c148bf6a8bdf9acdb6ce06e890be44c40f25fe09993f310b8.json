@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0364e48cd56fe73c148bf6a8bdf9acdb6ce06e890be44c40f25fe09993f310b8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:52:58.2091906+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://abe735cf-8e79-4716-bfa5-0aff72215799@91.107.240.224:443?security=none\u0026encryption=none\u0026headerType=http\u0026type=tcp\u0026path=/XIXVPN?ed=2560#vless-25648",
+    "name": "vless-25648",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.107.240.224",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:52:58.1081166+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:52:58.2092461+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
