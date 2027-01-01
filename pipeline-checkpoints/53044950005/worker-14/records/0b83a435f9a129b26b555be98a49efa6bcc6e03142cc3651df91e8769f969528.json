@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0b83a435f9a129b26b555be98a49efa6bcc6e03142cc3651df91e8769f969528",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:42:23.6962491+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@72.56.8.47:443?encryption=none\u0026security=tls\u0026sni=frame47.northcreek.top\u0026fp=android\u0026alpn=http%2F1.1\u0026type=ws\u0026host=frame47.northcreek.top\u0026path=%2Fapi%2Fframe%2Ff47-nl#c_1235",
+    "name": "c_1235",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "72.56.8.47",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:42:08.6719428+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:42:23.6963223+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
