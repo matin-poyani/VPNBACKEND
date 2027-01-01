@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "214748135a1ec61bd6231a4de6e619ce3db5e665afed8a26637ef2ff5f12fd7b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:52:25.8318853+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://your_password@15.236.64.14:443?type=tcp\u0026security=tls\u0026sni=aws-fr-paris-1.f1rocketnode.com\u0026allowInsecure=1\u0026path=%2F#%5B%F0%9F%87%AB%F0%9F%87%B7%20FR%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDEB\uD83C\uDDF7 FR] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "15.236.64.14",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:52:25.7303038+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:52:25.8319778+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
