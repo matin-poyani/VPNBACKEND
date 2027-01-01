@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "11c247fe3a14e80e8fb8bf64d6efda1252e11a895fcebee3d3e661d3902c35c4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:13:53.8474681+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SvCfTrojanbcdd0a945ddc@172.67.155.224:443?security=tls\u0026sni=proxy.csctvawtfagent.com\u0026type=ws\u0026path=%2Ftrojan-cf\u0026allowInsecure=0#4Kian-fbddf3c618",
+    "name": "4Kian-fbddf3c618",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.155.224",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:13:38.8183953+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:13:53.8475316+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
