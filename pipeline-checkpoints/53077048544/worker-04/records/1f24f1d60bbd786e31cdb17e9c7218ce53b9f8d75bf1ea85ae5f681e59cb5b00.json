@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1f24f1d60bbd786e31cdb17e9c7218ce53b9f8d75bf1ea85ae5f681e59cb5b00",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:35:03.261238+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0a7bd70c-9e81-417c-ae73-5fcc14ee8e4d@77.105.144.13:8443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=land2es.fllly.ru\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026path=%2Fapi-test%2F\u0026host=77.105.144.13\u0026mode=stream-up\u0026extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMaxConcurrentPosts%22%3A8%2C%22scMinPostsIntervalMs%22%3A0%2C%22scMaxBufferedPosts%22%3A30%2C%22xPaddingBytes%22%3A%2232-64%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22state%22%2C%22xProxyRole%22%3A%22main%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingPlacement%22%3A%22cookie%22%2C%22sessionPlacement%22%3A%22header%22%2C%22sessionKey%22%3A%22X-Correlation-ID%22%2C%22sessionIDPlacement%22%3A%22header%22%2C%22sessionIDKey%22%3A%22X-Correlation-ID%22%2C%22seqPlacement%22%3A%22cookie%22%2C%22seqKey%22%3A%22rid%22%2C%22uplinkDataKey%22%3A%22X-Data%22%2C%22uplinkChunkSize%22%3A8192%7D\u0026allowInsecure=0#4Nika-e3664eef8b",
+    "name": "4Nika-e3664eef8b",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "77.105.144.13",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:34:52.9912429+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:35:03.2613099+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
