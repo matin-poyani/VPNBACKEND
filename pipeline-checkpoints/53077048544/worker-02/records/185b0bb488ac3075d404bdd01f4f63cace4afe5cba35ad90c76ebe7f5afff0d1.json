@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "185b0bb488ac3075d404bdd01f4f63cace4afe5cba35ad90c76ebe7f5afff0d1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:05:14.7802895+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://be016e95-d119-44d7-8a79-677740d5116d@vpn.nnet.online:443?encryption=none\u0026amp;security=tls\u0026amp;sni=vpn.nnet.online\u0026amp;insecure=1\u0026amp;allowInsecure=1\u0026amp;type=ws\u0026amp;host=nnet.online\u0026amp;path=/vless-tls#vless-39288",
+    "name": "vless-39288",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vpn.nnet.online",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:05:14.6794387+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:05:14.7803684+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
