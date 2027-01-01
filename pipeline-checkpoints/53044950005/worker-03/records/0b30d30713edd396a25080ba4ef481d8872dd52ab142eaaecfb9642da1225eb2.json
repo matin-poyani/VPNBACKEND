@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0b30d30713edd396a25080ba4ef481d8872dd52ab142eaaecfb9642da1225eb2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:49:18.8522358+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://000123@masterserver1-masterserver1-masterserver1-masterserver1.tidal66760.workers.dev:2053?path=%2F%3Fed%3D2560\u0026security=tls\u0026host=masterserver1-masterserver1-masterserver1-masterserver1.tidal66760.workers.dev\u0026fp=chrome\u0026type=ws\u0026sni=masterserver1-masterserver1-masterserver1-masterserver1.tidal66760.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "masterserver1-masterserver1-masterserver1-masterserver1.tidal66760.workers.dev",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T03:49:18.6672678+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:49:18.8523055+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
