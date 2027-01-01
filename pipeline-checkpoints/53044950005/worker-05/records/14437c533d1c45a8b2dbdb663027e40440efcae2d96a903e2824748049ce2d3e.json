@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "14437c533d1c45a8b2dbdb663027e40440efcae2d96a903e2824748049ce2d3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:37:06.3011344+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://E236E279-7C1B-4A20-9AD6-DA0E067D0223@prem-n1.go-cdn.dev:34038?security=tls\u0026sni=prem.pythoncdn.com\u0026flow=xtls-rprx-vision\u0026fp=chrome#%5BOpenRay%5D%20%F0%9F%8C%90XX-205",
+    "name": "[OpenRay] \uD83C\uDF10XX-205",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "prem-n1.go-cdn.dev",
+    "port": 34038,
+    "firstSeenAtUtc": "2027-01-01T04:37:05.2499404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:37:06.3011986+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
