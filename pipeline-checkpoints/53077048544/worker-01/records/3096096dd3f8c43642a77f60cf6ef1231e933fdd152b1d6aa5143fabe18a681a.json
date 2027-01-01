@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3096096dd3f8c43642a77f60cf6ef1231e933fdd152b1d6aa5143fabe18a681a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:04:27.5909172+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dbcf007d-f950-4d98-9397-8da2b27c2931@85.133.236.19:63986?security=none\u0026amp;alpn=http%2F1.1\u0026amp;encryption=none\u0026amp;host=skyroom.online%2Cigap.net%2Cgharar.ir\u0026amp;headerType=http\u0026amp;type=tcp#vless-20388",
+    "name": "vless-20388",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.133.236.19",
+    "port": 63986,
+    "firstSeenAtUtc": "2027-01-01T14:04:27.4888651+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:04:27.5910165+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
