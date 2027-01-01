@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "03371c14c4a464451a24167367bf16940e0dfa33cd63e982069a311445a416a5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:56.2734599+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@202.78.163.19:443?security=tls\u0026sni=game-firefly.rooster465.autos\u0026type=tcp\u0026path=/\u0026allow_insecure=1#[2608][PL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[2608][PL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "202.78.163.19",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:49:41.2425013+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:56.2735146+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
