@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1c2ec01ad5b93da6d8cb94799629fd719a845cda9a1aeb085a56b45349082a76",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:20:41.3019369+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ac84115-6107-47ff-a9f1-e4a9275cfaa0@cdn-waw.edgeptr.org:8080?path=%2F\u0026security=none\u0026encryption=none\u0026type=ws#172.67.167.86%20-%20By%20q31r",
+    "name": "172.67.167.86 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn-waw.edgeptr.org",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T12:20:41.2007997+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:20:41.3020004+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
