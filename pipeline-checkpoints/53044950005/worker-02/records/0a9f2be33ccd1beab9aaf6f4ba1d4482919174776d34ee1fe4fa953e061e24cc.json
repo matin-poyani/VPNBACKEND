@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0a9f2be33ccd1beab9aaf6f4ba1d4482919174776d34ee1fe4fa953e061e24cc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:44:22.7896933+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0590ab38-cb22-41d3-8312-6f396a5cec58@129.150.51.127:49289?\u0026security=tls\u0026fp=chrome\u0026sni=www.microsoft.com\u0026type=tcp\u0026headerType=none\u0026path=%2F#\uD83C\uDDF8\uD83C\uDDEC",
+    "name": "\uD83C\uDDF8\uD83C\uDDEC",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "129.150.51.127",
+    "port": 49289,
+    "firstSeenAtUtc": "2027-01-01T03:44:07.7732477+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:44:22.7897877+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
