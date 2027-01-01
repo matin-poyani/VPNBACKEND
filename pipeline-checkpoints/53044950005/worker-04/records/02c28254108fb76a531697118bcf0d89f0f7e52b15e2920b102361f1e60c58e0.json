@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "02c28254108fb76a531697118bcf0d89f0f7e52b15e2920b102361f1e60c58e0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:50:59.0831598+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2bfe58f7-da1d-45df-ab43-7c665b20ee29@uuujki.7777112.xyz:443?hiddify=1\u0026sni=uuujki.7777112.xyz\u0026type=grpc\u0026alpn=h2\u0026fragment=10-100%2C50-200%2Ctlshello\u0026padsize=50-200\u0026path=2cO5FH0xUmT9oqnC0dBqi9g\u0026host=uuujki.7777112.xyz\u0026serviceName=2cO5FH0xUmT9oqnC0dBqi9g\u0026mode=gun\u0026fp=chrome\u0026headerType=none\u0026allowInsecure=true\u0026insecure=true\u0026security=tls\u0026headers=%7B%27User-Agent%27%3A%20%27Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36%27%2C%20%27Pragma%27%3A%20%27no-cache%27%7D#trojan-9221",
+    "name": "trojan-9221",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "uuujki.7777112.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:50:58.9817527+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:50:59.0832425+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
