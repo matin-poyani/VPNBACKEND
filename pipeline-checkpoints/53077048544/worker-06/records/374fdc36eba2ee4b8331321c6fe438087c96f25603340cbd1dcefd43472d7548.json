@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "374fdc36eba2ee4b8331321c6fe438087c96f25603340cbd1dcefd43472d7548",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:46:14.002163+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d1a74fd-8a38-4a29-863f-5da53a9e557e@api.ferrin.uk:443?security=tls\u0026sni=7d1a74fd.ferrin.uk\u0026alpn=h2\u0026type=xhttp\u0026path=%2Fes\u0026mode=stream-one\u0026extra=%7B%22xmux%22%3A\u002B%7B%22maxConnections%22%3A\u002B3%2C\u002B%22hMaxReusableSecs%22%3A\u002B%221140-1260%22%7D%7D\u0026packetEncoding=xudp\u0026encryption=none\u0026fp=firefox#\uD83C\uDDFA\uD83C\uDDF8 US VLESS 809",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8 US VLESS 809",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.ferrin.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:46:13.3749947+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:46:14.002278+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
