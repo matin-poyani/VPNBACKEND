@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32fc3fe5c3699acd46d9cfdae87aa6cc2d2ee1482eee960e2e335a0e5cc6381b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:09:17.5257061+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4edaca83-fb12-4428-9f24-f04a46e2b248@vip.azki.lifestyle:443?security=tls\u0026sni=vip.azki.lifestyle\u0026type=tcp#vless-vip.azki.lifestyle",
+    "name": "vless-vip.azki.lifestyle",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vip.azki.lifestyle",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:09:17.330703+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:09:17.5257657+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
