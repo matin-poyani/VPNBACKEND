@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2c8da9aad96b7747bbecad61b14683bd08bc6ace867b80cb734a50a9f9bec940",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:44:28.2072255+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://86957ec0-b213-433b-a43b-51f2175e0ec3@104.16.72.2:443?security=tls\u0026sni=space.byu.id.yxls.eu.cc\u0026allowinsecure=0\u0026type=ws\u0026host=space.byu.id.yxls.eu.cc\u0026path=/au-do#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.72.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:44:26.8172561+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:44:28.2073146+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
