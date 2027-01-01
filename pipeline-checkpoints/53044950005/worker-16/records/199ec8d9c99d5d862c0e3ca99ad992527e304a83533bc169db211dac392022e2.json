@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "199ec8d9c99d5d862c0e3ca99ad992527e304a83533bc169db211dac392022e2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:13:48.0249234+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@172.64.152.23:443?type=ws\u0026security=tls\u0026path=%2Fassignment\u0026host=www.multiplydose.com\u0026sni=www.multiplydose.com\u0026fp=chrome\u0026allowInsecure=1#trojan-6761",
+    "name": "trojan-6761",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:13:47.9232086+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:13:48.0249771+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
