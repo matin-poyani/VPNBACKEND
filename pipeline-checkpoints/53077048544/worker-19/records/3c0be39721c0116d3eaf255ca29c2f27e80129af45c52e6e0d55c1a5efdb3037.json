@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "3c0be39721c0116d3eaf255ca29c2f27e80129af45c52e6e0d55c1a5efdb3037",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:42:30.8260829+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d49a403-4956-4b05-b70b-98917a79a8ca@sv6.zestifypro.com:6040?encryption=none\u0026type=tcp\u0026headerType=http\u0026path=/XIXVPN?ed=2560#vless-3371",
+    "name": "vless-3371",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sv6.zestifypro.com",
+    "port": 6040,
+    "firstSeenAtUtc": "2027-01-01T14:42:30.7238953+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:42:30.8261589+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
