@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "01e757e61a23f5600de5165096dcf714f6eb710c22d9bd6c133e9395bf750803",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:33:34.561717+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://550e8400-e29b-41d4-a716-446655440000@94.130.50.12:443?encryption=none\u0026security=tls\u0026sni=musical-dollop-779j5g7pxgjghgwr-443.app.github.dev\u0026insecure=0\u0026allowInsecure=0\u0026type=xhttp\u0026path=%2F\u0026mode=packet-up#vless-302",
+    "name": "vless-302",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "94.130.50.12",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:33:19.5367377+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:33:34.5617856+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
