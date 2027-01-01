@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2b5652caa203778d12586e9c586722a04f06500490195da91acd296d7ddb54c7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:38:42.9519191+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2b44a7c2-82da-4ef1-a275-319f7956f4fd@sv2.nonpath.ir:42542?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http\u0026path=/\u0026host=amp-api-edge.apps.apple.com#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sv2.nonpath.ir",
+    "port": 42542,
+    "firstSeenAtUtc": "2027-01-01T13:38:42.8503545+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:38:42.9519844+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
