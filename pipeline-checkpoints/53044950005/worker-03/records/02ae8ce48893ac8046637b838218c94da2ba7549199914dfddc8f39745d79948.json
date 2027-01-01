@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "02ae8ce48893ac8046637b838218c94da2ba7549199914dfddc8f39745d79948",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:47:55.8805471+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e258977b-e413-4718-a3af-02d75492c349@www.wto.org:443?security=tls\u0026type=ws\u0026path=/\u0026host=ww1.aniuge.qzz.io\u0026packetEncoding=xudp\u0026sni=ww1.aniuge.qzz.io\u0026fp=chrome#4Nika-11982",
+    "name": "4Nika-11982",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.wto.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:47:51.6746424+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:47:55.8806048+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
