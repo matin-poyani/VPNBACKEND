@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0329a65fca7cb0505e0e01bb2793ebafd09b055798a459650a56891a0d785823",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:53:15.7104501+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d84665c37878196ecf983cf6910e3b44@95.40.35.52:12143?security=tls\u0026insecure=1\u0026headerType=none\u0026type=tcp\u0026allowInsecure=1\u0026sni=www.nintendogames.net# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.40.35.52",
+    "port": 12143,
+    "firstSeenAtUtc": "2027-01-01T02:53:15.6090472+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:53:15.7105436+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
