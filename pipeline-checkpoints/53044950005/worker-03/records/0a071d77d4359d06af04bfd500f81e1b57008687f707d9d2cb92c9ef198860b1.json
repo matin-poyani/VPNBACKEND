@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0a071d77d4359d06af04bfd500f81e1b57008687f707d9d2cb92c9ef198860b1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:41:35.023927+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://222f9029-7aeb-49c5-ac28-d210de0d79d6@vod.filmmet.ir:53384?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-07d2577deb",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-07d2577deb",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vod.filmmet.ir",
+    "port": 53384,
+    "firstSeenAtUtc": "2027-01-01T03:41:34.9226221+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:41:35.0240054+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
