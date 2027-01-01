@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "00fcc7d1bf5e61ed5c3fc3b4d86bf55d16f955f5163cbbf90b7860a2b04f42e6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:32:49.5207128+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://38839adc-f253-4a3b-dc37-e31ab71974bc@nvme.fun:443?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@ServerNett\u0026sni=irancell.servernett.shop# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nvme.fun",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:32:47.0640933+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:32:49.5207997+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
