@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2cf281d9a78d921e0eddd3fd2d82a3629d07808b8c024f225427823a866eba54",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:46:44.6772381+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ae4955df-abf0-4255-88ff-f1dbe537b0dc@188.130.231.58:8506?security=tls\u0026fp=firefox\u0026sni=nereku.karzino-connected.com\u0026flow=xtls-rprx-vision\u0026type=tcp#4Nika-d4dc6d1bdc",
+    "name": "4Nika-d4dc6d1bdc",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.130.231.58",
+    "port": 8506,
+    "firstSeenAtUtc": "2027-01-01T13:46:29.6483606+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:46:44.6773014+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
