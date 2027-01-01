@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "161f81352dec649a7b44081602c18d935247b9a70e2d5466402cc4bc1de295f0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:58:26.5499379+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b34d56c2-6e4a-4dc6-b368-861a4f099d7e@yalandonya.global.ssl.fastly.net:443?type=ws\u0026path=%2Fsite\u0026host=yalandonya.global.ssl.fastly.net\u0026sni=yalandonya.global.ssl.fastly.net\u0026fp=chrome\u0026alpn=http%252F1.1\u0026allowInsecure=1#vless-69545",
+    "name": "vless-69545",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "yalandonya.global.ssl.fastly.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:58:26.4486647+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:58:26.5500117+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
