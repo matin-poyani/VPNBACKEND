@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "05682ca79fb725915ea878fc1049dc8b5058be83a8764a361fa220e6e5d92e1e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:58:09.5508606+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://910c8f86-451c-48ad-96c7-bec1ed779c9e@best.kovira2.ir:443?encryption=none\u0026type=tcp\u0026headerType=http\u0026path=%2F\u0026host=google.com#[4148][CH][0][VLESS][None][ConfigsHUB][2026-07-27][2026-07-28 02:00]",
+    "name": "[4148][CH][0][VLESS][None][ConfigsHUB][2026-07-27][2026-07-28 02:00]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "best.kovira2.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:58:09.4496079+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:58:09.5509412+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
