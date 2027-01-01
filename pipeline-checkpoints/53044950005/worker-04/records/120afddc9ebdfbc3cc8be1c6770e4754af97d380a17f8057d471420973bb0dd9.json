@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "120afddc9ebdfbc3cc8be1c6770e4754af97d380a17f8057d471420973bb0dd9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:39:23.466567+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://nodes-b211f28a@node-us-2.v2sv.top:2083?type=tcp\u0026headerType=none\u0026security=tls\u0026sni=node-us-2.v2sv.top#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "node-us-2.v2sv.top",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T04:39:21.9686953+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:39:23.4666368+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
