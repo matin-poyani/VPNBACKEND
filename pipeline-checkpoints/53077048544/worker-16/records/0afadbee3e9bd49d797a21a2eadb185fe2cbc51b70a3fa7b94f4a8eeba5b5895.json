@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0afadbee3e9bd49d797a21a2eadb185fe2cbc51b70a3fa7b94f4a8eeba5b5895",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:19:39.0490179+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-privatevpns@35.156.151.126:22222?security=tls\u0026alpn=http%2F1.1\u0026insecure=0\u0026headerType=\u0026type=tcp\u0026allowInsecure=0\u0026sni=trojan.burgerip.co.uk#trojan-6961",
+    "name": "trojan-6961",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "35.156.151.126",
+    "port": 22222,
+    "firstSeenAtUtc": "2027-01-01T10:19:24.023709+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:19:39.0490861+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
