@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0489c24affb97d8815c213ec6bc5c908c28f88295a49aa0dace1c5c3f313c8f6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:47:14.9766879+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@208.103.161.98:443?sni=static.zeduium.com\u0026alpn=h3%2Ch2%2Chttp/1.1\u0026fp=firefox\u0026security=tls#%E7%BE%8E%E5%9B%BD_0101051543",
+    "name": "\u7F8E\u56FD_0101051543",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "208.103.161.98",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:47:14.8150987+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:47:14.9767723+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
