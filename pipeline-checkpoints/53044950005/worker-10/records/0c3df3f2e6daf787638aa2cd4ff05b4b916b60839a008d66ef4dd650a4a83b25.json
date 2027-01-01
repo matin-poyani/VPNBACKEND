@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0c3df3f2e6daf787638aa2cd4ff05b4b916b60839a008d66ef4dd650a4a83b25",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:43:19.2542482+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7423fc0c-a623-4af2-9453-37639db9c715@vipt1.moshtri.xyz:1608?security=none\u0026allowInsecure=0\u0026encryption=none\u0026type=tcp\u0026host=fast.com,%20skyroom.online,%20gharar.ir,%20igap.net\u0026path=/\u0026headerType=http#vless-66013",
+    "name": "vless-66013",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vipt1.moshtri.xyz",
+    "port": 1608,
+    "firstSeenAtUtc": "2027-01-01T03:43:19.1528839+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:43:19.2543217+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
