@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3bce070107430ce95517f3eb108ebe0f4fc43c50883fa302cbe23de2069f2469",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:48:57.2985896+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://89b3cbba-e6ac-485a-9481-976a0415eab9@104.18.39.232:2083?type=tcp\u0026security=tls\u0026sni=ArGodev11222.PaGes.Dev\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.39.232",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T14:48:57.1476437+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:48:57.2986521+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
