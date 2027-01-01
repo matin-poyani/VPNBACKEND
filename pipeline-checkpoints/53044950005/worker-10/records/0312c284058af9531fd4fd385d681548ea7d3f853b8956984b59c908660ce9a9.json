@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0312c284058af9531fd4fd385d681548ea7d3f853b8956984b59c908660ce9a9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:36:30.5373944+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d3963b5-4029-4878-a251-2437deaebcd7@apn.zyro-lab.com:8090?security=none\u0026type=tcp\u0026headerType=http\u0026path=/\u0026host=play.google.com#[20123][DE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[20123][DE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "apn.zyro-lab.com",
+    "port": 8090,
+    "firstSeenAtUtc": "2027-01-01T02:36:30.435773+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:36:30.5374753+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
