@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "06312addc771be60d0339c5db2b93a0cdcc59922e8dd064b036f80c84f6f9ffa",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:12:32.1872514+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://7bcb0e26-eb0a-4658-abfc-b808c3744c9d@94.131.122.35:53040?insecure=1\u0026obfs=salamander\u0026obfs-password=0pjlRGR3tjhXtMs\u0026sni=myket.ir",
+    "name": "HY2 94.131.122.35",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "94.131.122.35",
+    "port": 53040,
+    "firstSeenAtUtc": "2027-01-01T03:12:17.1690888+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:12:32.1873134+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
