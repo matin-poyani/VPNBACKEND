@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3c045a5d3c6286a9f805c3dbea83dd34cda1d907037c6e55943b16199ce331c8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:42:20.2170586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d0ef538a-10fd-4e01-a60b-ae10a2f38ad1@193.27.90.244:443?sni=nl7b.yndx-game.com\u0026flow=xtls-rprx-vision\u0026network=tcp\u0026tls=True\u0026security=tls#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.27.90.244",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:42:19.796404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:42:20.2171342+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
