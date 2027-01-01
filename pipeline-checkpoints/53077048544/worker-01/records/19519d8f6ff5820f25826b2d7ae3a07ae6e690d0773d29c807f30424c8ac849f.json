@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "19519d8f6ff5820f25826b2d7ae3a07ae6e690d0773d29c807f30424c8ac849f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:05:10.7200657+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0970324b-8c61-4ae7-8c3f-385a6f1e17e4@195.123.241.122:50008?security=tls\u0026type=ws\u0026path=/\u0026host=vpn47.cc.cd\u0026packetEncoding=xudp\u0026sni=vpn47.cc.cd\u0026fp=chrome# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "195.123.241.122",
+    "port": 50008,
+    "firstSeenAtUtc": "2027-01-01T12:05:07.9099603+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:05:10.7201609+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
