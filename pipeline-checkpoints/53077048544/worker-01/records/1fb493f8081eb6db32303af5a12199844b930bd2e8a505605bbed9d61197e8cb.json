@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1fb493f8081eb6db32303af5a12199844b930bd2e8a505605bbed9d61197e8cb",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:41:49.5137864+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://853d4960-629a-4a65-9569-30349e006f2b@168.75.85.171:443?insecure=1\u0026sni=www.microsoft.com",
+    "name": "HY2 168.75.85.171",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "168.75.85.171",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:41:34.4793829+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:41:49.513867+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
