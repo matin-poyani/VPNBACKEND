@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "36045d5ad3368b9c9204180d5890f72c9d42b507787f14ad2528b7fcbb7c202b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:17:18.3517837+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ad04f99-c6e4-40b8-83db-905da54cd79e@iran.configforvpn.online:53684?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026type=tcp\u0026sni=server.configforvpn.online# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "iran.configforvpn.online",
+    "port": 53684,
+    "firstSeenAtUtc": "2027-01-01T01:17:16.016022+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:17:18.3518441+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
