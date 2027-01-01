@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1ece09724044f82afa0656d30c49fdde780abf37cce0fcee737b38065e97a026",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:37:37.555631+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6013e90-a678-4208-aa91-14fccbbaee70@195.209.88.195:443?alpn=h2\u0026encryption=none\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/rpc/v3/stream/media/data.ts\u0022,\u0022mode\u0022:\u0022packet-up\u0022,\u0022headers\u0022:{\u0022Accept\u0022:\u0022*/*\u0022,\u0022Accept-Language\u0022:\u0022ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7\u0022,\u0022Cookie\u0022:\u0022session_id=66693f41171e7ad909f9d129861935ac\u0022,\u0022Origin\u0022:\u0022https://s93940.cdn.ngenix.net/\u0022,\u0022Referer\u0022:\u0022https://s93940.cdn.ngenix.net/\u0022,\u0022Sec-Fetch-Dest\u0022:\u0022empty\u0022,\u0022Sec-Fetch-Mode\u0022:\u0022cors\u0022,\u0022Sec-Fetch-Site\u0022:\u0022same-origin\u0022,\u0022User-Agent\u0022:\u0022Mozilla/5.0(WindowsNT10.0;Win64;x64;rv:151.0)Gecko/20100101Firefox/151.0\u0022},\u0022xPaddingBytes\u0022:\u002250-150\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022\u0022,\u0022xPaddingHeader\u0022:\u0022X-Api-Key\u0022,\u0022xPaddingPlacement\u0022:\u0022header\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022POST\u0022,\u0022sessionIDPlacement\u0022:\u0022query\u0022,\u0022sessionIDKey\u0022:\u0022auth\u0022,\u0022sessionIDTable\u0022:\u0022Base62\u0022,\u0022sessionIDLength\u0022:\u002216-32\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022chunk_id\u0022,\u0022uplinkDataPlacement\u0022:\u0022body\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:\u00220\u0022,\u0022noGRPCHeader\u0022:true,\u0022noSSEHeader\u0022:true,\u0022scMaxEachPostBytes\u0022:\u00223000000\u0022,\u0022scMinPostsIntervalMs\u0022:\u00225-10\u0022,\u0022scMaxBufferedPosts\u0022:100,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022serverMaxHeaderBytes\u0022:32768,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00221\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u00220\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=firefox\u0026mode=packet-up\u0026path=/api/cs2/telemetry/client/ping.php\u0026security=tls\u0026sni=s93940.cdn.ngenix.net\u0026type=xhttp# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "195.209.88.195",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:37:36.9045329+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:37:37.5557463+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
