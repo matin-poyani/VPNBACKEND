@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "31ec2771387e6de5e2615e0c42cb3f70bc0c530c0cdfa8b648df427db0c2a59b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:12:42.9225116+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@188.114.98.0:443?sni=www.creationlong.org\u0026type=ws\u0026path=%2Fassignment\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome#trojan-9728",
+    "name": "trojan-9728",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:12:39.8710595+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:12:42.9225807+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
