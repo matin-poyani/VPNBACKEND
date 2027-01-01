@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "020e46fc621ef9d1c86b4431611a13a824ce64acb69ced2a0889ba0e9c9a8899",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:42:23.6679387+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://24d65084-8bdd-104b-19f9-2166b0f24e6d@x4g-production-c371.up.railway.app:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=x4g-production-c371.up.railway.app\u0026path=/ws/24d65084-8bdd-104b-19f9-2166b0f24e6d\u0026sni=x4g-production-c371.up.railway.app\u0026fp=ios\u0026alpn=http/1.1#[5822][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[5822][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "x4g-production-c371.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:42:19.6381975+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:42:23.6680087+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
