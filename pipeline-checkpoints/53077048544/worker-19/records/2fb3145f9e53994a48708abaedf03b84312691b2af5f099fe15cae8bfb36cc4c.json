@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2fb3145f9e53994a48708abaedf03b84312691b2af5f099fe15cae8bfb36cc4c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:50:51.3071728+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?encryption=none\u0026security=tls\u0026type=tcp\u0026sni=node-uk.connectsuite.org\u0026alpn=h2%2Chttp%2F1.1#Hamra%7C%40Lent_Gc%20-%20131",
+    "name": "Hamra|@Lent_Gc - 131",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "node-uk.connectsuite.org",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T13:50:49.4099448+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:50:51.3072341+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
