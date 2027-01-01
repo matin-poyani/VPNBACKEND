@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "04fd5a1b5c768b51936708a26f144565d0020d05f520c002cc858218105da8fc",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:56.4126674+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://8f635e20-71c9-11ef-aaf7-1239d0255272@www.speedtest.net:443/?sni=usa.test3.net\u0026type=ws\u0026host=usa.test3.net\u0026path=%2Fhowdy#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.speedtest.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:49:41.3890653+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:56.4127335+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
