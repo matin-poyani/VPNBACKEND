@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2f6378d49ef0243c6392a652041755c179b3be4554bca2026e41caf1c24e5b6b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:44:42.8611371+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://87d58e85-a4b3-4187-9fb7-6f0a73b21a6b@85.209.69.13:443?encryption=none\u0026security=tls\u0026sni=api.furypay.ru\u0026alpn=h2,http/1.1\u0026fp=chrome\u0026type=xhttp\u0026host=api.furypay.ru\u0026path=/\u0026mode=auto\u0026extra=%7B%22xmux%22:%7B%22cMaxReuseTimes%22:0,%22maxConcurrency%22:%2216-32%22,%22maxConnections%22:0,%22hKeepAlivePeriod%22:0,%22hMaxRequestTimes%22:%22600-900%22,%22hMaxReusableSecs%22:%221800-3000%22%7D,%22headers%22:%7B%22Accept%22:%22text/html,application/xhtml\u002Bxml,application/xml;q%3D0.9,*/*;q%3D0.8%22,%22Priority%22:%22u%3D0,\u002Bi%22,%22User-Agent%22:%22Mozilla/5.0\u002B(Windows\u002BNT\u002B10.0;\u002BWin64;\u002Bx64)\u002BAppleWebKit/537.36\u002B(KHTML,\u002Blike\u002BGecko)\u002BChrome/120.0.0.0\u002BSafari/537.36%22,%22Sec-Fetch-Dest%22:%22document%22,%22Sec-Fetch-Mode%22:%22navigate%22,%22Sec-Fetch-Site%22:%22none%22,%22Accept-Encoding%22:%22gzip,\u002Bdeflate,\u002Bbr%22,%22Accept-Language%22:%22ru-RU,ru;q%3D0.9%22,%22Upgrade-Insecure-Requests%22:%221%22%7D,%22noGRPCHeader%22:true,%22xPaddingBytes%22:%22100-1000%22,%22scMaxEachPostBytes%22:1000000,%22scMaxConcurrentPosts%22:100,%22scMinPostsIntervalMs%22:30,%22scStreamUpServerSecs%22:%2220-80%22%7D\u0026packetEncoding=xudp#vless-36854",
+    "name": "vless-36854",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.209.69.13",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:44:42.4909593+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:44:42.8612153+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
