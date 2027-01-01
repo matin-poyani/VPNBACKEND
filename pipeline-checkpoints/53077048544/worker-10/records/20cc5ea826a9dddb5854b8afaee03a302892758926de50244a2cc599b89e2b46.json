@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "20cc5ea826a9dddb5854b8afaee03a302892758926de50244a2cc599b89e2b46",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:48:02.2693324+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.75.36:22223?encryption=none\u0026security=none\u0026type=tcp#OurChannel : @DirectVPN",
+    "name": "OurChannel : @DirectVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "16.61.75.36",
+    "port": 22223,
+    "firstSeenAtUtc": "2027-01-01T12:48:02.1681169+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:48:02.2693974+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
