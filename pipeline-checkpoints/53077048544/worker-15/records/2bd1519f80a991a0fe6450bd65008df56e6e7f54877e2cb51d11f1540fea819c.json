@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2bd1519f80a991a0fe6450bd65008df56e6e7f54877e2cb51d11f1540fea819c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:43:46.7762571+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@store.ubi.com:443?path=/\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=t1s1.rittbo.kdns.fr\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=t1s1.rittbo.kdns.fr#4Kian-11246",
+    "name": "4Kian-11246",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "store.ubi.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:43:44.3282792+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:43:46.7763274+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
