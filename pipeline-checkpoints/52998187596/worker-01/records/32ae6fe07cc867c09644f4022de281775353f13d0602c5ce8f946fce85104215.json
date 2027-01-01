@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32ae6fe07cc867c09644f4022de281775353f13d0602c5ce8f946fce85104215",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:07:45.9768864+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none\u0026host=site.check-looks.space\u0026path=%2F\u0026security=tls\u0026sni=site.check-looks.space\u0026type=ws\u0026fp=safari#%5BOpenRay%5D%20%F0%9F%8C%90XX-15",
+    "name": "[OpenRay] \uD83C\uDF10XX-15",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.150.205",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T01:07:43.7279858+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:07:45.9769249+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
