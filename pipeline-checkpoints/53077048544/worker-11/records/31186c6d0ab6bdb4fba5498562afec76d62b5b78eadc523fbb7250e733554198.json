@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "31186c6d0ab6bdb4fba5498562afec76d62b5b78eadc523fbb7250e733554198",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:02:03.1042871+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dec7903a-12bb-4710-b5f3-6a0d670e1441@cloud.configforvpn.fun:2096?path=%2Fshahin\u0026security=tls\u0026encryption=none\u0026host=cloud.configforvpn.fun\u0026fp=chrome\u0026type=ws\u0026sni=cloud.configforvpn.fun#%40configforvpn",
+    "name": "@configforvpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloud.configforvpn.fun",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T14:02:00.7618892+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:02:03.1043443+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
