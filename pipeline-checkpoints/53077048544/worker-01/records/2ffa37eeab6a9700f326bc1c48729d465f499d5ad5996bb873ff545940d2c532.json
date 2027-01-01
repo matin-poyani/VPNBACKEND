@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2ffa37eeab6a9700f326bc1c48729d465f499d5ad5996bb873ff545940d2c532",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:01:09.8148798+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://89edf49e-e625-4902-a94b-d1acc926b96d@[2606:4700:3037::ac43:8a56]:443?security=tls\u0026sni=p1us1.pqjc.buzz\u0026alpn=h2%2Chttp%2F1.1\u0026allowInsecure=1\u0026fp=chrome\u0026type=ws\u0026path=%2Fpq%2Fus1\u0026host=p1us1.pqjc.buzz#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:3037::ac43:8a56]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:01:09.7129923+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:01:09.8149751+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
