@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0458843483af837395be2b8a58c20c3130d42b997a8167dd3118eaa6d68b3c0a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:45.5961782+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@[2606:4700:4408::ac40:9bd1]:443?security=tls\u0026type=ws\u0026host=xx.jimobenpao.com\u0026path=%2F\u0026sni=xx.jimobenpao.com\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A\u002B%5B%7B%22type%22%3A\u002B%22merge%22%2C\u002B%22settings%22%3A\u002B%7B%22times%22%3A\u002B100%2C\u002B%22delayMs%22%3A\u002B30%2C\u002B%22maxBytes%22%3A\u002B16384%7D%7D%2C\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%2243%22%5D%2C\u002B%22delays%22%3A\u002B%5B%2230%22%5D%2C\u002B%22maxSplit%22%3A\u002B%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026headerType=none#%5B%F0%9F%87%AE%F0%9F%87%A9%20ID%5D%20VLESS-ws%20%7C%20src%3Asub-f6cc2c0692",
+    "name": "[\uD83C\uDDEE\uD83C\uDDE9 ID] VLESS-ws | src:sub-f6cc2c0692",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:49:43.4672565+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:45.5964355+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
