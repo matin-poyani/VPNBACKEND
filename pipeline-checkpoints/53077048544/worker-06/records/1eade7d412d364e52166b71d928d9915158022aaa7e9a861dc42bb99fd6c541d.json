@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1eade7d412d364e52166b71d928d9915158022aaa7e9a861dc42bb99fd6c541d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:48:57.7553061+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86208db7-8bbc-42c2-9eb2-ffe5675502c3@video.reasonok.com:443?sni=video.reasonok.com\u0026type=grpc\u0026serviceName=sync.v2.FeedService\u0026fp=firefox\u0026security=tls# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "video.reasonok.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:48:55.4558048+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:48:57.7553827+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
