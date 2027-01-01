@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "02055828fe86553e3594e0fdcbab20a530183cb3f96190cf1a87199ca704e399",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:42:06.4986319+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c60796c-3790-41ef-b415-b54857b96df2@4dc0acg.de3.brisbyne.shop:443?security=tls\u0026fp=firefox\u0026sni=4dc0acg.de3.brisbyne.shop\u0026type=grpc\u0026serviceName=#4Jadi-a7b8e97ff2",
+    "name": "4Jadi-a7b8e97ff2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "4dc0acg.de3.brisbyne.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:42:05.7421307+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:42:06.4986952+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
