@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1245adad48a90849dc4adb2f539580da19c29a7c1a51ce079182fef1a12d5bfc",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:34:11.1216158+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4c3164ee-abcf-4091-abea-d1cd4937a68d@store.ubi.com:443?security=tls\u0026sni=jy.hhllfly.kdns.fr\u0026fp=chrome\u0026type=ws\u0026host=jy.hhllfly.kdns.fr\u0026path=%2F%3Fed%3D2048\u0026alpn=http%2F1.1\u0026ech=cloudflare-ech.com%2Bhttps%3A%2F%2F223.5.5.5%2Fdns-query#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "store.ubi.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:34:10.8729861+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:34:11.1216907+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
