@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "00e588b7e510ac37a3bb73184bc2c1c97bed36c9cd6470ffb68bf18e092bb151",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:35:10.4112471+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a76f2d62-657b-4fc3-baae-8683ab23ba1b@104.26.15.16:8443?security=tls\u0026sni=telegram-falcunargo-norway.falcunar.asso.eu.org\u0026type=ws\u0026host=telegram-falcunargo-norway.falcunar.asso.eu.org\u0026fp=chrome#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.15.16",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T02:35:08.0946994+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:35:10.4113269+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
