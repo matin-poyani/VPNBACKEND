@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "16648f9dbcb120180e97bc9ce9e3ab124952c7418df9f3fd81e9204e1c82da55",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:00:23.0840525+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e88d2917-80c4-44c5-9750-fc951b7d31d2@de1.samgroupco.ovh:443/?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#vless-41426",
+    "name": "vless-41426",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de1.samgroupco.ovh",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:00:22.9827643+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:00:23.0841223+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
