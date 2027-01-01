@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1f3f045e29dc2f1f5cfb902a324316594a3435233742659e1d06c69879e484e5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:37:10.2133039+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://dk6115cf-6ap0-wglj-6mex-mhbgqj9ku2c2@127.0.0.1:4080?security=tls\u0026type=tcp#%F0%9F%8C%90%20TCP-TLS%20%7C%20%40Trick_mobil",
+    "name": "\uD83C\uDF10 TCP-TLS | @Trick_mobil",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "127.0.0.1",
+    "port": 4080,
+    "firstSeenAtUtc": "2027-01-01T12:37:09.0777247+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:37:10.213367+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
