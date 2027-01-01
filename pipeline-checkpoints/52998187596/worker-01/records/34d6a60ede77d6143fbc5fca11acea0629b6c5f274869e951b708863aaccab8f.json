@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "34d6a60ede77d6143fbc5fca11acea0629b6c5f274869e951b708863aaccab8f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:17:39.4914399+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://41ee9f94-02d8-4ef7-a96a-8b338d2997ff@pypi.org:80?mode=auto\u0026security=none\u0026encryption=none\u0026host=harro-warm-g1.global.ssl.fastly.net\u0026type=xhttp#vless-60596",
+    "name": "vless-60596",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pypi.org",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T01:17:39.3899304+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:17:39.4914809+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
