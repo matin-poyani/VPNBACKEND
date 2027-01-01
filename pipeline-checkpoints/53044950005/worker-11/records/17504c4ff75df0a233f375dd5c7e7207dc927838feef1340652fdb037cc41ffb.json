@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "17504c4ff75df0a233f375dd5c7e7207dc927838feef1340652fdb037cc41ffb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:06:49.126476+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0670ca9c-502b-4d29-86fc-0b5d24d4d10d@151.101.110.219:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=Asaaabi.global.ssl.fastly.neT.\u0026type=ws\u0026allowInsecure=1\u0026sni=speedtest.net#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.110.219",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:06:49.0251807+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:06:49.1265441+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
