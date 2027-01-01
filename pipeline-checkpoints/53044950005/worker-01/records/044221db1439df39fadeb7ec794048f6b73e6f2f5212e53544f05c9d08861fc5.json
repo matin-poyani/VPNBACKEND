@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "044221db1439df39fadeb7ec794048f6b73e6f2f5212e53544f05c9d08861fc5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:46:59.6280127+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ef26fe1e-abb0-4b37-b45b-d999a91ebc46@CLOUD198.TURKSERVER.IR:2096?type=ws\u0026path=%2Fws\u0026sni=bsun-nl.ip-venzo.com\u0026allowInsecure=1#vless-72874",
+    "name": "vless-72874",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloud198.turkserver.ir",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T02:46:59.5268969+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:46:59.6280769+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
