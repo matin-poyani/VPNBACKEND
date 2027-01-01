@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "07f850b5085095b4b0df4ced97df59e8f6d46f90567dceaeda6207dd2a3cfdce",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:11:36.6644351+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a9a7e62d-b5b3-403b-a456-b9003248f1bf@ru-royale-2.eurocast.work:443?type=raw\u0026security=tls\u0026fp=firefox\u0026sni=de201-tls.eurocast.work#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru-royale-2.eurocast.work",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T10:11:35.7482131+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:11:36.6645276+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
