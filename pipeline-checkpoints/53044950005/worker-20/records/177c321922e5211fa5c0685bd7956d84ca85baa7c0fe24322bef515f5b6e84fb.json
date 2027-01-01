@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "177c321922e5211fa5c0685bd7956d84ca85baa7c0fe24322bef515f5b6e84fb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:57:00.8899471+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2b985fc4-7112-4165-af5f-a94ccaabe5f7@www.speedtest.net:2053?type=ws\u0026security=tls\u0026packetEncoding=xudp\u0026sni=super-union-c1de.tyjdt4yy.workers.dev\u0026fp=chrome\u0026alpn=http%2F1.1\u0026host=super-union-c1de.tyjdt4yy.workers.dev\u0026path=%2F\u0026ed=2048\u0026eh=Sec-WebSocket-Protocol#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-1ab4d0e74a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.speedtest.net",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T04:56:58.487709+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:57:00.8900212+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
