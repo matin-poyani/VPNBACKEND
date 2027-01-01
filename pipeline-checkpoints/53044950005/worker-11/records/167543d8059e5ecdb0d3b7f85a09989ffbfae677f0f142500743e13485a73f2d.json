@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "167543d8059e5ecdb0d3b7f85a09989ffbfae677f0f142500743e13485a73f2d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:01:03.7665903+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://737678dc-cc15-4643-85a4-ca9359df1aa4@patient-moon-c61f.ggfsa55.workers.dev:443?security=tls\u0026type=ws\u0026path=/\u0026packetEncoding=xudp\u0026sni=patient-moon-c61f.ggfsa55.workers.dev\u0026fp=chrome#%E6%9C%AA%E7%9F%A5_123120905 | 23ms",
+    "name": "\u672A\u77E5_123120905 | 23ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "patient-moon-c61f.ggfsa55.workers.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:01:01.3712993+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:01:03.7666587+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
