@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "20e3c52954667249285ebb9391f0e4df2ce436e9f038bf250a1e6370235e9ac7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:35:28.0109624+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://trojan@172.67.75.172:8443?path=%2F\u0026security=tls\u0026host=fofang.pages.dev\u0026type=ws\u0026sni=fofang.pages.dev#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.75.172",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:35:26.47631+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:35:28.0110629+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
