@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "17fc3b512f83b4b5040b1441c38e7fafbbd8b1e1ce3b5ecd437fd4b566e45215",
+    "protocol": "anytls",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:04:03.5508922+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "anytls://97eb1943-1e91-4f63-bc13-f6e914be46b1@us2.xn--gwt061a.com:22000?security=tls\u0026sni=www.bing.com\u0026insecure=1\u0026allowInsecure=1\u0026type=tcp#anytls-5",
+    "name": "anytls-5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us2.xn--gwt061a.com",
+    "port": 22000,
+    "firstSeenAtUtc": "2027-01-01T05:04:03.3844555+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:04:03.5509658+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
