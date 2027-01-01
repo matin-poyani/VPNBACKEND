@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "03da4b74fa085932f56fefdb4d60ce65588cc8804166572cfb793c2bb63af9a3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:53.2298681+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ef3761cf-a11b-4719-bbaf-d2e374146812@104.21.23.87:2087?security=tls\u0026sni=blog.neper.xyz\u0026type=ws\u0026path=/\u0026fp=chrome\u0026alpn=h2,http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.23.87",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-01T02:49:51.0371469+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:53.2299059+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
