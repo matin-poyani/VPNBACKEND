@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0b825bcafb3124eaec868a6f9ff7ffb72ff30d2acdb112e2c17f9cdf795d8731",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:50:03.6698184+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://YWVzLT36ebef7d1b1d6205fd0c55f28800e674@sg-server-01.selfupay.com:443?allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Aargh73-sub475",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:argh73-sub475",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sg-server-01.selfupay.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:50:03.5682914+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:50:03.6699122+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
