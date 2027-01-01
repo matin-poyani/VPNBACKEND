@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "3615f9e9f0642aa0f3a728c6e5afc8cc7b7801f55d87b44e6490c998b953dd7c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:40:11.7498507+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://00000000-0000-0000-0000-000000000005@185.143.232.253:443?security=tls\u0026sni=3f40e40b00522eb1eb9bfb420b8bb012.skyroom.online\u0026type=ws\u0026host=flsrv.cdnplus1.ir\u0026path=/downloadws?13011683841757#vless-27191",
+    "name": "vless-27191",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.232.253",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:40:07.562171+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:40:11.749912+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
