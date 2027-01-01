@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "13df906e12af7bcc9b8a4c492a5648a09c3878f6cfb6bfa14c717dc51d9eeedc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:42:25.6827036+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://05d7a479-a099-40cf-aecf-41aa934767b0@nl5.hap-plus.ru:8443?path=%2Fapi%2Fv1%2Fevents\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;host=nl5.hap-plus.ru\u0026amp;fp=chrome\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=nl5.hap-plus.ru#[404][UnResolvedDomains][0][VLESS][None][Outline_Vpn][2026-10-16][2026-12-31 04:05]",
+    "name": "[404][UnResolvedDomains][0][VLESS][None][Outline_Vpn][2026-10-16][2026-12-31 04:05]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nl5.hap-plus.ru",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T04:42:25.5812126+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:42:25.682778+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
