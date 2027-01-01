@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "177a548a9f5e03af382e4f43436092005cc8c524682d868b9e0cf551d6e5b025",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:01:22.2442514+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8c80a2ec-d512-42ca-eadd-9b86654c374e@ip3-fast.tyryqyserver.ir:80?encryption=none\u0026security=none\u0026type=ws\u0026host=nesfab.global.ssl.fastly.net\u0026path=%2F%3Fed%3D2052#vless-67319",
+    "name": "vless-67319",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip3-fast.tyryqyserver.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T05:01:22.143004+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:01:22.2443115+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
