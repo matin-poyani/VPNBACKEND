@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1566cb118ce65187f89dbfff2c8f54b3854579045f6d3596c260e09bf8da4fae",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:01:51.6498043+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@172.67.217.240:443?path=%2Ftrojan\u0026security=tls\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%225%22%2C%20%2294%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22109%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%22355%22%7D%7D%5D%7D\u0026insecure=0\u0026host=id1.nathaya.web.id\u0026type=ws\u0026allowInsecure=0\u0026sni=id1.nathaya.web.id#%40nekopingbot_8486%20%F0%9F%8C%8D%20%F0%9F%94%A5",
+    "name": "@nekopingbot_8486 \uD83C\uDF0D \uD83D\uDD25",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.217.240",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:01:49.9093007+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:01:51.6499107+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
