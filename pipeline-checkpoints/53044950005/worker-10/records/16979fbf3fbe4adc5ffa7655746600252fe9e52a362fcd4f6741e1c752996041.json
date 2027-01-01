@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "16979fbf3fbe4adc5ffa7655746600252fe9e52a362fcd4f6741e1c752996041",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:54:50.1604858+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c8947b6a-9847-4c9c-9833-cb6e8027a5fa@140.248.75.255:443?security=tls\u0026sni=netpie.com\u0026type=ws\u0026host=netpie.com\u0026path=%2FTelegram-NetPie\u0026allowInsecure=1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "140.248.75.255",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:54:50.0589697+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:54:50.1605618+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
