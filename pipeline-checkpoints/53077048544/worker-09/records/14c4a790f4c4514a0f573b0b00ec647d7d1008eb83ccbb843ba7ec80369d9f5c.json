@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "14c4a790f4c4514a0f573b0b00ec647d7d1008eb83ccbb843ba7ec80369d9f5c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:23:55.8861636+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6ff581e0-4622-4af2-9b57-37dbcd6dee1e@151.101.10.79:443?security=tls\u0026encryption=none\u0026insecure=1\u0026host=nesfhab.global.ssl.fastly.net\u0026type=ws\u0026allowInsecure=1\u0026sni=speedtest.net#\u003E\u003E@prrofile_purple",
+    "name": "\u003E\u003E@prrofile_purple",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.10.79",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:23:55.7835129+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:23:55.8862294+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
