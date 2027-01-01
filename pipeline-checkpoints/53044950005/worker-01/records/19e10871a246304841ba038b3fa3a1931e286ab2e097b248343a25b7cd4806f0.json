@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "19e10871a246304841ba038b3fa3a1931e286ab2e097b248343a25b7cd4806f0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:17:58.0408313+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://defb6355-57c3-4e58-bbfa-3e088c2f40b7@154.17.236.50:443?type=grpc\u0026security=reality\u0026sni=www.lovelive-anime.jp\u0026fp=random\u0026pbk=DkGOwD5zOqiLm_99NhJI3hE6WEqtD6kvSafYMMzn6XM\u0026sid=2a12a3012132a135#US",
+    "name": "US",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "154.17.236.50",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:17:50.9067935+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:17:58.0408949+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
