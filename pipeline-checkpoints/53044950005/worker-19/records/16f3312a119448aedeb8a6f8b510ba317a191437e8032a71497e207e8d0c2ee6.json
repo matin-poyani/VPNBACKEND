@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "16f3312a119448aedeb8a6f8b510ba317a191437e8032a71497e207e8d0c2ee6",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:02:20.2202019+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb\u0026type=ws\u0026host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev\u0026path=%2F#RELAY\uD83D\uDEA9",
+    "name": "RELAY\uD83D\uDEA9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.13.31",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T05:02:20.1179602+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:02:20.2205804+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
