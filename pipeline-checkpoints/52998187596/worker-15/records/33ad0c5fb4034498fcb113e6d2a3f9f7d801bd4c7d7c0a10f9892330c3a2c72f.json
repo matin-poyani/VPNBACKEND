@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "33ad0c5fb4034498fcb113e6d2a3f9f7d801bd4c7d7c0a10f9892330c3a2c72f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:14:11.6065197+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://23c3c429-3cc4-480b-a444-35010f06e72e@104.18.13.130:443?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=\u0026sni=fan.snapfooding.com#%40V2ray_NG",
+    "name": "@V2ray_NG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.13.130",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:14:09.4589234+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:14:11.6065989+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
