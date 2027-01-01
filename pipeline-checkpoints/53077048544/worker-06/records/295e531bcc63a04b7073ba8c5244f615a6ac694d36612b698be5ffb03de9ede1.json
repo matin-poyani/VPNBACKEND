@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "295e531bcc63a04b7073ba8c5244f615a6ac694d36612b698be5ffb03de9ede1",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:42:08.8230345+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@188.114.97.6:443?path=%2F720f09dba195249b423f771661162528%2Fworkers%2Fservices%2Fview%2Fmitivpn%2Fproduction%2Fsettings\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=mitivpn.ws-ws-ws.workers.dev\u0026fp=edge\u0026type=ws\u0026allowInsecure=1\u0026sni=mitivpn.ws-ws-ws.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Atg-father_vpn",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:tg-father_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:42:08.7214606+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:42:08.8231041+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
