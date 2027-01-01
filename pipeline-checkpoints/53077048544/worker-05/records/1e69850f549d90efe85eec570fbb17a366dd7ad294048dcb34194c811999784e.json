@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1e69850f549d90efe85eec570fbb17a366dd7ad294048dcb34194c811999784e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:35:36.1646294+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@45.130.125.76:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=www.app-cloud.ir",
+    "name": "TROJAN 45.130.125.76",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.76",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:35:36.0627004+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:35:36.1646868+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
