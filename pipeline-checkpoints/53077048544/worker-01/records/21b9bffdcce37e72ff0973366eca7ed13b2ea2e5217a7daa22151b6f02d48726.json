@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "21b9bffdcce37e72ff0973366eca7ed13b2ea2e5217a7daa22151b6f02d48726",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:53:41.334742+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@54.64.189.3:443?sni=ideal-phoenix.rooster465.autos\u0026allowInsecure=1\u0026type=tcp#[2976][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[2976][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "54.64.189.3",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:53:41.2322316+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:53:41.3348258+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
