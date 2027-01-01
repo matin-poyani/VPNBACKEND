@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "03c9e2dfd0133c2fc4282493ce589c6e551de7fcb89f80044b64049b2b4079ff",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:53:42.5798246+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://xxoo@us.blazeppn.info:443?security=tls\u0026encryption=none\u0026type=tcp#v2cross.com",
+    "name": "v2cross.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us.blazeppn.info",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:53:41.9314052+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:53:42.579904+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
