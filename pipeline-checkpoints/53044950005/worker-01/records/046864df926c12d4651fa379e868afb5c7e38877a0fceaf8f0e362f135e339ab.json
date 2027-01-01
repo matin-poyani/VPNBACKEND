@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "046864df926c12d4651fa379e868afb5c7e38877a0fceaf8f0e362f135e339ab",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:48:21.8147535+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://74be5a30-e7ca-47fa-9e6a-8d602739ec6c@testfast.country-1.eu-ffast.com:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=reality\u0026sni=de.eu-ffast.com\u0026pbk=-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw\u0026sid=50\u0026fp=qq\u0026type=tcp#vless-53685",
+    "name": "vless-53685",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "testfast.country-1.eu-ffast.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:48:19.4348182+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:48:21.814809+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
