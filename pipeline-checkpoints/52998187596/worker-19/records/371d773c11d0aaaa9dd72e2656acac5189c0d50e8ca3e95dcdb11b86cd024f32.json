@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "371d773c11d0aaaa9dd72e2656acac5189c0d50e8ca3e95dcdb11b86cd024f32",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:21:10.258718+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://1eb9fcd3-4875-4eae-a66e-bb054b84384d@id.artunnel57.host:443?sni=id.artunnel57.host\u0026peer=id.artunnel57.host\u0026security=tls#XX \uD83C\uDFF3\uFE0F \u2507 TROJAN-TCP-TLS \u2507 None",
+    "name": "XX \uD83C\uDFF3\uFE0F \u2507 TROJAN-TCP-TLS \u2507 None",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "id.artunnel57.host",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:21:08.9745922+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:21:10.2587941+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
