@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2b6bc93f689370ff37934a629b6dbaab24ebb69bf9d720af7d65e674a5d2f45e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:29:29.8003651+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dd777f39-2996-4269-b88f-0b64436d0274@188.114.98.0:2096?type=ws\u0026path=/\u0026host=capitalnet.sameasyou.sbs\u0026security=tls\u0026fp=firefox\u0026alpn=h2,http/1.1\u0026sni=joinchannel.sameasyou.sbs#CDN%20188.114.98.0",
+    "name": "CDN 188.114.98.0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T13:29:27.5739363+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:29:29.8004366+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
