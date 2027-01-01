@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2bf099b3eef42f83c3899bc649f644c023c46a5db16ea959b89731de73a6b2b8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:42:13.6785284+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://13682b28-a4d6-409b-95d3-d703b87e5111@104.21.66.69:443?path=%2F%3Fed%3D2048\u0026amp;security=tls\u0026amp;alpn=http%2F1.1\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;host=working.prodarsalan808.workers.dev\u0026amp;fp=chrome\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=working.prodarsalan808.workers.dev#[841][US][0][VLESS][None][proxy_mtm][2026-12-10][2026-12-28 03:42]",
+    "name": "[841][US][0][VLESS][None][proxy_mtm][2026-12-10][2026-12-28 03:42]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.66.69",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:42:13.5767746+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:42:13.6786195+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
