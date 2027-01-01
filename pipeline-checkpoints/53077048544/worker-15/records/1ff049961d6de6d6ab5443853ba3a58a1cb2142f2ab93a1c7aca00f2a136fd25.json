@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1ff049961d6de6d6ab5443853ba3a58a1cb2142f2ab93a1c7aca00f2a136fd25",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:44:07.9581899+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2bd0516b-d354-4b73-a198-9d826ab478ae@vluk2.g2ray.com:443?encryption=none\u0026flow=xtls-rprx-direct\u0026security=xtls\u0026type=tcp\u0026headerType=none#XTLS-N-England",
+    "name": "XTLS-N-England",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vluk2.g2ray.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:44:07.8567763+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:44:07.958279+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
