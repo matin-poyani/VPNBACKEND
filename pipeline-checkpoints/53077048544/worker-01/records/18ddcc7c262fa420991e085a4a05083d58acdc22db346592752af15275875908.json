@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "18ddcc7c262fa420991e085a4a05083d58acdc22db346592752af15275875908",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:02:40.6992004+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c6171ace-4580-45c7-b00f-5e6c56f48794@172.66.200.130:8880/?type=ws\u0026encryption=none\u0026flow=\u0026host=withered-cloud-1202.405-42c.workers.dev\u0026path=/pyip=ProxyIP.KR.CMLiussss.net#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.200.130",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-01T12:02:40.5976254+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:02:40.6992876+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
