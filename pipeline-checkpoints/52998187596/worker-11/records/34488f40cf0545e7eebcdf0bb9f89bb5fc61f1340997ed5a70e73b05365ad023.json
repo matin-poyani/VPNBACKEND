@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "34488f40cf0545e7eebcdf0bb9f89bb5fc61f1340997ed5a70e73b05365ad023",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:10:03.5469191+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://599798e2-5eed-40f3-a5cf-cbda9a4baad1@icook.hk:443?encryption=none\u0026security=tls\u0026type=ws\u0026path=%2F\u0026sni=v6.bangfw.dpdns.org#%E6%9C%AA%E7%9F%A5_123120632",
+    "name": "\u672A\u77E5_123120632",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "icook.hk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:10:01.1906142+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:10:03.5469852+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
