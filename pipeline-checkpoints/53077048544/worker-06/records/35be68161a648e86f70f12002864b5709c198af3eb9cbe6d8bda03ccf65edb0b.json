@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "35be68161a648e86f70f12002864b5709c198af3eb9cbe6d8bda03ccf65edb0b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:38:33.6445968+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cbf73250-e228-4fc8-95a1-3804176354be@ipf3.justrouting.sbs:443?encryption=none\u0026security=tls\u0026sni=default.ssl.fastly.net\u0026insecure=0\u0026allowInsecure=0\u0026type=xhttp\u0026host=Afrashupspeed.global.ssl.fastly.net\u0026path=/XIXVPN?ed=2560\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D#vless-39868",
+    "name": "vless-39868",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ipf3.justrouting.sbs",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:38:33.2576123+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:38:33.6446752+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
