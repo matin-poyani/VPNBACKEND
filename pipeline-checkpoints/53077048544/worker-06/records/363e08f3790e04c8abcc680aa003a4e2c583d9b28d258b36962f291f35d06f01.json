@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "363e08f3790e04c8abcc680aa003a4e2c583d9b28d258b36962f291f35d06f01",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:40:54.5883608+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://T9BpZIVMNv@vip1.kaixincloud.top:8443?type=ws\u0026security=tls\u0026path=%252Famd\u0026host=sweden.vmaxpanel.com\u0026sni=sweden.vmaxpanel.com\u0026allowInsecure=1#trojan-10371",
+    "name": "trojan-10371",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vip1.kaixincloud.top",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T14:40:54.4861464+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:40:54.588425+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
