@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "10e95d59918a790f28ce1242a50f9f716a949dc751fdfcc292d4f7c85db48941",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:31:42.2100094+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://062f5134-5ee9-48b8-928f-cfad28401afb@de-2-tun-single.starping1.fun:8083?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2F\u0026host=www.speedtest.net#******-@SPEEDS_VPN",
+    "name": "******-@SPEEDS_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de-2-tun-single.starping1.fun",
+    "port": 8083,
+    "firstSeenAtUtc": "2027-01-01T04:31:42.10894+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:31:42.2100943+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
