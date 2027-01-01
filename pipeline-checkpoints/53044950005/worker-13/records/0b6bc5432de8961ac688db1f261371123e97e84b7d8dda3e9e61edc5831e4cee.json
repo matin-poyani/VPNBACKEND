@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0b6bc5432de8961ac688db1f261371123e97e84b7d8dda3e9e61edc5831e4cee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:41:21.1479457+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9e3132b8-b595-444a-833a-2de44789f9d7@188.114.97.6:443?path=%2F\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D\u0026insecure=0\u0026host=shephe.dpdns.org\u0026type=ws\u0026allowInsecure=0\u0026sni=shephe.dpdns.org",
+    "name": "VLESS 188.114.97.6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:41:18.9396328+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:41:21.1480403+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
