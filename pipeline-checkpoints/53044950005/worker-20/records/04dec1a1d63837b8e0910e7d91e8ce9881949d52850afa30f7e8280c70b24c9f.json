@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "04dec1a1d63837b8e0910e7d91e8ce9881949d52850afa30f7e8280c70b24c9f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:36.5808921+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://79287e1d-5ca0-4198-a19d-ccd1eea17c1f@free-lk-server.techsonic.ggff.net:443?type=tcp\u0026encryption=none\u0026security=tls\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026allowInsecure=1\u0026sni=viber.com#vless-35960",
+    "name": "vless-35960",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-lk-server.techsonic.ggff.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:49:36.4797812+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:36.5809467+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
