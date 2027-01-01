@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "222057007bbd0d434e2e075cf3dbd80268b0aad39ae5c09ceb83e3bc536b98a8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:52:36.5384611+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1963dc27-ef6e-421c-af94-500604ffd9a3@dl.magnataur.uk:12345?security=tls\u0026encryption=none\u0026headerType=none\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl.magnataur.uk",
+    "port": 12345,
+    "firstSeenAtUtc": "2027-01-01T12:52:34.2259373+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:52:36.5385258+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
