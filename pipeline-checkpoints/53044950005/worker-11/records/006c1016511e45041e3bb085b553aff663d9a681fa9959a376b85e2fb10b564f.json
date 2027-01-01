@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "006c1016511e45041e3bb085b553aff663d9a681fa9959a376b85e2fb10b564f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:32:01.4072584+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@104.25.60.205:443?sni=www.cordweave.com\u0026type=ws\u0026path=%2Fassignment#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.60.205",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:31:59.9210963+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:32:01.4073524+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
