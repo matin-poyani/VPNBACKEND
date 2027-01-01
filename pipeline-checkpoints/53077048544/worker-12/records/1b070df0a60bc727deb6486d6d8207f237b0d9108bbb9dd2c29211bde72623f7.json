@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1b070df0a60bc727deb6486d6d8207f237b0d9108bbb9dd2c29211bde72623f7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:04:37.3252534+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ae5aed77-be23-4f6c-bd51-c73745038952@104.27.19.27:2083?security=tls\u0026sni=serv.revol8ting.online\u0026type=grpc\u0026serviceName=#%40VIProxys%2368",
+    "name": "@VIProxys#68",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.27.19.27",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T12:04:35.1658544+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:04:37.3253354+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
