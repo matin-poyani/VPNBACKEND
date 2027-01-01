@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "029037929a778f0cf0e1900f7eebd8be90506067275d479e181d2534948746d8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:45:22.7609181+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0ed9418b-e687-4c2d-8869-7e368c44887e@ee25.own-homelab.cloud:443?sni=ee25.own-homelab.cloud\u0026type=grpc\u0026serviceName=grpc\u0026fp=edge\u0026security=tls#%E5%BE%B7%E5%9B%BD_123120367 | 219ms",
+    "name": "\u5FB7\u56FD_123120367 | 219ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ee25.own-homelab.cloud",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:45:22.0720517+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:45:22.760999+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
