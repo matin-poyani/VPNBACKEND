@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "151b17d59a85dc0565ff29604acc3ac3f618668f5d579b38fcb5041c10ff707c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:43:32.2391022+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d672ec4f-afba-4f61-af09-eec872f97e99@172.64.150.28:443?path=Path/Telegram@SINABIGO/?ed=2048\u0026security=tls\u0026encryption=none\u0026host=test43.pages.dev\u0026type=ws\u0026sni=test43.pages.dev#CDN%20172.64.150.28",
+    "name": "CDN 172.64.150.28",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.150.28",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:43:32.0111592+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:43:32.2391635+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
