@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "07f4ec20d8f3d18c86a6722440480d34b9a8e184b98e07d41b710e9ced16a96c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:22:15.3224132+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@172.64.152.23:443?path=%2Fassignment\u0026amp;security=tls\u0026amp;insecure=0\u0026amp;host=www.creationlong.org\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=www.creationlong.org",
+    "name": "TROJAN 172.64.152.23",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T10:22:14.0395435+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:22:15.3224767+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
