@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "35410f745f438c33dbce6c0c5cb735c728f0c148802ac8a43713968c15ff784d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:09:17.4035693+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c0847334-2c5e-4229-b4ef-32200925ace3@fip.lightningdns.ir:443?security=tls\u0026type=ws\u0026headerType=\u0026path=%2Fwst%3Fed%3D2056\u0026host=parsianmobilebank.ir\u0026sni=default.ssl.fastly.net\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1#vless-70069",
+    "name": "vless-70069",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fip.lightningdns.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:09:17.0601068+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:09:17.4036481+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
