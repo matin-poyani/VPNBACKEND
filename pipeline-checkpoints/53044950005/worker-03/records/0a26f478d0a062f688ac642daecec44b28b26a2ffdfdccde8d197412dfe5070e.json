@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0a26f478d0a062f688ac642daecec44b28b26a2ffdfdccde8d197412dfe5070e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:42:19.301681+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3296c810-cc6a-475a-928a-9fb278614fe4@95.163.232.183:443?type=grpc\u0026security=reality\u0026encryption=none\u0026sni=5post-gate.x5.ru\u0026fp=qq\u0026pbk=V6FabatADtcX7aO9KMjGCadJC4LuQ_5nRViab-z-nFQ\u0026sid=abcd\u0026headerType=none\u0026serviceName=5post.gate.v1\u0026mode=gun#[8299][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[8299][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.163.232.183",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:42:12.1602892+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:42:19.3017482+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
