@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "05de103720835b9f4d1f471f769b7c21201d52cd03369671ab259c5f69515af4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:09:42.9450044+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://30e52776-55ac-3cb4-8d36-e2910f07e2c3@104.21.207.202:443?encryption=none\u0026security=tls\u0026sni=b33ec4a1s226.fuhuovps.xyz\u0026fp=ios\u0026alpn=h2%2Chttp%2F1.1\u0026type=xhttp\u0026host=b33ec4a1s226.fuhuovps.xyz\u0026path=e0d9cd6ea04ecda957b4ca0869e038af#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Asub-ab0cef52c8",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:sub-ab0cef52c8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.207.202",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:09:42.7826587+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:09:42.945081+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
