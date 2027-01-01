@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "050acfaff33152a1e4b4f6098d43165a6d9adaae2a1b4b7dc7e3a4eff8b78ac7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:57:29.0745511+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c3540da5-6c0b-4d65-971f-97dfe9d58cbb@162.159.152.4:2087?path=/\u0026security=tls\u0026alpn=h3,h2,http/1.1\u0026encryption=none\u0026fp=chrome\u0026type=ws\u0026sni=cdnfr.adamedteb.com#vless-47316",
+    "name": "vless-47316",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.4",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-01T02:57:26.8748526+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:57:29.0745898+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
