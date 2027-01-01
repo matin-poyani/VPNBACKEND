@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "2105d2e95de5d8f3b23850bdf89dfc8da4e371db5631551d7caa26ad033f5c69",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:39:49.7231602+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?security=tls\u0026encryption=none\u0026headerType=none\u0026type=tcp\u0026sni=sos.zompen.ir#@vpnclashfa - 3050",
+    "name": "@vpnclashfa - 3050",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sos.zompen.ir",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-01T12:39:34.6977197+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:39:49.7232414+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
