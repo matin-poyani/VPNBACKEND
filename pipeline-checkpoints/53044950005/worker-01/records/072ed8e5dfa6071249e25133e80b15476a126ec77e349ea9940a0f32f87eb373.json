@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "072ed8e5dfa6071249e25133e80b15476a126ec77e349ea9940a0f32f87eb373",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:08:45.057008+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5db4fb64-d99f-4745-b550-9e937bd2f448@172.66.202.57:443?allowInsecure=1\u0026encryption=none\u0026host=steep-poetry-829c.false-mossy-caucus.workers.dev\u0026security=tls\u0026sni=steep-poetry-829c.false-mossy-caucus.workers.dev\u0026type=ws#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.202.57",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:08:44.9557548+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:08:45.0570859+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
