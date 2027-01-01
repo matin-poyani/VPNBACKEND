@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "03d99948e2f4de3074038c2e12a5ca6a85387c7b9f5b891302366c7c497159dd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:55:18.7452895+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.10.9:443?security=reality\u0026sni=www.hp.com\u0026fp=firefox\u0026pbk=QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo\u0026type=xhttp\u0026path=%2F\u0026mode=auto",
+    "name": "VLESS 130.49.10.9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "130.49.10.9",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:55:18.203238+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:55:18.7453452+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
