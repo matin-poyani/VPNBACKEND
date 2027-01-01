@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "34c16bcb12e7062ba69e85a31460f1e6070f91307fbf094062c0bd1697c894fb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:17:19.2651509+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@170.106.152.78:443?security=tls\u0026sni=epccq.ambercc.filegear-sg.me\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20TR-TCP-NA%20%F0%9F%87%BA%F0%9F%87%B8%20US-170.106.152.78%3A443",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDFA\uD83C\uDDF8 US-170.106.152.78:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "170.106.152.78",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:17:17.9099877+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:17:19.2652363+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
