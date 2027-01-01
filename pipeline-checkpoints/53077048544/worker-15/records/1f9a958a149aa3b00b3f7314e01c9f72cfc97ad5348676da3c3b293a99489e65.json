@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1f9a958a149aa3b00b3f7314e01c9f72cfc97ad5348676da3c3b293a99489e65",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:41:45.6528763+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Mitivpn@151.101.56.6:443?type=ws\u0026security=tls\u0026path=/de=mitivpn\u0026host=4-4-3-mitivpn.global.ssl.fastly.net\u0026sni=ssl.fastly.com\u0026alpn=h2\u0026fp=chrome\u0026insecure=1\u0026allowInsecure=1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.56.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:41:45.5506376+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:41:45.6529518+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
