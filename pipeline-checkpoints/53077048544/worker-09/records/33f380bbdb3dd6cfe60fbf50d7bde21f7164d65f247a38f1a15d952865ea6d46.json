@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "33f380bbdb3dd6cfe60fbf50d7bde21f7164d65f247a38f1a15d952865ea6d46",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:05:54.7675397+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://08989ab2-c244-4a33-853d-90223bed7aee@it1.preghost.ir:443?alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026fp=chrome\u0026security=tls\u0026sni=it.darkvpn.info\u0026type=tcp#4Mohsen-790f96cd9c",
+    "name": "4Mohsen-790f96cd9c",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "it1.preghost.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:05:39.7376836+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:05:54.767608+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
