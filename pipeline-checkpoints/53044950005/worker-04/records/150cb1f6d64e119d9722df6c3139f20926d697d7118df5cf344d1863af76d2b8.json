@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "150cb1f6d64e119d9722df6c3139f20926d697d7118df5cf344d1863af76d2b8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:59:06.2705847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://biS(YrwB,3L$@185.143.235.5:443?security=tls\u0026headerType=none\u0026type=tcp\u0026sni=mydigipay.com",
+    "name": "TROJAN 185.143.235.5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.235.5",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:59:06.0633543+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:59:06.2706479+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
