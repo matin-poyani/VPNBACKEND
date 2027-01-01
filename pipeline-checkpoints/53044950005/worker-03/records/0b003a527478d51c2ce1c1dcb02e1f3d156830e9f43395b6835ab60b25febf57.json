@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0b003a527478d51c2ce1c1dcb02e1f3d156830e9f43395b6835ab60b25febf57",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:48:02.5639798+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@104.18.10.110:443?security=tls\u0026encryption=none\u0026sni=www.multiplydose.com\u0026fp=chrome\u0026type=ws\u0026path=%2Fassignment\u0026allow_insecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.10.110",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:48:01.3893102+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:48:02.5640456+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
