@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "207d9d8e63aa25e89c0adbdb8f75735a19a06dfb08778d05325f654f790343fb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:46:15.6470838+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d339e256-e45a-d85e-c59c-8adfb6751f13@x4g-production-b80c.up.railway.app:443?path=%2Fws%2Fd339e256-e45a-d85e-c59c-8adfb6751f13\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=x4g-production-b80c.up.railway.app\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=x4g-production-b80c.up.railway.app#\u003E\u003E@configV2rayNG",
+    "name": "\u003E\u003E@configV2rayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "x4g-production-b80c.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:46:12.6166443+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:46:15.6471546+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
