@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0cac2cc3d31fdd074dc9be923f69c777a17ffbcbed10c97d72c14665ccbc07ef",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:46:43.6914371+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@52.192.243.203:443?sni=pet-antelope.rooster465.autos\u0026type=tcp\u0026path=/#[2816][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[2816][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "52.192.243.203",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:46:28.6682492+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:46:43.6915149+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
