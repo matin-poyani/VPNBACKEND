@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0a5c8773ee7a4e30967b0d2b3ae4eeebc487e98bb395c9466b0fdecd33e50b8d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:35:31.0576585+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4db45bb4-dcca-4d37-a639-cb55213ee406@172.67.132.6:2096?type=grpc\u0026sni=channel.v2bamdad.tech\u0026allowInsecure=1\u0026serviceName=lK1wclmJRbMxj4FxIzvwxUDoX#4Mohsen-3375",
+    "name": "4Mohsen-3375",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.132.6",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T10:35:30.9562573+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:35:31.0577313+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
