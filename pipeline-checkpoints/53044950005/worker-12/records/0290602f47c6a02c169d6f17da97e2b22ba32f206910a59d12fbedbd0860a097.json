@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0290602f47c6a02c169d6f17da97e2b22ba32f206910a59d12fbedbd0860a097",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:40:31.5151528+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8693b703-7d2c-4326-85b4-919f985109a2@162.159.147.77:443?path=%2Fasonet\u0026security=tls\u0026alpn=http%2F1.1%2Ch2%2Ch3\u0026encryption=none\u0026insecure=0\u0026host=ai.filibo.info\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ai.filibo.info",
+    "name": "VLESS 162.159.147.77",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.147.77",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:40:29.1793893+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:40:31.5152165+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
