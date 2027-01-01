@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "345bd2fc25c28d28c6f29ebf16ecaa4ed14a2a7fc20827295bdec14364abb957",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:32:39.8142967+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f67ba568-cfb8-4763-8c7b-bf367e01c442@ip.hamrahto.com:8443?type=ws\u0026path=%2F\u0026host=hm333.mutee.com.tr\u0026sni=hm333.mutee.com.tr\u0026fp=chrome\u0026allowInsecure=1#vless-73213",
+    "name": "vless-73213",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip.hamrahto.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T14:32:39.7123955+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:32:39.8143592+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
