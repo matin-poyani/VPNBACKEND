@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0b68c2a6a5527f039fb74fde9e94fda305bfe80be768aab286f095d209d41f4d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:48:40.1574765+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mnk8fd@104.21.51.9:443?security=tls\u0026sni=aws-uae-1.f1cflined.com\u0026alpn=http%2F1.1\u0026fp=chrome\u0026type=ws\u0026path=%2Ff1rocket\u0026host=aws-uae-1.f1cflined.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.51.9",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:48:38.9231499+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:48:40.1575594+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
