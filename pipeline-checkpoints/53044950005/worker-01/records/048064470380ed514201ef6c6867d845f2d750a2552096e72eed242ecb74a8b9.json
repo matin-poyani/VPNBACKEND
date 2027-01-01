@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "048064470380ed514201ef6c6867d845f2d750a2552096e72eed242ecb74a8b9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:00.1825926+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fe542bc5-3275-469c-fa19-5e7412ff3e79@mtn.rxv2ray.space:2083?=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=@RxV2ray\u0026sni=tel.RxV2ray.cfd# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn.rxv2ray.space",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T02:48:53.0519386+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:00.1826687+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
