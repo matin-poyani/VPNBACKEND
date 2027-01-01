@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2d47941409c62c9f183e0b9a92c712d30763316eaed5d2ffba26f77947fe61c6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:50:22.6188197+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://20df8c30-c07a-494e-b83d-4af21ee57788@perl.org:80?path=/XIXVPN?ed=2560\u0026security=none\u0026encryption=none\u0026host=lexeu.global.ssl.fastly.net\u0026type=ws#vless-58677",
+    "name": "vless-58677",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "perl.org",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T13:50:22.5170698+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:50:22.6188901+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
