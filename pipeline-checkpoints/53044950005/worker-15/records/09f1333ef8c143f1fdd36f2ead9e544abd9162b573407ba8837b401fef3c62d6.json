@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "09f1333ef8c143f1fdd36f2ead9e544abd9162b573407ba8837b401fef3c62d6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:04.4383591+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8afc536a-c57e-4f40-939e-d4d9152ccf80@91.189.114.18:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=media1.school48.stream\u0026fp=firefox\u0026alpn=h2\u0026path=/relay-1b9736666f82dc28bea4cd127a2f0820/\u0026host=media1.school48.stream\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A0%2C%22maxConnections%22%3A%222-3%22%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%22180-270%22%7D%2C%22xPaddingKey%22%3A%22x-request-id%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A65536%2C%22scMinPostsIntervalMs%22%3A0%7D#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%2091.189.114.18%3A443",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 91.189.114.18:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.189.114.18",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:39:49.4224969+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:04.4384606+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
