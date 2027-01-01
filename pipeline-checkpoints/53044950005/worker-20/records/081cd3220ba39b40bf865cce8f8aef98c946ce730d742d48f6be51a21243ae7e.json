@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "081cd3220ba39b40bf865cce8f8aef98c946ce730d742d48f6be51a21243ae7e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:12:19.3027304+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3fe29f0d-f264-4ef9-a5d4-4dae2220e1bf@ssr.sezarbook.ir:2096?mode=auto\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D\u0026host=Sounds.backflip.asia\u0026fp=chrome\u0026type=xhttp\u0026sni=Sounds.backflip.asia#vless-60371",
+    "name": "vless-60371",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ssr.sezarbook.ir",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T03:12:18.9640602+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:12:19.3028061+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
