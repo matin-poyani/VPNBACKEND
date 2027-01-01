@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "22c15caf34fa9c1d68eabca114ad4adf0b84682583ffc3077cfe4d08397ec4ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:50:47.1605258+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5323cba-7ba7-4e10-87f5-a49fd2c4f4c0@45.130.125.160:2096?mode=auto\u0026path=%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.160",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T12:50:44.9421664+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:50:47.1605777+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
