@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0cf6ecef3b3bcc9819b2b518159ac57b44a15d123a8d9d93919a8c024d3fe831",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:50:14.8357438+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b44a702a-5561-4fd2-a6f8-1a3664b2a317@cloud.nexun.ir:443?mode=auto\u0026path=ceoHTTP\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026host=arm.nexun.ir\u0026fp=chrome\u0026type=xhttp\u0026sni=arm.nexun.ir#vless-38917",
+    "name": "vless-38917",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloud.nexun.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:50:14.527161+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:50:14.8358234+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
