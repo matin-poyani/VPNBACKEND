@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "149ca07ee027ea5ff3df4953887c56a093bbf3566f3e8c489c9f9a12d1501fe5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:38:11.896324+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fdccf9e1-6dda-4190-8e84-62d0c6ae45dd@151.101.3.8:80?security=none\u0026type=ws\u0026headerType=\u0026path=%2Fdownload%3Fed%3D2560\u0026host=ismc.ir#[48091]",
+    "name": "[48091]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.3.8",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T04:38:11.7950871+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:38:11.8963886+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
