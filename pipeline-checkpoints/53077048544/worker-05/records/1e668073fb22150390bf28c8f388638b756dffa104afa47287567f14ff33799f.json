@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1e668073fb22150390bf28c8f388638b756dffa104afa47287567f14ff33799f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:35:32.6290816+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3493b1bc-1c65-46e6-9cb6-9dd62b99afea@45.67.215.21:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026path=%2F\u0026mode=auto\u0026sni=mama147.baklajann.ru\u0026fp=firefox#client_0d4d37ffbdc1273b-23",
+    "name": "client_0d4d37ffbdc1273b-23",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.67.215.21",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:35:32.3665252+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:35:32.6291671+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
