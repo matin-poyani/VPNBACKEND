@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "216b3e5d56df8f27e9e33f01261b7a95d6ee48655bd8c964d3062a383b7f2a20",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:51:45.0835542+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://04ef797b-b172-445e-ac9a-5beb8270e724@free-nl.vpnkey.dev:8443?type=tcp\u0026security=reality\u0026sni=google.com\u0026fp=chrome\u0026flow=xtls-rprx-vision\u0026pbk=IFP6-DHmPEybBWDfXFgR3BSLZFTULXsOC3YKCuiOmkY#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-nl.vpnkey.dev",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:51:42.6584517+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:51:45.083642+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
