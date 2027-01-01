@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0abb0272429626fc4af568e402d06f66d8bccb81d393aaf491fc13fed7a757f1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:41:47.4907598+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cc0607aa-55d4-44ed-ae4e-c55aef1da754@188.72.103.4:443?alpn=h2,http/1.1\u0026encryption=none\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/api/\u0022,\u0022mode\u0022:\u0022\u0022,\u0022headers\u0022:{\u0022Accept\u0022:\u0022application/vnd.api\u002Bjson,#[33940][AE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[33940][AE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.103.4",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:41:47.3894198+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:41:47.4908317+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
