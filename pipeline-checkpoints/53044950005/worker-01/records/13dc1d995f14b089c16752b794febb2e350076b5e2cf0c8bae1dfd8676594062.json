@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "13dc1d995f14b089c16752b794febb2e350076b5e2cf0c8bae1dfd8676594062",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:37:14.1384381+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@www.wto.org:2095?type=ws\u0026security=none\u0026host=openapi.megaspeec.dpdns.org\u0026path=%2F#%E2%98%81%EF%B8%8F%20Anycast",
+    "name": "\u2601\uFE0F Anycast",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.wto.org",
+    "port": 2095,
+    "firstSeenAtUtc": "2027-01-01T04:37:14.0372726+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:37:14.1385026+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
