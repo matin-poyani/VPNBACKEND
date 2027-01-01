@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1cd724e8195909780e068cc0017baefb4c917de6c3c08641c023eb22493034e6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:38:09.025433+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c5691b8f-d833-41e4-9295-769f3edb4cd2@45.67.229.222:443?type=tcp\u0026security=tls\u0026sni=customer-45-67-229-222.stark-industries.solutions\u0026path=%2F#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDF2\uD83C\uDDE9 MD] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.67.229.222",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:37:54.0084026+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:38:09.0254939+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
