@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0ae0732a869ce31a1d07b20119ba0711f02182abeee1b8ece5a60ed49b7497dd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:45:46.248764+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://adb13850-7e70-492e-85b2-01184801d587@br09.oportal.cc:443/?type=tcp\u0026security=tls\u0026allowInsecure=1#INT",
+    "name": "INT",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "br09.oportal.cc",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:45:46.1474499+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:45:46.2488307+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
