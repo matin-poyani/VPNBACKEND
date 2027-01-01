@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0512e680cd8222fec62a95afe04132278150db277a6d9eeac481b3e13c9e858a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:57:47.3790127+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@15.237.137.197:443?security=tls\u0026sni=fancy-skink.rooster465.autos\u0026type=tcp\u0026headerType=none\u0026path=%2F\u0026allow_insecure=0#%5B%F0%9F%87%AB%F0%9F%87%B7%20FR%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6",
+    "name": "[\uD83C\uDDEB\uD83C\uDDF7 FR] Trojan-tcp | src:sub-654534efa6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "15.237.137.197",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:57:32.3680266+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:57:47.3790524+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
