@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2fd5b8ebc7f32b9086764dc0078fbe165e11a784986821d153f9b659babde7e5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:00:24.6113089+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c63f43f-f526-49bb-b5c8-2be26e11ef00@206.71.158.10:443?mode=stream-one\u0026amp;path=%2Fstatue%2F%3FHORN_PROXY...\u0026amp;security=tls\u0026amp;alpn=h2\u0026amp;encryption=none\u0026amp;host=statue.lnmarketplace.net\u0026amp;type=xhttp\u0026amp;sni=statue.lnmarketplace.net#[6212][NL][0][VLESS][None][vless_vmess][2025-07-30][2027-01-01 04:23]",
+    "name": "[6212][NL][0][VLESS][None][vless_vmess][2025-07-30][2027-01-01 04:23]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "206.71.158.10",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:00:24.5094271+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:00:24.6113926+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
