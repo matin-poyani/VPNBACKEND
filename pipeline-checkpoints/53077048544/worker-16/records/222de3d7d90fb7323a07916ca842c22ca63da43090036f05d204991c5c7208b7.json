@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "222de3d7d90fb7323a07916ca842c22ca63da43090036f05d204991c5c7208b7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:42:14.4861068+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://sI0wl1bvYlSXu2RsMSAtAIMM@z-eu2.251313.xyz:10034?sni=www.cloudflare.com\u0026allowInsecure=1\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "z-eu2.251313.xyz",
+    "port": 10034,
+    "firstSeenAtUtc": "2027-01-01T12:42:14.3846212+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:42:14.4861909+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
