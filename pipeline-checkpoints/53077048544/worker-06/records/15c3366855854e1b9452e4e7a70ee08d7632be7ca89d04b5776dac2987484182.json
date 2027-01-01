@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "15c3366855854e1b9452e4e7a70ee08d7632be7ca89d04b5776dac2987484182",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:56:07.9181961+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4cabcd59-a405-4c00-96f5-03507e1e28fa@188.225.73.41:443?security=tls\u0026encryption=none\u0026insecure=0\u0026type=grpc\u0026serviceName=cache.sync.v1\u0026allowInsecure=0\u0026sni=cadrin.wtf#ConfigV2RayNG \uD83C\uDDF7\uD83C\uDDFA",
+    "name": "ConfigV2RayNG \uD83C\uDDF7\uD83C\uDDFA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.225.73.41",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:56:00.7923333+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:56:07.9182617+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
