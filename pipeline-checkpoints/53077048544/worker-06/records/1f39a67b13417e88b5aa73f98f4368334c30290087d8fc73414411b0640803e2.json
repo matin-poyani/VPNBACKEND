@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1f39a67b13417e88b5aa73f98f4368334c30290087d8fc73414411b0640803e2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:52:06.6536362+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1653818d-532e-46be-b825-384107fb7c3a@edge.mediacorphub.org:443?security=tls\u0026encryption=none\u0026insecure=0\u0026fp=firefox\u0026type=grpc\u0026serviceName=hub.v1.ObjectService\u0026allowInsecure=0\u0026sni=edge.mediacorphub.org#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20VLESS-grpc%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] VLESS-grpc | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "edge.mediacorphub.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:52:05.9428945+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:52:06.6537011+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
