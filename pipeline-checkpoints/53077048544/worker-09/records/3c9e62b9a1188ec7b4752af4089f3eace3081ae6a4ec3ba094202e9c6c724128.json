@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3c9e62b9a1188ec7b4752af4089f3eace3081ae6a4ec3ba094202e9c6c724128",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:45:13.3255666+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@uriah.ns.cloudflare.com:443?sni=trojanmz.pages.dev\u0026fp=randomized\u0026type=ws\u0026path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560\u0026host=trojanmz.pages.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "uriah.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:45:13.1474636+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:45:13.32564+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
