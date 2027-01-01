@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "09c455cec9619fc882b6550e3592fa463f247a73ff4b2039e430ddb83ddf438c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:19:21.1244572+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c07e7a66-fc43-4958-a50b-16d619d754f5@87.107.146.184:15804?security=none\u0026type=tcp\u0026host=host:nasa.gov\u0026headerType=http#4Nika-0ba974a7d7",
+    "name": "4Nika-0ba974a7d7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.107.146.184",
+    "port": 15804,
+    "firstSeenAtUtc": "2027-01-01T10:19:21.0231051+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:19:21.1245309+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
