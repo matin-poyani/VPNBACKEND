@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0474ba575690b62eb1ea681a2b25c6f0496ef161cd691fb1d5f9cee17213b760",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:48:39.0472933+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@104.26.4.60:443?peer=zamim340.ggff.net\u0026plugin=obfs-local;obfs=websocket;obfs-host=zamim340.ggff.net;obfs-uri=/tr?ed=2560#United\u002BStates",
+    "name": "United\u002BStates",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.4.60",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:48:37.8157264+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:48:39.0473561+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
