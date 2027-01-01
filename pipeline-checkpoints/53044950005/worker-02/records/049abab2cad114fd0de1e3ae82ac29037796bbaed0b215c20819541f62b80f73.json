@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "049abab2cad114fd0de1e3ae82ac29037796bbaed0b215c20819541f62b80f73",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:00:26.9730613+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ef358fd5-0a72-4941-bd5a-eb878a310a87@162.159.135.42:2096?encryption=none\u0026security=tls\u0026sni=www.plos.org\u0026alpn=h2%2Chttp%2F1.1\u0026fp=safari\u0026type=grpc\u0026serviceName=www.plos.org\u0026mode=gun#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDF7\uD83C\uDDF4 RO] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.135.42",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T03:00:26.8039699+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:00:26.9731424+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
