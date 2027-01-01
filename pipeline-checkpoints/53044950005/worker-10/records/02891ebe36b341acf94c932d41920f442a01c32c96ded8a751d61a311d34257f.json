@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "02891ebe36b341acf94c932d41920f442a01c32c96ded8a751d61a311d34257f",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:33:30.83276+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://maintell@152.70.237.123:2053?insecure=1\u0026security=tls\u0026sni=152.70.237.123#South%20Korea",
+    "name": "South Korea",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "152.70.237.123",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T02:33:15.8051394+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:33:30.8328406+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
