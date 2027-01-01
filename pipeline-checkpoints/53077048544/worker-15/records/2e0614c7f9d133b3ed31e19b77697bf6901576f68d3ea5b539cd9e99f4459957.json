@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2e0614c7f9d133b3ed31e19b77697bf6901576f68d3ea5b539cd9e99f4459957",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:53:30.3211714+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0fd2d831-33d9-41e1-b70a-6986a8d27f54@37.9.4.128:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=hsdftt.datapull.cc\u0026fp=firefox\u0026alpn=h2%2Chttp/1.1\u0026path=/live/10a3684a5049/\u0026host=hsdftt.datapull.cc\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A0%2C%22maxConnections%22%3A3%2C%22hKeepAlivePeriod%22%3A20%2C%22hMaxRequestTimes%22%3A%2260000-90000%22%2C%22hMaxReusableSecs%22%3A%221300-3500%22%7D%2C%22xPaddingBytes%22%3A%22100-300%22%2C%22scMaxEachPostBytes%22%3A%22100000-150000%22%2C%22scMinPostsIntervalMs%22%3A%2215-20%22%7D\u0026allowInsecure=0#4Mohsen-ab1cd573f7",
+    "name": "4Mohsen-ab1cd573f7",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.9.4.128",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:53:29.712793+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:53:30.3212544+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
