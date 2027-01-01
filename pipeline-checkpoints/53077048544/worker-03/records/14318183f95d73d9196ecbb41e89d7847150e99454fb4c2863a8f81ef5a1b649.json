@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "14318183f95d73d9196ecbb41e89d7847150e99454fb4c2863a8f81ef5a1b649",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:29:40.2805954+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7cd19b78-82d9-41a7-ab3b-deb35a923496@webam2.freezen.shop:2053?security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ps.freezen.shop#@meliproxyy | 371ms",
+    "name": "@meliproxyy | 371ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "webam2.freezen.shop",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T11:29:38.8932061+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:29:40.2806833+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
