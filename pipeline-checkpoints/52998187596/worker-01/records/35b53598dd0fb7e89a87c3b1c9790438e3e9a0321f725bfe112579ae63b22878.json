@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "35b53598dd0fb7e89a87c3b1c9790438e3e9a0321f725bfe112579ae63b22878",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:21:30.6913889+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7e4deecd-fc89-413b-80cc-c23d362e7cbb@vpnazadie.voicesofiran.org:80?security=none\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=voicesofiran.org\u0026path=/trojan-ntls#trojan-9465",
+    "name": "trojan-9465",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vpnazadie.voicesofiran.org",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T01:21:30.59083+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:21:30.6914251+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
