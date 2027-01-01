@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "30dd4dce6ded380b3f4bcc759549653db110401d773f855c29876ec2de273f7a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:06:04.6779153+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://UX82473651@52.78.203.191:443?security=tls\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026sni=delicate-buck.rooster465.autos#[102766]",
+    "name": "[102766]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "52.78.203.191",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:05:49.6385896+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:06:04.6779888+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
