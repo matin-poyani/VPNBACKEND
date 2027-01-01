@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1f05d2520abcdbef9498977314ec3bd5fe35edb8cc1a35640e7c81a67152d23e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:34:09.8846304+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c7e9c591-2764-423a-afca-efbd010fd396@104.21.70.21:443?path=%2F\u0026security=tls\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%225%22%2C%20%2294%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22#\u003E\u003E@configV2rayNG",
+    "name": "\u003E\u003E@configV2rayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.70.21",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:34:07.657326+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:34:09.8847047+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
