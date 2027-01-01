@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3ccb10c393bfae73fa871621bcd46abca06786dc88671459b7b0c3646bdc2567",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:53:09.5664936+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://tunnel-astrovpn_official-de@de-1.stunnel.cc:8441?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026alpn=http/1.1\u0026allowInsecure=1\u0026type=tcp\u0026headerType=none\u0026host=de-1.stunnel.cc#trojan-5243",
+    "name": "trojan-5243",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de-1.stunnel.cc",
+    "port": 8441,
+    "firstSeenAtUtc": "2027-01-01T14:53:09.4651438+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:53:09.5665816+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
