@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3cf211402b301d2e0343f2eec3405d5dd08deb63315b287cfac3ebc18f199910",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:54:12.2101294+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://e3bc601b-364e-4304-8fea-46f04a9ccad4:e3bc601b-364e-4304-8fea-46f04a9ccad4@162.251.161.155:18662?alpn=h3\u0026congestion_control=bbr\u0026fingerprint=84c855b4a09bba0ff518c778c0540da87acb9871dd3ae6dc5e8f78423e7ede05\u0026sni=www.bing.com\u0026udp_relay_mode=native\u0026tls_fingerprint=84c855b4a09bba0ff518c778c0540da87acb9871dd3ae6dc5e8f78423e7ede05#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.251.161.155",
+    "port": 18662,
+    "firstSeenAtUtc": "2027-01-01T14:53:57.1746201+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:54:12.2101885+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
