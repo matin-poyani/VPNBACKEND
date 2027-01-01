@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "20c9bc2369977d66aeb5f4b4313b6e1114b560846664d1d6de6c8308a5628822",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:38:19.0178712+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://70d7aa22-1078-4e69-80c2-a37fb329f277@gem.talashit.com:8282/?encryption=none\u0026host=cloudflare.com\u0026type=tcp\u0026headerType=http#[18156][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[18156][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gem.talashit.com",
+    "port": 8282,
+    "firstSeenAtUtc": "2027-01-01T12:38:18.9168446+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:38:19.0179431+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
