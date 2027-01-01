@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0473dd70ddd14dac9bc645edb2a9ff2b2daec47146f39138f0fed1fdeb4a6a71",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:58:41.3495408+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://57ae5e9d-1a48-4673-b08c-fa2d2506b613@172.67.139.111:2087?security=tls\u0026sni=hina.a1b1c1.sbs\u0026type=grpc\u0026serviceName=------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN--------------%40HinaVPN-------------\u0026encryption=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.139.111",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-01T02:58:39.2072786+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:58:41.3496091+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
