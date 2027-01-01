@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "186d32bc31deb09fdb05bbd5c6d36adeb5dc52eb3a7d83336d6c15f43e8333e9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:06:27.0111027+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none\u0026security=tls\u0026sni=site.check-looks.space\u0026fp=ios\u0026type=ws\u0026host=site.check-looks.space\u0026path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI",
+    "name": "VLESS 172.64.150.205",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.150.205",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T05:06:24.7323584+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:06:27.0111888+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
