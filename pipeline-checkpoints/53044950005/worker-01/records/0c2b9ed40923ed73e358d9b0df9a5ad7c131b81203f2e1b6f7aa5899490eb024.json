@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0c2b9ed40923ed73e358d9b0df9a5ad7c131b81203f2e1b6f7aa5899490eb024",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:43:36.9526901+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://77d6c87d-6cd2-48fe-8bda-b37fccf7f4a5@pokemon-01.yunjnet.com:55016?security=tls\u0026insecure=1\u0026headerType=none\u0026type=tcp\u0026allowInsecure=1\u0026sni=www.lamer.com.sg# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pokemon-01.yunjnet.com",
+    "port": 55016,
+    "firstSeenAtUtc": "2027-01-01T03:43:36.8512746+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:43:36.9527687+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
