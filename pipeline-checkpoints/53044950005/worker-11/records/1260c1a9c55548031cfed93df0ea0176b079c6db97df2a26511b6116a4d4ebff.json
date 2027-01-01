@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1260c1a9c55548031cfed93df0ea0176b079c6db97df2a26511b6116a4d4ebff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:34:59.6625474+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d03aa9a0-f43a-4d7d-89be-b558dedda405@5.182.86.128:443?path=%2Fwebsocket\u0026security=tls\u0026encryption=none\u0026fp=chrome\u0026type=ws\u0026sni=nl07.abvpn.ru#vless-47578",
+    "name": "vless-47578",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.182.86.128",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:34:56.7456403+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:34:59.6626212+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
