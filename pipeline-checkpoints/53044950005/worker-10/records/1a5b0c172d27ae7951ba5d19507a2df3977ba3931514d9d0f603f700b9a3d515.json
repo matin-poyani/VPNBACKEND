@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1a5b0c172d27ae7951ba5d19507a2df3977ba3931514d9d0f603f700b9a3d515",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:19:05.5102174+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@146.75.57.238:443?path=%2F\u002Bmehrosaboran\u0026security=tls\u0026host=mitivpn-s1.global.ssl.fastly.net\u0026type=ws\u0026sni=google.com#%40v2raying|||14050723|v2raying|V2rayCh",
+    "name": "@v2raying|||14050723|v2raying|V2rayCh",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.75.57.238",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:19:04.2243539+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:19:05.5102886+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
