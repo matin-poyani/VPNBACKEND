@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0408ea64e4c8d27fccc0ad2f425e52d1c40e02e1b5fc4b75a3d65c021bcb5b2c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:56:39.4302524+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@131.123.31.161:443?alpn=h2\u0026encryption=none\u0026security=tls\u0026serviceName=media.v2.ObjectService\u0026sni=assets.mediahubcorp.uk\u0026type=grpc#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "131.123.31.161",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:56:38.7594228+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:56:39.4303314+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
