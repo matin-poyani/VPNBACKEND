@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "125bb74ef3d358d2ed3441e83c5e3c05170bd4936e9687306b0b0de451b64446",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:37:11.2835963+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@causal-ladybug.rooster465.autos:443?sni=causal-ladybug.rooster465.autos\u0026allowInsecure=1\u0026type=tcp\u0026fp=chrome#[3070][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[3070][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "causal-ladybug.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:37:11.1822426+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:37:11.2836598+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
