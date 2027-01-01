@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1e98ebf5b960842475a30190b86d54c44fe6931ab50a67c5ed0d613f6296e042",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:33:52.2373692+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c797b9ad-6f9e-4eee-befd-eef119ec3637@144.31.63.114:443?encryption=none\u0026fp=chrome\u0026security=tls\u0026serviceName=cdn.v1.AssetService\u0026sni=assets-de.pleiades.codes\u0026type=grpc#@Vip_Security join us - 1890 | 91ms",
+    "name": "@Vip_Security join us - 1890 | 91ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.31.63.114",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:33:49.9106213+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:33:52.2374267+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
