@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "04b2438bca6c5d4d6585ee51aa57523495be7340d199ebff74beebd457ca3d7b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:47:58.9332956+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://75103634-c54a-4432-978d-2e6189aed1b6@spiderpanel-production-8c3b.up.railway.app:443?path=%2Fws%2F75103634-c54a-4432-978d-2e6189aed1b6\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=spiderpanel-production-8c3b.up.railway.app\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=spiderpanel-production-8c3b.up.railway.app#\u003E\u003E@FreakConfig",
+    "name": "\u003E\u003E@FreakConfig",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "spiderpanel-production-8c3b.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:47:56.1842285+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:47:58.9333644+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
