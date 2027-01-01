@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "074099cd68e31ec79b82ec8f4375da479ca16c2690a1dd454306e4e63fe54836",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:13:18.6435191+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4fa99947-1d0a-4b57-a299-3295f9b4143f@195.133.80.217:4443?security=tls\u0026type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026sni=pl1.alif-proxy.ru",
+    "name": "VLESS 195.133.80.217",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "195.133.80.217",
+    "port": 4443,
+    "firstSeenAtUtc": "2027-01-01T10:13:18.2043485+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:13:18.6435945+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
