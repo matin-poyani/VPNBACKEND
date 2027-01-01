@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0476f8c039c0f85712d933abe8d3ac394a4f19428e6cd4dfba8e94968c843485",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:53:42.228851+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://69ce1e21-8069-4ff7-a00d-bd28b57d5f27@172.232.148.91:2003?encryption=none\u0026security=tls\u0026sni=www.tradingview.com\u0026alpn=h2\u0026fp=firefox\u0026type=grpc\u0026serviceName=GRPC\u0026mode=gun# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.232.148.91",
+    "port": 2003,
+    "firstSeenAtUtc": "2027-01-01T02:53:35.0901691+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:53:42.228941+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
