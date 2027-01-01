@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "11a66c70e5a3f25b7e43e1b5b6fc457aa2842ef5e0cacccfcb6020384ef08a28",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:36:56.924626+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://fuck@42.236.73.72:443?security=tls\u0026sni=www.zitian.cn\u0026alpn=http%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none#trojan-10504",
+    "name": "trojan-10504",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "42.236.73.72",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:36:41.9105255+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:36:56.924703+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
