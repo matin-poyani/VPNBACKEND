@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "10ae447e1cdea8be58035b75b767c096aeb779ec8c669ae5024cf3715a1a2dd1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:15:32.3556982+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c53f5815-e792-4679-9586-1e1b93bd5db5@199.232.8.223:443?mode=packet-up\u0026amp%3Bpath=%2Flogin\u0026amp%3Bsecurity=tls\u0026amp%3Balpn=h3%2Ch2%2Chttp%2F1.1\u0026amp%3Bencryption=none\u0026amp%3Bhost=comment.ir\u0026amp%3Bfp=firefox\u0026amp%3Btype=xhttp\u0026amp%3Bsni=accounts.fastly.com#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Asub-7a13c5ecd0",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:sub-7a13c5ecd0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.8.223",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:15:32.254312+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:15:32.3557748+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
