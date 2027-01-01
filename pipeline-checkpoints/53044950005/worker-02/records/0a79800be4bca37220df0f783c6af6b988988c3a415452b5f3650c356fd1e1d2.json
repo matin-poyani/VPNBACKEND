@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0a79800be4bca37220df0f783c6af6b988988c3a415452b5f3650c356fd1e1d2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:43:20.3008232+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://CexkIhbwsaFLQVt@185.15.59.224:8443?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=shop.wikipedia.org#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDFA\uD83C\uDDE6 UA] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.15.59.224",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T03:43:05.2837813+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:43:20.3008991+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
