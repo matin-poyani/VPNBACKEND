@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2d51c5889569d0a5a95435b9b2983ec4b531408daa9e5fd6ae6b4a46322a85cf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:37:53.1323261+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2e622f08-444a-46d0-8dac-6f9709f4d172@check-host.net:8880?encryption=none\u0026type=httpupgrade\u0026path=%2F\u0026host=sni.abilim.info#4Kian-6268",
+    "name": "4Kian-6268",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "check-host.net",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-01T13:37:53.0301116+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:37:53.1324028+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
