@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "03b54eb4166615fbe24dc8c3ec75e39fe5dce0966fe887e093f1e05c897c9b9e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:57:23.0721818+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f94eeb85-500e-43ed-9952-e0666085e7f6@172.67.146.69:443?security=tls\u0026sni=hello-world-broad-rain-c00f.yaleri1924.workers.dev\u0026type=ws\u0026host=hello-world-broad-rain-c00f.yaleri1924.workers.dev\u0026path=%2F%3Fed%3D2560\u0026fp=randomized\u0026alpn=h3%2Ch2%2Chttp%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.146.69",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:57:22.8977+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:57:23.07225+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
