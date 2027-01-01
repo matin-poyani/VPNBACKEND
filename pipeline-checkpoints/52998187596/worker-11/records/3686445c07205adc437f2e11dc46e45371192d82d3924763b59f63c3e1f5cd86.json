@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3686445c07205adc437f2e11dc46e45371192d82d3924763b59f63c3e1f5cd86",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:20:04.4645887+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@141.193.213.21:443?path=%2Fassignment\u0026security=tls\u0026insecure=0\u0026host=www.calmloud.com\u0026type=ws\u0026allowInsecure=0\u0026sni=www.calmloud.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.193.213.21",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:20:03.2894661+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:20:04.4646551+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
