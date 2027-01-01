@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "05e4021223f1a3ae87a808d935b284b3777c638f7386b813ee336714f6d81696",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:56:16.2487781+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e9db60cd-83df-430a-960e-b77c56dc6ede@norman.ns.cloudflare.com:443?path=%2Flzummpws\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026type=ws\u0026allowInsecure=0\u0026sni=639003456258253450.mustang-amsit.info#173.245.59.217%20-%20By%20q31r",
+    "name": "173.245.59.217 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "norman.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:56:14.0012399+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:56:16.2488499+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
