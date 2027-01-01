@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "14c12d0ab9772fca3136565ba3305e1472ecb07dead8a44477312a1d8ae553e7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:42:43.6069903+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d1b421cc-ebaf-48cf-bf12-e7947af11c53@www.tgju.org:2087?path=%2Fhttpupgrade26070\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026host=rahgozar.italiantourism.net\u0026type=httpupgrade\u0026sni=rahgozar.italiantourism.net.#vless-40263",
+    "name": "vless-40263",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.tgju.org",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-01T04:42:39.1583282+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:42:43.6070358+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
