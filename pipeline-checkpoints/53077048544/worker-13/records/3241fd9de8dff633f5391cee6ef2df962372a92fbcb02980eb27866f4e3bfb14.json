@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3241fd9de8dff633f5391cee6ef2df962372a92fbcb02980eb27866f4e3bfb14",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:00:14.3337961+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a1b2c3d4-5678-9abc-def0-1234567890ab@45.76.123.45:8443?security=tls\u0026sni=sg.vpnfree.org\u0026type=ws\u0026path=/vless#\uD83D\uDD12 VL-WS-TLS \uD83C\uDDE6\uD83C\uDDFA AU-45.76.123.45:8443",
+    "name": "\uD83D\uDD12 VL-WS-TLS \uD83C\uDDE6\uD83C\uDDFA AU-45.76.123.45:8443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.76.123.45",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T13:59:59.3087453+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:00:14.3338663+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
