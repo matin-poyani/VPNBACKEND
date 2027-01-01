@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "2e62d1c798b4330f8ab0cfa9c59fafb4652494e2c2ccd64c3acc38a6a563d230",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:55:32.5268697+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10fcfdcc-3e35-4d23-b040-cf4cf326cec9@91.189.114.21:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=nic-eu.happofficial.store\u0026fp=chrome\u0026alpn=h2\u0026path=/de-6b9d50b1\u0026host=nic-eu.happofficial.store\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22maxConcurrency%22%3A0%2C%22maxConnections%22%3A1%7D%2C%22uplinkDataKey%22%3A%22X-Data%22%2C%22xPaddingHeader%22%3A%22X-Padding%22%2C%22xPaddingMethod%22%3A%22repeat-x%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxBufferedPosts%22%3A128%2C%22scMaxEachPostBytes%22%3A4096%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A5%2C%22serverMaxHeaderBytes%22%3A32768%7D#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%2091.189.114.21%3A443%202",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 91.189.114.21:443 2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.189.114.21",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:55:31.9405141+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:55:32.526965+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
