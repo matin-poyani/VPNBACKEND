@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "31f26a23b8a9676d4158f754b856edd634826abb54a9bd1d56719894657149ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:05:48.1065878+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://77d5adeb-20de-4718-92e2-bdc10b89d5b0@cdm.parsturbo.info:8443?path=%2Fgame-path\u0026security=tls\u0026encryption=none\u0026host=game.parsturbo.info\u0026type=ws\u0026sni=game.parsturbo.info#vless-66216",
+    "name": "vless-66216",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdm.parsturbo.info",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T14:05:33.0708722+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:05:48.1066458+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
