@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1f9b0f8e5f6b477ada50f73331322a3cb781187304a7ccfa8feb0eb01bc76562",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:42:16.0130511+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://f42e1a2e-e650-44f4-8d17-bcb68663da18@150.230.201.192:443?security=tls\u0026sni=www.seetheworldjp.ga\u0026allowInsecure=1\u0026type=tcp#Channel%20id:%20@AlienVPN402",
+    "name": "Channel id: @AlienVPN402",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "150.230.201.192",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:42:15.9114712+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:42:16.0131126+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
