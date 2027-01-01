@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1e4cd1f377a828099fd45f0bed3bb2565a3c53be661ad78e69f2b74a2833c8c0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:34:53.1905485+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://02f02e8c-8c99-4339-af2e-5cf381cc1a9a@ud-fra5.honeycdn.org:8443?extra=%7B%0A%20%20%22downloadSettings%22%20%3A%20%7B%0A%20%20%20%20%22address%22%20%3A%20%22dl-fra5.honeyweb.net%22%2C%0A%20%20%20%20%22network%22%20%3A%20%22xhttp%22%2C%0A%20%20%20%20%22port%22%20%3A%20443%2C%0A%20%20%20%20%22realitySettings%22%20%3A%20%7B%0A%20%20%20%20%20%20%22fingerprint%22%20%3A%20%22chrome%22%2C%0A%20%20%20%20%20%20%22publicKey%22%20%3A%20%227QgfXPL0hLxl6k8BFjzcRIrY-SfN41xqm4q4DWdi1EA%22%2C%0A%20%20%20%20%20%20%22serverName%22%20%3A%20%22www.honeyweb.net%22%2C%0A%20%20%20%20%20%20%22shortId%22%20%3A%20%22e731f960%22%0A%20%20%20%20%7D%2C%0A%20%20%20%20%22security%22%20%3A%20%22reality%22%2C%0A%20%20%20%20%22xhttpSettings%22%20%3A%20%7B%0A%20%20%20%20%20%20%22extra%22%20%3A%20%7B%0A%20%20%20%20%20%20%20%20%22xmux%22%20%3A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%22maxConnections%22%20%3A%20%222%22%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%7D%2C%0A%20%20%20%20%20%20%22mode%22%20%3A%20%22auto%22%2C%0A%20%20%20%20%20%20%22path%22%20%3A%20%22%2Fc01b429ac98b%22%0A%20%20%20%20%7D%0A%20%20%7D%2C%0A%20%20%22xmux%22%20%3A%20%7B%0A%20%20%20%20%22maxConnections%22%20%3A%20%222%22%0A%20%20%7D%0A%7D\u0026sni=www.honeyweb.net\u0026encryption=none\u0026type=xhttp\u0026security=reality\u0026fp=chrome\u0026pbk=7QgfXPL0hLxl6k8BFjzcRIrY-SfN41xqm4q4DWdi1EA\u0026sid=820f9ec4e6a5a0cd\u0026mode=stream-up\u0026path=%2Fc01b429ac98b#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20-%20Unknown%20%7C%20ud-fra5.honeycdn.org%3A8443%203",
+    "name": "\uD83C\uDDEE\uD83C\uDDF7 Iran - Unknown | ud-fra5.honeycdn.org:8443 3",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ud-fra5.honeycdn.org",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:34:52.3156059+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:34:53.1906446+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
