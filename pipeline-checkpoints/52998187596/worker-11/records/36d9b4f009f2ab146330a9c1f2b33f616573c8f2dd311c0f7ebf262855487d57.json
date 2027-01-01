@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "36d9b4f009f2ab146330a9c1f2b33f616573c8f2dd311c0f7ebf262855487d57",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:21:15.0457302+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://TurbooServer@cdn1.turbooserver.com:80?type=ws\u0026path=%2Fed\u0026host=turboo-server.online#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn1.turbooserver.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T01:21:13.7417168+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:21:15.0458024+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
