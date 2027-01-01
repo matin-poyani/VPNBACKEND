@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "174747bec1139fd11434143f9a80a36d660523efa6d21b489bc2353949c02958",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:01:30.0795066+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://975ec0a6-9fc3-4dd5-9d9a-3932107e7302@188.72.103.3:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026host=grape.hotwigga.space\u0026path=/content/assets/main-6e1a/\u0026mode=packet-up\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/content/assets/main-6e1a/\u0022,\u0022mode\u0022:\u0022\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u00220\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022hash\u0022,\u0022xPaddingHeader\u0022:\u0022X-Client-Version\u0022,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022sessionPlacement\u0022:\u0022header\u0022,\u0022sessionKey\u0022:\u0022X-Upload-Token\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022chunk_id\u0022,\u0022uplinkDataPlacement\u0022:\u0022\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:0,\u0022noGRPCHeader\u0022:false,\u0022noSSEHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:\u00220\u0022,\u0022scMinPostsIntervalMs\u0022:\u00220\u0022,\u0022scMaxBufferedPosts\u0022:0,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u002212-24\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u0022100\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=edge\u0026sni=grape.hotwigga.space\u0026alpn=h2,http/1.1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.72.103.3",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:01:29.5421897+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:01:30.0796+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
