@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2f6f314e3bedc3961cfa730049d7b9392c1f736d53afd3c34019dc6eb80f30fc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:44:52.4234392+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a9bac46a-2037-4ad1-a192-08c70927f4ad@imgur.com:80?type=ws\u0026path=%2Fcontainers%2Ffi\u0026host=shotornet.global.ssl.fastly.net\u0026allowInsecure=1#vless-69166",
+    "name": "vless-69166",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "imgur.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T13:44:52.3216358+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:44:52.4235132+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
