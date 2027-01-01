@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "3476bea51908a70f741b60c46e1eaba29bf0a6d633eedf3279d61c96b71b7425",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:09:55.6717701+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d632ac55-9598-46a2-b437-705da450b829@193.151.132.78:2053?security=none\u0026type=tcp\u0026host=Blubank.com\u0026path=/\u0026headerType=http#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.151.132.78",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T01:09:55.5703313+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:09:55.6718328+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
