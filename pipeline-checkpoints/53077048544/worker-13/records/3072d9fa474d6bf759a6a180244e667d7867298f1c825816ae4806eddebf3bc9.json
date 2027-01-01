@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3072d9fa474d6bf759a6a180244e667d7867298f1c825816ae4806eddebf3bc9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:52:26.7338737+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2ee85121-31de-4581-a492-eb00f606e392@198.23.229.250:443?sni=rc6.freeguard.org\u0026peer=rc6.freeguard.org\u0026security=tls#US \uD83C\uDDFA\uD83C\uDDF8 \u2507 TROJAN-TCP-TLS - AS-COLOCROSSING \u2507 198.23.229.250",
+    "name": "US \uD83C\uDDFA\uD83C\uDDF8 \u2507 TROJAN-TCP-TLS - AS-COLOCROSSING \u2507 198.23.229.250",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "198.23.229.250",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:52:26.4049901+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:52:26.7339604+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
