@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "32608f8e0f6b1f974e72b36021c2223f06b0208b8a872bbf733daa31c1b878d2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:56:51.4623024+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://91d906df-9e60-4186-945e-4ad1ac331e3a@api1.uploadsho.com:443/?type=ws\u0026encryption=none\u0026flow=\u0026host=nl.uploadsho.com\u0026path=%2Fupload%2F%3Fed%3D2560\u0026security=tls\u0026sni=nl.uploadsho.com\u0026alpn=h2\u0026fp=chrome#channel",
+    "name": "channel",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api1.uploadsho.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:56:51.2597188+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:56:51.4623757+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
