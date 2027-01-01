@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0300fed2f11f347207a0ddc2393aa9ecde5b3635b0b3b5a2420c30c02b128c5b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:34:45.6748384+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://vip@104.21.23.72:443?security=tls\u0026sni=heihu880.pages.dev\u0026type=ws\u0026host=heihu880.pages.dev\u0026path=%2F%3Fed%3D2560#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.23.72",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:34:45.5085041+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:34:45.6748922+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
