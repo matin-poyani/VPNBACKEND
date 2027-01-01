@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1e6e8c3991c1564b69c6d961d2a198e34a61c339690a5e92011d83292fa6f584",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:47:21.4044798+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://T9BpZIVMNv@104.16.250.22:8443?allowInsecure=1\u0026host=sweden.vmaxpanel.com\u0026path=%2Famd\u0026sni=sweden.vmaxpanel.com\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.250.22",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:47:21.3032751+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:47:21.4045501+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
