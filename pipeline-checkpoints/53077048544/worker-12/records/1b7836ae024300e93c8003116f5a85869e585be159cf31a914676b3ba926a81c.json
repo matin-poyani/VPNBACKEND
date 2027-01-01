@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1b7836ae024300e93c8003116f5a85869e585be159cf31a914676b3ba926a81c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:07:39.7018383+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://MiTiVPN@199.232.78.20:443?sni=ssl.fastly.com\u0026peer=ssl.fastly.com\u0026security=tls#4Sarina-654e1dbee8",
+    "name": "4Sarina-654e1dbee8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.20",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:07:38.5408236+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:07:39.7019288+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
