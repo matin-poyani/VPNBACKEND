@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "340faeb98f408498e4fbd28c8c2260f3987c8e3096699b80075fc27e16bf0346",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:07:39.1572901+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://kxHw-Dk-e9dffgzYszMlEqLJ92AnY3Pi@pg.unlimited-access.ru:8443?sni=pg.unlimited-access.ru\u0026fp=firefox\u0026alpn=http%2F1.1\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pg.unlimited-access.ru",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T01:07:37.3938279+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:07:39.1573473+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
