@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3a8cee8357dd952a97b2b046e77bf1c56d6547e8af8d5cec4a5d4aa87e15ae9a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:42:57.1617574+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://845bbe81-ee0c-4a27-8483-5fbc1364bcd5@172.67.160.192:8080?path=%2F\u0026security=none\u0026encryption=none\u0026host=mr.kevindebruynee.shop\u0026type=httpupgrade#vless-27454",
+    "name": "vless-27454",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.160.192",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T14:42:57.0602693+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:42:57.161832+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
