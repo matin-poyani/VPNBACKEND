@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "04b0e5ac2a53b85b32c12956a8638c9310798071cdd4f11d20f86638a5ab57bd",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:50:00.8846645+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@104.17.147.22:2053?security=tls\u0026sni=bPB-worker-PANeL1-e4p.paGes.DeV\u0026type=tcp#\uD83D\uDD12 TR-TCP-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.17.147.22:2053",
+    "name": "\uD83D\uDD12 TR-TCP-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.17.147.22:2053",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.147.22",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T02:50:00.7292374+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:50:00.8847228+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
