@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "16ddf2ff9b574cd84f9c79dfa77bec99bc3a0659edaf0495bacc41e1d5bfb0b3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:04:20.9239235+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mainssh-ddoejfv14@95.179.254.136:443?security=tls\u0026insecure=0\u0026type=grpc\u0026serviceName=trojangrpc\u0026allowInsecure=0\u0026sni=frtgrpc.mainssh.xyz# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.179.254.136",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:04:19.5013429+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:04:20.924002+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
