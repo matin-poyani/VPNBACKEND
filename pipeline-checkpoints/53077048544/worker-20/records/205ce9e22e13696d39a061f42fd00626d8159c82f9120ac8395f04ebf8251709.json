@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "205ce9e22e13696d39a061f42fd00626d8159c82f9120ac8395f04ebf8251709",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:51:35.3834009+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://vDsDXjyzWuSvse@109.94.166.240:2083?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=download.emofid.com#%5B%F0%9F%87%BA%F0%9F%87%BF%20UZ%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDFA\uD83C\uDDFF UZ] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "109.94.166.240",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T12:51:20.3522675+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:51:35.3834615+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
