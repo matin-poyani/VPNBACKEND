@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1ead5b84e66fae38b130f636ea3b8ba2dc1df9dd3b9ea39b51926414a6af176a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:48:53.5214371+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://55b237c9-02d3-44a8-a61c-033455da3fa8@cdn.killershop.shop:443?security=tls\u0026type=tcp\u0026sni=cdn.killershop.shop\u0026alpn=h2%2Chttp%2F1.1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20cdn.killershop.shop%3A443",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | cdn.killershop.shop:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn.killershop.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:48:48.8887136+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:48:53.5215003+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
