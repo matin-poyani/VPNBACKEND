@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1a0589057e947bf9c7d14bc14b90603d20e1a306b411b8e3fe397d50801ec36e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:56:32.8604521+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7a0e5a9f-8ab0-4fec-b3cc-d97402e3667d@silver.api-tel.xyz:443?path=/\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026fp=firefox\u0026type=ws\u0026sni=dany.api-tel.xyz#-Vipnetmeli",
+    "name": "-Vipnetmeli",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "silver.api-tel.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:56:29.5037888+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:56:32.8605166+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
