@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "203d2e982924b39ad795877d2935a15bf75e14c54589ac3face7e4ebdecd85d2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:47:03.107019+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c7b80baa-4ab9-49d4-885d-14d135cd39b3@node5.telegavpn.org:443?type=tcp\u0026sni=node5.telegavpn.org\u0026pbk=WvNaAxI0W__qfUKbtysH4IwF155YENlv3PG6crCmPkA\u0026flow=xtls-rprx-vision\u0026allowInsecure=1#vless-70397",
+    "name": "vless-70397",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "node5.telegavpn.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:47:03.0058513+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:47:03.1070854+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
