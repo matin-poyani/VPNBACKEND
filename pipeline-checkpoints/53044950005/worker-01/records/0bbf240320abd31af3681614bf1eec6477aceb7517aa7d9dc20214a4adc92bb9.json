@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0bbf240320abd31af3681614bf1eec6477aceb7517aa7d9dc20214a4adc92bb9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:50.7891378+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2b72a556-3587-44ee-84d6-0c96fe0a390b@45.130.125.198:443?alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A6%7D%7D\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%221%22%2C%22maxSplit%22%3A%22%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026fp=chrome\u0026host=v.sub1vpn.dpdns.org\u0026mode=auto\u0026path=%2Fapi\u0026security=tls\u0026sni=v.sub1vpn.dpdns.org\u0026type=xhttp\u0026x_padding_bytes=100-1000# b2n.ir/v2ray-configs | 537",
+    "name": " b2n.ir/v2ray-configs | 537",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.198",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:40:50.6474839+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:50.7892185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
