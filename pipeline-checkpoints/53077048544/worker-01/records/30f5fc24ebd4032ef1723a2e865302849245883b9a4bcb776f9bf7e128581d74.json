@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "30f5fc24ebd4032ef1723a2e865302849245883b9a4bcb776f9bf7e128581d74",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:06:23.0508078+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ttfang@5.10.214.216:2096?security=tls\u0026sni=ttfang.fange.me\u0026type=ws\u0026path=Telegram\u0026Host=ttfang.fange.me#[9933][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[9933][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.10.214.216",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T14:06:21.7620839+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:06:23.0508947+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
