@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "13c648f8736b6e775476cfa9b6d90beca07512a22e2bff2a33fc55b2cacda450",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:28:28.1597038+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8a192afa-6ae2-4525-dd83-b99150e709a6@3.121.74.249:443?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Afarid-karimi-vless-iran",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:farid-karimi-vless-iran",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.121.74.249",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T11:28:28.0586039+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:28:28.1597984+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
