@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1cac7087500ca3ab0c326cc81fbbf8e1d1c9561c7f6d22e98cff148ba9466682",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:37:17.3262453+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4f4a8022-0a8e-4f55-9883-777b6830802e@a.monohob.eu.org:443?security=tls\u0026type=ws\u0026path=/vless\u0026host=a.monohob.eu.org\u0026sni=a.monohob.eu.org\u0026fp=chrome\u0026encryption=none#vless-25114",
+    "name": "vless-25114",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "a.monohob.eu.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:37:02.3063615+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:37:17.3263255+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
