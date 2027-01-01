@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "32358e7b538ac9cc371bfc4d09d85b92b98bd4ba0d33e207b8b763ba300898c6",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:55:59.6132806+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://1653818d-532e-46be-b825-384107fb7c3a@89.105.195.152:443?mode=gun\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=grpc\u0026serviceName=api.v1.FeedService\u0026allowInsecure=0\u0026sni=fetch.mediacorphub.org#AutoAiVPN2612521",
+    "name": "AutoAiVPN2612521",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.105.195.152",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:55:59.5118248+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:55:59.6133578+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
