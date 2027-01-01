@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "221caf5be88768e2482efe591e8ba635d3f4814ab7672b2832107e9c818c8aaf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:46:30.7571767+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f73cf9a-c68f-4e6d-90f0-e66b64f52f8a@neth9.lunariai.ru:8443?encryption=none\u0026security=tls\u0026type=tcp\u0026headerType=none#@vpnclashfa - 4148",
+    "name": "@vpnclashfa - 4148",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "neth9.lunariai.ru",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:46:27.7528033+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:46:30.7572545+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
