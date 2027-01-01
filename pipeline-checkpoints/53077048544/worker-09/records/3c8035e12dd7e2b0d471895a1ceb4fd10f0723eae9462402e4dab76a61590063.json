@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3c8035e12dd7e2b0d471895a1ceb4fd10f0723eae9462402e4dab76a61590063",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:44:38.202666+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://41963b8c-8933-4fa7-ab0b-8c2acf76b886@deltagrid2.cedarcloud.site:443?type=xhttp\u0026security=reality\u0026fp=qq\u0026pbk=Q86-ozbtwsiVKkQYDvAOAN9GOLXPEVxvc8qbvWlEfgo\u0026sid=10c2c2eab67d1cda\u0026sni=deltagrid2.cedarcloud.site\u0026path=/delta/v2/telemetry\u0026host=deltagrid2.cedarcloud.site\u0026mode=auto\u0026extra={\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u002216-32\u0022,\u0022hMaxRequestTimes\u0022:\u0022600-900\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-3000\u0022},\u0022xPaddingBytes\u0022:\u0022100-1000\u0022,\u0022scMaxBufferedPosts\u0022:30,\u0022scMaxEachPostBytes\u0022:1000000,\u0022scStreamUpServerSecs\u0022:\u002220-80\u0022}#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "deltagrid2.cedarcloud.site",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:44:37.4991745+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:44:38.2027408+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
