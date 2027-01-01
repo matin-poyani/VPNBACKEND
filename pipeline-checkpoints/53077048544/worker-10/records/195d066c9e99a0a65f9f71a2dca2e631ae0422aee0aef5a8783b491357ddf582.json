@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "195d066c9e99a0a65f9f71a2dca2e631ae0422aee0aef5a8783b491357ddf582",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:05:11.1836822+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://nasnet@tgju.org:2053?path=/NASNET/cdn?ed=2560\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026host=nasnet-571299667.rahavard365.co\u0026fp=chrome\u0026type=httpupgrade\u0026sni=nasnet-571299667.rahavard365.co#vless-42705",
+    "name": "vless-42705",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tgju.org",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T12:05:06.8359851+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:05:11.1837611+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
