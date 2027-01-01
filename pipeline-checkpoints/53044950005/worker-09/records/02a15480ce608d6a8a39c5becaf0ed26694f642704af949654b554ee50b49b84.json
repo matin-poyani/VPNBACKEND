@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "02a15480ce608d6a8a39c5becaf0ed26694f642704af949654b554ee50b49b84",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:45:40.7138393+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://10b2789d-0241-4a2a-a00e-cd77f87a2cb8@upset.nexulio.ir:443?mode=auto\u0026path=%2F\u0026security=tls\u0026alpn=h3%2Ch2\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%222000000%22%2C%22scMinPostsIntervalMs%22%3A%2210%22%2C%22xPaddingBytes%22%3A%2240-400%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%2216%22%2C%22cMaxReuseTimes%22%3A%2216-64%22%2C%22hMaxReusableSecs%22%3A%2260-120%22%2C%22hMaxRequestTimes%22%3A%22100-400%22%7D%7D\u0026insecure=0\u0026host=Bb1HPDfRA39g65kAo.zelmiko.ir\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=0\u0026sni=Bb1HPDfRA39g65kAo.zelmiko.ir#4Jadi-3d7632b313",
+    "name": "4Jadi-3d7632b313",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "upset.nexulio.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:45:39.8586959+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:45:40.7139127+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
