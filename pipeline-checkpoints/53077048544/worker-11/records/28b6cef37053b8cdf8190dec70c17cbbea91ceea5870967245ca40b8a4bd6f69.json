@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "28b6cef37053b8cdf8190dec70c17cbbea91ceea5870967245ca40b8a4bd6f69",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:23:54.0949556+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://83825c32-f2a9-4501-aa30-4131ecb40bbf@axe.mastopen14.ir:443?host=mojito1703.mastopen14.ir\u0026path=%2Ff13eb798-4cc9-41b0-a955-88a2fb289821\u0026security=tls\u0026sni=mojito1703.mastopen14.ir\u0026type=ws#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "axe.mastopen14.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:23:53.2485576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:23:54.0950501+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
