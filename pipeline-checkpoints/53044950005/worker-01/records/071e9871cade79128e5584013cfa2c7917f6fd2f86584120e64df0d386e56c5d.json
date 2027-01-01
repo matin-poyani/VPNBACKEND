@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "071e9871cade79128e5584013cfa2c7917f6fd2f86584120e64df0d386e56c5d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:08:11.3635021+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b3789baf-d273-466b-8d55-aee5525180d3@ais.co.th:8443?type=grpc\u0026sni=host9.digishopcenter.ir\u0026fp=chrome\u0026serviceName=vless\u0026mode=gun\u0026allowInsecure=1#vless-69552",
+    "name": "vless-69552",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ais.co.th",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T03:08:11.2621686+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:08:11.3635711+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
