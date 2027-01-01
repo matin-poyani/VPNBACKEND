@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0846b2db170a5754e8c319a552328aa4b6489ca81306a1dafc673224def0b8ee",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:20:01.9971327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bb57d265-b716-4092-bd0a-68f3988db63c@test.fast.hosting-ip.com:80?encryption=none\u0026security=none\u0026type=xhttp\u0026host=Laynetyour-name.global.ssl.fastly.net\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%20%221000000%22%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D#vless-18142",
+    "name": "vless-18142",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "test.fast.hosting-ip.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T10:20:01.8957232+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:20:01.9972207+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
