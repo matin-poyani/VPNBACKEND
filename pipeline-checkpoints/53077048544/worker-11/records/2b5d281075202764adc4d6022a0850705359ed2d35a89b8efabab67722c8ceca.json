@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2b5d281075202764adc4d6022a0850705359ed2d35a89b8efabab67722c8ceca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:35:29.286728+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4fe214fb-048e-431f-b939-4518dc9df6a2@217.13.104.130:443?alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026host=chat.speedload.ru\u0026mode=auto\u0026path=%2F\u0026security=tls\u0026sni=chat.speedload.ru\u0026type=xhttp#vless-32631",
+    "name": "vless-32631",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.13.104.130",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:35:14.2529603+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:35:29.2867893+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
