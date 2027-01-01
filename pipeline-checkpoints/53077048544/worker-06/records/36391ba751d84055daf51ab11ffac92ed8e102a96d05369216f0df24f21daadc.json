@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "36391ba751d84055daf51ab11ffac92ed8e102a96d05369216f0df24f21daadc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:40:52.1103043+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1653818d-532e-46be-b825-384107fb7c3a@89.105.195.151:443?mode=gun\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=firefox\u0026type=grpc\u0026serviceName=hub.v1.ObjectService\u0026allowInsecure=0\u0026sni=assets.mediacorphub.org#AutoAiVPN2611398",
+    "name": "AutoAiVPN2611398",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.105.195.151",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:40:51.5152353+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:40:52.1103654+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
