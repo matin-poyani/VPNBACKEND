@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0d410097c077d27a7ee758534851dbf88b8778d099223d6720574bdbd052946f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:50:56.7395203+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://88eeacb0-9bdd-4621-9ef8-74087dea7476@104.17.188.61:443?sni=de01.node.qixi.best\u0026fp=firefox\u0026type=ws\u0026path=%2Fdownload\u0026host=de01.node.qixi.best#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.188.61",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:50:55.4651475+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:50:56.7395949+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
