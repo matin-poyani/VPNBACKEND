@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1793d72776b0de889ed16eef5489dd94bfe99510fba6b2742c10350e0b808282",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:06:25.7823452+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bd196116-c3c4-4737-8e4f-4db7a12de2e6@www.visa.cn:443?security=tls\u0026type=ws\u0026host=pub.113299.xyz\u0026fp=chrome\u0026sni=pub.113299.xyz\u0026path=%2F%3Fed%3D2560\u0026encryption=none#vless-39261",
+    "name": "vless-39261",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.visa.cn",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:06:24.5122565+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:06:25.7824065+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
