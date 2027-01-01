@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "01062a55670e7ea76e4b282b289d9852e77bcbf6a13003e216d7235792adfb88",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:33:09.3514642+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f408696c-cdbe-49a1-90e9-ab602003315c@8.6.112.86:443?path=/MinoVpnCh?ed=2048\u0026security=tls\u0026encryption=none\u0026host=googleb.net\u0026fp=randomized\u0026type=ws\u0026sni=speedtest.net#8.6.112.86%20-%20By%20q31r",
+    "name": "8.6.112.86 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8.6.112.86",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:33:09.1042682+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:33:09.3515646+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
