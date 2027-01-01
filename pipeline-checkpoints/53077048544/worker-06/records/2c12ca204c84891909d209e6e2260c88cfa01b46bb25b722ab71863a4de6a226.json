@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2c12ca204c84891909d209e6e2260c88cfa01b46bb25b722ab71863a4de6a226",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:54:13.3394205+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://962a733d-2614-0b9b-7ffe-9ac92ffea8eb@172.67.66.177:443?path=/current_time\u0026security=tls\u0026encryption=none\u0026alpn=http/1.1\u0026host=ahmedquran19.xyz\u0026fp=chrome\u0026type=ws\u0026sni=ahmedquran19.xyz#172.67.66.177%20-%20By%20q31r",
+    "name": "172.67.66.177 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.66.177",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:54:11.0174503+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:54:13.3394849+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
