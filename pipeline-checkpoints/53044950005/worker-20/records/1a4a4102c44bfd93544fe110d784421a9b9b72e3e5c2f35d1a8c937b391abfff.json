@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1a4a4102c44bfd93544fe110d784421a9b9b72e3e5c2f35d1a8c937b391abfff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:15:47.3872146+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1d46250c-f015-439d-a7fd-c4d9e2a4c63d@88.80.150.15:443?encryption=none\u0026type=grpc\u0026serviceName=grpc\u0026mode=gun\u0026authority=bg2.oncloudvpn.com\u0026security=tls\u0026sni=bg2.oncloudvpn.com\u0026fp=chrome\u0026alpn=h2#@OutlineReleasedKey",
+    "name": "@OutlineReleasedKey",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "88.80.150.15",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:15:46.6954681+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:15:47.3873008+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
