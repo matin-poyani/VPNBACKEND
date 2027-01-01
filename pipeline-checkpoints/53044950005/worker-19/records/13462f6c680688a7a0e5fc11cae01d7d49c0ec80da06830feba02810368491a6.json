@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "13462f6c680688a7a0e5fc11cae01d7d49c0ec80da06830feba02810368491a6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:38:03.9797873+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e2e216aa-723a-427a-a4da-5da2ceb1636e@hk5.microsoft-orgwly.vip:443?type=tcp\u0026sni=lht.microsoft-orgwly.vip\u0026allowInsecure=1#4Sarina-4934",
+    "name": "4Sarina-4934",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "hk5.microsoft-orgwly.vip",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:38:03.8770053+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:38:03.9798722+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
