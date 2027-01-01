@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0103b7d1c3fde54fed9cbdad7c2dbb656168f0d5664480a2c46538e99e7bd88f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:27:26.3832459+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://88d5b659-3c15-47a6-ae3c-b79ed49ef9f3@dl2.pokerad.sbs:80?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#\uD83C\uDDF3\uD83C\uDDF1[Telegram:old_connect]",
+    "name": "\uD83C\uDDF3\uD83C\uDDF1[Telegram:old_connect]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl2.pokerad.sbs",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T02:27:26.2820314+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:27:26.3833107+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
