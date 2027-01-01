@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1e0e26bff4bb9415b987dc08f28c1dd3c06b4e319a561144dd46e01d3ae61d9e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:33:15.2130081+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@select-ferret.rooster465.autos:443?security=tls\u0026sni=select-ferret.rooster465.autos\u0026type=tcp\u0026path=/\u0026allow_insecure=1#4Sarina-13a434ac9a",
+    "name": "4Sarina-13a434ac9a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "select-ferret.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:33:13.4583382+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:33:15.2130689+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
