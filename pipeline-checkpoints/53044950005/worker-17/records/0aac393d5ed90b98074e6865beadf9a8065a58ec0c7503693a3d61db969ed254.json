@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "0aac393d5ed90b98074e6865beadf9a8065a58ec0c7503693a3d61db969ed254",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:41:22.3776482+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f71e29f8-0608-4705-99b9-33e0e128ca6d@russia3.azmov.ru:443/?type=xhttp\u0026encryption=none\u0026flow=\u0026path=%2Fapi%2Fapi_v3%2Fclientstream_sync\u0026mode=packet-up\u0026extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%2250-150%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22600000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2250-90%22%2C%0A%20%20%22noGRPCHeader%22%3A%20true%2C%0A%20%20%22noSSEHeader%22%3A%20true%2C%0A%20%20%22uplinkDataPlacement%22%3A%20%22body%22%2C%0A%20%20%22uplinkChunkSize%22%3A%20%22204800-614400%22%2C%0A%20%20%22uplinkHTTPMethod%22%3A%20%22GET%22%2C%0A%20%20%22seqPlacement%22%3A%20%22query%22%2C%0A%20%20%22seqKey%22%3A%20%22offset%22%2C%0A%20%20%22xPaddingObfsMode%22%3A%20true%2C%0A%20%20%22xPaddingHeader%22%3A%20%22X-Api-Key%22%2C%0A%20%20%22xPaddingPlacement%22%3A%20%22header%22%2C%0A%20%20%22xPaddingMethod%22%3A%20%22tokenish%22%2C%0A%20%20%22sessionPlacement%22%3A%20%22query%22%2C%0A%20%20%22sessionKey%22%3A%20%22auth%22%2C%0A%20%20%22sessionIDPlacement%22%3A%20%22quer%20y%22%2C%0A%20%20%22sessionIDKey%22%3A%20%22auth%22%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConcurrency%22%3A%20%221-4%22%2C%0A%20%20%20%20%22cMaxReuseTimes%22%3A%20%2264-128%22%2C%0A%20%20%20%20%22hMaxReusableSecs%22%3A%20%223600-7200%22%2C%0A%20%20%20%20%22hKeepAlivePeriod%22%3A%2030%2C%0A%20%20%20%20%22hMaxRequestTime%20s%22%3A%20%225000-10000%22%0A%20%20%7D%2C%0A%20%20%22sessio%20nIDLength%22%3A%20%2216-32%22%2C%0A%20%20%22scMaxBufferedPostes%22%3A%20100%0A%7D\u0026security=tls\u0026sni=ru%20ssia3.azmov.ru\u0026alpn=h2%2Chttp%2F%201.1#[43325][AE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[43325][AE][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "russia3.azmov.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:41:20.239489+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:41:22.3777351+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
