@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "02b322a61a36871e8221c2ee5a7cfcd760befeb914e511cafa588851231d7883",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:46:32.1127569+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://fd3896bc-6d81-4e6a-9409-80399e13899e@104.237.252.34:443?type=grpc\u0026amp%3BserviceName=WgchkUHTmJ26rVDcsK7MwrTSdV\u0026amp%3Bsecurity=tls\u0026amp%3Bsni=a.8333ht.eu.org\u0026amp%3Balpn=h2\u0026amp%3Bfp=chrome\u0026path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-grpc | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.237.252.34",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:46:25.9893143+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:46:32.1128483+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
