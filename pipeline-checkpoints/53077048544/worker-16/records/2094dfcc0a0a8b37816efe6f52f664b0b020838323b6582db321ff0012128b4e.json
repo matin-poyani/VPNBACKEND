@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2094dfcc0a0a8b37816efe6f52f664b0b020838323b6582db321ff0012128b4e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:33:42.7245711+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://6d81c022-563a-49c7-b782-915d843a761e@cdnfire.xiaomispeed.com:21115?sni=cdnfire.xiaomispeed.com\u0026allowInsecure=1\u0026type=tcp\u0026fp=chrome#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdnfire.xiaomispeed.com",
+    "port": 21115,
+    "firstSeenAtUtc": "2027-01-01T12:33:42.6232873+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:33:42.724652+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
