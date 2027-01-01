@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "15ec7b47d7cc0750f31d3c3b90452f7f49e477a2bcb08418556436976b55e3d7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:00:08.4830116+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e765eb5b-8442-40e3-9532-857ba5ececa7@66.81.247.155:443?mode=gun\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026type=grpc\u0026sni=vbox.ping-box.com#\u003E\u003E@outline_vpn",
+    "name": "\u003E\u003E@outline_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "66.81.247.155",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:00:06.3300553+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:00:08.483081+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
