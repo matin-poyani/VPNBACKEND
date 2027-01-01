@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "026c8220fe262b95b3bb449f114be21d35d4d268c39876bc1720438077a6e551",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T09:44:27.4003206+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b9ad895b-12ac-40fc-a5ac-a5b2a1285001@172.67.66.177:443?path=path/TELEGRAM-PROXY_MTM?ed=2048\u0026security=tls\u0026encryption=none\u0026host=3k.pureboy.eu.org\u0026type=ws\u0026sni=3k.pureboy.eu.org#CDN%20172.67.66.177",
+    "name": "CDN 172.67.66.177",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.66.177",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T09:44:27.2046694+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T09:44:27.4003921+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
