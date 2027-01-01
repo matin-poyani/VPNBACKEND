@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0bc83f7cba0f45c868c80cbee978d35231bce92d7b85cb328bb1036be4b6fbc8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:44:22.443498+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b0fd1a62-3c1f-47b8-9cec-f2feb1dc5aed@metrix.taklady.com:47043?encryption=none\u0026type=tcp\u0026headerType=http\u0026path=/XIXVPN?ed=2560\u0026host=gharar.ir#vless-69458",
+    "name": "vless-69458",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "metrix.taklady.com",
+    "port": 47043,
+    "firstSeenAtUtc": "2027-01-01T03:44:22.3421952+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:44:22.4435746+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
