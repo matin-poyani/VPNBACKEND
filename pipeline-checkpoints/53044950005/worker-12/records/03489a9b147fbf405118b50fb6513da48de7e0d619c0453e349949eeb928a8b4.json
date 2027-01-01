@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "03489a9b147fbf405118b50fb6513da48de7e0d619c0453e349949eeb928a8b4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:46:02.7888219+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://98731bd6-07ae-4fd0-b05c-26253eea43db@167.82.101.210:443?mode=auto\u0026amp;path=%2F\u0026amp;security=tls\u0026amp;alpn=h2%2Chttp%2F1.1\u0026amp;encryption=none\u0026amp;extra=%7B%22scMaxEachPostBytes%22%3A1000000%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D\u0026amp;insecure=1\u0026amp;host=freechanell1.global.ssl.fastly.net\u0026amp;fp=firefox\u0026amp;type=xhttp\u0026amp;allowInsecure=1\u0026amp;sni=global.fastly.com",
+    "name": "VLESS 167.82.101.210",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.101.210",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:46:02.6879918+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:46:02.7888624+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
