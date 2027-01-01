@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1e61e9f5f65ce6837301a58490782e314e269efa9e4e7662e13aab7df9a66e63",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:34:06.9726937+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@foriran.mizbanit.com:443?encryption=none\u0026security=tls\u0026sni=www.creationlong.org\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026insecure=1\u0026type=ws\u0026host=www.creationlong.org\u0026path=%2Fassignment#trojan-9745",
+    "name": "trojan-9745",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "foriran.mizbanit.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:34:04.0704336+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:34:06.9727975+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
