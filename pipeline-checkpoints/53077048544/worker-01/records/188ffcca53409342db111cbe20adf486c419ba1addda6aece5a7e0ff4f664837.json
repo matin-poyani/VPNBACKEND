@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "188ffcca53409342db111cbe20adf486c419ba1addda6aece5a7e0ff4f664837",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:00:39.2478839+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2a12bb81-f3a3-41bb-99ab-36febf676b4a@109.69.218.217:443?security=reality\u0026encryption=none\u0026pbk=8hse7wRRL-F66rQ-aAeetKTw0MSeJC7Rr6EaDeLzdCU\u0026headerType=none\u0026fp=random\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=bold-kestrel.cdn.cachefleet.com#[6730][BE][0][VLESS][None][nofiltering2][2026-08-10][2026-08-16 00:34]",
+    "name": "[6730][BE][0][VLESS][None][nofiltering2][2026-08-10][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "109.69.218.217",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:00:24.2189985+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:00:39.247965+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
