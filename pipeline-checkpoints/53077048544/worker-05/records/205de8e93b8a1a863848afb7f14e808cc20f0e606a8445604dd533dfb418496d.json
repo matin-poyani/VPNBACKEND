@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "205de8e93b8a1a863848afb7f14e808cc20f0e606a8445604dd533dfb418496d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:47:08.5652575+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6ff33a6-03bf-4338-8a63-62ab284a9466@www.4chan.org:8080?type=ws\u0026path=%2F%3Fed%3D2048\u0026host=feng4.l1ut8bi9.workers.dev\u0026sni=feng4.l1ut8bi9.workers.dev\u0026fp=randomized\u0026allowInsecure=1#vless-71106",
+    "name": "vless-71106",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.4chan.org",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T12:47:08.4635981+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:47:08.5653306+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
