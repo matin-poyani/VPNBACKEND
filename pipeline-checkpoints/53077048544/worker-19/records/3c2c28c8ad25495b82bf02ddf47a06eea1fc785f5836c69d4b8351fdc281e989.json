@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "3c2c28c8ad25495b82bf02ddf47a06eea1fc785f5836c69d4b8351fdc281e989",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:43:10.8593718+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f897d48-22f9-4ea2-9bb8-456447c70ec4@151.101.1.242:443?encryption=none\u0026flow=\u0026fp=chrome\u0026host=guessable-turnpikes.cdn-content.com\u0026path=/ws\u0026security=tls\u0026sni=guessable-turnpikes.cdn-content.com\u0026type=ws#@filembad",
+    "name": "@filembad",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.1.242",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:43:10.5712154+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:43:10.859451+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
