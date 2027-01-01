@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "03a35e7c6a10febaaa41aa40a40bc4a466ff7aef0be031f64a1861d5dd30df6e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:52:48.9320989+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4fe214fb-048e-431f-b939-4518dc9df6a2@217.16.26.35:8090?encryption=none\u0026security=tls\u0026sni=chat.speedload.ru\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=chat.speedload.ru\u0026path=%2Fws#vless-51077",
+    "name": "vless-51077",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.16.26.35",
+    "port": 8090,
+    "firstSeenAtUtc": "2027-01-01T02:52:33.9164024+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:52:48.9321803+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
