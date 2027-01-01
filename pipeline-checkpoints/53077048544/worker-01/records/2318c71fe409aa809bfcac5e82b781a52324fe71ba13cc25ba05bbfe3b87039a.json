@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2318c71fe409aa809bfcac5e82b781a52324fe71ba13cc25ba05bbfe3b87039a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:00:27.61364+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://721d3fd0-e9f1-40c3-92cd-d4405a4319d6@hjk.freevpn2027.dpdns.org:443?alpn=h2\u0026security=tls\u0026serviceName=ElrtQ8CAz6RgfMaQ7PCejkt2o\u0026sni=hjk.freevpn2027.dpdns.org\u0026type=grpc#trojan-9425",
+    "name": "trojan-9425",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "hjk.freevpn2027.dpdns.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:00:26.3500675+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:00:27.6137194+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
