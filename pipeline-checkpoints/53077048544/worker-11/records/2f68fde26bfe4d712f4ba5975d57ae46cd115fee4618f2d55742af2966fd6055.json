@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2f68fde26bfe4d712f4ba5975d57ae46cd115fee4618f2d55742af2966fd6055",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:54:09.9109254+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9921b176-e013-4b66-adc3-a6bc33c3ab7d@188.114.98.0:443?encryption=none\u0026security=tls\u0026sni=cdn-edge-334a28-gw.build-svc-987d46.workers.dev\u0026fp=unsafe\u0026alpn=http%2F1.1\u0026type=ws\u0026host=cdn-edge-334a28-gw.build-svc-987d46.workers.dev\u0026path=%2F8a3c663fe6311479%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Ablueknight-sub",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:blueknight-sub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:54:09.7236052+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:54:09.9110012+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
