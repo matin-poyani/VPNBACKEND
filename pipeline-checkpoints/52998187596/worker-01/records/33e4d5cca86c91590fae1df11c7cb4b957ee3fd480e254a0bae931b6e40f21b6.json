@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "33e4d5cca86c91590fae1df11c7cb4b957ee3fd480e254a0bae931b6e40f21b6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:13:17.2113971+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9ac02124-e3f2-4a80-8ac8-d06612ebaceb@www.perplexity.ai:443?encryption=none\u0026security=tls\u0026sni=purplelily.qzz.io\u0026type=ws\u0026path=%2F57.128.183.35%3A443#\u003E\u003E@vmessorg",
+    "name": "\u003E\u003E@vmessorg",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.perplexity.ai",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:13:15.0076991+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:13:17.211467+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
