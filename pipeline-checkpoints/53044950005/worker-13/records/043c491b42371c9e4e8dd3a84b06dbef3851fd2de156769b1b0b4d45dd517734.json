@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "043c491b42371c9e4e8dd3a84b06dbef3851fd2de156769b1b0b4d45dd517734",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:25.3620489+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://acfe8bc3-c6b9-43d6-b40a-bf5fdbc8d1ff@167.17.40.87:443?encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A1000000%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D\u0026fp=qq\u0026mode=auto\u0026path=%2F\u0026pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc\u0026security=reality\u0026sid=6ba85179e30d4fc2\u0026sni=ign.com\u0026type=xhttp#vless-38577",
+    "name": "vless-38577",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.17.40.87",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:49:10.3316555+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:25.362147+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
