@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1fb37fc4f41c54f19f8c7bcc529bd1923d45aab4bb0e56de8e43604c54071458",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:41:32.3337341+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b83c3206-fa24-465b-b340-ec46438c95b9@mci.baxbrox.com:443?mode=gun\u0026security=tls\u0026encryption=none\u0026authority=\u0026type=grpc\u0026serviceName=\u0026sni=test.baxbrox.com#vless-69722",
+    "name": "vless-69722",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mci.baxbrox.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:41:30.1325168+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:41:32.3338283+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
