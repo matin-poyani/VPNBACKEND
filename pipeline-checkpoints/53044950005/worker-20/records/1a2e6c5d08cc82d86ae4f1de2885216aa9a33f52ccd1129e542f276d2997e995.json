@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1a2e6c5d08cc82d86ae4f1de2885216aa9a33f52ccd1129e542f276d2997e995",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:15:05.0362659+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://453c3861-eaf4-4c60-94e0-e57a2c9d2fcf@104.21.9.88:8443?path=%2Fvlessws\u0026security=tls\u0026encryption=none\u0026host=bouquetberlin.org\u0026type=ws\u0026sni=bouquetberlin.org#vless-32087",
+    "name": "vless-32087",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.9.88",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T05:14:50.0135577+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:15:05.0363341+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
