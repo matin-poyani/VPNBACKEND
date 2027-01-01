@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2f87961d5caf0b6b34c1376e8ee07b655ebf45019f656da9f8c3c57cf203226a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:10:23.954064+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://tg-dns68@162.159.152.27:443?allowInsecure=0\u0026sni=vip.putata.eu.org\u0026ws=1#RELAY%F0%9F%9A%A9%20%7C%20vip.putata.eu.org-443%20%7C%203.3ms",
+    "name": "RELAY\uD83D\uDEA9 | vip.putata.eu.org-443 | 3.3ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.27",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:10:23.7620315+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:10:23.9541268+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
