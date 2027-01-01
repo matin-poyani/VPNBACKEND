@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2ef15e48e4eebfd0b3a429703e1688d6f5b456b18fd182e73ad41bf3b1717d83",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:47:35.2051604+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@15.237.137.197:443?security=tls\u0026sni=fancy-skink.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#[5678][FR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[5678][FR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "15.237.137.197",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:47:20.1768188+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:47:35.2052254+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
