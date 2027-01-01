@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "024ad68c953f532ccc3b1a5656ade68b48bdea22778310822cd026f8e971a763",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:32:19.8319462+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://vpnxw@217.196.106.70:33003?insecure=1\u0026sni=www.speedtest.net\u0026obfs=salamander\u0026obfs-password=vpnxw#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "217.196.106.70",
+    "port": 33003,
+    "firstSeenAtUtc": "2027-01-01T02:32:04.8046911+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:32:19.8320191+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
