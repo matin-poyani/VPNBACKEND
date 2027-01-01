@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0799aeb165aba9e004eb8c869fea44671cea800b72828dda4b31673ba5640cb6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:14:45.3785034+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://efd11a89-7506-44ce-95b6-6654859f155b@170.114.45.6:2096?path=%2F\u0026security=tls\u0026encryption=none\u0026host=pcloud.z-tas.com\u0026type=ws\u0026sni=pcloud.z-tas.com#RELAY\uD83D\uDEA9",
+    "name": "RELAY\uD83D\uDEA9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "170.114.45.6",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T03:14:44.3437956+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:14:45.3785853+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
