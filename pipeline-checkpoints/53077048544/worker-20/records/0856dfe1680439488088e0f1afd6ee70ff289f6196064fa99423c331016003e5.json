@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0856dfe1680439488088e0f1afd6ee70ff289f6196064fa99423c331016003e5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:21:48.0137574+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?alpn=http%2F1.1\u0026encryption=none\u0026fp=chrome\u0026host=fade.api.14887277.xyz\u0026path=%2Fsession-ws\u0026security=tls\u0026sni=bioton-trade.ru\u0026type=ws#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.14887277.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T10:21:44.4535903+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:21:48.0138235+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
