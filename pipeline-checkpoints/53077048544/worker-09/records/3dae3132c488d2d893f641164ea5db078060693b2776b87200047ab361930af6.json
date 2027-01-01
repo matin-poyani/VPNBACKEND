@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3dae3132c488d2d893f641164ea5db078060693b2776b87200047ab361930af6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:50:05.9732593+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7b520dd2-6d45-48c0-a6c1-ff9ef5d3b361@172.64.152.23:2053?mode=stream-up\u0026path=/\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026host=detwo.ankitfa.ir\u0026fp=chrome\u0026type=xhttp\u0026sni=detwo.ankitfa.ir#@appsooner",
+    "name": "@appsooner",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T14:50:05.7794215+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:50:05.9733367+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
