@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "197f33dffece6507397105ba0df2ad8cb31aa3d9157b3011e8f1fd52411183de",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:06:45.7457912+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://078252af-35cf-4204-8496-2a61ac2f85eb@128.75.228.189:443?alpn=h2,http/1.1\u0026encryption=none\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022\u0022,\u0022mode\u0022:\u0022\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u002250-150\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022\u0022,\u0022xPaddingHeader\u0022:\u0022\u0022,\u0022xPaddingPlacement\u0022:\u0022header\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022sessionIDPlacement\u0022:\u0022query\u0022,\u0022sessionIDKey\u0022:\u0022auth\u0022,\u0022sessionIDTable\u0022:\u0022\u0022,\u0022sessionIDLength\u0022:\u002216-32\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022chunk_id\u0022,\u0022uplinkDataPlacement\u0022:\u0022body\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:\u00220\u0022,\u0022noGRPCHeader\u0022:true,\u0022noSSEHeader\u0022:true,\u0022scMaxEachPostBytes\u0022:\u00223000000\u0022,\u0022scMinPostsIntervalMs\u0022:\u00225-10\u0022,\u0022scMaxBufferedPosts\u0022:100,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022serverMaxHeaderBytes\u0022:32768,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00221\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u00220\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=edge\u0026host=43awzzm8vt.a.trbcdn.net\u0026mode=packet-up\u0026path=/static/getFile/video/segment.ts\u0026security=tls\u0026sni=43awzzm8vt.a.trbcdn.net\u0026type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20128.75.228.189%3A443%206",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 128.75.228.189:443 6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "128.75.228.189",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:06:45.1676915+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:06:45.7458997+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
