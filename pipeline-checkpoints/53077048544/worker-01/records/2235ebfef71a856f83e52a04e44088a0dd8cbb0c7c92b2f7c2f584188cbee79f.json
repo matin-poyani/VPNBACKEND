@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2235ebfef71a856f83e52a04e44088a0dd8cbb0c7c92b2f7c2f584188cbee79f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:56:11.1990096+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fec70375-29cf-46cf-b314-536c74feee94@104.19.64.105:8443?encryption=none\u0026security=tls\u0026sni=ratatouille.adaspoloandco.com\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=ratatouille.adaspoloandco.com\u0026path=%2Fadmin.php#%5B%F0%9F%87%AB%F0%9F%87%B7%20FR%5D%20VLESS-ws%20%7C%20src%3Asub-98da3ccf9a",
+    "name": "[\uD83C\uDDEB\uD83C\uDDF7 FR] VLESS-ws | src:sub-98da3ccf9a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.64.105",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:56:08.8050524+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:56:11.1991051+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
