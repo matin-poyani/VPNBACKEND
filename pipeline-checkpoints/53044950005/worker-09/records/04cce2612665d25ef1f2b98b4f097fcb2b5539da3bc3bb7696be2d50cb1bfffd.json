@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "04cce2612665d25ef1f2b98b4f097fcb2b5539da3bc3bb7696be2d50cb1bfffd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:00:01.0983222+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@de2.relayhub.icu:8443?security=tls\u0026fp=chrome\u0026sni=de2.relayhub.icu\u0026type=tcp#vless-de2.relayhub.icu",
+    "name": "vless-de2.relayhub.icu",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de2.relayhub.icu",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T03:00:00.6211603+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:00:01.0983963+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
