@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "1228e988f337a3a1b073c12da95c6e32ff5a2734093fe78bf62aad388ba85d71",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:35:38.1633256+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls\u0026flow=xtls-rprx-vision\u0026sni=6b128932-v4.cervantes.org.uk\u0026type=tcp\u0026fp=chrome\u0026allowInsecure=0",
+    "name": "VLESS 196.198.111.205",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "196.198.111.205",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T04:35:37.6749626+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:35:38.1633955+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
