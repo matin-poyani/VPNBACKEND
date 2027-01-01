@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "18c20aec489dd6e602a04d88bed08bc1bff2e5795520059105d933bfbe374837",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:05:32.4930188+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0be8422c-7ce7-4e1c-aa42-b84efbb5eb0e@MTN-CUSTOMVPNSERVER.duckdns.org:2096?type=grpc\u0026serviceName=@CUSTOMVPNSERVER,@CUSTOMVPNSERVER,@CUSTOMVPNSERVER\u0026security=tls\u0026fp=\u0026alpn=\u0026sni=mci2-tci2-rightel-irancell.mokhaberat.website# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn-customvpnserver.duckdns.org",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-01T05:05:25.359323+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:05:32.493098+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
