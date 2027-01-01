@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1af5cf559a4c970e3a4e4ca9e036bac0bfc38daac91295c09202d05122558947",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:03:30.786269+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://636728f4-c7b1-47a3-91b0-243b258f997e@91.99.218.107:8443/?encryption=none\u0026flow=\u0026host=alibaba.com\u0026type=tcp\u0026headerType=http#%3E%3E%40oneclickvpnkeys%3A%3ADE",
+    "name": "\u003E\u003E@oneclickvpnkeys::DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.99.218.107",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:03:30.6849584+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:03:30.7863328+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
