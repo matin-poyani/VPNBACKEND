@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "006d9bd4050d3663bcb3c79e59ed80fd65726425528c1d84d9b474d3ed9d771b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:30:52.405396+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://99df3ab6-784b-4081-9a63-9aba4af10f5c@amsterdam.furkbalancer.net:443?\u0026security=tls\u0026fp=chrome\u0026sni=amsterdam.furkbalancer.net\u0026type=ws\u0026headerType=none\u0026host=amsterdam.furkbalancer.net\u0026path=/vless#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "amsterdam.furkbalancer.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:30:37.3917362+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:30:52.4054615+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
