@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0213de1474eb202a6d4b0f0574fdfc34b1a6cbf0a66096f3287ce45591409525",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:38:28.522585+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2cba4104747d49d18319e5ade1b93ab5@198.41.220.18:443?security=tls\u0026sni=avianrecruit.com\u0026type=ws\u0026host=avianrecruit.com\u0026path=6b777a91#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "198.41.220.18",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:38:13.5083545+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:38:28.5226626+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
