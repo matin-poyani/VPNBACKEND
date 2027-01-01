@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "21f7dce76536f06775981f2cd8b929938f6bb4902ae625a51f14229ca07a8c01",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:45:25.6977015+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.19:443?security=tls\u0026sni=learn.explorecreativejobsandenhanceyourcareerportfolio.com\u0026type=tcp\u0026headerType=none#0014",
+    "name": "0014",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "170.101.101.19",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:45:25.4713367+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:45:25.6977613+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
