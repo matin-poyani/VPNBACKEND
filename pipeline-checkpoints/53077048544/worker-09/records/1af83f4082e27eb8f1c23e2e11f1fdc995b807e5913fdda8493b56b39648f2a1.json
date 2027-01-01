@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1af83f4082e27eb8f1c23e2e11f1fdc995b807e5913fdda8493b56b39648f2a1",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:03:47.7606622+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://trojan@45.192.222.112:8443?security=tls\u0026sni=store.timimi.dpdns.org\u0026type=ws\u0026host=store.timimi.dpdns.org\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-1236bdffcd",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-1236bdffcd",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.192.222.112",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:03:32.7335002+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:03:47.760735+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
