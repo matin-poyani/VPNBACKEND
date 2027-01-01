@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0659f4929692d3efc130b8aea5eb8830d17adc8c20d5a83db322c636d62dadb9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:59:23.2439812+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ce77304-c948-4497-9a9d-934d79d56dfa@104.16.61.222:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=vpn.robkavvv.workers.dev\u0026fp=randomized\u0026type=ws\u0026allowInsecure=0\u0026sni=vpn.robkavvv.workers.dev#vless-67336",
+    "name": "vless-67336",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.61.222",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:59:23.0693889+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:59:23.2440671+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
