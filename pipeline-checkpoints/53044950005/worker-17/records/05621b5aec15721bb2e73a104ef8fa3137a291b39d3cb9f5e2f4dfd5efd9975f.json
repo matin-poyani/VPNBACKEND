@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "05621b5aec15721bb2e73a104ef8fa3137a291b39d3cb9f5e2f4dfd5efd9975f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:05:28.8757248+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9794d18f-9280-3553-a7a5-a23da75aca76@[2a12:bec4:1822:e6::a]:443?encryption=none\u0026type=tcp\u0026headerType=\u0026fp=firefox\u0026host=a654564bs220.csgfw.top\u0026path=\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=u691611ua654564bs220.csgfw.top\u0026serviceName=\u0026mode=\u0026alpn=h2%2Chttp%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-ab0cef52c8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a12:bec4:1822:e6::a]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:05:26.7396368+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:05:28.8758026+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
