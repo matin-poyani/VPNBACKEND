@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0b4f78273a27db5478ef8b0fe05875e4b430bf3e7f2ddf95577abb952ce616c1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:24.3982861+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@185.132.55.139:443?mode=packet-up\u0026path=%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll\u0026security=tls\u0026encryption=none\u0026extra=%7B%22headers%22%3A%7B%22Accept%22%3A%22application%2Fvnd.api%2Bjson%2C%2Bapplication%2Fjson%2C%2Btext%2Fplain%2C%2B*%2F*%22%2C%22Accept-Language%22%3A%22ru-RU%2Cru%3Bq%3D0.9%2Cen-US%3Bq%3D0.8%2Cen%3Bq%3D0.7%22%2C%22Cache-Control%22%3A%22no-cache%22%2C%22Pragma%22%3A%22no-cache%22%7D%2C%22scMaxBufferedPosts%22%3A64%2C%22scMaxEachPostBytes%22%3A%221536-6144%22%2C%22scMinPostsIntervalMs%22%3A%2210-30%22%2C%22seqKey%22%3A%22offset%22%2C%22seqPlacement%22%3A%22query%22%2C%22serverMaxHeaderBytes%22%3A32768%2C%22sessionIDKey%22%3A%22media_sid%22%2C%22sessionIDPlacement%22%3A%22path%22%2C%22uplinkDataKey%22%3A%22X-Playback-Token%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingBytes%22%3A%2248-320%22%2C%22xPaddingKey%22%3A%22q%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22query%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22128-256%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-1000%22%2C%22hMaxReusableSecs%22%3A%221800-3600%22%2C%22maxConcurrency%22%3A%228-16%22%2C%22maxConnections%22%3A0%7D%7D\u0026insecure=0\u0026host=185.132.55.139\u0026type=xhttp\u0026sni=185.132.55.139#%5A%69%6B%6B%4F%56%70%6E%42%6F%74%20%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86",
+    "name": "ZikkOVpnBot | \u062A\u0633\u062A \u0631\u0627\u06CC\u06AF\u0627\u0646",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.132.55.139",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:40:23.809487+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:24.3983874+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
