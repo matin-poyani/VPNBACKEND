@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "358507db4efef2fd2c2ceed5de490fd80875d0476dedf967846be887b9f650ba",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:19:43.0688105+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b05346a9-4d13-41a4-8d2a-6b7b64e73ffc@dataupdate.auragg.org:443?flow=\u0026type=grpc\u0026mode=gun\u0026serviceName=media.session.poll\u0026security=tls\u0026sni=dataupdate.auragg.org\u0026alpn=http/1.1,h2\u0026fp=chrome\u0026allowInsecure=0# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dataupdate.auragg.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:19:40.8562744+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:19:43.0688632+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
