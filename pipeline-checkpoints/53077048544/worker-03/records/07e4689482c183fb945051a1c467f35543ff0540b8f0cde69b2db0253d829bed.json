@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "07e4689482c183fb945051a1c467f35543ff0540b8f0cde69b2db0253d829bed",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:12:32.8452203+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e6df2095-a73c-4043-8693-8d5a03686870@172.67.155.65:8443?encryption=none\u0026security=tls\u0026sni=lucasjow.us.ci\u0026ech=cloudflare-ech.com%2Budp%3A%2F%2F8.8.8.8\u0026type=ws\u0026host=lucasjow.us.ci\u0026path=%2Fcart%2Fdocs%2Fwww%2Fproxyip\u0026headers=%7B%0A%20%20%22Host%22%3A%20%22lucasjow.us.ci%22%0A%7D",
+    "name": "VLESS 172.67.155.65",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.155.65",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T10:12:30.597282+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:12:32.8453061+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
