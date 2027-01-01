@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "168c8a39d9fdce7be3e8c05f99651eafe89c233b428239653b05dda8ca4dfe7a",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:05:13.330833+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://tSVwuwRnNk@srm.kishonline.online:443?security=tls\u0026obfs=salamander\u0026obfs-password=kish-data-center\u0026insecure=0\u0026sni=srm.kishonline.online#hysteria2-1",
+    "name": "hysteria2-1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "srm.kishonline.online",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:05:13.1720229+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:05:13.3308992+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
