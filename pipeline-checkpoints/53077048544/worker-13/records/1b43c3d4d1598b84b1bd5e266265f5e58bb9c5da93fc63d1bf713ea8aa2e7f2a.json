@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1b43c3d4d1598b84b1bd5e266265f5e58bb9c5da93fc63d1bf713ea8aa2e7f2a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:05:34.5752644+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://trojan@www.digitalocean.com:443/?type=ws\u0026host=azadnet-9ya.pages.dev\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026fp=random#trojan-5175",
+    "name": "trojan-5175",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.digitalocean.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:05:33.3262156+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:05:34.5753396+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
