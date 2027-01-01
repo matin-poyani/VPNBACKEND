@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "31d1735a3407f4e4d9a30e1ca7c2286eb925971b936b681b4b989523a3786ab8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:58:20.7891395+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c63f43f-f526-49bb-b5c8-2be26e11ef00@181.214.231.8:443?mode=stream-one\u0026path=%2Fstatue\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra=%7B%27headers%27%3A%20%7B%7D%2C%20%27noGRPCHeader%27%3A%20True%2C%20%27xmux%27%3A%20%7B%27maxConnections%27%3A%20%276%27%7D%7D\u0026insecure=0\u0026host=statue.lnmarketplace.net\u0026fp=firefox\u0026type=xhttp\u0026allowInsecure=0\u0026sni=statue.lnmarketplace.net#4Kian-8013",
+    "name": "4Kian-8013",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "181.214.231.8",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:58:05.7485444+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:58:20.789222+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
