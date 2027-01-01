@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "04ff3791b4106e5ea1bda3f1bbb7e19064b2c4710a28a52def002656ab0307aa",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:56:59.9175012+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4d54cca5-20ea-4ed7-b7b1-a7956dcc68c6@[::ffff:2d88:7508]:8880?security=none\u0026type=grpc\u0026serviceName=vless-grpc#\uD83D\uDD12 VL-GRPC-NONE \uD83C\uDDF1\uD83C\uDDFA LU-[::ffff:2d88:7508]:8880",
+    "name": "\uD83D\uDD12 VL-GRPC-NONE \uD83C\uDDF1\uD83C\uDDFA LU-[::ffff:2d88:7508]:8880",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[::ffff:45.136.117.8]",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-01T02:56:59.8163368+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:56:59.9175682+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
