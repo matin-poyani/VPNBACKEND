@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "03eae86effe2d56595539845de3af3dbaff6cde2db35688a5a6f4a965a830da2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:42:18.2956385+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://42f3c6bc-fdc3-4d4e-b95d-f84f9e6bf27f@ger-full.deepinsane.com:2053?encryption=none\u0026security=tls\u0026sni=ger-full.deepinsane.com\u0026alpn=http/1.1\u0026fp=chrome\u0026type=ws\u0026host=ger-full.deepinsane.com\u0026path=/api/vote/number/row/n1\u0026packetEncoding=xudp#[10898][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[10898][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ger-full.deepinsane.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-01T02:42:15.9376944+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:42:18.295712+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
