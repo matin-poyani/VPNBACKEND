@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "376cfdfd8ca759c2138878a1ac4235100602f30e729f8dafc0aeee5d6e9e0f92",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:19:33.4713522+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ocyFHeGOjBnsg@212.16.73.241:8080?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=old.tsetmc.com#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDEE\uD83C\uDDF7 IR] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.16.73.241",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T01:19:18.4436638+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:19:33.471424+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
