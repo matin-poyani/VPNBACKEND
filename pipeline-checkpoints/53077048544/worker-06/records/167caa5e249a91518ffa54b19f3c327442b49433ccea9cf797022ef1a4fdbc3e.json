@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "167caa5e249a91518ffa54b19f3c327442b49433ccea9cf797022ef1a4fdbc3e",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:00:51.2935223+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://eae02a50-e329-4647-926e-8439e685f317@86.38.214.27:443?security=tls\u0026sni=first.pinocchio1.ir.\u0026type=grpc\u0026serviceName=%2Fcustom_config%3Fed%3D2048\u0026fp=firefox\u0026alpn=http/1.1#AutoAiVPN614436",
+    "name": "AutoAiVPN614436",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "86.38.214.27",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:00:51.1920453+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:00:51.2935987+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
