@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "2048937096f8c422eb9168976961ca85cd5a24716d7ec546e581ea2d4c7c2918",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:36:17.0985669+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d21b34d9-59af-42c1-87ed-1086c8f15678@api-mcp-pol.kaneki.cfd:8447?encryption=none\u0026type=grpc\u0026security=tls\u0026sni=api-mcp-pol.kaneki.cfd\u0026fp=edge\u0026alpn=h2%2Chttp/1.1#PL",
+    "name": "PL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api-mcp-pol.kaneki.cfd",
+    "port": 8447,
+    "firstSeenAtUtc": "2027-01-01T12:36:14.8427162+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:36:17.0986272+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
