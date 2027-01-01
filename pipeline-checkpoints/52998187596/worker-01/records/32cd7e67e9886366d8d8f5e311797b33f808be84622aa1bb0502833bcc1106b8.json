@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "32cd7e67e9886366d8d8f5e311797b33f808be84622aa1bb0502833bcc1106b8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:08:23.8113516+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://98f9fb8e-ac0c-4a54-80ff-dcce095d9fbd@104.16.46.27:80?security=none\u0026type=ws\u0026host=cold-snowflake-4912-ppal03.rarenok889.workers.dev#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.46.27",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T01:08:23.7105056+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:08:23.8113995+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
