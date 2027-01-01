@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "323c143c1297d8bf0e722cc3757c63ab35b313df599ea693e7e242913be44b4f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:14:42.1111314+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@mfa.gov.ua:443?security=tls\u0026type=ws\u0026path=/\u0026host=t1s1.rittbo.kdns.fr\u0026packetEncoding=xudp\u0026sni=t1s1.rittbo.kdns.fr\u0026fp=chrome\u0026encryption=none#4Mohsen-12126",
+    "name": "4Mohsen-12126",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mfa.gov.ua",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:14:39.8628587+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:14:42.1112024+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
