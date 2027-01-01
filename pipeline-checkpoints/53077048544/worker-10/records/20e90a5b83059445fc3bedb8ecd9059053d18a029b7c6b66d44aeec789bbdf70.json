@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "20e90a5b83059445fc3bedb8ecd9059053d18a029b7c6b66d44aeec789bbdf70",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:48:38.9406349+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://76de254b-8551-43e7-a70d-8538dc3739ec@free-il.vpnkey.dev:443?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision#VPNKEY-Israel",
+    "name": "VPNKEY-Israel",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-il.vpnkey.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:48:36.5238963+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:48:38.940714+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
