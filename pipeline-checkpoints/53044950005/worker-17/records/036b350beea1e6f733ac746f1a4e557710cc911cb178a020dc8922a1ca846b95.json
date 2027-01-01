@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "036b350beea1e6f733ac746f1a4e557710cc911cb178a020dc8922a1ca846b95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:53:09.6497234+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7bedf632-b4c2-4e90-9d8b-f42ee7145534@172.67.168.220:443?security=tls\u0026sni=mitsuri.raidenshogun.cloudns.org\u0026type=ws\u0026host=mitsuri.raidenshogun.cloudns.org\u0026path=%2F%3Fed%3D2560\u0026fp=random\u0026alpn=http%2F1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.168.220",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:53:09.5091234+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:53:09.6497791+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
