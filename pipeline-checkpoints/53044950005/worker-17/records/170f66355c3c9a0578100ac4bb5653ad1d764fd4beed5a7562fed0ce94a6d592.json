@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "170f66355c3c9a0578100ac4bb5653ad1d764fd4beed5a7562fed0ce94a6d592",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:03:13.714836+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://721d3fd0-e9f1-40c3-92cd-d4405a4319d6@kklio.dddc.us.ci:443?alpn=http%2F1.1\u0026host=kklio.dddc.us.ci\u0026path=%2FElrtQ8CAz6RgfMaiN9LMya\u0026security=tls\u0026sni=kklio.dddc.us.ci\u0026type=ws#trojan-9435",
+    "name": "trojan-9435",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "kklio.dddc.us.ci",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:03:11.3861654+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:03:13.7149013+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
