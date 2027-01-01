@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "31e589f5dd655675c4362bd79286486fb41d60a1c4911e52d20ab43d0275ef3b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:12:33.6128327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://018b8e7b-7813-4dcb-84a5-3c98f1521e00@104.25.82.149:443?security=tls\u0026amp;sni=id1.nathaya.web.id\u0026amp;fp=unsafe\u0026amp;type=ws\u0026amp;path=%2Ftrojan#[102752]",
+    "name": "[102752]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.82.149",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:12:32.4328926+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:12:33.6129096+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
