@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "31dc3190c2c74f54511695625fcf208bb4bf5b189a295644985bd8af473737a3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:54:53.4204623+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?encryption=none\u0026flow=xtls-rprx-vision\u0026fp=qq\u0026security=tls\u0026sni=usr-6b09ce88-api-v3.alcors.net\u0026type=tcp#\uD83D\uDCF293@oneclickvpnkeys",
+    "name": "\uD83D\uDCF293@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.231.157.162",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T13:54:38.3965867+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:54:53.4205369+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
