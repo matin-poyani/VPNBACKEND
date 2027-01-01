@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "07b9c37e63de0374ce3d2650f88474d68b22ce47378ca1ddda0aeef99807b86f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:11:33.3168974+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7cb5ab8-46c1-4d9a-b260-8c2a8c16f49f@151.101.39.60:443?sni=default.ssl.fastly.net\u0026alpn=h2\u0026type=ws\u0026host=henzoo.global.ssl.fastly.net\u0026path=/fp=chrome\u0026security=tls#%E8%8D%B7%E5%85%B0_010112239",
+    "name": "\u8377\u5170_010112239",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.39.60",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T10:11:31.1577968+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:11:33.3169822+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
