@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "021182a9785345d42141517da29abb4d38032473d02d9fa59c9084664b4c8e43",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:30:50.0534084+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://xhl549341@188.114.97.6:443?sni=tro.baiyi.cloudns.org\u0026type=ws\u0026path=%2F%3Fed%3D2560\u0026alpn=h3\u0026fp=unsafe#%5B%F0%9F%87%AB%F0%9F%87%B7%20FR%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDEB\uD83C\uDDF7 FR] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:30:49.8675556+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:30:50.0534811+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
