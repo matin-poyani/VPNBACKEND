@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "35328c14973fb136a66252db2c269f3fe2be0e04f648fc7c664539fe4aa43966",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:13:03.1137588+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://98aaebaa-bf4f-4e25-96f2-844691440360@in-yeki-vase-nika.global.ssl.fastly.net:443?security=tls\u0026allowInsecure=0\u0026encryption=none\u0026type=ws\u0026host=in-yeki-vase-nika.global.ssl.fastly.net\u0026path=/containers/fi\u0026sni=in-yeki-vase-nika.global.ssl.fastly.net\u0026fp=chrome\u0026alpn=http/1.1#vless-68012",
+    "name": "vless-68012",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "in-yeki-vase-nika.global.ssl.fastly.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:13:00.6826848+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:13:03.1138482+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
