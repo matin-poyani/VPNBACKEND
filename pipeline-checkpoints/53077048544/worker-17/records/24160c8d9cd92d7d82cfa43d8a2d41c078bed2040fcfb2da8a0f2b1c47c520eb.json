@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "24160c8d9cd92d7d82cfa43d8a2d41c078bed2040fcfb2da8a0f2b1c47c520eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:57:03.3626056+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0c36a252-c86e-42f9-93c0-f4d8d12f258d@t8baftn9lo.a.trbcdn.net:443?encryption=none\u0026security=tls\u0026sni=t8baftn9lo.a.trbcdn.net\u0026fp=edge\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=xhttp\u0026host=t8baftn9lo.a.trbcdn.net\u0026path=%2Fstatic%2FgetFile%2Fvideo%2Fsegment.ts\u0026mode=packet-up\u0026extra=%7B%22noGRPCHeader%22%3Atrue%2C%22noSSEHeader%22%3Atrue%2C%22scMaxBufferedPosts%22%3A100%2C%22scMaxEachPostBytes%22%3A3000000%2C%22scMinPostsIntervalMs%22%3A%225-10%22%2C%22seqKey%22%3A%22chunk_id%22%2C%22seqPlacement%22%3A%22query%22%2C%22serverMaxHeaderBytes%22%3A32768%2C%22sessionIDKey%22%3A%22auth%22%2C%22sessionIDLength%22%3A%2216-32%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22sessionKey%22%3A%22auth%22%2C%22sessionPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%221%22%7D%2C%22xPaddingBytes%22%3A%2250-150%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%7D#%F0%9F%87%AA%F0%9F%87%AA%20AetrisVPN",
+    "name": "\uD83C\uDDEA\uD83C\uDDEA AetrisVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "t8baftn9lo.a.trbcdn.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:57:03.0674298+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:57:03.362692+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
