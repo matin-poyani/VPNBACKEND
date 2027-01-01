@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "197c7d502aae9f810b63aebc3c7a59115895020c1ef5b8bad8a79dc9d7c393ed",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T11:55:34.1833871+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5@openai.com:2083?path=%2Fghortangooleh\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%225%22%2C%2294%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22109%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%22355%22%7D%7D%5D%7D\u0026amp;insecure=0\u0026amp;host=mizan.testupload.ir\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=mizan.testupload.ir# By EbraSha \uD83C\uDF0C",
+    "name": " By EbraSha \uD83C\uDF0C",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "openai.com",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T11:55:34.0821269+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T11:55:34.1834652+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
