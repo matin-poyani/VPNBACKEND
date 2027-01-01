@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "19b373f8654ccedaf15644720745188ed1b8e4b1238911ecc6062050b1e173ba",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:01:38.1894961+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-privatevpns@18.193.13.65:22222?security=tls\u0026alpn=http/1.1\u0026headerType=none\u0026type=tcp\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-4999",
+    "name": "trojan-4999",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.193.13.65",
+    "port": 22222,
+    "firstSeenAtUtc": "2027-01-01T12:01:23.1624851+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:01:38.1895661+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
