@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2b632b2740926f24739322d5519a5bc15b5d3aae6febc9e01125110a5a70f2d3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:35:20.2924319+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://394f6981-a782-4779-9a85-e6cf22935d93@185.229.191.184:8443?encryption=none\u0026security=tls\u0026sni=ams1.fromblancwithlove.com\u0026type=tcp#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.229.191.184",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T13:35:19.8732216+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:35:20.2924966+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
