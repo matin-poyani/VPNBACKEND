@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "32d5d3b9954ad9a210dfca5fc8f251e1acefb77210fcbaa760f0a2542258825b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:00:43.706868+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a6b9bd95-2c9c-44f9-8089-0bb197893605@172.64.33.81:443/?type=ws\u0026encryption=none\u0026host=86cyyv.billionaire33.com\u0026path=%2Fwss\u0026security=tls\u0026sni=86cyyv.billionaire33.com\u0026alpn=http%2F1.1#vless-46830",
+    "name": "vless-46830",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.33.81",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:00:41.4579747+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:00:43.7069862+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
