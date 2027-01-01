@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0b76b7ab8d4160971c6a345f2919868ecf30970a2ff38210f841c1280a1fd22a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:51:23.6000778+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@146.185.141.92:443?sni=snip.edgeoneai.cc.cd\u0026type=ws\u0026host=snip.edgeoneai.cc.cd\u0026path=/fdip%3Dsstp://vpn:vpn@public-vpn-200.opengw.net:443fp%3Dunsafe\u0026security=tls#The%20Netherlands",
+    "name": "The Netherlands",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "146.185.141.92",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:51:08.5676431+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:51:23.6001569+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
