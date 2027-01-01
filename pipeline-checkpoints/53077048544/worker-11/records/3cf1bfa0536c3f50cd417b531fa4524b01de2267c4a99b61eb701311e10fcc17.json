@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3cf1bfa0536c3f50cd417b531fa4524b01de2267c4a99b61eb701311e10fcc17",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:53:58.5599771+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://17ead557-8407-42ae-b9a1-f11a869f99c6@ifi1.modemjibi.com:993?path=/\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ifi1.modemjibi.com#@Rxv2ray",
+    "name": "@Rxv2ray",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ifi1.modemjibi.com",
+    "port": 993,
+    "firstSeenAtUtc": "2027-01-01T14:53:55.7332657+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:53:58.5600547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
