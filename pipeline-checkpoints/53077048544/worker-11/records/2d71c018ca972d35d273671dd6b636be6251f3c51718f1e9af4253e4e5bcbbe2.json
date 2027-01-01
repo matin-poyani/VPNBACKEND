@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2d71c018ca972d35d273671dd6b636be6251f3c51718f1e9af4253e4e5bcbbe2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:45:40.7435849+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc87e0d6-0f6a-423a-828e-1fed7e7ef29c@u6.luxcloud.space:443?security=tls\u0026amp;alpn=h2%2Chttp%2F1.1\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;headerType=none\u0026amp;fp=firefox\u0026amp;type=tcp\u0026amp;allowInsecure=0\u0026amp;flow=xtls-rprx-vision\u0026amp;sni=u6.luxcloud.space#[12765][PL][0][VLESS][None][Outline_Vpn][2026-10-11][2026-12-28 03:42]",
+    "name": "[12765][PL][0][VLESS][None][Outline_Vpn][2026-10-11][2026-12-28 03:42]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "u6.luxcloud.space",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:45:39.2770961+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:45:40.743656+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
