@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "047d3b9924080a012fd28842a327173ed1f30db0785afabf2547ac21eb21886b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:59:24.7002712+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?encryption=none\u0026security=tls\u0026sni=wccfu-ru-79dc.my-fade.cloud\u0026type=tcp\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Akahrobas-bot",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:kahrobas-bot",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "136.148.83.71",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:59:21.7572868+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:59:24.7003596+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
