@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1fe378ef3b6b81b60a951c4a6e2029ce1908abbc72e94affb15d06b779a8ff5f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:42:45.1193669+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b6a7fe0-206b-4071-9f96-cd397d1ec01a@birchbark.gerqix.online:443?alpn=h2\u0026encryption=none\u0026security=tls\u0026serviceName=glush.de7.v1\u0026sni=birchbark.gerqix.online\u0026type=grpc\u0026fp=chrome#AutoAiVPN4788267",
+    "name": "AutoAiVPN4788267",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "birchbark.gerqix.online",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:42:37.9837807+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:42:45.1194476+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
