@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "39f551ff395b3726b446c1698059dfa1cdd4bff3695bbd2e755c8e21633dbfca",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:33:22.8180366+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://081efe27-f6b8-4f60-aedb-3c9effe9c67d@poe.com:443?path=%2F\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026host=80bab3a2.gon-7ye.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=80bab3a2.gon-7ye.pages.dev#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "poe.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:33:20.203494+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:33:22.8181233+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
