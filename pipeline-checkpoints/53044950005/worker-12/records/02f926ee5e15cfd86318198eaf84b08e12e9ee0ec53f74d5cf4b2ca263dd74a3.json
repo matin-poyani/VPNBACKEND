@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "02f926ee5e15cfd86318198eaf84b08e12e9ee0ec53f74d5cf4b2ca263dd74a3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:44:11.1439435+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://abf7f80d-f4b9-49a5-bd28-8bf3b4c53c39@smart.torplay.ir:443?security=tls\u0026encryption=none\u0026insecure=0\u0026host=speedtest.net\u0026headerType=http\u0026type=tcp\u0026allowInsecure=0\u0026sni=profile-1345001.torplay.ir#vless-38555",
+    "name": "vless-38555",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "smart.torplay.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:44:08.2950473+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:44:11.1439781+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
