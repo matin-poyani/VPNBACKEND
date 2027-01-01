@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "3537f35524e3c0147b83a5499480da63fcae3c410d208fc79939aa40bd702393",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:15:20.0660415+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fee6b878-efef-42ae-fe14-15c02c7dae8b@95.179.243.13:8443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=@ServerNett\u0026sni=fghnb.narcodfd.site# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.179.243.13",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T01:15:12.9315223+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:15:20.0661156+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
