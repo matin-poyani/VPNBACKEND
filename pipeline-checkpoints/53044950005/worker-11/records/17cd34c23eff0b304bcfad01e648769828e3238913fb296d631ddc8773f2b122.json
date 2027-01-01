@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "17cd34c23eff0b304bcfad01e648769828e3238913fb296d631ddc8773f2b122",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:09:55.0271798+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fef4a93d-eb4f-4657-b56b-32a0dc060045@ipbaz.ping-box.com:443?security=tls\u0026allowInsecure=0\u0026encryption=none\u0026type=ws\u0026host=dev.twistsparrow.xyz\u0026path=/\u0026sni=dev.twistsparrow.xyz\u0026fp=chrome#vless-73798",
+    "name": "vless-73798",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ipbaz.ping-box.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T05:09:52.7062172+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:09:55.0272409+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
