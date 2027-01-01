@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2b787cc2312345f06243a7e7127b6bc983addaaa0ec70ccb79b209c504a1efcd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:39:14.2359573+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6fe32852-5f46-4090-8306-f5b419d6a469@85.133.197.60:9831?security=none\u0026allowInsecure=0\u0026encryption=none\u0026type=tcp\u0026host=pro30afzar.com\u0026path=/\u0026headerType=http#vless-65847",
+    "name": "vless-65847",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.133.197.60",
+    "port": 9831,
+    "firstSeenAtUtc": "2027-01-01T13:39:14.133765+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:39:14.2360323+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
