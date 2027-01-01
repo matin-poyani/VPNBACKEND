@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2add91638a50db8ed400622a3f203d936f0c85b1c7900f7917877faec2aef91f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:26:34.1897561+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@188.114.98.0:443?alpn=http%2F1.1\u0026fp=chrome\u0026host=nautica-cff.kloningstrife002.workers.dev\u0026path=%2F138.2.74.219-28616\u0026security=tls\u0026sni=nautica-cff.kloningstrife002.workers.dev\u0026type=ws",
+    "name": "VLESS 188.114.98.0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:26:31.8712432+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:26:34.189838+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
