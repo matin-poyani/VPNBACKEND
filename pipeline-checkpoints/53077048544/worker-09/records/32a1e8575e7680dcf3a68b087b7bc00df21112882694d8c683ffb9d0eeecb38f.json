@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "32a1e8575e7680dcf3a68b087b7bc00df21112882694d8c683ffb9d0eeecb38f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:59:50.0145079+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da48859d-edf9-4a8c-a026-80910591f284@fastly.com:80?mode=auto\u0026path=%2FTignal\u0026security=none\u0026encryption=none\u0026host=tignaltofansv8.global.ssl.%E2%80%A6#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fastly.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T13:59:49.9126195+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:59:50.014574+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
