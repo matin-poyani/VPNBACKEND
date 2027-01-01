@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0a6a9f0e751e2c56bc24cf14a9489cfcb38d333e1ac8c29099d460d6884b1063",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:42:53.0336772+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d1b4fb49-f835-4c10-83e1-cb70238d39b5@deproxy2.lckdwn.ru:33843?alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026fp=edge\u0026security=tls\u0026sni=deproxy2.lckdwn.ru\u0026type=tcp#[34982][DE][0][VLESS][None][oneclickvpnkeys][2026-08-15][2026-08-16 00:34]",
+    "name": "[34982][DE][0][VLESS][None][oneclickvpnkeys][2026-08-15][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "deproxy2.lckdwn.ru",
+    "port": 33843,
+    "firstSeenAtUtc": "2027-01-01T03:42:38.0179488+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:42:53.033748+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
