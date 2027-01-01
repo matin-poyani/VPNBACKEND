@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "049498b2f216418bcd9ed54c6eb1c175c24e1de89abc690cdbcfbc09f2c1415a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:49:36.4443677+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://86e8ed47-229c-46b3-9065-c0bad5ff9433@213.182.213.242:8080?security=\u0026encryption=mlkem768x25519plus.native.0rtt.rjlZQ43twZkKBA5VQ-cXNBrBOP8lCu5xUgDbpMFstgo\u0026host=acme-v02.api.letsencrypt.org\u0026headerType=http\u0026type=tcp#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] VLESS-tcp | src:0xradikal-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "213.182.213.242",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-01T02:49:21.4196259+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:49:36.4444458+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
