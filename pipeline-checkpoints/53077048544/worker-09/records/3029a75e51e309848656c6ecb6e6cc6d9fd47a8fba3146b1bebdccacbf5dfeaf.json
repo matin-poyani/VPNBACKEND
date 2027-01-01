@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "3029a75e51e309848656c6ecb6e6cc6d9fd47a8fba3146b1bebdccacbf5dfeaf",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:48:02.8016902+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7d47fe63-71ce-4966-b962-218e4ed0c83c@newyork.artunnel57.host:443?security=tls\u0026type=grpc\u0026mode=gun\u0026serviceName=trojan-grpc\u0026sni=newyork.artunnel57.host#Trojan_gRPC",
+    "name": "Trojan_gRPC",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "newyork.artunnel57.host",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:48:01.6562529+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:48:02.8017675+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
