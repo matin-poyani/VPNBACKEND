@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "027fc6a6295e5980f67d4d86900e6d327bfa326538cfaec9438060564f0fa43d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:45:23.9927026+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a35c508f-4d5d-4531-842e-6e9d43c762c0@bl1.nexfile.net:4443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=bl1.nexfile.net\u0026fp=chrome\u0026path=/api/v1/sync/\u0026mode=auto#@vpnclashfa - 4205",
+    "name": "@vpnclashfa - 4205",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bl1.nexfile.net",
+    "port": 4443,
+    "firstSeenAtUtc": "2027-01-01T02:45:08.9760359+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:45:23.9927798+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
