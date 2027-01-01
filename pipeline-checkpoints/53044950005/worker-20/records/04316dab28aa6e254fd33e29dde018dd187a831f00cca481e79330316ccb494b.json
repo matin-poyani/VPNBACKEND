@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "04316dab28aa6e254fd33e29dde018dd187a831f00cca481e79330316ccb494b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:44:44.3810049+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f47ac10b-58cc-4372-a567-0e02b2c3d479@104.17.108.69:8443?encryption=none\u0026security=tls\u0026sni=ssl.soren-app.com.\u0026type=ws\u0026host=ovh04-cdn.soren-app.com.\u0026path=/#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.108.69",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T02:44:42.016419+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:44:44.3810738+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
