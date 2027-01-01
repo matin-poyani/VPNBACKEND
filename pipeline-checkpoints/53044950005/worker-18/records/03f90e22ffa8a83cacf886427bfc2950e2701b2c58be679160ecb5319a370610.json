@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "03f90e22ffa8a83cacf886427bfc2950e2701b2c58be679160ecb5319a370610",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:59:26.1992966+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://50414e45-4c5f-5a45-5553-1f4a6969a6ea@172.66.164.58:443?path=/stream/PANEL_ZEUS/1f4a6969a6ea\u0026security=tls\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00225\u0022,\u002294\u0022,\u00221\u0022],\u0022delays\u0022:[\u00220\u0022],\u0022maxSplit\u0022:\u00220\u0022}},{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u00221-1\u0022,\u0022lengths\u0022:[\u0022109\u0022,\u00221\u0022],\u0022delays\u0022:[\u00221\u0022],\u0022maxSplit\u0022:\u0022355\u0022}}]}\u0026insecure=0\u0026host=o8zuk7epua8s.zeus-e7o9eu.workers.dev\u0026fp=unsafe\u0026type=ws\u0026allowInsecure=0\u0026sni=o8zuk7epua8s.zeus-e7o9eu.workers.dev#[13425][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[13425][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.164.58",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:59:24.0389603+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:59:26.1993762+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
