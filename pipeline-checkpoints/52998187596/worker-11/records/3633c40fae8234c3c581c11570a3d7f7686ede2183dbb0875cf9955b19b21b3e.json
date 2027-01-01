@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3633c40fae8234c3c581c11570a3d7f7686ede2183dbb0875cf9955b19b21b3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:18:07.7547665+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d4b3469f-25ed-07d0-ba3a-7259bb207ffb@lk-cdn.deploy-assure.ru:443?type=ws\u0026path=%2F%2F\u0026host=lk-cdn.deploy-assure.ru\u0026sni=lk-cdn.deploy-assure.ru\u0026fp=chrome\u0026alpn=h2%252Chttp%2F1.1\u0026allowInsecure=1#vless-70975",
+    "name": "vless-70975",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lk-cdn.deploy-assure.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:18:07.6523925+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:18:07.7548287+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
