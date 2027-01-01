@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "066c28afc730c317975784faa80aafa13f9590d416c77e5ef8b34a53212df05a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:59:59.3713551+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5f81ae57-1b77-45df-9ba1-a774c040bc5e@meg.ns.cloudflare.com:443?encryption=none\u0026security=tls\u0026sni=mhuke.unic-nimejam.info\u0026type=ws\u0026alpn=\u0026host=mhuke.unic-nimejam.info\u0026path=/perform# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "meg.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:59:57.1104819+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:59:59.3714165+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
