@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "31c9012debc8a5f64e7631df15157bf6e121747c6db6e644fd19d12854a607eb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:04:46.1368012+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://721d3fd0-e9f1-40c3-92cd-d4405a4319d6@gh.iran2028.indevs.in:443?alpn=h2\u0026security=tls\u0026serviceName=ElrtQ8CAz6RgfMaQ7PCejkt2o\u0026sni=gh.iran2028.indevs.in\u0026type=grpc#trojan-9414",
+    "name": "trojan-9414",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gh.iran2028.indevs.in",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:04:44.6747682+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:04:46.1368794+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
