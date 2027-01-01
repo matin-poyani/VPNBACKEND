@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0cbee2b570d0658d0d8e562d2c8abc0af09523cc4e308456193a5b8de7ce870f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:47:03.5544714+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://680e8bff-a5fa-45b4-945a-03760fb5c03b@45.81.58.159:443?path=/XIXVPN?ed=2560\u0026security=tls\u0026serviseName=@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray,@icv2ray\u0026encryption=none\u0026insecure=0\u0026host=nimbus.gozarino.com\u0026type=ws\u0026allowInsecure=0\u0026sni=nimbus.gozarino.com#vless-65219",
+    "name": "vless-65219",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.81.58.159",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:47:02.9771691+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:47:03.5545476+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
