@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "050799415e5f8148dd59804ca49201836b4a57553b28b1c85808b2ce53bd50ba",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:07:34.7117383+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6053689d-39d6-4005-b1bd-c0dce854f429@5.8.18.147:443?alpn=h2\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=us-02.chunkyvpn.shop\u0026type=tcp# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.8.18.147",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:07:19.6978364+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:07:34.7118067+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
