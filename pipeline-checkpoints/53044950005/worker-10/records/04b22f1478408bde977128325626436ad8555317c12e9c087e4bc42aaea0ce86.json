@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "04b22f1478408bde977128325626436ad8555317c12e9c087e4bc42aaea0ce86",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:47:53.6601291+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.25:52014?sni=cloudflare.com\u0026flow=xtls-rprx-vision-udp443\u0026fp=chrome\u0026security=tls#%E8%8D%B7%E5%85%B0_010105109",
+    "name": "\u8377\u5170_010105109",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "202.50.253.25",
+    "port": 52014,
+    "firstSeenAtUtc": "2027-01-01T02:47:53.1249468+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:47:53.6602215+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
