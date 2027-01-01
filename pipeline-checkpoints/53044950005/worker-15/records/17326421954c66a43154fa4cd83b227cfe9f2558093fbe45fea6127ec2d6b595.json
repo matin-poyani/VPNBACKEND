@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "17326421954c66a43154fa4cd83b227cfe9f2558093fbe45fea6127ec2d6b595",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:03:57.6306478+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-privatevpns@35.180.171.33:22222?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=trojan.burgerip.co.uk#SiNAVM%20|%20TROJAN%20|%20#54",
+    "name": "SiNAVM | TROJAN | #54",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "35.180.171.33",
+    "port": 22222,
+    "firstSeenAtUtc": "2027-01-01T05:03:42.6151685+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:03:57.6307317+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
