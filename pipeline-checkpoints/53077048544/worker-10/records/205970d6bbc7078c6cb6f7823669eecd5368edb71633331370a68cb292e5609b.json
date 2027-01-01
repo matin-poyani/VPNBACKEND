@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "205970d6bbc7078c6cb6f7823669eecd5368edb71633331370a68cb292e5609b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:45:32.6043732+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://51d163e2-f5dd-4f8c-b010-a98aba85a401@151.101.1.57:443?security=tls\u0026sni=fastly.com\u0026type=ws\u0026host=join-dailyconfigs.com\u0026path=%2F%40Daily_Configs%2C%40Daily_Configs%2C%40Daily_Configs%3Fed%3D1024\u0026fp=random\u0026alpn=h3,h2#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Unknown%20%7C%20151.101.1.57%3A443%202",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8 United States - Unknown | 151.101.1.57:443 2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.1.57",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:45:32.4545936+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:45:32.6044651+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
