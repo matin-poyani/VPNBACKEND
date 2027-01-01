@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "18062deb045dc564644552a42650ebb236f7bc4aac4e95da997371de24e55400",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:04:37.7367055+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f3c02979-82e8-4b58-acce-3980b763ca70@injarooo.outline-vpn.cloud:8443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=\u0026sni=ch.donaldvpn.sbs# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "injarooo.outline-vpn.cloud",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T05:04:35.5799944+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:04:37.7367828+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
