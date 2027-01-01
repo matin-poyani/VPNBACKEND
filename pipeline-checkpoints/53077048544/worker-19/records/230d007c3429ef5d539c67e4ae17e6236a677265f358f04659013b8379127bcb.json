@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "230d007c3429ef5d539c67e4ae17e6236a677265f358f04659013b8379127bcb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:53:05.0116012+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.156.19.253:8880?encryption=none\u0026host=joss.jak.biz.id\u0026path=/Free-VPN-CF-Geo-Project/HK\u0026security=none\u0026type=ws#0215",
+    "name": "0215",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.156.19.253",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-01T12:53:04.9104229+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:53:05.0116675+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
