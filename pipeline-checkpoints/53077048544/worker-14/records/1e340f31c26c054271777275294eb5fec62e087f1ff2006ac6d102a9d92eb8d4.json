@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1e340f31c26c054271777275294eb5fec62e087f1ff2006ac6d102a9d92eb8d4",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:34:02.1362915+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://55e612d3-1a0e-4290-b880-a9ae48868515@65.109.191.184:55764?security=none\u0026encryption=none\u0026host=amp-api-edge.apps.apple.com\u0026headerType=http\u0026type=tcp#AutoAiVPN433908",
+    "name": "AutoAiVPN433908",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "65.109.191.184",
+    "port": 55764,
+    "firstSeenAtUtc": "2027-01-01T12:34:02.0343096+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:34:02.1363622+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
