@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1f0d5bc8ca07377c0aa6760d787ef2d16a4e337d407a5bac715113cccb2da2db",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:37:33.5782499+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fdc48be3-a615-41ac-8bd1-ed844c931048@69.84.182.152:443?path=/\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00220\u0022,\u0022104\u0022]}}]}\u0026insecure=0\u0026host=edgetunnel-4uw.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=edgetunnel-4uw.pages.dev#CDN%2069.84.182.152",
+    "name": "CDN 69.84.182.152",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.84.182.152",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:37:31.2044337+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:37:33.5783455+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
