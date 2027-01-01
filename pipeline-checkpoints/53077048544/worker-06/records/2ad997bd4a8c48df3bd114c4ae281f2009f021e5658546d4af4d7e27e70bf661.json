@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2ad997bd4a8c48df3bd114c4ae281f2009f021e5658546d4af4d7e27e70bf661",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:48:28.327064+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?allowInsecure=1\u0026sni=45.63.30.142\u0026type=tcp#AU",
+    "name": "AU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.63.30.142",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:48:28.2255107+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:48:28.3271431+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
