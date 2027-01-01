@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "3ae3aae3ea79aaa48c8a4a454c93f150d675115fbbfbcc1cabd9acc5c7cd9fff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:44:57.4585695+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@45.88.182.244:443?extra=%7B%22scMaxBufferedPosts%22:10%2C%22scMaxEachPostBytes%22:%22500000-1000000%22%2C%22scMinPostsIntervalMs%22:%2220-40%22%2C%22xPaddingBytes%22:%22100-500%22%2C%22xmux%22:%7B%22maxConnections%22:%223%22%7D%7D\u0026fp=ios\u0026mode=packet-up\u0026path=/\u0026pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI\u0026security=reality\u0026sni=cdn.study.golangwikito.cfd\u0026type=xhttp",
+    "name": "VLESS 45.88.182.244",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.88.182.244",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:44:55.7399251+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:44:57.4586341+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
