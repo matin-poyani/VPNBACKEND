@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0c9eb27f42e999dce8d654180eccdc27063524131402af0a0a96d9bec1e18749",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:42:59.9092085+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc625795-792d-4d9d-9d38-bffe59467d2d@104.18.3.108:8443?type=ws\u0026security=tls\u0026encryption=none\u0026sni=daluan.eu.org\u0026host=daluan.eu.org#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-1236bdffcd",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-1236bdffcd",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.3.108",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T03:42:57.5189431+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:42:59.9092748+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
