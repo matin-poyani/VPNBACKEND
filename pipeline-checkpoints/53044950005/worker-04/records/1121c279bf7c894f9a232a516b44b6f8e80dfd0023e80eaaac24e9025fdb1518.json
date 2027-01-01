@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1121c279bf7c894f9a232a516b44b6f8e80dfd0023e80eaaac24e9025fdb1518",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:32:54.3967267+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e55fd383-31ce-4f58-869b-0d7d8e31ad82@filmnet.filimnet.com:80/?type=xhttp\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026host=abriconf.global.ssl.fastly.net\u0026mode=packet-up\u0026security=none#vless-21328",
+    "name": "vless-21328",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "filmnet.filimnet.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-01T04:32:54.2953546+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:32:54.3967988+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
