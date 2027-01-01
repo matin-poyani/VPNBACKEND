@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1703ee94952bb6fbeee456f5b9d782677c54077f26535420f15d8741b3af908d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T05:01:56.9279121+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8a20b598-3461-459b-a627-c4d39730c9de@wardennt.mhrnet.com:23432?security=none\u0026allowInsecure=0\u0026encryption=none\u0026type=tcp\u0026host=telewebion.com\u0026path=/\u0026headerType=http#vless-67220",
+    "name": "vless-67220",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "wardennt.mhrnet.com",
+    "port": 23432,
+    "firstSeenAtUtc": "2027-01-01T05:01:56.8265365+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T05:01:56.9279683+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
