@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "01febedcd4a9058c9ce5096c9d1894a829a164d9b714407972d54a31758ca59e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:30:37.3743909+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6982de9f-2f65-41e0-af55-aa98b768ddc0@92.119.57.115:8443?encryption=none\u0026security=tls\u0026sni=ibank.ghatreh.com\u0026alpn=h2%2Chttp%2F1.1\u0026fp=ios\u0026type=grpc\u0026serviceName=FjnxI\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "92.119.57.115",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T02:30:30.2408878+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:30:37.3744416+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
