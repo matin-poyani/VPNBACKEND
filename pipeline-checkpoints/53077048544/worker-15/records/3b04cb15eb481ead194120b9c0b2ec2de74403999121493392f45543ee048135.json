@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "3b04cb15eb481ead194120b9c0b2ec2de74403999121493392f45543ee048135",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:52:27.9457244+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.201.65:22223?encryption=none\u0026amp;security=none\u0026amp;type=tcp#[10715][FR][0][VLESS][None][DirectVPN][2026-12-20][2027-01-01 04:23]",
+    "name": "[10715][FR][0][VLESS][None][DirectVPN][2026-12-20][2027-01-01 04:23]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.39.201.65",
+    "port": 22223,
+    "firstSeenAtUtc": "2027-01-01T14:52:27.8435474+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:52:27.9458202+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
