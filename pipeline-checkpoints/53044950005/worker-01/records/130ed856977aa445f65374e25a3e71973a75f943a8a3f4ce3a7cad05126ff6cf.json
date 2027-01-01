@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "130ed856977aa445f65374e25a3e71973a75f943a8a3f4ce3a7cad05126ff6cf",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:32:15.9586288+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://51410d3cb2931a01b366bb5c868264bf@persiancdn.top:443?path=%2Fapi%2Flive%2Fstream%2Fregion-de%2Ffeed\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=0\u0026fp=random\u0026type=ws\u0026allowInsecure=0\u0026sni=persiancdn.top#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "persiancdn.top",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:32:00.9349196+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:32:15.9587128+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
