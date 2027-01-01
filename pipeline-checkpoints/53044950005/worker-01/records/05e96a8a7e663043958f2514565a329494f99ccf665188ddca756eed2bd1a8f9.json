@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "05e96a8a7e663043958f2514565a329494f99ccf665188ddca756eed2bd1a8f9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:59:19.2149389+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1a9006c5-d949-4f58-b478-03f4238a33dc@roundhouse.proxy.rlwy.net:19443?encryption=none\u0026type=httpupgrade\u0026path=%2F\u0026security=none#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20VLESS-httpupgrade%20%7C%20src%3Asub-1df06b94c6",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] VLESS-httpupgrade | src:sub-1df06b94c6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "roundhouse.proxy.rlwy.net",
+    "port": 19443,
+    "firstSeenAtUtc": "2027-01-01T02:59:19.1135719+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:59:19.2150223+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
