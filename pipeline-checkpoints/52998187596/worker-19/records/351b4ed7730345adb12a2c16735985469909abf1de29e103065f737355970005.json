@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "351b4ed7730345adb12a2c16735985469909abf1de29e103065f737355970005",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:12:40.355118+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://c5691b8f-d833-41e4-9295-769f3edb4cd2@customer-77-91-72-197.stark-industries.solutions:443?security=tls\u0026headerType=none\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "customer-77-91-72-197.stark-industries.solutions",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:12:38.5486566+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:12:40.3552185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
