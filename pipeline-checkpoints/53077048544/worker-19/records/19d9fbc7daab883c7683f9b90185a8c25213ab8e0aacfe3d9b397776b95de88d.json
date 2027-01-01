@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "19d9fbc7daab883c7683f9b90185a8c25213ab8e0aacfe3d9b397776b95de88d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:02:44.0647947+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://VIPNETWORK@85.133.253.243:443?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#vless-16307",
+    "name": "vless-16307",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.133.253.243",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:02:43.9632456+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:02:44.0648568+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
