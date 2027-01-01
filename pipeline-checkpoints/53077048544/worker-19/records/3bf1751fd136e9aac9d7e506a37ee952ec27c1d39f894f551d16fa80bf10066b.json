@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "3bf1751fd136e9aac9d7e506a37ee952ec27c1d39f894f551d16fa80bf10066b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:42:03.1404121+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cff6f361-828a-43c8-a8b5-8d10b32e57fb@45.130.125.69:8443?path=/XIXVPN?ed=2560\u0026security=tls\u0026encryption=none\u0026alpn=http/1.1\u0026host=zh.hollowspot.ir\u0026type=ws\u0026sni=zh.hollowspot.ir#vless-24765",
+    "name": "vless-24765",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.69",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T14:42:02.9745569+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:42:03.1405033+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
