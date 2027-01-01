@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1e560e0eaac71112c77a50b61d2a584d1b0dac74cb4d3bb4bf73e7914385cf3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:34:42.0548594+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.9:443?fp=chrome\u0026host=jp3.yohototo.top\u0026path=%2Ftyxyws\u0026security=tls\u0026sni=jp3.yohototo.top\u0026type=ws#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.10.9",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:34:39.7302413+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:34:42.0549226+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
