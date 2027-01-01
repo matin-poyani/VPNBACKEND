@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2dd41505523c4ef61e84bf4539003b655b4455db7d0397e735fbc46913632672",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T13:51:03.9688323+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@188.114.97.6:443?allowInsecure=0\u0026sni=s1.mitivpn.de.ssl.global.fastly.co.iranpoems.ir\u0026ws=1\u0026wspath=%2Fed%3Dmitivpn#TEL%3BFather_vpn",
+    "name": "TEL;Father_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T13:51:02.7678634+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T13:51:03.9688975+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
