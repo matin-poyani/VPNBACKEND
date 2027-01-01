@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0af3ba3c1f62a18cb4911f149494d87695072fb82999ce979b10a111d77b4a40",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:26.3830029+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://07bb719d-a300-4e08-acc3-fdebec273425@104.18.6.55:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026alpn=h3%2Ch2\u0026encryption=none\u0026host=xxx.66500-280b-471c-b2b8-d68b7f9960012.workers.dev\u0026fp=chrome\u0026type=ws\u0026sni=xxx.66500-280b-471c-b2b8-d68b7f9960012.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.6.55",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:40:26.2539997+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:26.3830404+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
