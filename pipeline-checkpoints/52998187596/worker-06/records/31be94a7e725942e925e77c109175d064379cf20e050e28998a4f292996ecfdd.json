@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "31be94a7e725942e925e77c109175d064379cf20e050e28998a4f292996ecfdd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:11:45.9730694+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://68c89f56-3a15-46f2-9901-8c00a2546b97@172.64.144.74:443/?path=/\u0026security=tls\u0026encryption=none\u0026host=rukawa.pages.dev\u0026type=ws\u0026sni=rukawa.pages.dev#@v2rays_ha",
+    "name": "@v2rays_ha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.144.74",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:11:43.7001219+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:11:45.9731416+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
