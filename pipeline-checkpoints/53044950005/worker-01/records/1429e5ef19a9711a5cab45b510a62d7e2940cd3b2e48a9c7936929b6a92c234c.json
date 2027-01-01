@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1429e5ef19a9711a5cab45b510a62d7e2940cd3b2e48a9c7936929b6a92c234c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:38:49.2328266+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bb2a729c-6185-4170-8769-6f5b9f64d5b8@[2a06:98c1:3120::7]:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=cloud-sync-3d1512-gw.maziarkish.workers.dev\u0026path=%2F11290579a72cdb4e%3Fed%3D2560\u0026sni=cloud-sync-3d1512-gw.maziarkish.workers.dev\u0026alpn=http%2F1.1\u0026fp=hellochrome_120\u0026fm=%7B%22tcp%22%3A\u002B%5B%7B%22type%22%3A\u002B%22merge%22%2C\u002B%22settings%22%3A\u002B%7B%22times%22%3A\u002B100%2C\u002B%22delayMs%22%3A\u002B30%2C\u002B%22maxBytes%22%3A\u002B16384%7D%7D%5D%7D\u0026dialMode=oob.0\u0026packetEncoding=xudp#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a",
+    "name": "[\uD83C\uDDE9\uD83C\uDDEA DE] VLESS-ws | src:sub-1ab4d0e74a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a06:98c1:3120::7]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:38:49.108522+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:38:49.2329009+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
