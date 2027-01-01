@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1368239dadf7666a9b731a8ddb0f247afad39687923016abd9e7455ffa83584c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T04:38:19.2529064+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.145.2:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=t1s1.rittbo.kdns.fr\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=t1s1.rittbo.kdns.fr#AutoAiVPN58429",
+    "name": "AutoAiVPN58429",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.145.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T04:38:19.1517242+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T04:38:19.2529559+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
