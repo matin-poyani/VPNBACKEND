@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "047f89d2cb084368c9ca2b2e0bd1a5c410df415723637f2629f043b6d4eaf511",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:46:16.681041+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://t2okiudqtl9hpr33@185.143.233.234:443?security=tls\u0026sni=rafsapisto.com\u0026type=ws\u0026host=rafsapisto.com\u0026path=%2Fvideo\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.233.234",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:46:14.2626411+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:46:16.681112+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
