@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0bc2ca8a3cb620be68f6b6eaddeff8551875ca585a6b37142b39470f2136cac6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:39:56.7585658+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://72f175f6-e2e4-4bb7-9165-8de10dd6c463@162.159.152.4:443?path=/XIXVPN?ed=2560\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026host=starping.starpingshop.org\u0026fp=chrome\u0026type=ws\u0026sni=starping.starpingshop.org#vless-25746",
+    "name": "vless-25746",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.4",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:39:56.6089051+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:39:56.7586406+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
