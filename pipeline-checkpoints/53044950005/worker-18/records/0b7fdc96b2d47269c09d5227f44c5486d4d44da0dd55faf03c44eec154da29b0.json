@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "0b7fdc96b2d47269c09d5227f44c5486d4d44da0dd55faf03c44eec154da29b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:52:24.7740447+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2ebe85da-56e6-49bc-a131-479493d79a46@free-gb.vpnkey.dev:443?security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision#VPNKEY-United",
+    "name": "VPNKEY-United",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free-gb.vpnkey.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:52:22.2607245+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:52:24.7741037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
