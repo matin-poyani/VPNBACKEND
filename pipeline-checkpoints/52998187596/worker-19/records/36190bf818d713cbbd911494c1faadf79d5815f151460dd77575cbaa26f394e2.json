@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "36190bf818d713cbbd911494c1faadf79d5815f151460dd77575cbaa26f394e2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:16:50.4287245+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@uriah.ns.cloudflare.com:443?security=tls\u0026sni=trojanmz.pages.dev\u0026fp=randomized\u0026type=ws\u0026host=trojanmz.pages.dev\u0026path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "uriah.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T01:16:50.2447582+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:16:50.4287891+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
