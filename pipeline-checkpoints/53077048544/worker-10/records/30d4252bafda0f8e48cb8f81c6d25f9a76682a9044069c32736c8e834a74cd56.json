@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "30d4252bafda0f8e48cb8f81c6d25f9a76682a9044069c32736c8e834a74cd56",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:03:37.8181075+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ee6774c0-9b19-4ff1-8b30-2da4b71977e2@125.134.160.98:50001?encryption=none\u0026security=tls\u0026sni=edgc.aimercc.dpdns.org\u0026alpn=h3\u0026fp=random\u0026allowInsecure=1\u0026type=ws\u0026host=edgc.aimercc.dpdns.org\u0026path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw#[41355][KR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[41355][KR][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "125.134.160.98",
+    "port": 50001,
+    "firstSeenAtUtc": "2027-01-01T14:03:37.7163314+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:03:37.8181759+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
