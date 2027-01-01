@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "01821f3579af065efc97f4e8256ab7494664c77e54f8764b5f13de00dd56df1f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:29:51.3014135+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f5e89d5-591f-4ac9-b071-b05680b573c3@50.7.178.197:8443?sni=fr2.gacvpn.site\u0026type=grpc\u0026serviceName=connect-fr\u0026fp=chrome\u0026security=tls#\u003E\u003E@v2nodes",
+    "name": "\u003E\u003E@v2nodes",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "50.7.178.197",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T02:29:50.7222254+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:29:51.3014856+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
