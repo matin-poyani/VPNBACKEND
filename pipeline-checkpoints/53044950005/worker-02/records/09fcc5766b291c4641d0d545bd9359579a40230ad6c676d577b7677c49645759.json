@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "09fcc5766b291c4641d0d545bd9359579a40230ad6c676d577b7677c49645759",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:00.5547252+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@poe.com:443?path=/sni.111000.dynv6.net/?ed=#vless-34789",
+    "name": "vless-34789",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "poe.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:40:00.4532403+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:00.554786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
