@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "035de15971228d2fe898f02576b2d85f6fe473fc0949b665400ced6660415c0c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:40:45.3738906+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.18.1.1:443?path=/\u0026security=tls\u0026alpn=h3,h2,http/1.1\u0026encryption=none\u0026insecure=0\u0026host=refighehosein.salamdadash123.workers.dev\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=refighehosein.salamdadash123.workers.dev#[13693][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[13693][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.1.1",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:40:42.9244476+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:40:45.3739585+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
