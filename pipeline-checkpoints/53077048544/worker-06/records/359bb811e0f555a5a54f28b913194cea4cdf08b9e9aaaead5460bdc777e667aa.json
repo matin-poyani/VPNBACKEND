@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "359bb811e0f555a5a54f28b913194cea4cdf08b9e9aaaead5460bdc777e667aa",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:38:02.2870485+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mainssh-niwrhf87@108.61.171.167:443/?type=grpc\u0026serviceName=trojangrpc\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-4676",
+    "name": "trojan-4676",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.61.171.167",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:38:00.8896439+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:38:02.2871119+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
