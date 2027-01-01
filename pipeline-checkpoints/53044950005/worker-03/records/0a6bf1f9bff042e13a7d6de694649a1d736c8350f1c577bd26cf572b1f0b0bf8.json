@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0a6bf1f9bff042e13a7d6de694649a1d736c8350f1c577bd26cf572b1f0b0bf8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:44:40.7191161+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://03707fb7-0990-440f-88f6-b0e0f7242a38@104.16.75.78:443?\u0026security=tls\u0026fp=chrome\u0026alpn=http%2F1.1\u0026sni=germany-1.ariyuz.org\u0026type=ws\u0026headerType=none\u0026host=germany-1.ariyuz.org\u0026path=%2F#4Sarina-5098",
+    "name": "4Sarina-5098",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.75.78",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T03:44:38.5495712+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:44:40.719181+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
