@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "20d7fbd3fec57d8eb80ec8f3218a7c7438dad81618a28cfc799db87a4f573ada",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:45:45.2896718+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://91658@104.17.147.22:2083?security=tls\u0026sni=mYwEBpaN.114514660.xYz\u0026type=ws\u0026host=mywebpan.114514660.xyz\u0026path=%2Ftrmc3kdwfXwv3LgetS%2FdHMuaHBjLnR3%3Fed%3D2560\u0026fp=randomized\u0026alpn=http%2F1.1#\uD83D\uDD12 TR-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.17.147.22:2083",
+    "name": "\uD83D\uDD12 TR-WS-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-104.17.147.22:2083",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.147.22",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T12:45:45.1188443+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:45:45.2897402+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
