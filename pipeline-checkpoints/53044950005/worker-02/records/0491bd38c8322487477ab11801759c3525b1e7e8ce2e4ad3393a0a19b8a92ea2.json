@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0491bd38c8322487477ab11801759c3525b1e7e8ce2e4ad3393a0a19b8a92ea2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:00:01.5830794+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://52e7f3f3-0cf8-4685-de04-35028b39b892@95.179.171.55:443?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@lagvpn13\u0026sni=vip16.clashnv.site# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.179.171.55",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:59:59.2393112+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:00:01.5831611+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
