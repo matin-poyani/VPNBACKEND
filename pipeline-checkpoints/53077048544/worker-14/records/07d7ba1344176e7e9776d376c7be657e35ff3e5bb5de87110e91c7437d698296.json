@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "07d7ba1344176e7e9776d376c7be657e35ff3e5bb5de87110e91c7437d698296",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:13:03.0443542+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26e12893-0109-4ebf-a9c2-792fcc759656@198.41.209.2:8443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026authority=gard.starmc.ir\u0026fp=firefox\u0026type=grpc\u0026serviceName=%40metavpnn\u0026sni=gard.starmc.ir#@vpnclashfa - 74",
+    "name": "@vpnclashfa - 74",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "198.41.209.2",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T10:13:00.8916754+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:13:03.0444181+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
