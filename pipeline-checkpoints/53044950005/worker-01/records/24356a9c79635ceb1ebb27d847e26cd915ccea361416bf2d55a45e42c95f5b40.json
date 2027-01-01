@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24356a9c79635ceb1ebb27d847e26cd915ccea361416bf2d55a45e42c95f5b40",
+    "protocol": "socks5",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T06:15:31.8662397+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "socks5://113.250.190.81:55846",
+    "name": "SOCKS5 113.250.190.81",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "113.250.190.81",
+    "port": 55846,
+    "firstSeenAtUtc": "2027-01-01T06:15:30.9782546+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T06:15:31.8663029+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
