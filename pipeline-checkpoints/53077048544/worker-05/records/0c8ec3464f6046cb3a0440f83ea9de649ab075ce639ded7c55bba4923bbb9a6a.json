@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0c8ec3464f6046cb3a0440f83ea9de649ab075ce639ded7c55bba4923bbb9a6a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T10:49:11.0204719+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7@188.114.99.0:443?security=tls\u0026type=xhttp\u0026path=%2Frequestdatasources\u0026host=usir.vgs.net.tr\u0026packetEncoding=xudp\u0026alpn=h2%2Chttp%2F1.1\u0026sni=usir.vgs.net.tr\u0026mode=auto\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026encryption=mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc\u0026allowInsecure=0#\uD83C\uDFF3\uFE0F",
+    "name": "\uD83C\uDFF3\uFE0F",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T10:49:10.4844119+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T10:49:11.0205373+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
