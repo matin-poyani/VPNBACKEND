@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "03ffa86b7eaaa5254259893858c42ba0a759cf8ca0a72fdf917c8420c44934bf",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:44:49.1360491+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://WF42809561@model-stingray.crayfish192.xyz:443?security=tls\u0026sni=model-stingray.crayfish192.xyz#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "model-stingray.crayfish192.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T02:44:47.6350096+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:44:49.1361472+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
