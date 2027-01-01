@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "01c771604ff4f1006e48b1b9d58e2c99fead0fee0b4f74e1696a368a97488732",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T02:32:26.8031005+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://Channel-iTV2RAY@mtn-iTV2RAY.ddns.net:2083?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=(   @iTV2RAY   )\u0026sni=tm.iTV2RAY.fun#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn-itv2ray.ddns.net",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T02:32:24.6517949+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T02:32:26.803179+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
