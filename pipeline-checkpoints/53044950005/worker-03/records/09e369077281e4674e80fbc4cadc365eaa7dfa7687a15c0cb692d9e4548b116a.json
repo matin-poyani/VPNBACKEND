@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53044950005",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "09e369077281e4674e80fbc4cadc365eaa7dfa7687a15c0cb692d9e4548b116a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T03:40:44.7984967+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://99f1db15-d1cd-787c-5c9a-174635bcd061@dl4.irannetfinix.shop:2083?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=germany1.irannetfinix.shop\u0026type=ws\u0026allowInsecure=0\u0026sni=germany1.irannetfinix.shop#vless-37727",
+    "name": "vless-37727",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl4.irannetfinix.shop",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-01T03:40:42.6005833+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T03:40:44.7985647+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
