@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "19427289a57ee2bf0723edb9495ee4e509db8ed0eec40a59a8984543c389b65e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:04:43.1101844+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls\u0026fp=edge\u0026sni=6b128932-v4.cervantes.org.uk\u0026flow=xtls-rprx-vision\u0026type=tcp#4Kian-2234c8eaa0",
+    "name": "4Kian-2234c8eaa0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "196.198.111.212",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-01T12:04:42.5299557+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:04:43.1102875+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
