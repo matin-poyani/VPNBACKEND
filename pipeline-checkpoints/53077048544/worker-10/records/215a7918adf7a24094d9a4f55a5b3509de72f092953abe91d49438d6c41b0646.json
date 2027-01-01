@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "215a7918adf7a24094d9a4f55a5b3509de72f092953abe91d49438d6c41b0646",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T12:51:22.6985865+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b:f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@3cbbc5b1-tegxs0-ttyjoe-ieln.sjc.oshuawei.com:443?alpn=h3\u0026congestion_control=bbr\u0026sni=3cbbc5b1-tegxs0-ttyjoe-ieln.sjc.oshuawei.com\u0026udp_relay_mode=native#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDF10 XX] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3cbbc5b1-tegxs0-ttyjoe-ieln.sjc.oshuawei.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T12:51:07.6700201+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T12:51:22.6986632+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
