@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "52998187596",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "357d5407f0a1a6123a571bc0a8f0171f233afa89721dc6caad7110abf6700d3a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T01:20:38.5218995+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://498e608a-7efa-4108-97f3-665c0f84f43b@sg.binguo.link:10832?security=tls\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026sni=alibaba-node.cn#4Mohsen-3340",
+    "name": "4Mohsen-3340",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sg.binguo.link",
+    "port": 10832,
+    "firstSeenAtUtc": "2027-01-01T01:20:37.3935933+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T01:20:38.5219403+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
