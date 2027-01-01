@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53077048544",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "393c1464c45a8b583c2114a399518d426a2160f4dca60eec159a0f5fe3ab0a3d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-01T14:54:14.1215+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c37e8a11-cff8-4f11-bbbb-f0f8d7cbcb0c@cdn4.papar.online:443?alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2Fapi%2Fv2%2Flocale%2F%22%2C%22scMaxEachPostBytes%22%3A32768%2C%22scMinPostsIntervalMs%22%3A10%2C%22serverMaxHeaderBytes%22%3A65536%2C%22uplinkChunkSize%22%3A%2216384%22%2C%22uplinkDataKey%22%3A%22data%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%7D%7D\u0026host=cdn4.papar.online\u0026mode=packet-up\u0026path=%2Fapi%2Fv2%2Flocale%2F\u0026security=tls\u0026sni=cdn4.papar.online\u0026type=xhttp#%F0%9F%8D%8299@oneclickvpnkeys",
+    "name": "\uD83C\uDF4299@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn4.papar.online",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-01T14:54:12.1055537+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-01T14:54:14.1215833+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
