@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "140eb68c446c48dc45ce895d54fd7171513cb6a8a144f32d5a7971a744739aaf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:32:30.4409112+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@151.115.164.134:8880?mode=gun\u0026amp;security=none\u0026amp;encryption=none\u0026amp;type=grpc#TEL%3BFather_vpn",
+    "name": "TEL;Father_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.115.164.134",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T03:32:30.3386146+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:32:30.4409863+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
