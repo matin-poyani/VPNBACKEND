@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "00ceb850f50e8343a06f20ccb2d1846270e3eeea2bff620572285464c0f727e0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:02:31.4481956+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3202120c-bb57-4499-9e28-a9801429a9ca@divarcdn.global.ssl.fastly.net:443?path=%2Fsite\u0026security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026fp=chrome\u0026type=ws\u0026sni=divarcdn.global.ssl.fastly.net#vless-59566",
+    "name": "vless-59566",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "divarcdn.global.ssl.fastly.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:02:29.1326865+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:02:31.448291+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
