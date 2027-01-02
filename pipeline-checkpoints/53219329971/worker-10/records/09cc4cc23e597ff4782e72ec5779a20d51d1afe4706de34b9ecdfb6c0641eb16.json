@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "09cc4cc23e597ff4782e72ec5779a20d51d1afe4706de34b9ecdfb6c0641eb16",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:13:13.3304585+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26524cce-d514-4014-a426-365fb266a14d@convera.com:2053?security=tls\u0026type=ws\u0026path=%2Fdanfeng%3Fed%3D2560\u0026host=snippet.fgfw.eu.org\u0026sni=snippet.fgfw.eu.org\u0026fp=chrome#vless-50025",
+    "name": "vless-50025",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "convera.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T02:13:13.0994353+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:13:13.3305216+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
