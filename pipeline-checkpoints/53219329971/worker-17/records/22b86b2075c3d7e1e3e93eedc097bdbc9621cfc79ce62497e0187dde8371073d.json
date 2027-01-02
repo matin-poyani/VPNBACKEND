@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "22b86b2075c3d7e1e3e93eedc097bdbc9621cfc79ce62497e0187dde8371073d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:46:55.3025011+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://5t6i121em5lkmsmk@us001.zestapp778.com:57277?security=tls\u0026sni=us001.zestapp778.com\u0026fp=chrome\u0026type=tcp\u0026headerType=none#Channel",
+    "name": "Channel",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "us001.zestapp778.com",
+    "port": 57277,
+    "firstSeenAtUtc": "2027-01-02T04:46:40.2839096+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:46:55.3025791+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
