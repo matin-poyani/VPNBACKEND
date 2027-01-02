@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "17735d58d145aa387c37f339e88e312c8693ac38ad6db6f25d7518b1679c4d6e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:46:26.3017459+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://67380160-ceb8-11ef-9941-1239d0255272@uk1.test3.net:443?security=tls\u0026headerType=none\u0026type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20London%20%7C%20uk1.test3.net%3A443%2084",
+    "name": "\uD83C\uDDEC\uD83C\uDDE7 United Kingdom - London | uk1.test3.net:443 84",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "uk1.test3.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:46:23.8726569+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:46:26.3018208+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
