@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "008ffa77663948d61db8f8e5af4127358d18fd5a4596a802b01496a146e38012",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:03:08.7567089+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f8213ff2-758b-48db-8480-01f354d48727@e99e3f90fc60986c.ultradns.space:8880?path=%2Fws-content%2Fapp-en.js\u0026security=none\u0026encryption=mlkem768x25519plus.native.0rtt.25cOM71AFh6a_B2wdL8sidGDuNv-VMiuxVYhiuw_b2w\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%2C%22length%22%3A%220%22%2C%22delay%22%3A%220%22%7D%2C%22type%22%3A%22fragment%22%7D%2C%7B%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%2C%22length%22%3A%22114%22%2C%22delay%22%3A%221%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026host=e99e3f90fc60986c.mci.divar-ir.service.calefaccionalicante.eu\u0026type=httpupgrade#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-httpupgrade%20%7C%20src%3Aheliataromi-confighub-mixed",
+    "name": "[\uD83C\uDDEC\uD83C\uDDE7 GB] VLESS-httpupgrade | src:heliataromi-confighub-mixed",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "e99e3f90fc60986c.ultradns.space",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T01:03:04.235055+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:03:08.7568415+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
