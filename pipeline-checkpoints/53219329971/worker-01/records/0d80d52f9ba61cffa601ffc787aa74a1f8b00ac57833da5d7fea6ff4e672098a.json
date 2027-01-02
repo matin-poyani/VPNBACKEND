@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d80d52f9ba61cffa601ffc787aa74a1f8b00ac57833da5d7fea6ff4e672098a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:40:29.7927627+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d39c92f-abae-46ff-a669-9e4d1e7e8a62@fr.monkeyisland.xyz:443?security=reality\u0026type=tcp\u0026headerType=none\u0026host=fr-new.monkeyisland.xyz\u0026flow=xtls-rprx-vision\u0026sni=fr.monkeyisland.xyz\u0026fp=random\u0026pbk=2AKBmK0PMf2zUMhRo1Ad-WNf_XoRk3AN-SGo6ZdhxA4\u0026sid=49f9a88c8305734f#vless-36119",
+    "name": "vless-36119",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fr.monkeyisland.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:40:14.7754413+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:40:29.7928417+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
