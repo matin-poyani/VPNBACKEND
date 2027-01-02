@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0ea53d7894e8ed4db25bb70b9435371d6e19a15ea91ecce23ecb75a16b4cbf33",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:18:22.2305698+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://42e7accd-8b78-4265-8ad9-79e6f60e9916@37.49.229.220:443?security=tls\u0026fp=safari\u0026sni=nl.cdncon-a.app\u0026type=grpc\u0026serviceName=%2Fgrpc#4FreeIran-151d03a6d0",
+    "name": "4FreeIran-151d03a6d0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.49.229.220",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:18:21.6582534+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:18:22.2306312+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
