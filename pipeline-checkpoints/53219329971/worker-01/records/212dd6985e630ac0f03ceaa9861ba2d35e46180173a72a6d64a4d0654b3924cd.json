@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "212dd6985e630ac0f03ceaa9861ba2d35e46180173a72a6d64a4d0654b3924cd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:47:34.9603404+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://750a3613-ff1b-9bcc-d61a-3abe6dfcfec2@rocket.unlimiteds.site:9874?security=none\u0026encryption=none\u0026host=fast.com\u0026headerType=http\u0026type=tcp\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha] = @SOSkeyNET#vless-12883",
+    "name": "vless-12883",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rocket.unlimiteds.site",
+    "port": 9874,
+    "firstSeenAtUtc": "2027-01-02T04:47:34.8589345+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:47:34.9604153+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
