@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "016c324d0ee7988bf1df301905cc11623d283d6f5a4d50206959f87d07018b6c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:04.6371731+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0d79ad43-651c-411a-8cee-f7ba2f5f8cfa@fsat.amazon-host.com:80?mode=auto\u0026path=%2Fplsvtunel%3Fed%3D2048\u0026security=none\u0026encryption=none\u0026host=uspoaem.global.ssl.fastly.net\u0026fp=firefox\u0026type=xhttp#vless-57790",
+    "name": "vless-57790",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fsat.amazon-host.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:08:04.5356022+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:04.6372599+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
