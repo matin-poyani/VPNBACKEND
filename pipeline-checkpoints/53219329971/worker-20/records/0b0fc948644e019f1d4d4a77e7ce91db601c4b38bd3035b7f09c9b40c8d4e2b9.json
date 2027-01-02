@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0b0fc948644e019f1d4d4a77e7ce91db601c4b38bd3035b7f09c9b40c8d4e2b9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:23:44.1887627+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ed0ac307c27a5b8cd06c9712949a3b0e@ja262.magiclampcloud.cn:59443?allowInsecure=1\u0026sni=ja262.magiclampcloud.cn\u0026type=tcp#trojan-1875072922",
+    "name": "trojan-1875072922",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ja262.magiclampcloud.cn",
+    "port": 59443,
+    "firstSeenAtUtc": "2027-01-02T02:23:44.0873727+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:23:44.1888359+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
