@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1d773f3ff047f5e2f9cda40c0a65215a5d486debb9a4398f237f388bff04c251",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:30:42.556533+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a13df940-020c-465f-bc89-ee5279b5cd6a@69.84.182.212:443?security=tls\u0026sni=zdyd.kpcloud.eu.org\u0026type=ws\u0026path=/blue#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "69.84.182.212",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:30:40.1641105+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:30:42.5565977+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
