@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "11e70c857041a975307057cdcbe6a51621018f343ed5806c99ddf95861fc4dff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:05:09.0295311+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ac100002-eb6f-11f0-8d36-024282b8b21c@212.233.79.110:443?encryption=none\u0026security=tls\u0026sni=play-msk2-80-cdp4.uiu.fyi\u0026alpn=h2%2Ch3\u0026type=xhttp\u0026path=%2Fapi%2Fv2%2F\u0026host=play-msk2-80-cdp4.uiu.fyi\u0026mode=auto\u0026extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D\u0026fp=edge\u0026allowInsecure=0#4FreeIran-7406ad622a | 156ms",
+    "name": "4FreeIran-7406ad622a | 156ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.233.79.110",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:05:08.386569+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:05:09.0296037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
