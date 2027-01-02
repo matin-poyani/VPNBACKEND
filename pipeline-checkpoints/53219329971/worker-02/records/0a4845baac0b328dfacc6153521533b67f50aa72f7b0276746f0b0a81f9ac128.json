@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0a4845baac0b328dfacc6153521533b67f50aa72f7b0276746f0b0a81f9ac128",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:23:33.6460311+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://27fdbffe-67a6-4012-fa3e-8ab349ec0a91@81.31.250.218:43851?path=%2F\u0026security=none\u0026encryption=none\u0026type=ws#vpnstur",
+    "name": "vpnstur",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "81.31.250.218",
+    "port": 43851,
+    "firstSeenAtUtc": "2027-01-02T02:23:33.5443515+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:23:33.6461183+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
