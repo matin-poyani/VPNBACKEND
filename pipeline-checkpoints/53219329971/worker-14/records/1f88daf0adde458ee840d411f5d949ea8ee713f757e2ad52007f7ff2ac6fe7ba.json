@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1f88daf0adde458ee840d411f5d949ea8ee713f757e2ad52007f7ff2ac6fe7ba",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:47:19.4779424+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d4e570cb-3ffc-4aff-b88f-255518839d45@sberbank.cc:443?security=tls\u0026sni=sberbank.cc\u0026fp=firefox\u0026alpn=h2\u0026type=grpc\u0026serviceName=com.amazonaws.kinesis.v2013_12_02.KinesisService.PutRecord\u0026allowInsecure=0#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] VLESS-grpc | src:sub-1ab4d0e74a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sberbank.cc",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:47:18.735604+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:47:19.4780477+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
