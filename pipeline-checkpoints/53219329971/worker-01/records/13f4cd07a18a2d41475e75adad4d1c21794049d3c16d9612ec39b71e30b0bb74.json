@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "13f4cd07a18a2d41475e75adad4d1c21794049d3c16d9612ec39b71e30b0bb74",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:48.0828267+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2bbe1df5-e30e-4cbc-92f6-25f3ae4fd06d@myweb-production-fecfe9e1.up.railway.app:443?path=%2Fapi%2Fv2%2Ftelemetry%2Fsocket\u0026amp;security=tls\u0026amp;alpn=h2\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;host=myweb-production-fecfe9e1.up.railway.app\u0026amp;fp=chrome\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=myweb-production-fecfe9e1.up.railway.app#[1681][US][0][VLESS][None][Capoit][2026-12-21][2027-01-01 04:23] | 67ms",
+    "name": "[1681][US][0][VLESS][None][Capoit][2026-12-21][2027-01-01 04:23] | 67ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "myweb-production-fecfe9e1.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:22:47.9802582+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:48.0828991+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
