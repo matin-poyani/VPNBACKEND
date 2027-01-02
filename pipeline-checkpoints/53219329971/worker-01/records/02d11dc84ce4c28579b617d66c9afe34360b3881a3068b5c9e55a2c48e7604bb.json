@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "02d11dc84ce4c28579b617d66c9afe34360b3881a3068b5c9e55a2c48e7604bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:23:21.3360702+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2e7062e5-260b-4139-b221-21f2ae7dce21@45.130.125.220:8443?mode=auto\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026insecure=1\u0026fp=chrome\u0026type=xhttp\u0026allowInsecure=1\u0026sni=spa.nimhub.ir.",
+    "name": "VLESS 45.130.125.220",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.220",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:23:21.234576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:23:21.3361607+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
