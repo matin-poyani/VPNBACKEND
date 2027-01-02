@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0e896b46e41fb78aed5a79c9d24d54321ab217de1f56a0e7f062fcdff164483d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:23:23.7289799+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8d66eb86-f513-4f8b-b6d5-05683dc36206@172.64.146.80:443?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=\u0026sni=vip.kostala.org#%40V2ray_NG",
+    "name": "@V2ray_NG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.146.80",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:23:21.5584839+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:23:23.7290487+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
