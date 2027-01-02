@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2edbb1062910fe5b156286b9f229766d74522d97267300a738240dfc22c388d8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:46:30.6494163+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5150600b-d270-4be8-8d78-c5784d3c093b@151.101.134.133:443/?type=ws\u0026encryption=none\u0026host=sv2traifdersgfdmine.com\u0026security=tls\u0026sni=unternehmen.rossmann.de#vless-44668",
+    "name": "vless-44668",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.134.133",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:46:25.4507309+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:46:30.6495014+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
