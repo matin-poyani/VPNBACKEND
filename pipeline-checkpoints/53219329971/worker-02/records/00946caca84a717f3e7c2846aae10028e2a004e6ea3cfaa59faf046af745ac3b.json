@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "00946caca84a717f3e7c2846aae10028e2a004e6ea3cfaa59faf046af745ac3b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:55.9115602+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4dc0b42a-1a8a-4337-851b-5d8a1f149fca@104.16.80.73:8443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=superconducting.turboo-server.space\u0026type=ws\u0026allowInsecure=0\u0026sni=superconducting.turboo-server.space#\u003E\u003E@vmessorg",
+    "name": "\u003E\u003E@vmessorg",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.80.73",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:08:53.6343175+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:55.9116588+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
