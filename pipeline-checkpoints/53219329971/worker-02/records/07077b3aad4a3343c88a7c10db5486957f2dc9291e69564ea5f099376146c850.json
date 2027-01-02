@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "07077b3aad4a3343c88a7c10db5486957f2dc9291e69564ea5f099376146c850",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:59:33.8543096+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://50414e45-4c5f-5a45-5553-f0842bd7e5e5@[2606:4700:3037::ac43:c36c]:2096?path=%2Fstream%2FPANEL_ZEUS%2Ff0842bd7e5e5\u0026security=tls\u0026encryption=none\u0026host=qvz3d5emuuxs.4vzlsie1ur8s.workers.dev\u0026type=ws\u0026insecure=0\u0026fp=unsafe\u0026allowInsecure=0\u0026sni=qvz3d5emuuxs.4vzlsie1ur8s.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:3037::ac43:c36c]",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T01:59:31.729905+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:59:33.8544109+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
