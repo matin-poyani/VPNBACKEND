@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0ecabbdb50afc9d933f6c78d5980b4ea37c0626bb539013b3353c18c93725791",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:45:59.0510325+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a89357b8-a501-46bd-ac6d-c0f37f1fd0f5@104.16.108.84:443?encryption=none\u0026security=tls\u0026sni=shutu.pages.dev\u0026fp=chrome\u0026type=ws\u0026host=shutu.pages.dev\u0026path=%2F#vless-46858",
+    "name": "vless-46858",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.108.84",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:45:56.6654753+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:45:59.0511195+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
