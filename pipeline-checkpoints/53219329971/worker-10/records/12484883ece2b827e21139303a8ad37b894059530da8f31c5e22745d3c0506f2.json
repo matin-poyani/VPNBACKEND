@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "12484883ece2b827e21139303a8ad37b894059530da8f31c5e22745d3c0506f2",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:17:08.7366683+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://juzi@194.87.148.148:8443?security=tls\u0026sni=juzi8186-sr1.pages.dev\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20TR-TCP-NA%20%F0%9F%87%A9%F0%9F%87%AA%20DE-194.87.148.148%3A8443",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDE9\uD83C\uDDEA DE-194.87.148.148:8443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "194.87.148.148",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:17:06.93621+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:17:08.7367337+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
