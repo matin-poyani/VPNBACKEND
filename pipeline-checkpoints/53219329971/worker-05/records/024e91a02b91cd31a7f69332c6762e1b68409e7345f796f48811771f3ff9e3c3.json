@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "024e91a02b91cd31a7f69332c6762e1b68409e7345f796f48811771f3ff9e3c3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:10:30.5079214+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://45e6cc1d-fc2e-4c97-8633-b33caa28e130@jazzghost.com:8443?security=tls\u0026type=tcp\u0026packetEncoding=xudp\u0026alpn=h2,http/1.1\u0026sni=jazzghost.com\u0026fp=chrome\u0026encryption=none#4Nika-7218",
+    "name": "4Nika-7218",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jazzghost.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:10:30.2998629+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:10:30.5079891+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
