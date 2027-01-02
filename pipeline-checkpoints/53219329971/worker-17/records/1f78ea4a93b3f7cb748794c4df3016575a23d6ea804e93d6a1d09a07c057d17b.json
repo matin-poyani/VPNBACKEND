@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1f78ea4a93b3f7cb748794c4df3016575a23d6ea804e93d6a1d09a07c057d17b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:26:35.4005718+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4f7dc540-d244-4e64-af21-4b5bb300add3@132.226.5.246:443?security=tls\u0026sni=www.tokyo2023.ga\u0026allowInsecure=1\u0026type=tcp#Channel%20id:%20@AlienVPN402",
+    "name": "Channel id: @AlienVPN402",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "132.226.5.246",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:26:35.2995133+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:26:35.4006316+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
