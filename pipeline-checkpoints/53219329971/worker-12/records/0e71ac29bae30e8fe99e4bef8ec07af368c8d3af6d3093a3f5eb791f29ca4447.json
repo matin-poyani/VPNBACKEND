@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0e71ac29bae30e8fe99e4bef8ec07af368c8d3af6d3093a3f5eb791f29ca4447",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:41:16.1516298+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@104.19.64.105:443?security=tls\u0026sni=www.calmlunch.com\u0026type=ws\u0026path=/assignment\u0026Host=www.calmlunch.com#PenVPN12713989",
+    "name": "PenVPN12713989",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.19.64.105",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:41:13.205275+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:41:16.1517104+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
