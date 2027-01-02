@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1396a62e4c94fc9aaf5956e09f7003897449d9b4da8e47e4f1dcf8d27f304705",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:13:18.3854316+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5db5a13-1bf2-4b28-88d4-5b385ece52ed@luckincoffee-hk-01.monet.mom:20295?type=tcp\u0026encryption=none\u0026flow=xtls-rprx-vision\u0026sni=swdist.apple.com\u0026fp=chrome\u0026security=realit",
+    "name": "VLESS luckincoffee-hk-01.monet.mom",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "luckincoffee-hk-01.monet.mom",
+    "port": 20295,
+    "firstSeenAtUtc": "2027-01-02T03:13:18.284338+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:13:18.385514+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
