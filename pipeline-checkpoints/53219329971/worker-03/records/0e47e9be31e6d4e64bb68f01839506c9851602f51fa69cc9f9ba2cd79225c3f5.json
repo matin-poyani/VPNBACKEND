@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0e47e9be31e6d4e64bb68f01839506c9851602f51fa69cc9f9ba2cd79225c3f5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:19:57.4957532+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4a52f75-474e-449e-bcd2-05ea177f1403@mcis-join.outline-vpn.cloud:80?encryption=none\u0026security=tls\u0026type=ws\u0026sni=24.4.tech\u0026host=24.4.tech\u0026path=%2f#4Sarina-10828",
+    "name": "4Sarina-10828",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mcis-join.outline-vpn.cloud",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T02:19:55.2261138+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:19:57.4958364+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
