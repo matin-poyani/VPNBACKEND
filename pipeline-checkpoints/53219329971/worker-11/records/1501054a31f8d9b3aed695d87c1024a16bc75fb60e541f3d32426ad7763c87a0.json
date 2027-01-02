@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1501054a31f8d9b3aed695d87c1024a16bc75fb60e541f3d32426ad7763c87a0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:19:00.5432965+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://df4d1f36-ceab-47ea-9fbc-3912ed8d1705@185.143.234.225:2087?encryption=none\u0026security=tls\u0026sni=snappfood.ir\u0026alpn=h2%2Chttp%2F1.1\u0026fp=safari\u0026type=grpc\u0026serviceName=snappfood.ir\u0026mode=gun#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.143.234.225",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T03:19:00.2989249+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:19:00.5433716+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
