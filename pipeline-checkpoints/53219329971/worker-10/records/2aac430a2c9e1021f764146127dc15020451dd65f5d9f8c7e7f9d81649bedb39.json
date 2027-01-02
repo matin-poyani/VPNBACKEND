@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2aac430a2c9e1021f764146127dc15020451dd65f5d9f8c7e7f9d81649bedb39",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:42:52.8145225+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6caa7c5b-350c-4295-9008-7d00c0439ceb@dl.de.saas-clouding.ir:2056?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2Finfo\u0026host=p30afzar.com#vless-65610",
+    "name": "vless-65610",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl.de.saas-clouding.ir",
+    "port": 2056,
+    "firstSeenAtUtc": "2027-01-02T05:42:52.713341+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:42:52.8145823+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
