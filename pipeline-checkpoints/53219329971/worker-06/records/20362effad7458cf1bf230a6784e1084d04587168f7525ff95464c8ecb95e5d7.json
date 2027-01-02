@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "20362effad7458cf1bf230a6784e1084d04587168f7525ff95464c8ecb95e5d7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:42:03.6929598+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://901fc0c9-ae4c-4d06-9fed-253b25b68a0e@ad-004.vector2llqn.info:8443/?type=ws\u0026encryption=none\u0026flow=\u0026host=ad-004.vector2llqn.info\u0026path=/\u0026security=tls\u0026sni=ad-004.vector2llqn.info\u0026fp=chrome#EPODONIOS",
+    "name": "EPODONIOS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ad-004.vector2llqn.info",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:42:01.0597518+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:42:03.6930175+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
