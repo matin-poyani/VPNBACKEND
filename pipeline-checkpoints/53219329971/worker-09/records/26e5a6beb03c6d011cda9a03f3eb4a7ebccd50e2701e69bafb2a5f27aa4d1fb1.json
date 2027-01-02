@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "26e5a6beb03c6d011cda9a03f3eb4a7ebccd50e2701e69bafb2a5f27aa4d1fb1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:06:45.1648002+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://81c00a21-0f6f-4de0-949c-2a119f7f1635@13.33.53.44:443?path=/\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026host=wet.edgesim.site\u0026fp=chrome\u0026type=ws\u0026sni=wet.edgesim.site",
+    "name": "VLESS 13.33.53.44",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.33.53.44",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:06:37.695417+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:06:45.1648908+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
