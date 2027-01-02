@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "374c3ebc9b72e30423f5700540a13737cdd01ad275b29164ff4f933b6a02eebe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:22:24.2443019+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fc71fffb-3743-4cfe-9edb-c8cb513e9146@199.232.245.208:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=bazaryabab.global.ssl.fastly.net\u0026type=ws\u0026allowInsecure=1\u0026sni=default.ssl.fastly.net#\u003E\u003E@configV2rayNG",
+    "name": "\u003E\u003E@configV2rayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.245.208",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:22:24.1425506+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:22:24.2443816+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
