@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "005b9f90ace3e36b98ffaec5c246083e61473bd95e58c4338d19f9c623fdf576",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:08.8900051+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@54.216.139.140:443?sni=cunning-grub.rooster465.autos\u0026type=tcp\u0026fp=chrome#[4853][IE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[4853][IE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "54.216.139.140",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:06:53.8702739+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:08.8901132+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
