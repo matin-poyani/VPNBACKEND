@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0d4dcf55820daf92518316bfe21cbc594d846eae6669cfde5433020242f1cac4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:40:57.7064972+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5323cba-7ba7-4e10-87f5-a49fd2c4f4c0@162.159.46.151:2096?encryption=none\u0026security=tls\u0026sni=finmk212.data-recive.ir\u0026type=xhttp\u0026host=finmk212.data-recive.ir\u0026path=%2F\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%2B1000000%2C%2B%22scMaxConcurrentPosts%22%3A%2B100%2C%2B%22scMinPostsIntervalMs%22%3A%2B30%2C%2B%22xPaddingBytes%22%3A%2B%22100-1000%22%2C%2B%22noGRPCHeader%22%3A%2Bfalse%7D#vless-25237",
+    "name": "vless-25237",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.46.151",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T02:40:57.5507908+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:40:57.7065786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
