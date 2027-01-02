@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "190b4fe0f28b7fb3bcd02b6f0c28b0e0fcd1e07722c58587cc31da1c4d683c1c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:43:43.2109464+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ca4681b-c3c8-42eb-8eb8-1708f1d6d7d4@167.82.101.210:443?mode=auto\u0026path=%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A1000000%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D\u0026insecure=1\u0026host=farangis.global.ssl.fastly.neT.\u0026fp=firefox\u0026type=xhttp\u0026allowInsecure=1\u0026sni=global.fastly.coM.#\u003E\u003E@FreakConfig",
+    "name": "\u003E\u003E@FreakConfig",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.101.210",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:43:43.1097861+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:43:43.2110008+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
