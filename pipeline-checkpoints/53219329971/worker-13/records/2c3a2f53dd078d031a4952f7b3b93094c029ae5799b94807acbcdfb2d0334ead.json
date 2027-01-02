@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2c3a2f53dd078d031a4952f7b3b93094c029ae5799b94807acbcdfb2d0334ead",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:41:18.6228485+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2,http/1.1\u0026encryption=none\u0026fp=chrome\u0026host=alvetris.shtoralink.com\u0026mode=packet-up\u0026path=/assets/api/v1/metrics\u0026security=tls\u0026sni=alvetris.shtoralink.com\u0026type=xhttp#[1200][MD][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]",
+    "name": "[1200][MD][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.86.86.145",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:41:03.5877934+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:41:18.622929+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
