@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "20ce83ffaee556f154250a97f841e84726385846048ce8d24d642d1b6870cc94",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:45:19.8545416+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun\u0026security=tls\u0026fp=chrome\u0026type=grpc\u0026serviceName=db\u0026sni=n2.gladns.com#4Nika-cf31559b62",
+    "name": "4Nika-cf31559b62",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "23.247.137.64",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:45:18.6400385+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:45:19.8546105+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
