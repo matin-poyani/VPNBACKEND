@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2148cfa545f21aa4e648e4c63da76632b93741aa9e9ce5467f63ee9a87f5abb8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:46:40.0240747+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b2f2f9f2-1864-48ea-839b-22815faff1f1@188.114.98.0:443?encryption=none\u0026security=tls\u0026sni=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev\u0026fp=unsafe\u0026alpn=http%2F1.1\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22maxSplit%22%3A%220%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%2C%7B%22settings%22%3A%7B%22delays%22%3A%5B%221%22%5D%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22maxSplit%22%3A%2211%22%2C%22packets%22%3A%221-1%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026type=ws\u0026host=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev\u0026path=%2F9BozNyvQ8VdRvsYX",
+    "name": "VLESS 188.114.98.0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:46:37.6839514+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:46:40.0241523+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
