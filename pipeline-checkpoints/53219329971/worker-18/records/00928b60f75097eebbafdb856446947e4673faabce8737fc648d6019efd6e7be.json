@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "00928b60f75097eebbafdb856446947e4673faabce8737fc648d6019efd6e7be",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:56:39.8681735+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org\u0026peer=ftp.debian.org\u0026security=tls#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Trojan%20%7C%20src%3Asub-1cc153c353",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] Trojan | src:sub-1cc153c353",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.236.233.111",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T00:56:24.8366667+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:56:39.8682377+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
