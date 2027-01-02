@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0defc9a450edd0d6a424ba16f462df74290b37bafbadd7e3ca6674ef20473c37",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:13:10.3978615+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.18.0.181:2052?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=none\u0026fm=%7B%0A\u002B\u002B%22tcp%22%3A\u002B%5B%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22%3A\u002B%2211%22%7D%7D%0A\u002B\u002B%5D%0A%7D\u0026fp=unsafe\u0026host=eu02.123450908.xyz\u0026path=%2Frain1226\u0026security=none\u0026sni=eu02.123450908.xyz\u0026type=ws#Rose%20%7C%20VLESS%20%7C%207011",
+    "name": "Rose | VLESS | 7011",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.0.181",
+    "port": 2052,
+    "firstSeenAtUtc": "2027-01-02T02:13:10.2964148+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:13:10.397931+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
