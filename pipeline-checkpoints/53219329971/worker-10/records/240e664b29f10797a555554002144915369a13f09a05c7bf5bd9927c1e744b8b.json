@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "240e664b29f10797a555554002144915369a13f09a05c7bf5bd9927c1e744b8b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:10:50.7505388+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2bd6f1bd-378e-40ad-8981-229800f1340e@norman.ns.cloudflare.com:443?path=%2Fljrnxaws\u0026security=tls\u0026encryption=none\u0026type=ws\u0026sni=638990351320529492.prius#SiNAVM%20|%20VLESS%20|%20#126",
+    "name": "SiNAVM | VLESS | #126",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "norman.ns.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:10:48.4815578+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:10:50.7505783+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
