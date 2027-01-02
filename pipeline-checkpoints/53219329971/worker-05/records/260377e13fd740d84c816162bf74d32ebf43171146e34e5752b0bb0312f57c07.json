@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "260377e13fd740d84c816162bf74d32ebf43171146e34e5752b0bb0312f57c07",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:06:30.414464+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://75c3cd3f-bd11-44aa-9a65-f0f76967845b@185.111.111.155:443?security=tls\u0026type=ws\u0026headerType=\u0026path=%2Fapi%2Fv2%2Fevents\u0026host=pydevflow.b-cdn.net\u0026sni=pydevflow.b-cdn.net\u0026fp=chrome\u0026alpn=http%2F1.1#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.111.111.155",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:06:26.0218422+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:06:30.4145347+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
