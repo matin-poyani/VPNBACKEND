@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0059e2d55ec5c7f102c0ab3f1ffa506577d997c1c0a3f74be8b0a852beaea2da",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:58.8617823+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3da201a0-cf6c-4690-b767-2feece3f6026@45.137.203.230:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=kejeci.hagrid-connected.com\u0026fp=firefox\u0026type=tcp\u0026headerType=none",
+    "name": "VLESS 45.137.203.230",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.137.203.230",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:58:58.264657+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:58.8619032+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
