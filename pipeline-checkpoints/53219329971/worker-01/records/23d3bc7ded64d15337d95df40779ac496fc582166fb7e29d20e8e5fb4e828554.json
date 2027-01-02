@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "23d3bc7ded64d15337d95df40779ac496fc582166fb7e29d20e8e5fb4e828554",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:02:09.8232425+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e0c50817-86dd-4ee1-bca3-6e296d85dd59@c27.prodnsspeed10.ir:443?security=tls\u0026allowInsecure=0\u0026encryption=none\u0026type=xhttp\u0026path=/\u0026sni=black-tr.gozarcloud.ir\u0026fp=chrome\u0026mode=auto#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "c27.prodnsspeed10.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:02:09.5710282+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:02:09.8233136+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
