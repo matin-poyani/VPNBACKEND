@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "14d6f30c830a6059b5bf233ab8dc1cb6964760d124dc25f45b54dd98e86621c9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:23:10.3881294+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://30f2d443-af46-4dd6-83c9-b5e17299ebd2@172.66.40.99:443?security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026host=carlotta.shoorekeeper.cloudns.org\u0026fp=chrome\u0026type=ws\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#vless-7823",
+    "name": "vless-7823",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.40.99",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:23:08.1961712+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:23:10.3882074+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
