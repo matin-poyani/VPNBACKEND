@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "01c9fa56053d326d9c3a136bc4429e113c12d4696ca8a6be91c5abb1b21022d2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:55.6430206+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f90868b5-5a8a-41c5-9c02-71cdeaaa6dfc@vip-meli6.nightgemshop.com:41765?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp",
+    "name": "VLESS vip-meli6.nightgemshop.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vip-meli6.nightgemshop.com",
+    "port": 41765,
+    "firstSeenAtUtc": "2027-01-02T01:05:55.5417794+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:55.6430761+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
