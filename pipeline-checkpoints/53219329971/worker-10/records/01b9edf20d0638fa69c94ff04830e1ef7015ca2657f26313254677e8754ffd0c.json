@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "01b9edf20d0638fa69c94ff04830e1ef7015ca2657f26313254677e8754ffd0c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:11:40.6650103+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://010be6fa-ab5f-404a-9edf-ab2db1f09f0c@lt.krevetkabs111.net:14443?security=tls\u0026sni=lt.krevetkabs111.net\u0026fp=firefox\u0026type=ws\u0026host=lt.krevetkabs111.net\u0026path=%2Fapi%2Fgenerate\u0026encryption=none#RU",
+    "name": "RU",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lt.krevetkabs111.net",
+    "port": 14443,
+    "firstSeenAtUtc": "2027-01-02T01:11:37.3070404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:11:40.6650726+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
