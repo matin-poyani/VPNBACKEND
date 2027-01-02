@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "178f372d6b749072e76ed9c8089213bb92fa3f86f4d9a79b779889c52c4220dc",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:45:02.9106571+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?allowInsecure=0\u0026sni=proxy.csctvawtfagent.com\u0026ws=1\u0026wspath=%2Ftrojan-cf#RELAY%F0%9F%9A%A9%20%7C%20proxy.csctvawtfagent.com-443%20%7C%2047.46ms",
+    "name": "RELAY\uD83D\uDEA9 | proxy.csctvawtfagent.com-443 | 47.46ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "proxy.csctvawtfagent.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:45:02.7208825+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:45:02.9107547+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
