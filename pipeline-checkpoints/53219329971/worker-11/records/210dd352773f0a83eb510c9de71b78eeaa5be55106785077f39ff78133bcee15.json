@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "210dd352773f0a83eb510c9de71b78eeaa5be55106785077f39ff78133bcee15",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:39.41586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e341f75d-fd58-4d81-8445-6d4d3f9dfedb@s31.laptopstock7.com:9975?security=none\u0026encryption=none\u0026headerType=http\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Atg-tradenets",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:tg-tradenets",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s31.laptopstock7.com",
+    "port": 9975,
+    "firstSeenAtUtc": "2027-01-02T04:35:39.3143983+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:39.4159301+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
