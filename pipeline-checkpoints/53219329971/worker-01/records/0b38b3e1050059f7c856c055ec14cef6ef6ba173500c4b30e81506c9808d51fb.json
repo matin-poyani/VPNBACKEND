@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0b38b3e1050059f7c856c055ec14cef6ef6ba173500c4b30e81506c9808d51fb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:23:47.0786609+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none\u0026security=tls\u0026sni=notes128.gazette.help\u0026fp=safari\u0026alpn=http%2F1.1\u0026type=ws\u0026host=notes128.gazette.help\u0026path=%2Fapi%2Fnotes%2Fv128-fi#c_1678",
+    "name": "c_1678",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "notes128.gazette.help",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:23:43.9093195+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:23:47.0787329+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
