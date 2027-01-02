@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0050ec82f19b579d108ddb2be0bae7c9ff8b7665fee0132e64c9b4f25c1d73ff",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:01:53.1452077+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3747000103274291200@95.85.93.45:443?sni=simple-coyote.adder289.quest\u0026type=tcp\u0026host=simple-coyote.adder289.quest#\uD83D\uDD12 TR-TCP-NA \uD83C\uDDFA\uD83C\uDDF8 US-95.85.93.45:443",
+    "name": "\uD83D\uDD12 TR-TCP-NA \uD83C\uDDFA\uD83C\uDDF8 US-95.85.93.45:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.85.93.45",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:01:38.128031+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:01:53.1453463+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
