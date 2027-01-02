@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "014002e9383f387e54264ab70c4da131acd8f8ed5f346c25f8bef33b729cafab",
+    "protocol": "vless",
+    "status": "Healthy",
+    "latencyMs": 832,
+    "lastTestedAtUtc": "2027-01-02T01:03:13.2068909+00:00",
+    "validationVersion": 1,
+    "failureCount": 0,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": null,
+    "originalLink": "vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=none\u0026fm=%7B%0A\u002B\u002B%22tcp%22%3A\u002B%5B%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22%3A\u002B%2211%22%7D%7D%0A\u002B\u002B%5D%0A%7D\u0026fp=unsafe\u0026host=sync.2ml.bid\u0026insecure=0\u0026mode=gun\u0026security=tls\u0026serviceName=v3-direct\u0026sni=sync.2ml.bid\u0026type=grpc#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20VLESS%20%7C%205647",
+    "name": "Rose | \uD83C\uDDEF\uD83C\uDDF5 JP | VLESS | 5647",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.183.101",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:03:12.2573798+00:00",
+    "retryStatus": "NotRequired",
+    "nextRetryAtUtc": null,
+    "persistenceStatus": "Persisted"
+  }
+}
