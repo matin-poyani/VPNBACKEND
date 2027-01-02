@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "188c96fae9ff1009d8dca50ff3bb3628ace3fc393ea8b9828a25b17af9c5571f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:51:31.6588551+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7c6a566b-4c4a-b8f2-1719-a3096b424141@peekconfigg.vipserver1-39d.workers.dev:2096?encryption=none\u0026security=tls\u0026sni=peekconfigg.vipserver1-39d.workers.dev\u0026fp=chrome\u0026type=ws\u0026host=peekconfigg.vipserver1-39d.workers.dev\u0026path=/sync\u0026allowInsecure=0#[19976][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[19976][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "peekconfigg.vipserver1-39d.workers.dev",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T03:51:29.2557707+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:51:31.658948+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
