@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "031faf5304a134bf12889724e2c818eb59d6a9eca97906dd1e4f839a02280532",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:17:23.5989814+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://71b53db7-623c-422b-a222-6e474b71a619@172.64.146.211:2083?alpn=h2%2Chttp%2F1.1%2Ch3\u0026cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256\u0026encryption=mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY\u0026fm=%7B%0A\u002B\u002B%22tcp%22%3A\u002B%5B%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%0A\u002B\u002B\u002B\u002B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%22114%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%221%22%5D%2C\u002B%22maxSplit%22%3A\u002B%2211%22%7D%7D%0A\u002B\u002B%5D%0A%7D\u0026fp=unsafe\u0026host=rnus1.466688.xyz\u0026path=%2Fsecure-xhttp%3Fhttps%3A%2F%2Ft.me%2FQiangLieTuiJian\u0026security=tls\u0026sni=rnus1.466688.xyz\u0026type=xhttp#Rose%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20JP%20%7C%20VLESS%20%7C%206566",
+    "name": "Rose | \uD83C\uDDEF\uD83C\uDDF5 JP | VLESS | 6566",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.146.211",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T01:17:23.4109699+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:17:23.5990827+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
