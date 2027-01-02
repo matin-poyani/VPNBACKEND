@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0aee18b9a8bf397e221b70973209b5c78e7aee39f85c1848c6086c7aa97c234c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:21:36.0165178+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9794d18f-9280-3553-a7a5-a23da75aca76@[2401:c080:1c00:2308:5400:6ff:fe4b:517e]:443?encryption=none\u0026type=xhttp\u0026headerType=\u0026fp=firefox\u0026host=941d93a2s762.gogocs.xyz\u0026path=b40fefb96326a8f9fc132b8bdcc0565e\u0026flow=\u0026security=tls\u0026sni=u691611u941d93a2s762.gogocs.xyz\u0026serviceName=\u0026mode=\u0026alpn=h2%2Chttp%2F1.1\u0026extra=%7B%22downloadSettings%22%3A%7B%22address%22%3A%222401%3Ac080%3A1c00%3A2308%3A5400%3A6ff%3Afe4b%3A517e%22%2C%22port%22%3A443%2C%22network%22%3A%22xhttp%22%2C%22security%22%3A%22tls%22%2C%22tlsSettings%22%3A%7B%22serverName%22%3A%2275d549e5d762.gogocs.xyz%22%2C%22fingerprint%22%3A%22firefox%22%7D%2C%22xhttpSettings%22%3A%7B%22host%22%3A%2275d549e5d762.gogocs.xyz%22%2C%22path%22%3A%22%2Fb40fefb96326a8f9fc132b8bdcc0565e%22%2C%22mode%22%3A%22auto%22%7D%7D%7D#4Mohsen-10140",
+    "name": "4Mohsen-10140",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2401:c080:1c00:2308:5400:6ff:fe4b:517e]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:21:35.8964853+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:21:36.0168222+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
