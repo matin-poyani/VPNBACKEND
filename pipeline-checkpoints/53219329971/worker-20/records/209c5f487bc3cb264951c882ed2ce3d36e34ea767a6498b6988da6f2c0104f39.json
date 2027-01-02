@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "209c5f487bc3cb264951c882ed2ce3d36e34ea767a6498b6988da6f2c0104f39",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:43:12.2896746+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://64a3a29c-d1e6-4075-8b47-14ec0c1d4334@dl.bluemusic.us.ci:2087?alpn=h2%2Chttp%2F1.1%2Ch3\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22clients%22%3A%5B%5B%7B%22delay%22%3A0%2C%22packet%22%3A%22uRHFQ4yLmw0cDrNduMQg8Q%3D%3D%22%2C%22type%22%3A%22base64%22%7D%5D%5D%2C%22errors%22%3A%5B%5D%2C%22servers%22%3A%5B%5B%7B%22delay%22%3A1%2C%22packet%22%3A%22%22%2C%22type%22%3A%22str%22%7D%5D%5D%7D%2C%22type%22%3A%22header-custom%22%7D%5D%7D\u0026fp=chrome\u0026ech=AGn%2BDQBlAAAgACAuBa92sOe2ThetfmHi5AJrOk27hHNsSRHeAsvpiemlLwAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADABZkbC5ibHVlbmV0ZG0uZHBkbnMub3JnAAA%3D\u0026type=xhttp\u0026sni=dl.bluenetdm.dpdns.org\u0026mode=packet-up\u0026path=%2Fmobile-review%2F472202-top-2026-camera-phone-blind-test%2F\u0026security=tls\u0026encryption=mlkem768x25519plus.native.0rtt.aU2L7qYajslrQN0kq2514OTrGnsKKGNEf9E_s4rMfzI\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22250-1200%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%223200%22%2C%22maxConcurrency%22%3A%2264%22%2C%22maxConnections%22%3A0%7D%7D\u0026insecure=0\u0026host=dl.bluenetdm.dpdns.org\u0026allowInsecure=0#\uD83C\uDDFA\uD83C\uDDF8 \uD83D\uDCA5Config_jo-120",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8 \uD83D\uDCA5Config_jo-120",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dl.bluemusic.us.ci",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T04:42:57.2532445+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:43:12.2897617+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
