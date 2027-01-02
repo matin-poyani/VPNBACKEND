@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0e32987ea43c78eec689927e112e86bc0fc0b8c07df11555f1b414cf8d9fc08b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:19:35.3811939+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3cfac070-ff1c-4eae-ee7c-d0cb10faf32c@tgju.org:8443?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026fp=edge\u0026type=grpc\u0026serviceName=@V2net_iran,@V2net_iran,@V2net_iran\u0393\u00C7\u00AA",
+    "name": "VLESS tgju.org",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tgju.org",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:19:32.8078291+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:19:35.3812627+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
