@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "00f3d542bc67308d8834a72577cca7c0a148e886de3623d43edff626833b3d41",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:37.8336515+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@172.66.40.99:443?security=tls\u0026sni=www.trusteeforward.com\u0026fp=chrome\u0026alpn=http/1.1\u0026type=ws\u0026host=www.trusteeforward.com\u0026path=/assignment#172.66.40.99%20-%20By%20q31r",
+    "name": "172.66.40.99 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.40.99",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:05:36.6348942+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:37.8337269+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
