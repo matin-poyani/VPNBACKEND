@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "024fdb40dc025182f98cc9a9589b130f0b9d7c739a2de8be60bd4a6517b63b19",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:14:29.8306745+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0efdcf2f-e274-4305-ac82-b489162ec929@[2a06:98c1:3121::1]:30010?security=tls\u0026sni=www.download.windowsupdate1.com\u0026allowInsecure=1\u0026fp=chrome\u0026type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDF3\uD83C\uDDE6 NA] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a06:98c1:3121::1]",
+    "port": 30010,
+    "firstSeenAtUtc": "2027-01-02T01:14:29.7290593+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:14:29.8307739+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
