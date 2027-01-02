@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "3554e68cb5003fda8d26521b457382e4ccd01522eb3fed786a8cf1a2c59b4d82",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:22:33.731423+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@cucc.cloudflare.seeck.cn:443?fp=chrome\u0026host=dxy1h.twiladaphne.ndjp.net\u0026path=%2Fproxyip%3D104.168.132.123%2C172.104.53.198%2C85.121.50.16%2C151.242.125.226\u0026sni=dxy1h.twiladaphne.ndjp.net\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cucc.cloudflare.seeck.cn",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:22:30.873784+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:22:33.7315122+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
