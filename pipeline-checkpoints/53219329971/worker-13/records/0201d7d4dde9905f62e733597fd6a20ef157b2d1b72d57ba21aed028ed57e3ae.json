@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0201d7d4dde9905f62e733597fd6a20ef157b2d1b72d57ba21aed028ed57e3ae",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:19:22.1075744+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5583f4ac-6a07-4ce4-9a13-5d8c0abbf792@mtn-itv2ray.ddns.net:2083?security=tls\u0026sni=tm.iTV2RAY.fun\u0026type=grpc\u0026serviceName=%40iTV2RAY#%40iTV2RAY%2B%2F%2BMTN",
+    "name": "@iTV2RAY\u002B/\u002BMTN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn-itv2ray.ddns.net",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T01:19:19.9481163+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:19:22.1076394+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
