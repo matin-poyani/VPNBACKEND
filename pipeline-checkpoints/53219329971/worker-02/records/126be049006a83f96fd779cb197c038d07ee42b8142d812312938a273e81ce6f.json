@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "126be049006a83f96fd779cb197c038d07ee42b8142d812312938a273e81ce6f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:17:31.9354861+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://71a195c5-df47-47ad-81be-f4d3a3a21be3@199.232.239.239:443?mode=auto\u0026path=%2F%40CloudVPNchannel%2F%40CloudVPNchannel%2F%40CloudVPNchannel\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026insecure=0\u0026host=cloudnet2026.global.ssl.fastly.net\u0026fp=edge\u0026type=xhttp\u0026allowInsecure=0\u0026sni=ssl.fastly.com",
+    "name": "VLESS 199.232.239.239",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.239.239",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:17:31.7692027+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:17:31.9355699+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
