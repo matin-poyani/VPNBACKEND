@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0760fc139ea2419176721ed10d0a9b17408035b122b93fffb611071dce694ea0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:55:34.3347838+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c3f2333c-1569-488c-bd2e-be944a393387@mtn.VPNPROSEC.com:443/?type=grpc\u0026serviceName=\u0026security=tls\u0026fp=\u0026alpn=http%2F1.1%2Ch2\u0026sni=V2ray.SvnBuy.Online#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mtn.vpnprosec.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:55:32.1395232+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:55:34.3348775+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
