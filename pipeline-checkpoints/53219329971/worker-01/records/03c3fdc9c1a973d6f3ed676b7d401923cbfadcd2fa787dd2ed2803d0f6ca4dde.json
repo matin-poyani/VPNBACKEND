@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "03c3fdc9c1a973d6f3ed676b7d401923cbfadcd2fa787dd2ed2803d0f6ca4dde",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:30:39.7664908+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d74a0017-5855-5abe-eb64-9db3b9de9a1b@hmt.masterdadeh.ir:80?type=ws\u0026host=\u0026security=none\u0026sni=185.226.94.190\u0026alpn=\u0026path=/\u0026headerType=http#vless-1658",
+    "name": "vless-1658",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "hmt.masterdadeh.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:30:39.6648768+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:30:39.7665651+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
