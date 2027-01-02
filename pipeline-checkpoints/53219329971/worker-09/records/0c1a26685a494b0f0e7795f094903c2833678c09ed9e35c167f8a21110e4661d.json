@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0c1a26685a494b0f0e7795f094903c2833678c09ed9e35c167f8a21110e4661d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:20:20.1194841+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54694a33-a8dc-47dd-bc38-acd3971e0055@51.81.37.15:443?security=tls\u0026sni=147135004002.sec20org.com\u0026type=tcp\u0026allowInsecure=1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.81.37.15",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:20:20.0182667+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:20:20.1195494+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
