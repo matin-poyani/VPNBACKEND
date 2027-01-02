@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "0b917db3b7b375f94ecfd1f03950adcc3c4b38052a8b06677d475df8742feb6a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:16:44.9682583+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d9b45f8f7a164011855c5179a136bba5@1.1.1.1:8443?mode=packet-up\u0026path=%2Fxn--q9jyb4c\u0026security=tls\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026insecure=0\u0026host=cdn.dns.xn--q9jyb4c\u0026type=xhttp\u0026allowInsecure=0\u0026sni=cdn.dns.xn--q9jyb4c#%5B%F0%9F%8C%90%20XX%5D%20Trojan-xhttp%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-xhttp | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "1.1.1.1",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:16:44.8120823+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:16:44.9683497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
