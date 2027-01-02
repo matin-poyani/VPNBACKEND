@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1548c9f907b5bc67d8f1566c21d2226da13f22164be05b505536e15e1dc98f1b",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:01.8518434+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://7a812743-3e4f-4a5d-8d2d-e5d50b54279f@jnd.dport.top:33651?sni=jnd.dport.top\u0026insecure=1\u0026obfs=salamander#CA",
+    "name": "CA",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jnd.dport.top",
+    "port": 33651,
+    "firstSeenAtUtc": "2027-01-02T03:22:01.8517306+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:01.8518786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
