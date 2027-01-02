@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "03609c52270fc05d29cfb55b07fd47dc188b7541a52705d7944779d758d45638",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:27:43.9819626+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9408b80f-1b72-4b15-ba07-97caa019fa15@f1.springpaatogh8.store:8443?path=%2F%3Fed%3D2560\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=takken.sorza.ir\u0026type=ws\u0026allowInsecure=0\u0026sni=digikala.sorza.ir#vless-37484",
+    "name": "vless-37484",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "f1.springpaatogh8.store",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:27:43.828549+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:27:43.9820406+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
