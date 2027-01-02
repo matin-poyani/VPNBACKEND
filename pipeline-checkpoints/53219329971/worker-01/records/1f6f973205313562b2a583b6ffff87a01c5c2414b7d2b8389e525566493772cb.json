@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1f6f973205313562b2a583b6ffff87a01c5c2414b7d2b8389e525566493772cb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:53.9449054+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e6ec1d89-17fc-4de7-af89-81cd51022526@nl.griffon-guard.com:8443?security=reality\u0026encryption=none\u0026pbk=IBvNLerjNLpF4OpUX-wGJp8YDZrnKoh-gEItUDNT_Bg\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=apple.com#vless-72427",
+    "name": "vless-72427",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nl.griffon-guard.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:37:38.9266799+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:53.9449827+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
