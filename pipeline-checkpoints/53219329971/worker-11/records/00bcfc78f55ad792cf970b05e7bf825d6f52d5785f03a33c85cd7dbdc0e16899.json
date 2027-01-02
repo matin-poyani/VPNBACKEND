@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "00bcfc78f55ad792cf970b05e7bf825d6f52d5785f03a33c85cd7dbdc0e16899",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:00:38.4296604+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5d94178f-4236-4ab1-8e67-755acb2c1ca0@172.64.152.23:2053?path=/NitroServer\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026insecure=1\u0026host=nitronetwork.nitromobile.online\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=nitronetwork1.nitromobile.online# CA | 172.64.152.23",
+    "name": " CA | 172.64.152.23",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:00:38.327101+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:00:38.4297113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
