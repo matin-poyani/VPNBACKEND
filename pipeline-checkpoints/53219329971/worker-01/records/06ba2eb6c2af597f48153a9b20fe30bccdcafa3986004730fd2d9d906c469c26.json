@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "06ba2eb6c2af597f48153a9b20fe30bccdcafa3986004730fd2d9d906c469c26",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:52:38.7823203+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files.plumstatic.com:443?path=%2Fws\u0026security=tls\u0026encryption=none\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=files.plumstatic.com#RELAY\uD83D\uDEA9",
+    "name": "RELAY\uD83D\uDEA9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "files.plumstatic.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:52:38.680755+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:52:38.7824036+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
