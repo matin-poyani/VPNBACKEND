@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1437c5f27fce312e3b1c8ade01a95c229049c54180097ad6bf4cc1a3477b7c06",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:34.6399885+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://40c89b10235c40321e7a3cef82b53a03@trs03.bolab.net:443?security=tls\u0026headerType=none\u0026type=tcp\u0026sni=trs03.bolab.net# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "trs03.bolab.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:22:19.6050141+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:34.640064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
