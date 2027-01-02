@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "37178f229e4c1c81b7b090f116fbc881ab5fb72ce677071902c39e5b5c98c7ac",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:20:44.5551229+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?path=%2Fws\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026type=ws\u0026allowInsecure=0\u0026sni=audio.plumstatic.com#RELAY\uD83D\uDEA9",
+    "name": "RELAY\uD83D\uDEA9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "audio.plumstatic.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:20:43.581104+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:20:44.5552038+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
