@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1f8934c3d4e8565e05cfc283cfaa566068c35a4e56d78634024b9efd42fc3c4f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:47:23.5020735+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b3c1a1b9-7e4c-4f5b-9a2c-1a9c8f7d6e5a@www.cloudflare.com:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=www.cloudflare.com\u0026path=%2Ftelegram#\u003E\u003E@vmessorg",
+    "name": "\u003E\u003E@vmessorg",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.cloudflare.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:47:21.1181954+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:47:23.502178+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
