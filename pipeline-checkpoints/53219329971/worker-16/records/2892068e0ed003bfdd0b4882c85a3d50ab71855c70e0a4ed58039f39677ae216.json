@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2892068e0ed003bfdd0b4882c85a3d50ab71855c70e0a4ed58039f39677ae216",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:08:47.0474894+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://EzxOUdNbJV@103.215.221.7:8080?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=dDvWd.trojz.xyz#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDE9\uD83C\uDDEA DE] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.215.221.7",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-02T05:08:32.0081739+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:08:47.0475697+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
