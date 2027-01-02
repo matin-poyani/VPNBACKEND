@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0364dc64dbc9bd1f0c8d2d4969e020422f1f6d2bb1cdb696ba9ed031f516922e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:26:19.8955006+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ebd3e05-ffc2-4193-e0cf-94987f98b77b@arz.radargame.site:8443?security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026headerType=none\u0026type=tcp\u0026sni=arz.radargame.site\u0026path=/XIXVPN?ed=2560#vless-4116",
+    "name": "vless-4116",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "arz.radargame.site",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:26:17.5816117+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:26:19.8955645+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
