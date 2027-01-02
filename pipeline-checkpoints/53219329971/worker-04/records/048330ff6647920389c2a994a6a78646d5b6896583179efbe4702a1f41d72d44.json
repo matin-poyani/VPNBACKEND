@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "048330ff6647920389c2a994a6a78646d5b6896583179efbe4702a1f41d72d44",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:31:50.3817739+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8155d2bb-0eb4-40ff-ba1d-95df410a672a@172.67.191.234:8443?security=tls\u0026sni=01.ev02-02-q2wx8ryz0vic3bfmd1sng7pjjn6lqk4p.tech\u0026type=grpc\u0026serviceName=%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80Free%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.191.234",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:31:48.224724+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:31:50.3818766+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
