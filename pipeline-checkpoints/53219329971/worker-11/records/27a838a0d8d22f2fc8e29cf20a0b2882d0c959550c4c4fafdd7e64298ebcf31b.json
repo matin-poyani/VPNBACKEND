@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "27a838a0d8d22f2fc8e29cf20a0b2882d0c959550c4c4fafdd7e64298ebcf31b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:12:20.0584635+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c47a27de-2f38-4e4b-d697-37c5d6954512@cdn1.fastly4wards.com:2053?security=tls\u0026encryption=none\u0026insecure=0\u0026host=m1.fastly4wards.com\u0026type=ws\u0026allowInsecure=0\u0026sni=m1.fastly4wards.com\u0026path=/XIXVPN?ed=2560#vless-70261",
+    "name": "vless-70261",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn1.fastly4wards.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T05:12:19.8696678+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:12:20.0585421+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
