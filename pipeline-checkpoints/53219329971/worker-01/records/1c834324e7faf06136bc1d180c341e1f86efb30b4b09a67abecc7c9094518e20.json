@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1c834324e7faf06136bc1d180c341e1f86efb30b4b09a67abecc7c9094518e20",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:20:08.921244+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7e9cfe7c-4cb5-4529-bc49-8b11d2143038@sport.k6n.ir:443?path=%2F%3Fed%3D1024\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=hostiran.net\u0026fp=chrome\u0026type=ws\u0026sni=speedtest.net# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sport.k6n.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:20:08.6627647+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:20:08.9213234+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
