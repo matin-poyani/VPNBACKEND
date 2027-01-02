@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "16f0673a92b0665b29ce19af2d81891b56997ec48db87c93b6a7f7b92d6f49eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:06.7443364+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6fa9f6ae-877b-4858-b128-a8377fd9038b@cdd.themesh.site:443?security=tls\u0026type=xhttp\u0026path=/api/v3/content/\u0026host=cdd.themesh.site\u0026packetEncoding=xudp\u0026alpn=h2,http/1.1\u0026sni=cdd.themesh.site\u0026fp=firefox\u0026mode=packet-up\u0026extra={\u0022xPaddingKey\u0022:\u0022utm_source\u0022,\u0022xPaddingHeader\u0022:\u0022Referer\u0022,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022sessionPlacement\u0022:\u0022query\u0022,\u0022sessionKey\u0022:\u0022x_session\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022x_seq\u0022,\u0022uplinkDataPlacement\u0022:\u0022header\u0022,\u0022uplinkDataKey\u0022:\u0022X-Data\u0022,\u0022uplinkChunkSize\u0022:\u00224096-8192\u0022,\u0022scMaxEachPostBytes\u0022:1500000,\u0022scMinPostsIntervalMs\u0022:\u002250-100\u0022}# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdd.themesh.site",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:22:05.3464359+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:06.7444343+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
