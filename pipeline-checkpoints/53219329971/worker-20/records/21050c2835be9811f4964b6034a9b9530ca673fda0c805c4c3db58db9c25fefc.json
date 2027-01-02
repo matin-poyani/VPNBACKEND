@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "21050c2835be9811f4964b6034a9b9530ca673fda0c805c4c3db58db9c25fefc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:45:19.7462589+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26524cce-d514-4014-a426-365fb266a14d@go2.lenovo.com:2053?\u0026security=tls\u0026fp=chrome\u0026sni=snippet.fgfw.eu.org\u0026type=ws\u0026headerType=none\u0026host=snippet.fgfw.eu.org\u0026path=%2Fdanfeng#vless-50027",
+    "name": "vless-50027",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "go2.lenovo.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T04:45:17.0115093+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:45:19.7463201+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
