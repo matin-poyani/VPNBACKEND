@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "30064e1ee53a8d065f00099c33a626d879791edd196b492e33dd463dcdad44dd",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:47:21.0159669+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://5ictxgawam84vgrp@109.70.74.213:2098?security=tls\u0026obfs=salamander\u0026obfs-password=7922smqtd5qm70fu\u0026insecure=0\u0026sni=109.70.74.213#Telegram",
+    "name": "Telegram",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "109.70.74.213",
+    "port": 2098,
+    "firstSeenAtUtc": "2027-01-02T05:47:05.9995108+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:47:21.016047+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
