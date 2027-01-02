@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1ee327c70db011b37987351d5109e0f6b76efad42072dca6757860484b429e3a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:40:05.5202027+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2bd0516b-d354-4b73-a198-9d826ab478ae@vlfr1.g2ray.com:443?encryption=none\u0026flow=xtls-rprx-direct\u0026security=xtls\u0026type=tcp\u0026headerType=none#[7110][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[7110][UnResolvedDomains][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vlfr1.g2ray.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:40:05.4183402+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:40:05.5202786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
