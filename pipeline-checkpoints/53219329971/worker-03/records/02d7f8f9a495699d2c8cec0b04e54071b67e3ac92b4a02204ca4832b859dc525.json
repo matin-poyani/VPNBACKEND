@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "02d7f8f9a495699d2c8cec0b04e54071b67e3ac92b4a02204ca4832b859dc525",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:59:29.9305905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d563a47a-5407-447d-9f8c-8cb089551291@Pi.moneyjnb.shop:443?alpn=h2\u0026encryption=none\u0026fp=chrome\u0026security=tls\u0026sni=www.filimo.com\u0026type=tcp#4Nika-5312d2e3aa",
+    "name": "4Nika-5312d2e3aa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pi.moneyjnb.shop",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:59:14.9076109+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:59:29.9306571+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
