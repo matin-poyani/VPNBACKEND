@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2e6e2a41dc63174a02fab8e1e5fae7fc3c78fefb409188238101d44a3c6ff9fa",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:42:56.911156+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://dns68@162.159.152.2:443?security=tls\u0026type=ws\u0026sni=trojan.putata.us.kg\u0026path=/?ed=2560\u0026host=trojan.putata.us.kg#[8159][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[8159][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.152.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:42:56.7781786+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:42:56.9112377+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
