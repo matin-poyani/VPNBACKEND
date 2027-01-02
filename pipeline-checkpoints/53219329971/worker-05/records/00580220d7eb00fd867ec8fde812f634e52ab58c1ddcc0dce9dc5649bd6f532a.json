@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "00580220d7eb00fd867ec8fde812f634e52ab58c1ddcc0dce9dc5649bd6f532a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:58.0940587+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://263adbfb-49a8-3daf-8a79-2e1687b5dc28@supsig.xiaohouzi.club:10102?security=tls\u0026sni=supsig.xiaohouzi.club\u0026type=tcp\u0026headerType=none#github.com%2Fmehdimoghaddam-cell",
+    "name": "github.com/mehdimoghaddam-cell",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "supsig.xiaohouzi.club",
+    "port": 10102,
+    "firstSeenAtUtc": "2027-01-02T00:58:56.853692+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:58.0941608+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
