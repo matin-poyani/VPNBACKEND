@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1008f9cdf60b35ae475a9c13cda8a1028bbf2e5b535785654f03e80d16a181a0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:58:02.7601348+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://SoftNetConnect@83.228.230.226:42549?type=tcp\u0026security=tls\u0026sni=www.speedtest.net\u0026alpn=h2%2Chttp%2F1.1%2Ch3\u0026fp=chrome\u0026insecure=1\u0026allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "83.228.230.226",
+    "port": 42549,
+    "firstSeenAtUtc": "2027-01-02T02:58:02.6584666+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:58:02.7602142+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
