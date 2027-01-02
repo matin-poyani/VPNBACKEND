@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1b5362acd9fbf0483a2e5ed151f3632dc31633f24d5d28ca19f136255aaff82e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:07:43.1247863+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@present-warthog.rooster465.autos:443?allowInsecure=1\u0026insecure=1\u0026type=tcp\u0026security=tls\u0026sni=present-warthog.rooster465.autos#[3417][NL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[3417][NL][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "present-warthog.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:07:43.0229996+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:07:43.1248548+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
