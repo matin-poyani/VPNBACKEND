@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "074f1d8422a413a2f4db755d8df06d72dfbd7d9ab8ff770e27ceda212d869e1c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:55:09.2652469+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e15e0386-7cf9-46ca-aea2-3c754d411d3b@tiananmen.19890604.day:10808?security=tls\u0026sni=cloudflare.node-ssl.cdn-alibaba.com\u0026type=tcp\u0026headerType=none# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tiananmen.19890604.day",
+    "port": 10808,
+    "firstSeenAtUtc": "2027-01-02T01:55:07.7645068+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:55:09.2653196+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
