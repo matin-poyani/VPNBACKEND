@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2936c2ff51dd3bd23eb1a8af43b0e631f4227f8365b48bd65c6716230869297d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:21:09.7938958+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2b181a3a-c001-4145-845a-5d43a43837d5@104.17.112.90:2053?host=vpn-1fj.pages.dev\u0026path=%2F\u0026security=tls\u0026sni=vpn-1fj.pages.dev\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.112.90",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T05:21:07.4530474+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:21:09.7939786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
