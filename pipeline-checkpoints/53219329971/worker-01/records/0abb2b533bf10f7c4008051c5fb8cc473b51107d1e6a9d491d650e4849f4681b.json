@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0abb2b533bf10f7c4008051c5fb8cc473b51107d1e6a9d491d650e4849f4681b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:20:24.8948257+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://37857ebf-94bb-49a0-8ab9-548e64e57311@wwww.qarvian.ir:443?security=tls\u0026encryption=none\u0026insecure=1\u0026host=azdddaiji5.global.ssl.fastly.net.\u0026type=ws",
+    "name": "VLESS wwww.qarvian.ir",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "wwww.qarvian.ir",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:20:21.9656904+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:20:24.8948978+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
