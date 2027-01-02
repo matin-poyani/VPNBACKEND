@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "166a27aa44b519c90f51d09a616a46b3521b6c171b65221184bf9f39ad00ab96",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:42:02.5712321+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ab616b5-0872-442e-9593-b9522ddf251d@202.61.238.35:443?type=xhttp\u0026security=tls\u0026encryption=none\u0026sni=mama10a.baklajann.ru\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026path=%2F\u0026host=mama10a.baklajann.ru\u0026mode=auto\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A30%7D%2C%22scMaxEachPostBytes%22%3A524288%7D\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Asub-1ab4d0e74a",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:sub-1ab4d0e74a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "202.61.238.35",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:42:02.2690979+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:42:02.5734294+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
