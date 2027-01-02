@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1e7380f575d5427452ae91c87103f4e6d54b32619dca6b78e19744162fa255bb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:20:30.5919334+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://vip@104.18.26.94:443?security=tls\u0026sni=heihu880.pages.dev\u0026type=ws\u0026host=heihu880.pages.dev\u0026path=%2F%3Fed%3D2560#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDFC\uD83C\uDDF8 WS] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.26.94",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:20:30.4421425+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:20:30.5920134+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
