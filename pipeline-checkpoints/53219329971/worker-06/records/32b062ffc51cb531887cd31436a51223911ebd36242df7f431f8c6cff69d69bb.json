@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "32b062ffc51cb531887cd31436a51223911ebd36242df7f431f8c6cff69d69bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:16:03.9842545+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c1ad2dde-a10b-408c-a099-b0d6c4f8e1e2@45.147.159.56:443?type=xhttp\u0026security=tls\u0026encryption=none\u0026sni=mama1a.baklajann.ru\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026path=%2F\u0026host=mama1a.baklajann.ru\u0026mode=auto\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A30%7D%2C%22scMaxEachPostBytes%22%3A524288%7D\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#4FreeIran-1f2b9f3a1e",
+    "name": "4FreeIran-1f2b9f3a1e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.147.159.56",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:16:03.4361082+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:16:03.9843486+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
