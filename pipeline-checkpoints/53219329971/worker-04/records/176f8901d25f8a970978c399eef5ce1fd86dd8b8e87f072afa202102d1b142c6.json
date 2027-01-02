@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "176f8901d25f8a970978c399eef5ce1fd86dd8b8e87f072afa202102d1b142c6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:44:49.7264557+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b8dfc50-9e2d-4b3c-85cd-870b478312a0@45.192.2.115:443?encryption=none\u0026flow=xtls-rprx-vision\u0026fp=\u0026pbk=1oUeBtHH4DskTM_jCh-6enWRkFMDX9l1OU5kWYl4kxA\u0026security=reality\u0026sid=f34818a561dfd1fe\u0026sni=yandex.net\u0026type=tcp#[406][US][0][VLESS][None][oneclickvpnkeys][2026-07-25][2026-07-28 02:00]",
+    "name": "[406][US][0][VLESS][None][oneclickvpnkeys][2026-07-25][2026-07-28 02:00]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.192.2.115",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:44:34.6909857+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:44:49.7265354+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
