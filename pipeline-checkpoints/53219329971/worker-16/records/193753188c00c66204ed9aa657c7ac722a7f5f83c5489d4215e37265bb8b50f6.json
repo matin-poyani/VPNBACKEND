@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "193753188c00c66204ed9aa657c7ac722a7f5f83c5489d4215e37265bb8b50f6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:35:26.5466495+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e5c5c336-8ca7-44bc-82d6-0473a55ad1ae@188.114.97.6:8080?path=%2F\u0026security=\u0026encryption=none\u0026fm=%7B%22tcp%22%3A\u002B%5B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%221-1%22%2C\u002B%22lengths%22%3A\u002B%5B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%224%22%5D%2C\u002B%22maxSplit%22%3A\u002B%22355%22%7D%7D%5D%7D\u0026host=pingoneorg.hydrash.workers.dev\u0026type=ws#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Aheliataromi-confighub-mixed",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:heliataromi-confighub-mixed",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-02T03:35:26.4448408+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:35:26.546738+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
