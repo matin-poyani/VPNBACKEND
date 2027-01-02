@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "24dd9d1dd0350d371a87d3570680da91ef03f507f0cb91c041214aa4873fca3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:10:24.1829295+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3b9fda4a-55cd-41bf-85f8-344dacb32f4d@95.129.236.252:443?alpn=http/1.1\u0026encryption=none\u0026fp=firefox\u0026path=/api/v2/vms/stream/genka\u0026security=tls\u0026sni=benzin.benz.ink\u0026type=ws# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.129.236.252",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:10:20.7159748+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:10:24.1830032+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
