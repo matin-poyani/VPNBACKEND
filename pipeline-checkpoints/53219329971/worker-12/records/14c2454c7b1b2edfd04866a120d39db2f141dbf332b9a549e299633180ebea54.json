@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "14c2454c7b1b2edfd04866a120d39db2f141dbf332b9a549e299633180ebea54",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:25.5425493+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://58db2ada-c47b-40ce-b40c-c5ca45ae7a48@151.101.66.228:443?path=ws%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026host=vrg5fjnbbn.com\u0026type=ws\u0026sni=pscresearch.faculty.ucdavis.edu#%409",
+    "name": "@9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.66.228",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:22:25.3878398+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:25.5426114+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
