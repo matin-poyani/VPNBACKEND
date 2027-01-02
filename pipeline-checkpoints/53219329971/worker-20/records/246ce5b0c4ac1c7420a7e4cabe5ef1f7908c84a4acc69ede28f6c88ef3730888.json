@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "246ce5b0c4ac1c7420a7e4cabe5ef1f7908c84a4acc69ede28f6c88ef3730888",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:04:22.4807802+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f8213ff2-758b-48db-8480-01f354d48727@31bcbd4ff5c4dacb.ultradns.space:8880?path=%2Fws-content%2Fapp-en.js\u0026security=\u0026encryption=mlkem768x25519plus.native.0rtt.25cOM71AFh6a_B2wdL8sidGDuNv-VMiuxVYhiuw_b2w\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%2C%22length%22%3A%220%22%2C%22delay%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%2C%22length%22%3A%22114%22%2C%22delay%22%3A%221%22%7D%7D%5D%7D\u0026host=31bcbd4ff5c4dacb.mci.divar-ir.service.calefaccionalicante.eu\u0026type=httpupgrade#4Kian-948e085449 | 517ms",
+    "name": "4Kian-948e085449 | 517ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31bcbd4ff5c4dacb.ultradns.space",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T05:04:17.3913493+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:04:22.4808657+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
