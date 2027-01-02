@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "17a0fa72a4ea920b133f711ba26cc87c72d65d636b65e31c30a4a43fb38aad33",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:43:34.2412791+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://acfc67e1-69a2-4e56-bbb2-87513cf7f7d7@185.16.110.1:443?security=tls\u0026sni=nxginix.pages.dev\u0026type=splithttp\u0026host=nxginix.pages.dev\u0026path=%2Feaglexw\u0026fp=random\u0026alpn=h3#\uD83D\uDD12 VL-SPLITHTTP-TLS \uD83C\uDDEB\uD83C\uDDF7 FR-185.16.110.1:443 | 6ms",
+    "name": "\uD83D\uDD12 VL-SPLITHTTP-TLS \uD83C\uDDEB\uD83C\uDDF7 FR-185.16.110.1:443 | 6ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.16.110.1",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:43:34.048854+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:43:34.2413585+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
