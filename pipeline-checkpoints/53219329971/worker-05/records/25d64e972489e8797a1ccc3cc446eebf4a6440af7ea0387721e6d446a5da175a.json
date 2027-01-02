@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "25d64e972489e8797a1ccc3cc446eebf4a6440af7ea0387721e6d446a5da175a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:05:40.6818117+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://efd11a89-7506-44ce-95b6-6654859f155b@170.114.46.6:2096?security=tls\u0026encryption=none\u0026insecure=0\u0026host=pcloud.z-tas.com\u0026fp=firefox\u0026type=ws\u0026allowInsecure=0\u0026sni=pcloud.z-tas.com#AutoAiVPN2460732",
+    "name": "AutoAiVPN2460732",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "170.114.46.6",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T05:05:39.5428032+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:05:40.6818945+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
