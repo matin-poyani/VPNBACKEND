@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2346c56b63e71b1472fb21f30672d8ce3853aadb74d610fc449f81e3c951f6bd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:07:04.3456417+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a274bf21-f601-407c-ac90-ad5088107314@nl.irsrv.com:9090?security=tls\u0026fp=chrome\u0026sni=nl.irsrv.com\u0026type=tcp#4Nika-fa701001e5",
+    "name": "4Nika-fa701001e5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nl.irsrv.com",
+    "port": 9090,
+    "firstSeenAtUtc": "2027-01-02T05:06:49.3115945+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:07:04.345708+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
