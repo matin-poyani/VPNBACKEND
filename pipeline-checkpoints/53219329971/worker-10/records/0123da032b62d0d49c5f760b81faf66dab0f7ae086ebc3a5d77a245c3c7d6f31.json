@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0123da032b62d0d49c5f760b81faf66dab0f7ae086ebc3a5d77a245c3c7d6f31",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:42.0961742+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cbf73250-e228-4fc8-95a1-3804176354be@ip4.gptban.com:80?mode=auto\u0026path=%2Fdl%3Fed%3D2560\u0026security=\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D\u0026host=AfraPanellosiris.global.ssl.fastly.net\u0026type=xhttp#vless-49064",
+    "name": "vless-49064",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip4.gptban.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:07:41.9946801+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:42.0962928+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
