@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1e41a94e45965bf2915eeef8baa8028e2fa50fa6aea69bcf01650d4de841f4b3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:07.1099179+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://93eb1b5e-94e0-418f-beff-1a5fe1e45bdb@3x-ui-production-efa6.up.railway.app:443?encryption=none\u0026host=3x-ui-production-efa6.up.railway.app\u0026path=%2Fin1\u0026security=tls\u0026sni=3x-ui-production-efa6.up.railway.app\u0026type=ws#-VIP9292",
+    "name": "-VIP9292",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3x-ui-production-efa6.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:35:04.6827155+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:07.109983+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
