@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "12c7c1fa9e023a947ab09b89cd6322d2b75b505fe4f939574f76f17c6abeedfc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:03:58.9033781+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ab616b5-0872-442e-9593-b9522ddf251d@193.148.253.228:443?security=tls\u0026type=xhttp\u0026path=%2F\u0026host=mama7a.baklajann.ru\u0026alpn=h2%2Chttp%2F1.1\u0026sni=mama7a.baklajann.ru\u0026fp=chrome\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A524288%2C%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A30%7D%7D\u0026encryption=none",
+    "name": "VLESS 193.148.253.228",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.148.253.228",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:03:58.234169+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:03:58.9034578+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
