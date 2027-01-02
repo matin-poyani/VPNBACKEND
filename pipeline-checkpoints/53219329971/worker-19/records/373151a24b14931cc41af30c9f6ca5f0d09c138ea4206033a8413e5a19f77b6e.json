@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "373151a24b14931cc41af30c9f6ca5f0d09c138ea4206033a8413e5a19f77b6e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:21:00.7850261+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eab915bc-d2df-73d1-47d0-6eb240497055@gr1.fifapes.monster:8882?type=tcp\u0026security=none\u0026headerType=http#@VPN_VIP_NOR",
+    "name": "@VPN_VIP_NOR",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gr1.fifapes.monster",
+    "port": 8882,
+    "firstSeenAtUtc": "2027-01-02T06:21:00.6834507+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:21:00.785094+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
