@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0e5bbd8e9cc4e953849c8774ae626a617ef6c70fb535d0de3353b0c1a85223e4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:22:04.8530521+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@104.16.243.164:443?encryption=none\u0026fp=firefox\u0026host=t1s1.rittbo.kdns.fr\u0026path=%2Ffp\u0026security=tls\u0026sni=t1s1.rittbo.kdns.fr\u0026type=ws#4Kian-11783",
+    "name": "4Kian-11783",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.243.164",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:22:02.5365802+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:22:04.8531143+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
