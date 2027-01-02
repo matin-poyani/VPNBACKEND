@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0ae0687a639af6bfff849473c0909b8a017433784766b043bcb48985ee5124fe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:22:36.7833438+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://07424c7b-b963-4785-b065-3c5cf04d6d3a@188.114.97.6:8443?alpn=h2\u0026encryption=none\u0026fp=chrome\u0026host=\u0026path=%2Famirvpn3\u0026security=tls\u0026sni=sub2.amirserver.shop\u0026type=ws#\u003E\u003E@v2rayngvpn",
+    "name": "\u003E\u003E@v2rayngvpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:22:34.5808084+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:22:36.7834017+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
