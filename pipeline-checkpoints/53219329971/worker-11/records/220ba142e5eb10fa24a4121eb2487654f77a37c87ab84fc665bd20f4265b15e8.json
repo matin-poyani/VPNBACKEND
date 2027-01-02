@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "220ba142e5eb10fa24a4121eb2487654f77a37c87ab84fc665bd20f4265b15e8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:42:13.2302789+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7307d55e-06e0-41d0-8e10-fc9b5f4c3a9e@209.209.48.19:38013?security=tls\u0026sni=aliyun.com\u0026type=tcp\u0026allowInsecure=1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "209.209.48.19",
+    "port": 38013,
+    "firstSeenAtUtc": "2027-01-02T04:42:13.1287785+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:42:13.2303488+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
