@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "2424901b9fe3b9072ad9bf9929509fe088960858b1a67d84cdf435e53c577927",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:44:20.637076+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ae167dc-c09c-47f3-802f-daedbd307eae@104.21.65.133:2096?security=tls\u0026sni=multi.zibashoporg.com.\u0026type=ws\u0026host=multi.zibashoporg.com.\u0026fp=chrome\u0026alpn=h2,http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.65.133",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T04:44:18.4131523+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:44:20.6371259+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
