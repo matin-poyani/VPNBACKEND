@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24f977116328a50131f93d3a22c0f3764770bbc6e65694d650b837838f933bb3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:08:43.2091341+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fcf3f42a-1b88-e1b1-968f-c5ad00000000@delicate-cell-a4e1.ir-comx1.workers.dev:80?security=none\u0026type=ws\u0026path=/sync\u0026host=delicate-cell-a4e1.ir-comx1.workers.dev\u0026packetEncoding=xudp\u0026encryption=none#4Sarina-12823",
+    "name": "4Sarina-12823",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "delicate-cell-a4e1.ir-comx1.workers.dev",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T05:08:43.1075315+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:08:43.2092064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
