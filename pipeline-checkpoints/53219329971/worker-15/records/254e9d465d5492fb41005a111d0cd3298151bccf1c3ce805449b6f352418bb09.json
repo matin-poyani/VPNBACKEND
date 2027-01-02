@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "254e9d465d5492fb41005a111d0cd3298151bccf1c3ce805449b6f352418bb09",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:45:47.3691823+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@151.101.36.2:443?security=tls\u0026sni=accounts.fastly.com\u0026alpn=h3\u0026fp=firefox\u0026type=xhttp\u0026host=oh4.global.ssl.fastly.net\u0026path=%2F\u0026mode=auto\u0026extra=%7B%22noGRPCHeader%22%3Atrue%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMaxEachPostBytes%22%3A%22500000%22%2C%22scMinPostsIntervalMs%22%3A%2260%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A16%7D%7D#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20151.101.36.2%20-%20By%20q31r",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8 United States - 151.101.36.2 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.36.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:45:47.1885291+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:45:47.3692723+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
