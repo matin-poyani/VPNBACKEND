@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1e43fee6d36ccd65ce6acfd7e9c1247acc96c7cff41c515846d315f65ced1eb9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:19:43.7949391+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://6884d714-d3c4-4b49-aa20-767ea92837d6@45.67.215.234:443?type=tcp\u0026security=tls\u0026sni=icecream.955850.xyz\u0026fp=random\u0026allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.67.215.234",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:19:43.6936809+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:19:43.7950038+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
