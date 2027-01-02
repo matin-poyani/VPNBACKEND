@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0010a650ac08d232f02aabf814bf0243c6b17d0172d543636044b2c10e03d9f8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:00:33.4565091+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5cb19ea2-2840-413e-833a-601de074f354@212.233.74.61:443?type=tcp\u0026sni=ru.node.ghostsyvpn.org\u0026fp=chrome\u0026pbk=d-SA_J5nmVuLIMr4hPnXVLL_WDopGJPJg5AqOa_rizQ\u0026flow=xtls-rprx-vision\u0026allowInsecure=1#vless-63028",
+    "name": "vless-63028",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.233.74.61",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:00:33.2153239+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:00:33.5801037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
