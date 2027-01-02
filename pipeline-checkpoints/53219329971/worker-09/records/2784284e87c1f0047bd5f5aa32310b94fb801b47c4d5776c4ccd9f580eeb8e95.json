@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2784284e87c1f0047bd5f5aa32310b94fb801b47c4d5776c4ccd9f580eeb8e95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:09:37.9796589+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2fda6823-0858-41ea-8e0f-379ba64c81a5@media.helloworld.surf:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=media.helloworld.surf\u0026fp=firefox\u0026alpn=h2%2Chttp/1.1\u0026path=/video/\u0026host=media.helloworld.surf\u0026mode=packet-up\u0026extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22/video/%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2232-64%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A10%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22seqKey%22%3A%22chunk_id%22%2C%22xPaddingKey%22%3A%22pid%22%2C%22seqPlacement%22%3A%22path%22%2C%22uplinkDataKey%22%3A%22data%22%2C%22xPaddingBytes%22%3A%221-4%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%224-8%22%2C%22uplinkChunkSize%22%3A%227000-7800%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22query%22%2C%22scMaxEachPostBytes%22%3A%227000-7800%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A0%7D#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20media.helloworld.surf%3A443",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | media.helloworld.surf:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "media.helloworld.surf",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:09:37.0918461+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:09:37.9797904+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
