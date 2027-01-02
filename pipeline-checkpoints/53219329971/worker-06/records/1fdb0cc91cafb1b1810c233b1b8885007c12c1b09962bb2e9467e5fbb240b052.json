@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1fdb0cc91cafb1b1810c233b1b8885007c12c1b09962bb2e9467e5fbb240b052",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:39:59.3639818+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;headerType=none\u0026amp;fp=edge\u0026amp;type=tcp\u0026amp;allowInsecure=0\u0026amp;flow=xtls-rprx-vision-udp443\u0026amp;sni=6b128932-v4.cervantes.org.uk",
+    "name": "VLESS 196.198.111.198",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "196.198.111.198",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:39:55.6267495+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:39:59.3640688+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
