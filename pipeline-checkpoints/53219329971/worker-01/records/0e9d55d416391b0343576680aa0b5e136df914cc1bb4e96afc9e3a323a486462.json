@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0e9d55d416391b0343576680aa0b5e136df914cc1bb4e96afc9e3a323a486462",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:48:24.4468346+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@silkbook.com:443?sni=trojanmz.pages.dev\u0026fp=randomized\u0026type=ws\u0026path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560\u0026host=trojanmz.pages.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "silkbook.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:48:24.212818+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:48:24.4469092+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
