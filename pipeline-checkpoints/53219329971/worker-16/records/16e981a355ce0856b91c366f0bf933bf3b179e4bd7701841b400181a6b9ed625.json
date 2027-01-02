@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "16e981a355ce0856b91c366f0bf933bf3b179e4bd7701841b400181a6b9ed625",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:21:26.3274299+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://87d1bfd4-574e-4c96-ad42-0426f27461ff@saas.sin.fan:443?type=ws\u0026host=_acme\u0026path=%2F%3Fed%3D2560\u0026security=tls\u0026sni=_acme#SiNAVM%20|%20TROJAN%20|%20#82",
+    "name": "SiNAVM | TROJAN | #82",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "saas.sin.fan",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:21:25.7823339+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:21:26.3275295+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
