@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "2440aa259f0516142643b93bae81adeacae49f21bf380ec1f8290b5fb68cf502",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:03:27.6076013+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1aae9657-c653-495d-e8ad-8ca52916cea8@130.61.39.13:443?security=tls\u0026sni=de.bolagskontaktstockholm.se\u0026type=ws\u0026host=de.bolagskontaktstockholm.se\u0026path=%2Fws#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "130.61.39.13",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:03:23.9392393+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:03:27.6076613+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
