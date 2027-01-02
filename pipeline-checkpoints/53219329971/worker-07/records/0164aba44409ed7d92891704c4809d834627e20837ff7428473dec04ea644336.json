@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0164aba44409ed7d92891704c4809d834627e20837ff7428473dec04ea644336",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:54:01.4915429+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c6438331-a79b-4471-fd5e-42c2eeac29fa@903.rtgpu.com:443?path=%2Fnmd2\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026type=ws\u0026allowInsecure=0\u0026sni=903.rtgpu.com#YFZ%20143%20%40Outline_Vpn",
+    "name": "YFZ 143 @Outline_Vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "903.rtgpu.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:53:59.0339396+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:54:01.4916109+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
