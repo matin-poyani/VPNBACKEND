@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "32c28bad3e7117a0d42d2470d70690a57b9a5a178f6ec7dc04f65aa5d92441f0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:53:04.3809002+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://38de3363-7945-402e-9a9b-6f2f9015a44e@neshka2.kpt99.uk:443?encryption=none\u0026flow=xtls-rprx-vision\u0026type=tcp\u0026security=tls\u0026sni=neshka2.kpt99.uk\u0026fp=qq\u0026alpn=h2%2Chttp/1.1#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "neshka2.kpt99.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:53:03.7264191+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:53:04.3809797+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
