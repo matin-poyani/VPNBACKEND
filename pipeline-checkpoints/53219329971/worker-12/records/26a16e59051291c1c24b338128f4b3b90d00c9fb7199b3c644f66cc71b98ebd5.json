@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "26a16e59051291c1c24b338128f4b3b90d00c9fb7199b3c644f66cc71b98ebd5",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:13:14.3559585+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://22f86840-bcac-11ee-abea-1239d0255272@chatbuzzteambhm.chatbuzzt7150.workers.dev:443?security=tls\u0026type=ws\u0026headerType=none\u0026path=%2Fhowdy\u0026sni=de1.test3.net\u0026host=de1.test3.net#@chatbuzzteam",
+    "name": "@chatbuzzteam",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "chatbuzzteambhm.chatbuzzt7150.workers.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:13:12.1574681+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:13:14.3560454+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
