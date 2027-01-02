@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "079c4dfef9dc7201215853d207cde18bc717b6675959ab5acd0018ba51add493",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:50:30.6834246+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://dns68@66.179.48.88:443?path=%2F%3Fed%3D2560\u0026amp;security=tls\u0026amp;alpn=http%2F1.1\u0026amp;host=trojan.putata.us.kg\u0026amp;fp=randomized\u0026amp;type=ws\u0026amp;sni=trojan.putata.us.kg",
+    "name": "TROJAN 66.179.48.88",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "66.179.48.88",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:50:29.494359+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:50:30.6834966+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
