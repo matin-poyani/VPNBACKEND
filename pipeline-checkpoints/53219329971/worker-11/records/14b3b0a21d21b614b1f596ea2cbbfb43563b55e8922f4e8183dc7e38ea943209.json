@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "14b3b0a21d21b614b1f596ea2cbbfb43563b55e8922f4e8183dc7e38ea943209",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:17:28.4124244+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bbb3bbac-cbeb-42dc-edec-b92f51892ad8@185.209.21.36:14066?type=tcp\u0026security=reality\u0026sni=tgju.org\u0026fp=chrome\u0026flow=xtls-rprx-vision\u0026pbk=TZJPEYvn09bJPo7jNiMJaSl-qYSJ2vgPMU1it_PwMH8#NL",
+    "name": "NL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.209.21.36",
+    "port": 14066,
+    "firstSeenAtUtc": "2027-01-02T03:17:13.3974887+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:17:28.4125093+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
