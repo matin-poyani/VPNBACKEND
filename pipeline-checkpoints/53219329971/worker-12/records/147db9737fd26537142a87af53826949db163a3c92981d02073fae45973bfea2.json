@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "147db9737fd26537142a87af53826949db163a3c92981d02073fae45973bfea2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:20:45.3904026+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://caaf0e88-9139-48c2-b712-fcacde7a3a45@85.133.240.49:31086?security=none\u0026encryption=none\u0026host=fast.com\u0026headerType=http\u0026fp=chrome\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Aelf2017spring-configshub",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:elf2017spring-configshub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.133.240.49",
+    "port": 31086,
+    "firstSeenAtUtc": "2027-01-02T03:20:45.2891218+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:20:45.3904722+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
