@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24886b59f4b123d3a40cb2740bd7518025cac9e2eb289084cf3e37fdee387409",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:06:00.4377344+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26524cce-d514-4014-a426-365fb266a14d@china.embassy.gov.au:2053?encryption=none\u0026security=tls\u0026sni=snippet.fgfw.eu.org\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=snippet.fgfw.eu.org\u0026path=%2Fdanfeng#vless-50023",
+    "name": "vless-50023",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "china.embassy.gov.au",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T05:05:57.8217815+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:06:00.4378115+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
