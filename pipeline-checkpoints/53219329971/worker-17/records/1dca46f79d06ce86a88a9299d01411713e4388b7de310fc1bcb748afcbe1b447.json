@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1dca46f79d06ce86a88a9299d01411713e4388b7de310fc1bcb748afcbe1b447",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:16:56.7355728+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://11d14aed-3d44-4bb2-b9c0-24e661589e5a@edge03.tunnely.space:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026path=%2Fxhttp%2F\u0026mode=packet-up\u0026sni=ch07.tunnely.space\u0026fp=ios#client_ecf95f703d441633-79",
+    "name": "client_ecf95f703d441633-79",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "edge03.tunnely.space",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:16:54.0323624+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:16:56.7356514+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
