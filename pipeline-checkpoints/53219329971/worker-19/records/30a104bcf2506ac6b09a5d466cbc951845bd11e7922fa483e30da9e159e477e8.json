@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "30a104bcf2506ac6b09a5d466cbc951845bd11e7922fa483e30da9e159e477e8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:54:39.8021806+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cd229b44-e061-443e-8845-7412c6438b06@172.67.76.2:443?security=tls\u0026type=ws\u0026host=firefly-nodes.pages.dev\u0026fp=firefox\u0026sni=firefly-nodes.pages.dev\u0026path=%2Ffireflyistrue\u0026encryption=none#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.76.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:54:39.6342607+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:54:39.8022454+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
