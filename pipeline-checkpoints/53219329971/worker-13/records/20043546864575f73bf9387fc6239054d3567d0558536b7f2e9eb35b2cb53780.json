@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "20043546864575f73bf9387fc6239054d3567d0558536b7f2e9eb35b2cb53780",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:39:55.1817772+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@72.56.59.177:22231?encryption=none\u0026type=tcp\u0026security=tls\u0026headerType=none\u0026sni=r1.mizulina.top\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026fp=chrome\u0026allowInsecure=1\u0026flow=xtls-rprx-vision-udp443#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:sub-ab0cef52c8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "72.56.59.177",
+    "port": 22231,
+    "firstSeenAtUtc": "2027-01-02T04:39:55.0800998+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:39:55.1818398+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
