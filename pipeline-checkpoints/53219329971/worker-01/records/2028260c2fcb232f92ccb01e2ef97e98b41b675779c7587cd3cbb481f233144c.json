@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2028260c2fcb232f92ccb01e2ef97e98b41b675779c7587cd3cbb481f233144c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:42:23.2193532+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0108c657-a9bd-4c99-9179-74050cf78889@45.131.212.20:443?sni=de.sellflow.org\u0026flow=xtls-rprx-vision-udp443\u0026fp=chrome\u0026security=tls#%F0%9F%87%A9%F0%9F%87%AADE_6%7C1.6MB/s",
+    "name": "\uD83C\uDDE9\uD83C\uDDEADE_6|1.6MB/s",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.131.212.20",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:42:08.2030239+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:42:23.2194249+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
