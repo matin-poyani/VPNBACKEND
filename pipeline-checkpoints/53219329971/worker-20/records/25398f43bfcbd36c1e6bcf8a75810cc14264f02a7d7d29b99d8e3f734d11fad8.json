@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "25398f43bfcbd36c1e6bcf8a75810cc14264f02a7d7d29b99d8e3f734d11fad8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:08:36.3478868+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9dd24d01-2b7a-4bd8-8c76-129d6ca89b8c@104.16.213.195:443/?type=ws\u0026encryption=none\u0026host=kawaiifreevpn-7ds.pages.dev\u0026security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]#vless-15382",
+    "name": "vless-15382",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.213.195",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:08:34.1525167+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:08:36.34795+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
