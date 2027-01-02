@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2c34e8767db1b0c29728c743aeb12027cb2876d558d3a9c7020e9813ae357c3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:30:35.4976975+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1b0b1650-5125-43a1-a6bb-9886623f4bf9@deployedhazde.shimobile.net:8443?mode=stream-one\u0026path=/v2/ledger/stream\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026extra={",
+    "name": "VLESS deployedhazde.shimobile.net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "deployedhazde.shimobile.net",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:30:34.8278715+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:30:35.4978013+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
