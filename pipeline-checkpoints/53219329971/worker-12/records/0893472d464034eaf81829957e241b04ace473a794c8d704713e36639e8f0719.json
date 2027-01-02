@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0893472d464034eaf81829957e241b04ace473a794c8d704713e36639e8f0719",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:59:00.7381807+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@104.129.166.131:8443?type=tcp\u0026security=tls\u0026sni=epccf.ambercc.filegear-sg.me\u0026path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-tcp | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.129.166.131",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:58:59.5449648+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:59:00.7382576+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
