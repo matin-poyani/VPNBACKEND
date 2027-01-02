@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "013e2cf0b6b6b94fb7da45de4121c8e2f1ba6f8ec4afb57c4f0800e770c2a3e3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:31.861025+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://27eea947-0046-4b91-a2c6-e35582eeecb5@nice.iranapplecenter.com:443?mode=packet-up\u0026pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026insecure=1\u0026host=legendaryus.global.ssl.fastly.net\u0026fp=ios\u0026type=xhttp\u0026allowInsecure=1\u0026sni=speedtest.net#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Asub-ab0cef52c8",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:sub-ab0cef52c8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nice.iranapplecenter.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:07:31.7596582+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:31.8611455+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
