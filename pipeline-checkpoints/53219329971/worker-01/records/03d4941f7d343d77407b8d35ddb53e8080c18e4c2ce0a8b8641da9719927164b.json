@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "03d4941f7d343d77407b8d35ddb53e8080c18e4c2ce0a8b8641da9719927164b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:31:09.7790786+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e7ac9e35-1939-4dd1-a638-eb049d943645@sweden-org.whooisthebest.ir:26096?security=none\u0026encryption=mlkem768x25519plus.random.0rtt.W1gjaOoXS3uhFFzZr5NkhuvO35dRpGZV9Z2TpNn4Hnc\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22header-custom%22%2C%22settings%22%3A%7B%22clients%22%3A%5B%5B%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22CAPA%5Cr%5Cn%22%7D%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22STLS%5Cr%5Cn%22%7D%5D%5D%2C%22servers%22%3A%5B%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22%2BOK%20POP3%20server%20ready%5Cr%5Cn%22%7D%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22%2BOK%20Capability%20list%20follows%5Cr%5CnSTLS%5Cr%5Cn.%5Cr%5Cn%22%7D%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22%2BOK%20Begin%20TLS%20negotiation%5Cr%5Cn%22%7D%5D%5D%2C%22errors%22%3A%5B%5B%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22-ERR%20Unknown%20command%5Cr%5Cn%22%7D%5D%2C%5B%7B%22type%22%3A%22str%22%2C%22packet%22%3A%22-ERR%20Unknown%20command%5Cr%5Cn%22%7D%5D%5D%7D%7D%5D%7D\u0026headerType=none\u0026type=tcp\u0026flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20US%20-%20%5Bt.me/filembad%5D",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8 US - [t.me/filembad]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sweden-org.whooisthebest.ir",
+    "port": 26096,
+    "firstSeenAtUtc": "2027-01-02T01:31:09.2795467+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:31:09.7793831+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
