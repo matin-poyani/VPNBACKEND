@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "233230b83a1fc9d6b5804bce4e0cfb34a8deb4edd4f7f654ba008c2f43fd1ba8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:06:19.671769+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@45.130.125.209:8443?encryption=none\u0026fp=chrome\u0026host=t1s1.rittbo.kdns.fr\u0026path=/\u0026security=tls\u0026sni=t1s1.rittbo.kdns.fr\u0026type=ws#4Mohsen-12088",
+    "name": "4Mohsen-12088",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.209",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:06:17.3293217+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:06:19.6718265+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
