@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "28056a19e7983f3d85469f59ee2fe3f59d032172ea998c884a8623a0f60737e3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:13:53.0705828+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@8.47.69.0:443?security=tls\u0026sni=www.pleadcourt.org\u0026type=ws\u0026host=www.pleadcourt.org\u0026path=%2Fassignment\u0026fp=ios#%F0%9F%8C%90%20TROJAN-WS%20%7C%208.47.69.0%3A443%20%7C%20AUTH%3A477ms",
+    "name": "\uD83C\uDF10 TROJAN-WS | 8.47.69.0:443 | AUTH:477ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8.47.69.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:13:50.0989393+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:13:53.0706676+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
