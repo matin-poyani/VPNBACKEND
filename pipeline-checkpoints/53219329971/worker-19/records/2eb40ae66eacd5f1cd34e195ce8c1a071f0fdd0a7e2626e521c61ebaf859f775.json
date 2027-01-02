@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2eb40ae66eacd5f1cd34e195ce8c1a071f0fdd0a7e2626e521c61ebaf859f775",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:45:48.3880145+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e305e0b8-55ae-4873-bf52-18ac5863e85e@104.26.14.85:443?security=tls\u0026sni=meta.maliva.space\u0026type=splithttp\u0026host=meta.maliva.space\u0026path=%2Fmma8pvU8i7t6qjYdga\u0026headerType=http\u0026fp=chrome\u0026alpn=h3#%5B%F0%9F%8C%90%20XX%5D%20Trojan-splithttp%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan-splithttp | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.14.85",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:45:48.2559576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:45:48.3880922+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
