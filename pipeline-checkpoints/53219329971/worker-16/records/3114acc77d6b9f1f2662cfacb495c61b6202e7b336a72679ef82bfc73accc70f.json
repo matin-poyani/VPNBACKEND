@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "3114acc77d6b9f1f2662cfacb495c61b6202e7b336a72679ef82bfc73accc70f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:45:32.437074+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d48489b3-0c4f-491a-a011-68113d9d4c6f@elipii11.elipii-shopping.com:443?type=tcp\u0026host=google.com\u0026sni=film-doon.ir\u0026fp=randomized\u0026alpn=h2%252Chttp%252F1.1\u0026allowInsecure=1#vless-70966",
+    "name": "vless-70966",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "elipii11.elipii-shopping.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:45:32.3356682+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:45:32.4371585+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
