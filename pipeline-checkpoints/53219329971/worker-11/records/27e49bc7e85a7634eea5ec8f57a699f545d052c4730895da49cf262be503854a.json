@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "27e49bc7e85a7634eea5ec8f57a699f545d052c4730895da49cf262be503854a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:13:10.1566097+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://de6dd641-309b-41d1-8836-ae40fd1c2168@80.85.241.39:8081?type=tcp\u0026path=%2F\u0026host=www.zula.ir\u0026headerType=http\u0026security=none#%40vpn_proxy_custom-",
+    "name": "@vpn_proxy_custom-",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "80.85.241.39",
+    "port": 8081,
+    "firstSeenAtUtc": "2027-01-02T05:13:10.0549549+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:13:10.1566762+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
