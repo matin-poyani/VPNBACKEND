@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "319c267d460d12eef0005bc8dd522f00633ea40018ed10395973230207c2df17",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:46:38.143644+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://367ff772-a8f4-4895-8e99-3702a868f0c6@gbos2.osvp.online:443?encryption=none\u0026security=tls\u0026sni=gbos2.osvp.online\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026type=grpc\u0026authority=\u0026serviceName=grpc-api\u0026mode=gun#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gbos2.osvp.online",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:46:31.0100119+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:46:38.1437078+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
