@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1d75dda7b63426e3b37d6176e1f282335d4dec2d4abc8df22fac11cc26c8b968",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:20:04.0113909+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c9bb2e49-bfb7-4284-a423-71c0df98d4eb@103.253.43.210:443?security=tls\u0026flow=xtls-rprx-vision\u0026sni=hon5.vpntype.dev\u0026type=tcp\u0026fp=chrome\u0026alpn=h2,http/1.1\u0026allowInsecure=1#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.253.43.210",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:20:03.908203+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:20:04.0114631+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
