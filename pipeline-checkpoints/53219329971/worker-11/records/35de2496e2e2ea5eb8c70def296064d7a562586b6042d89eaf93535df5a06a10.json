@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "35de2496e2e2ea5eb8c70def296064d7a562586b6042d89eaf93535df5a06a10",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:16:56.6427325+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4aa54b4c-55b0-42c7-8b30-d3847a9b0dde@144.31.225.104:8443?security=tls\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026type=tcp\u0026allowInsecure=0\u0026flow=xtls-rprx-vision\u0026sni=edge.yoopiyo.ru",
+    "name": "VLESS 144.31.225.104",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.31.225.104",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T06:16:56.0048934+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:16:56.6428171+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
