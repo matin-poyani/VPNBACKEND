@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "216680716b0329351bbad7f75252477c0c3266a7d978fb5e0dc7357bb18d980b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:38:25.4705106+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fbcd6715-d1ed-4d2a-9ae6-9acd6d1cef52@104.24.143.37:443?path=%2Fws\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=bomb.pasta-makers.online\u0026fp=chrome\u0026ech=luxandlush.com%2Budp%3A%2F%2F8.8.8.8\u0026type=ws\u0026allowInsecure=0\u0026sni=bomb.pasta-makers.online",
+    "name": "VLESS 104.24.143.37",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.24.143.37",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:38:10.4568847+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:38:25.4705845+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
