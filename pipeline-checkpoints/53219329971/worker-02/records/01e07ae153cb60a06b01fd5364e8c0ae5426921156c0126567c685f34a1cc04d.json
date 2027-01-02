@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "01e07ae153cb60a06b01fd5364e8c0ae5426921156c0126567c685f34a1cc04d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:21:03.0633847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ecb6bae0-1445-4b8c-9c0a-e72b2f2eaee9@213.239.246.23:2053?encryption=none\u0026security=tls\u0026sni=www.hetzner.cloud\u0026alpn=h2%2Chttp%2F1.1\u0026fp=safari\u0026type=grpc\u0026serviceName=vhtngrih\u0026mode=gun#%5B%F0%9F%87%BB%F0%9F%87%AC%20VG%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDFB\uD83C\uDDEC VG] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "213.239.246.23",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:20:55.9365943+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:21:03.063466+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
