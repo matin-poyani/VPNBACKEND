@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2eb2bc4f3bfafdec0939d347219264d45cd096c418ef31004423ad928dc8c264",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:44:31.2022914+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://47d7d5eb-55e6-4085-a155-bdf3fcc428f6@159.89.130.154:59483?encryption=none\u0026security=none\u0026sni=\u0026type=grpc\u0026host=\u0026path=#telegram \uD83C\uDF3A DailyV2ry",
+    "name": "telegram \uD83C\uDF3A DailyV2ry",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "159.89.130.154",
+    "port": 59483,
+    "firstSeenAtUtc": "2027-01-02T05:44:31.1005805+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:44:31.2023523+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
