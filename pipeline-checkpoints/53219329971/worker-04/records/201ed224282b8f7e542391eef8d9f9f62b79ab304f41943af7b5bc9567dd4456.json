@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "201ed224282b8f7e542391eef8d9f9f62b79ab304f41943af7b5bc9567dd4456",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:40:07.7449261+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a356fa77-7199-417a-80dd-0c0925789161@91.107.244.35:465?path=/\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=hw5.roghanmo.com#AutoAiVPN1558240",
+    "name": "AutoAiVPN1558240",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.107.244.35",
+    "port": 465,
+    "firstSeenAtUtc": "2027-01-02T04:39:52.7095945+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:40:07.7450027+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
