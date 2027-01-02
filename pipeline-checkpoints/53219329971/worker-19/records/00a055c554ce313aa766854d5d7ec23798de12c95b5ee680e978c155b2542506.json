@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "00a055c554ce313aa766854d5d7ec23798de12c95b5ee680e978c155b2542506",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:00:12.6115345+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?encryption=none\u0026security=tls\u0026sni=xx.jimobenpao.com\u0026fp=chrome\u0026alpn=http%2F1.1\u0026type=ws\u0026host=xx.jimobenpao.com\u0026path=%2F\u0026insecure=0#US",
+    "name": "US",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.price.com.hk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:00:10.0815544+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:00:12.6116269+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
