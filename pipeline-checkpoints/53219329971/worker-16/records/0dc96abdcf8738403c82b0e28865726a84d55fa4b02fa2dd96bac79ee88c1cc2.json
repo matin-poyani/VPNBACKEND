@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0dc96abdcf8738403c82b0e28865726a84d55fa4b02fa2dd96bac79ee88c1cc2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:17:28.7017571+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3591d9e2-edbf-43f1-98dc-00eb607b8c46@140.248.159.164:80?path=%2Fcontainers%2Ffi\u0026security=none\u0026encryption=none\u0026host=kiram-to-harki-filter-kone.global.ssl.fastly.net\u0026type=ws#vless-59787",
+    "name": "vless-59787",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "140.248.159.164",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T02:17:28.600558+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:17:28.7018272+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
