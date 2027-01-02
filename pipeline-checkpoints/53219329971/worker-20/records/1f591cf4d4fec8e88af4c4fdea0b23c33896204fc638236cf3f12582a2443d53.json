@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "1f591cf4d4fec8e88af4c4fdea0b23c33896204fc638236cf3f12582a2443d53",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:44.7569131+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://44eae030-290b-4083-8102-6f8bab05701b@104.21.34.106:443?path=%2F\u0026amp;security=tls\u0026amp;encryption=none\u0026amp;fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%2C%221%22%5D%2C%22delays%22%3A%5B%220%22%5D%2C%22maxSplit%22%3A%220%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22lengths%22%3A%5B%22114%22%2C%221%22%5D%2C%22delays%22%3A%5B%221%22%5D%2C%22maxSplit%22%3A%2211%22%7D%7D%5D%7D\u0026amp;insecure=0\u0026amp;host=cfvvv-ev1.pages.dev\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=cfvvv-ev1.pages.dev#%40FarazV2ray%20 #\uD83C\uDF10\u0633\u0631\u0648\u0631 1321 | Meh-08 | MTSRVRS",
+    "name": "@FarazV2ray  #\uD83C\uDF10\u0633\u0631\u0648\u0631 1321 | Meh-08 | MTSRVRS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.34.106",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:35:44.6550671+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:44.7569991+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
