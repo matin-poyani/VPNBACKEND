@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "01bf157a483ad7879b7864c7d817bfe9088fb3ddd5d8735a96b340a0a04e62a4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:58.590753+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://75b38c79-92e3-454b-b98e-52fbd254884d@199.232.78.159:443?\u0026security=tls\u0026fp=chrome\u0026sni=ssl.fastly.com\u0026type=ws\u0026headerType=none\u0026host=towndtime.global.ssl.fastly.neT.\u0026path=%2F#4Kian-7887",
+    "name": "4Kian-7887",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.78.159",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:08:56.3454324+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:58.5908161+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
