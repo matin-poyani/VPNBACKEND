@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "34decb89a1a93deaaaabca71010a1d96d3eb4d0a080357a7406884703021c7df",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:20:52.5015734+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://68a67906-5b37-4779-a6cc-58a1655f18b4@api-austria.locallynet.org:6443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=api-austria.locallynet.org\u0026fp=chrome\u0026alpn=h2,http/1.1\u0026type=tcp\u0026headerType=none#AutoAiVPN2612955",
+    "name": "AutoAiVPN2612955",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api-austria.locallynet.org",
+    "port": 6443,
+    "firstSeenAtUtc": "2027-01-02T06:20:52.3989179+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:20:52.501635+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
