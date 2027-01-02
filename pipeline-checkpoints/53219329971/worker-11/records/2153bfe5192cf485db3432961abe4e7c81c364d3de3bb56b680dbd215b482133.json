@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2153bfe5192cf485db3432961abe4e7c81c364d3de3bb56b680dbd215b482133",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:28.3223528+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d37a75db-76b6-4db8-b213-0d5b044d138d@104.17.72.206:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=hio-awx.pages.dev\u0026type=ws\u0026allowInsecure=0\u0026sni=hio-awx.pages.dev#104.17.72.206%20-%20By%20q31r",
+    "name": "104.17.72.206 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.72.206",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:37:26.0252969+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:28.322442+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
