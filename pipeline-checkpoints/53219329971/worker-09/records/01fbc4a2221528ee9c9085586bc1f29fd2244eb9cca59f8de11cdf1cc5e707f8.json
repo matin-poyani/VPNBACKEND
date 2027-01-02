@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "01fbc4a2221528ee9c9085586bc1f29fd2244eb9cca59f8de11cdf1cc5e707f8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:10:23.6712081+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9902fc94-31f9-4afe-b37a-82f5790b3d2a@104.24.20.71:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=de1-moryvpnbot.pages.dev\u0026type=ws\u0026sni=de1-moryvpnbot.pages.dev#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.24.20.71",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:10:21.3855404+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:10:23.6712755+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
