@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2ec689919ea10316e7baaadf1b56285601a2490479377f8e1661d8ce7a521d79",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:53:06.0000801+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bdf97c06-ae1f-47e9-b47a-9d9ff47b5820@zone.fia.fx2hub.ir:28643?security=none\u0026encryption=none\u0026host=telewebion.com\u0026headerType=http\u0026type=tcp#vless-47245",
+    "name": "vless-47245",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "zone.fia.fx2hub.ir",
+    "port": 28643,
+    "firstSeenAtUtc": "2027-01-02T05:53:05.8982477+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:53:06.0001515+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
