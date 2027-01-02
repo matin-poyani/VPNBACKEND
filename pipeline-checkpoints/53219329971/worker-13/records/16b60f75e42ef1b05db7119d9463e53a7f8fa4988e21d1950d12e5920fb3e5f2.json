@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "16b60f75e42ef1b05db7119d9463e53a7f8fa4988e21d1950d12e5920fb3e5f2",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:43:28.7243205+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://c28f2f1e-265c-4672-ab64-d038254cc362:8264dd9849a38cf8@172.67.206.75:443?congestion_control=bbr\u0026udp_relay_mode=quic#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa",
+    "name": "[\uD83C\uDF10 XX] TUIC | src:sub-88b8ecacfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.206.75",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:43:28.5803464+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:43:28.7243842+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
