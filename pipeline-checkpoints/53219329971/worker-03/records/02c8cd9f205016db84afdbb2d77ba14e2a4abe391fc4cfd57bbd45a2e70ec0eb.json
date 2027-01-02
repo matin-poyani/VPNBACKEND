@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "02c8cd9f205016db84afdbb2d77ba14e2a4abe391fc4cfd57bbd45a2e70ec0eb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:56.3830291+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://@z-sg2.mfa.cat:10014?allowInsecure=1\u0026security=tls\u0026sni=www.cloudflare.com\u0026type=tcp# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "z-sg2.mfa.cat",
+    "port": 10014,
+    "firstSeenAtUtc": "2027-01-02T00:58:56.2817222+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:56.3830959+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
