@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "013e049f3e357dd647e6cd597ab3694d1d9393e0910c784a9e7f624d399b8cd5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:29.7711129+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://99c5b713-dedf-4a10-8070-916ff3f49b0e@84.46.251.105:443?path=%2F\u0026security=tls\u0026encryption=none\u0026host=fs.qicai99.com\u0026type=ws\u0026allowInsecure=0\u0026sni=fs.qicai99.com#\u003E\u003E@v2rayngvpn",
+    "name": "\u003E\u003E@v2rayngvpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "84.46.251.105",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:08:25.3100985+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:29.7711796+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
