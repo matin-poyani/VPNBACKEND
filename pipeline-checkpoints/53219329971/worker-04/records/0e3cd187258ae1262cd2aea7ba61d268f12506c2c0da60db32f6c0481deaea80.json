@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0e3cd187258ae1262cd2aea7ba61d268f12506c2c0da60db32f6c0481deaea80",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:42:12.2069847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ec108c5-5c08-4a9f-ad1b-bf60328792d4@141.193.213.21:2096?path=%2Ffree-server.techsonic.cloud\u0026security=tls\u0026encryption=none\u0026host=free-server.techsonic.cloud\u0026fp=chrome\u0026type=ws\u0026sni=free-server.techsonic.cloud#vless-45937",
+    "name": "vless-45937",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "141.193.213.21",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T02:42:10.0155093+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:42:12.2070615+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
