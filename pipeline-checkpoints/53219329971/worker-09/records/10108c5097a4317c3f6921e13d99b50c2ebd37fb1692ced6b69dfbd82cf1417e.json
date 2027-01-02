@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "10108c5097a4317c3f6921e13d99b50c2ebd37fb1692ced6b69dfbd82cf1417e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:30.0698439+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://129a2b07-4539-03ec-82f9-458aed4969a3@5.42.96.196:18443?security=reality\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%5D%7D\u0026pbk=rIdNHXmSPNmJTmtQnY5TwaQL2IcJgqD5z-VSWTDFBHo\u0026headerType=\u0026fp=firefox\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=ru1.rupanel.top\u0026sid=ba72496a1e23e1bc\u0026allowInsecure=0#4Sarina-434129c6f2",
+    "name": "4Sarina-434129c6f2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.42.96.196",
+    "port": 18443,
+    "firstSeenAtUtc": "2027-01-02T02:46:29.4195554+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:30.0699372+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
