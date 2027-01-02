@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "00c0f6c0692ab1f1a4b5bc7e6afb6f47c9443858ef10f1781a3156ec1f7601a0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:04:33.7539249+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://630c01ee-92db-4a15-9573-0955853ce362@104.21.61.43:443?encryption=none\u0026host=w26io.deonta-yancy.workers.dev\u0026path=%2F\u0026security=tls\u0026sni=w26io.deonta-yancy.workers.dev\u0026type=ws#\uD83D\uDE80PF490733",
+    "name": "\uD83D\uDE80PF490733",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.61.43",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:04:31.3976572+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:04:33.7540059+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
