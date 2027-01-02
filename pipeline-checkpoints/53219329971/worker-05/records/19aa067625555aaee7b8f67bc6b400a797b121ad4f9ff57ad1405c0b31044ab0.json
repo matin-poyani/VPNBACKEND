@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "19aa067625555aaee7b8f67bc6b400a797b121ad4f9ff57ad1405c0b31044ab0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:51:45.2984095+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8955a88a-fab9-4721-9c39-4a6c5f698ac1@185.71.67.185:443?alpn=http/1.1\u0026encryption=none\u0026fp=firefox\u0026path=/api/v2/upload/2aec3a50a58a\u0026security=tls\u0026sni=mlt.spbculture.org\u0026type=ws#4Kian-8332",
+    "name": "4Kian-8332",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.71.67.185",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:51:41.7548767+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:51:45.2984998+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
