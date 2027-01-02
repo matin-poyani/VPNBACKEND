@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1ce8eb6c81fb11bb3b0f9f4d3625873e896f9f5e7cfe495a671da7b6cbcbe87e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:10:53.460232+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://deafe9b1-9cdd-4b37-f38b-6b6df25afbe5@5.75.209.216:100?security=none\u0026encryption=none\u0026host=speedtest.net\u0026headerType=http\u0026type=tcp#AkamVpn",
+    "name": "AkamVpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.75.209.216",
+    "port": 100,
+    "firstSeenAtUtc": "2027-01-02T04:10:53.3589581+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:10:53.4603043+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
