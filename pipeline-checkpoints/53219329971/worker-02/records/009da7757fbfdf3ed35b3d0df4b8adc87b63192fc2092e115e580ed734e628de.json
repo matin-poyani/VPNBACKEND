@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "009da7757fbfdf3ed35b3d0df4b8adc87b63192fc2092e115e580ed734e628de",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:09:30.0777993+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://22d6d3c5-bade-403d-9d0f-97ee7124c996@46.8.103.95:443?mode=auto\u0026amp;path=%2Fapi\u0026amp;security=reality\u0026amp;encryption=none\u0026amp;extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026amp;pbk=bBJBX9BMI8-u3HVChT8tSTK3wOSVv5g4AG1S0V_FrCs\u0026amp;fp=chrome\u0026amp;spx=%2Fb7789fdfb03795b\u0026amp;type=xhttp\u0026amp;sni=blog.api.www.cloudflare.com\u0026amp;sid=1c51349909ab#[104504]",
+    "name": "[104504]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "46.8.103.95",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:09:29.9756758+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:09:30.0779325+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
