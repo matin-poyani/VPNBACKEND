@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1b45ec41c0fc5948e28a2fe76fc06e86c64307a9a02920c20a46440aafd53741",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:49:02.4399619+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://96eec36e-2c44-5b09-898e-6f0f0526e57f@151.101.1.57:80?mode=auto\u0026path=%2Flogin\u0026security=none\u0026encryption=none\u0026extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026host=shangulin.global.ssl.fastly.net\u0026type=xhttp#[25199][US][0][VLESS][None][Outline_Vpn][2026-06-02][2026-08-16 00:34]",
+    "name": "[25199][US][0][VLESS][None][Outline_Vpn][2026-06-02][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.1.57",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T03:49:02.3378066+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:49:02.4400439+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
