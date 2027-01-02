@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0c869b7703ab36cd66c8bcfb6f6b464ff68ff795fcbeb4d87b56f445c7d2c5df",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:23:09.7779903+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.123:8880?mode=gun\u0026security=none\u0026encryption=none\u0026authority=%2F\u0026type=grpc#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Aelf2017spring-configshub",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:elf2017spring-configshub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.236.232.123",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T02:23:09.6767032+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:23:09.7780659+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
