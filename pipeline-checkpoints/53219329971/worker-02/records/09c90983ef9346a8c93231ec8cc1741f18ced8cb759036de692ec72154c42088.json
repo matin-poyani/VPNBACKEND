@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "09c90983ef9346a8c93231ec8cc1741f18ced8cb759036de692ec72154c42088",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:20:00.5405833+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4dc0b42a-1a8a-4337-851b-5d8a1f149fca@172.64.149.54:8443?\u0026security=tls\u0026sni=Kingdom.turbooo-server.com\u0026type=ws\u0026headerType=none\u0026host=Kingdom.turbooo-server.com\u0026path=%2F#\u003E\u003E@v2nodes",
+    "name": "\u003E\u003E@v2nodes",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.149.54",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:19:58.2830564+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:20:00.5406678+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
