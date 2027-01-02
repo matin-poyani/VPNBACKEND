@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "30d619ca9c15a073c1d0e77edc739f3c6a0fac73be55877a2a1824da554e28e9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:43:10.3332268+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b67d3dc7-7303-480f-87cf-22817318d8c5@85.15.17.2:443?encryption=none\u0026security=tls\u0026sni=blog.mkorx.in\u0026alpn=h2%2Chttp%2F1.1\u0026fp=edge\u0026type=grpc\u0026serviceName=blog.mkorx.in\u0026mode=gun#%5B%F0%9F%87%B5%F0%9F%87%B1%20PL%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDF5\uD83C\uDDF1 PL] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "85.15.17.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:43:03.1994096+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:43:10.3333045+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
