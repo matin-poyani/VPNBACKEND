@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "03afa4988f1599140c7293e564732f6c63aa9c92f17ae3564aeb3a03c37ea6de",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:33:02.87552+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://75c4f08d-2264-4a04-ae9c-1220a2095161@clean.planetshop1.store:2083?security=tls\u0026sni=direct.planetshop1.store\u0026fp=chrome\u0026type=ws\u0026path=/wss57888\u0026host=direct.planetshop1.store\u0026encryption=none#SnowGuard",
+    "name": "SnowGuard",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "clean.planetshop1.store",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T01:33:00.6468673+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:33:02.8755779+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
