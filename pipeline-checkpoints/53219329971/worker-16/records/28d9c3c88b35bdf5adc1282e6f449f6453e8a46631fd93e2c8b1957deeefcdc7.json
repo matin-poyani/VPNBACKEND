@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "28d9c3c88b35bdf5adc1282e6f449f6453e8a46631fd93e2c8b1957deeefcdc7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:10:00.9251406+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7bd180e8-1142-4387-93f5-03e8d750a896@149.28.82.21:443?security=tls\u0026sni=python-graysongon.wasmer.app\u0026type=ws\u0026host=python-graysongon.wasmer.app\u0026path=%2F7bd180e8\u0026allowInsecure=0#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "149.28.82.21",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:09:58.0025349+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:10:00.9252402+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
