@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0df6df2882e6ab67e41aa8e2a99fdc8ec4de305285e0427e144721210da96517",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:15.096445+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@eager-camel.rooster465.autos:443?sni=eager-camel.rooster465.autos\u0026allowInsecure=1\u0026type=tcp#[3139][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[3139][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "eager-camel.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:46:14.9951332+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:15.0965191+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
