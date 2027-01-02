@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "211e1845469508df11a255b251ce3b14c3763233da04344013d93a41094838a2",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:46:07.6004339+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://75fde681-ec64-4654-86fa-30732e8e179c@104.16.243.59:443/?type=ws\u0026encryption=none\u0026flow=\u0026host=nginx.nscl.ir\u0026path=%2Fassets\u0026security=tls\u0026sni=NGINX.NSCl.IR\u0026alpn=h3#%40mehrosaboran",
+    "name": "@mehrosaboran",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.243.59",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:46:07.4986024+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:46:07.600505+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
