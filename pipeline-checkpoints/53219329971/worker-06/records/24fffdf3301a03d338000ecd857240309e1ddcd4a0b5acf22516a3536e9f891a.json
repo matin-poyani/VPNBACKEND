@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "24fffdf3301a03d338000ecd857240309e1ddcd4a0b5acf22516a3536e9f891a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:10:51.5815214+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6646dc06-0ac3-429a-96aa-8c60f506163f@193.151.145.249:2086?security=none\u0026encryption=none\u0026host=bmw.com\u0026headerType=http\u0026type=tcp#vless-65156",
+    "name": "vless-65156",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "193.151.145.249",
+    "port": 2086,
+    "firstSeenAtUtc": "2027-01-02T05:10:51.4793223+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:10:51.5815884+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
