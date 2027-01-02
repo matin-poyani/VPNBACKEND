@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "28d0985240fbfc20361e8e9fe39afa48572deae0a6f7d08f1d8b05075481c342",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:27:23.4211136+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1450ad35-749d-4cf2-af05-61fca3044904@194.77.69.204:443?encryption=none\u0026security=tls\u0026sni=hl-api-01.cloudpeak.hosting\u0026alpn=http%2F1.1\u0026type=ws\u0026host=hl-api-01.cloudpeak.hosting\u0026path=%2Fupload\u0026dns=1.1.1.1\u0026domain=hl-api-01.cloudpeak.hosting\u0026ipver=ipv4\u0026udp=true\u0026fragment=true\u0026fragmentPackets=2-8\u0026fragmentLength=100-300\u0026fragmentInterval=10-30\u0026fragmentSleep=50",
+    "name": "VLESS 194.77.69.204",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "194.77.69.204",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:27:08.4054671+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:27:23.4212012+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
