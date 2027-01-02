@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "025e664ca5e9d147d5f76c3182b5ae656358e0cbd28149fc1024f7e03935eca2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:25:44.2029797+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://SVNTEAM15@speedtest.net:443?path=%2FSVNTEAM%2CPROVIP%2CSVNTEAM%3Fed%3D1024\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=Speed.Site\u0026fp=firefox\u0026type=ws\u0026sni=speedtest.net# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "speedtest.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:25:44.0350605+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:25:44.2030629+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
