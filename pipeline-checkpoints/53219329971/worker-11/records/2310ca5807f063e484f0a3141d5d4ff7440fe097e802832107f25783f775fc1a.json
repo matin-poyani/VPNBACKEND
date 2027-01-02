@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2310ca5807f063e484f0a3141d5d4ff7440fe097e802832107f25783f775fc1a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:47:30.2621181+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@188.114.97.6:443?path=%2F%2Fassignment\u0026security=tls\u0026fm=%7B%22tcp%22%3A\u002B%5B%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22packets%22%3A\u002B%22tlshello%22%2C\u002B%22lengths%22%3A\u002B%5B%220%22%2C\u002B%22104%22%2C\u002B%221%22%5D%2C\u002B%22delays%22%3A\u002B%5B%220%22%5D%2C\u002B%22maxSplit%22%3A\u002B%220%22%7D%7D%2C%7B%22type%22%3A\u002B%22fragment%22%2C\u002B%22settings%22%3A\u002B%7B%22#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-0de189a2a4",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:sub-0de189a2a4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:47:29.070724+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:47:30.2621966+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
