@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "19f2a7206390879f976080c199f15671897b8822b24fd58f141e58e87b8e6df8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:53:20.5539901+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@kdym64e4.edgecdn.pro:443?encryption=none\u0026security=tls\u0026sni=warmgull.com\u0026fp=firefox\u0026alpn=http%2F1.1%2Ch2\u0026type=xhttp\u0026host=warmgull.com\u0026path=%2Fapi%2Fv1%2Fupload\u0026mode=auto\u0026extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%7D%7D#c_1644",
+    "name": "c_1644",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "kdym64e4.edgecdn.pro",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:53:20.3731119+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:53:20.5540803+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
