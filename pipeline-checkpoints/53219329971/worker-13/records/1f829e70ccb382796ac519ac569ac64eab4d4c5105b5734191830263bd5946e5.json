@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1f829e70ccb382796ac519ac569ac64eab4d4c5105b5734191830263bd5946e5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:19.5137541+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@188.114.98.0:443?alpn=h2\u0026fm={\u0022tcp\u0022: [{\u0022type\u0022: \u0022fragment\u0022, \u0022settings\u0022: {\u0022packets\u0022: \u0022tlshello\u0022, \u0022lengths\u0022: [\u00220\u0022, \u0022104\u0022, \u00221\u0022], \u0022delays\u0022: [\u00220\u0022], \u0022maxSplit\u0022: \u00220\u0022}},{\u0022type\u0022: \u0022fragment\u0022, \u0022settings\u0022: {\u0022packets\u0022: \u00221-1\u0022, \u0022lengths\u0022: [\u0022114\u0022, \u00221\u0022], \u0022delays\u0022: [\u00221\u0022], \u0022maxSplit\u0022: \u002211\u0022}}]}\u0026fp=unsafe\u0026type=xhttp\u0026sni=fortuna.masynbazar.ru\u0026mode=packet-up\u0026path=/\u0026security=tls\u0026encryption=none\u0026extra={\u0022scMaxEachPostBytes\u0022:\u0022\u002B1000000\u0022,\u0022\u002B\\\u0022scMaxConcurrentPosts\\\u0022\u0022:\u0022\u002B100\u0022,\u0022\u002B\\\u0022scMinPostsIntervalMs\\\u0022\u0022:\u0022\u002B30\u0022,\u0022\u002B\\\u0022xPaddingBytes\\\u0022\u0022:\u0022\u002B\\\u0022100-1000\\\u0022\u0022,\u0022\u002B\\\u0022noGRPCHeader\\\u0022\u0022:\u0022\u002Bfalse\u0022}\u0026insecure=0\u0026host=fortuna.masynbazar.ru\u0026allowInsecure=0#@ConfigV2RayNG",
+    "name": "@ConfigV2RayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.98.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:37:19.2230576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:19.5138382+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
