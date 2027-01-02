@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "03c4397a40b0fe57b9f1fae22ab2794b9edea88d2100f1cacf3fbee14f01bc4e",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:31:00.5917295+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://38e38f61-b1dd-4b34-90d0-f6222fd7393f:e7b1c11f0d40cc95@tuic2.freelines.net:443/?congestion_control=bbr\u0026udp_relay_mode=native\u0026sni=www.apple.com\u0026alpn=h3\u0026allow_insecure=1#irancpi.net-tuic2",
+    "name": "irancpi.net-tuic2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tuic2.freelines.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:30:45.5749977+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:31:00.591805+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
