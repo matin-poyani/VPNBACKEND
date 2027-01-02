@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "007892d4f3f1b0fd74897d5e1ae32ab17e43fa38824d197324bb295dc9d7d176",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:03:05.1108122+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@together-mayfly.rooster465.autos:443?sni=together-mayfly.rooster465.autos\u0026allowInsecure=1\u0026type=tcp#[3536][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[3536][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "together-mayfly.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:03:05.0093494+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:03:05.1109337+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
