@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "28dbf63f64792a34f34cb39b78742c711dc0caa90e06ec43612db368b144101d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:17:50.5573889+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?allowInsecure=1\u0026amp;encryption=none\u0026amp;flow=xtls-rprx-vision\u0026amp;fp=firefox\u0026amp;security=tls\u0026amp;sni=api-v2.adhara.gripe\u0026amp;type=tcp#@vpnv2rayNGv",
+    "name": "@vpnv2rayNGv",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.231.104.218",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:17:50.4557443+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:17:50.5574585+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
