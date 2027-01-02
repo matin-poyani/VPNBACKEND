@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1f960b5dbde9129d63f9a121d4f689440c0457915199c853f2acdc48f73602a1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:33:44.9934003+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eb2c21bf-ac84-442e-8869-c0f208ef9a4c@187.54.9.125:8443?security=reality\u0026encryption=none\u0026sni=ro.static-s3.org\u0026fp=firefox\u0026pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg\u0026sid=1fc0086b06f0c819\u0026extra=%7B%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConcurrency%22%3A%2216-32%22%7D%7D\u0026type=xhttp\u0026path=%2Fapi\u0026mode=auto#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] VLESS-Reality | src:sub-1df06b94c6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "187.54.9.125",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:33:44.3520016+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:33:44.993513+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
