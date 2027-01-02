@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "006d9bd4050d3663bcb3c79e59ed80fd65726425528c1d84d9b474d3ed9d771b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:01:47.3535768+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://99df3ab6-784b-4081-9a63-9aba4af10f5c@amsterdam.furkbalancer.net:443?\u0026security=tls\u0026fp=chrome\u0026sni=amsterdam.furkbalancer.net\u0026type=ws\u0026headerType=none\u0026host=amsterdam.furkbalancer.net\u0026path=/vless#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "amsterdam.furkbalancer.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:01:32.3146791+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:01:47.3536848+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
