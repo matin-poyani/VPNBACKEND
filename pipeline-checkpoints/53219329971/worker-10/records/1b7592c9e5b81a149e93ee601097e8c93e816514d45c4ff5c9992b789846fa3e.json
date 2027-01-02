@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1b7592c9e5b81a149e93ee601097e8c93e816514d45c4ff5c9992b789846fa3e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:17:40.5447774+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cda46d08-5566-486e-b1ff-27d799f7d00b@ge.xiivpn.sbs:5050?type=grpc\u0026security=reality\u0026sni=yahoo.com\u0026fp=chrome\u0026pbk=ox_RW0XsIUnajViz8Ex0IeeyZW4DG62kG7aexleS1Wk\u0026sid=e0d08a93#DE",
+    "name": "DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ge.xiivpn.sbs",
+    "port": 5050,
+    "firstSeenAtUtc": "2027-01-02T04:17:38.392229+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:17:40.5448378+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
