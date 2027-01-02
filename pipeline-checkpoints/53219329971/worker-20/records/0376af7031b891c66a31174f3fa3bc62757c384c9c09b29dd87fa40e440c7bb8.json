@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0376af7031b891c66a31174f3fa3bc62757c384c9c09b29dd87fa40e440c7bb8",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:31:41.8839585+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://05519058-d2ac-4f28-9e4a-2b2a1386749e@13.36.129.164:22224?path=%2Ftelegram-channel-vlessconfig\u0026security=tls\u0026sni=trojan.burgerip.co.uk\u0026type=ws#ss-12914",
+    "name": "ss-12914",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.36.129.164",
+    "port": 22224,
+    "firstSeenAtUtc": "2027-01-02T01:31:41.7825714+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:31:41.8842645+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
