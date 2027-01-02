@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1ebd92e1abac16eadc53c72cf337268deb6b2002fb1507a8466795de1cfc2e7a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:30:44.3530726+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5f7d0b15-9e2d-4e55-843c-b768239f5749@143.246.200.104:443?security=tls\u0026encryption=none\u0026headerType=none\u0026fp=firefox\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=fi3.yndx-game.com#AutoAiVPN6720142",
+    "name": "AutoAiVPN6720142",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "143.246.200.104",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:30:41.6462632+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:30:44.3531609+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
