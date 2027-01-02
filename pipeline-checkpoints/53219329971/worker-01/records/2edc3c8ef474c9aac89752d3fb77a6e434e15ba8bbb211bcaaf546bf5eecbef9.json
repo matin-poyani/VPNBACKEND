@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2edc3c8ef474c9aac89752d3fb77a6e434e15ba8bbb211bcaaf546bf5eecbef9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:53:35.4405534+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fef4a93d-eb4f-4657-b56b-32a0dc060045@openai.com:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=dev.qsaas.dev\u0026type=ws\u0026allowInsecure=1\u0026sni=dev.qsaas.dev#\u003E\u003E@prrofile_purple",
+    "name": "\u003E\u003E@prrofile_purple",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "openai.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:53:35.3386991+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:53:35.4406167+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
