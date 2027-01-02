@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "209b858c2380e138f80d0896555b3343b8e7bb82ab636cf9ea86da1f41a8f5d8",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:44:23.8541955+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@chatgpt.com:443/?security=tls\u0026sni=www.gossipglove.com\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=www.gossipglove.com\u0026path=/assignment#trojan-9736",
+    "name": "trojan-9736",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "chatgpt.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:44:22.5983022+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:44:23.8542702+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
