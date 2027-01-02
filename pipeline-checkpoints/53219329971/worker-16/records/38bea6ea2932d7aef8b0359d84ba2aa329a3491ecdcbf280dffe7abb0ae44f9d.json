@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "38bea6ea2932d7aef8b0359d84ba2aa329a3491ecdcbf280dffe7abb0ae44f9d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:17:56.1539797+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://921c3e7a-35b5-4499-aef5-363fd050bb29@160.153.0.8:443?security=tls\u0026sni=s1.digikala-iranian.org\u0026type=grpc#%5B%F0%9F%8C%90%20XX%5D%20VLESS-grpc%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] VLESS-grpc | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "160.153.0.8",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:17:54.0023503+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:17:56.1540669+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
