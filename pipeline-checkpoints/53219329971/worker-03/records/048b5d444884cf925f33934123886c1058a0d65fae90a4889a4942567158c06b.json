@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "048b5d444884cf925f33934123886c1058a0d65fae90a4889a4942567158c06b",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:10:23.334415+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://on4fCamU2E@91.107.252.182:26805?type=tcp\u0026security=none#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Aelf2017spring-configshub",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:elf2017spring-configshub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.107.252.182",
+    "port": 26805,
+    "firstSeenAtUtc": "2027-01-02T01:10:23.2332686+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:10:23.3345008+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
