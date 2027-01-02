@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2eabecc56a049ccf2a44966ee3356b0688116a1ebd889636d29aca510b064e66",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:52:29.4465668+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@dnschecker.org:443?security=tls\u0026sni=trojanmz.pages.dev\u0026fp=randomized\u0026type=ws\u0026host=trojanmz.pages.dev\u0026path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dnschecker.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:52:29.2301456+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:52:29.4466587+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
