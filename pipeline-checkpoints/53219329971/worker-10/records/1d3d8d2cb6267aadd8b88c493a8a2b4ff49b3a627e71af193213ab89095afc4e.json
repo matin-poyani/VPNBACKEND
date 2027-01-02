@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1d3d8d2cb6267aadd8b88c493a8a2b4ff49b3a627e71af193213ab89095afc4e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:29:16.3637303+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b8799fac-622a-4142-aab2-2aa862ad35f2@104.18.21.69:80?encryption=none\u0026security=none\u0026type=ws\u0026host=vixon.portab.org\u0026path=/#CDN%20104.18.21.69",
+    "name": "CDN 104.18.21.69",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.21.69",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T04:29:16.2619753+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:29:16.3637949+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
