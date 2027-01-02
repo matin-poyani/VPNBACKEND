@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "17cb61c0984855d5d4c32ea59ffad0ca16ea78e7259840b8f084fd2adb342667",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:50:01.1994038+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eeb6823c-b926-4ea2-866a-5542edd26e59@172.66.45.6:443?security=tls\u0026type=ws\u0026path=/\u0026host=t1s1.rittbo.kdns.fr\u0026packetEncoding=xudp\u0026sni=t1s1.rittbo.kdns.fr\u0026fp=chrome\u0026encryption=none#4Nika-12901",
+    "name": "4Nika-12901",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.45.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:49:58.9655376+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:50:01.1994709+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
