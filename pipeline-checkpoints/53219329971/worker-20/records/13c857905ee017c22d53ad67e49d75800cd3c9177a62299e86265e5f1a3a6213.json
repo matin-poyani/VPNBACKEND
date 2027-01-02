@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "13c857905ee017c22d53ad67e49d75800cd3c9177a62299e86265e5f1a3a6213",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:21:15.3615664+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@47.129.156.223:443?security=tls\u0026sni=immune-grackle.rooster465.autos\u0026fp=chrome\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#4Nika-a233485b19",
+    "name": "4Nika-a233485b19",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "47.129.156.223",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:21:00.3257688+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:21:15.3616406+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
