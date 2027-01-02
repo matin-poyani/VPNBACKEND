@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "1372ab22d17e6e0ca25c84e874bfed0fcebb800c2657e2db316bf687ee50271a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:24:24.4149511+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2c634977-584e-4e1f-b501-1b70c77a6743@dismissaltree.net:2053?security=tls\u0026sni=dismissaltree.net\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026type=xhttp\u0026path=%2Fapi%2Fv1%2Fupload\u0026mode=auto\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%220%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22cMaxReuseTimes%22%3A%2264-128%22%7D%7D\u0026packetEncoding=xudp\u0026encryption=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-xhttp%20%7C%20src%3Asub-3214a1813d",
+    "name": "[\uD83C\uDF10 XX] VLESS-xhttp | src:sub-3214a1813d",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dismissaltree.net",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T03:24:24.2311078+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:24:24.4150449+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
