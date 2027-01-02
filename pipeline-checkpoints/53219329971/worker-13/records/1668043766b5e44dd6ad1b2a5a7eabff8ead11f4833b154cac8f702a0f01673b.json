@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1668043766b5e44dd6ad1b2a5a7eabff8ead11f4833b154cac8f702a0f01673b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:42:00.6529141+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ac100002-eb6f-11f0-8d36-0242be341edf@212.233.78.18:443?encryption=none\u0026security=tls\u0026sni=play-msk2-70-cdp4.uiu.fyi\u0026alpn=h2%2Ch3\u0026type=xhttp\u0026path=%2Fapi%2Fv2%2F\u0026host=play-msk2-70-cdp4.uiu.fyi\u0026mode=auto\u0026extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D\u0026fp=safari\u0026allowInsecure=0#4Mohsen-d13e4a65cd | 161ms",
+    "name": "4Mohsen-d13e4a65cd | 161ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.233.78.18",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:41:59.9747022+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:42:00.6529788+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
