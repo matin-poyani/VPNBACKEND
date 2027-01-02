@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2cf9f79891eef1415dff7f440ddde173249e965911d873595b2894df6f2ce741",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:44:31.9866891+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4fcbd340-8334-4309-941b-5b9c61d43215@web-production-7dfd6.up.railway.app:443?alpn=http%2F1.1\u0026encryption=none\u0026fp=chrome\u0026host=web-production-7dfd6.up.railway.app\u0026path=%2Fvl-ws\u0026security=tls\u0026sni=web-production-7dfd6.up.railway.app\u0026type=ws#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "web-production-7dfd6.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:44:28.3748736+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:44:31.9867758+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
