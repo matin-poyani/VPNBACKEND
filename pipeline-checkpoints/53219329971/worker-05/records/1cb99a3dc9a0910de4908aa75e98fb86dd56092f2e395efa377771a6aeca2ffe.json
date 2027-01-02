@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1cb99a3dc9a0910de4908aa75e98fb86dd56092f2e395efa377771a6aeca2ffe",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:10:40.9254669+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dd777f39-2996-4269-b88f-0b64436d0274@188.114.99.0:2096?path=/\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=capitalnet.jokerv2ray.store\u0026fp=firefox\u0026type=ws\u0026sni=joinchannel.jokerv2ray.store#188.114.99.0%20-%20By%20q31r",
+    "name": "188.114.99.0 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.99.0",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T04:10:38.7289826+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:10:40.9255185+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
