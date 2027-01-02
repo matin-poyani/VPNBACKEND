@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "38a7ed9d0d60dfba4caebcba1909444b00e53e0a9c7a9d4eb89a850105119c75",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:17:28.2236293+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://63db084a-e2ce-46db-9dd6-d4ed2c3d2663@sg01.freeflyingcloud.xyz:35702?sni=sg01.freeflyingcloud.xyz\u0026peer=sg01.freeflyingcloud.xyz\u0026security=tls#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-1cc153c353",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:sub-1cc153c353",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sg01.freeflyingcloud.xyz",
+    "port": 35702,
+    "firstSeenAtUtc": "2027-01-02T06:17:26.6279025+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:17:28.2237089+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
