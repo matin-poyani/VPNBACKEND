@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0354673bb525a5ce75e9f85d60f5e2e05ce915f4d0462b49db01aca549bfe261",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:23:09.8426968+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://f40b1e441addaec3@45.76.44.57:443?insecure=1\u0026sni=google.co\u0026obfs=salamander\u0026obfs-password=2db7b42a#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDF10 XX] Hysteria2 | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.76.44.57",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:22:54.827746+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:23:09.8427672+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
