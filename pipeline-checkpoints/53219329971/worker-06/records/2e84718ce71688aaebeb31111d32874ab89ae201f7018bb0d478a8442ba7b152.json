@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "2e84718ce71688aaebeb31111d32874ab89ae201f7018bb0d478a8442ba7b152",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:56:36.3623177+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@208.69.78.19:443?security=tls#CH   TROJAN-TCP-TLS - AS-GLOBALTELEHOST  208.69.78.19",
+    "name": "CH   TROJAN-TCP-TLS - AS-GLOBALTELEHOST  208.69.78.19",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "208.69.78.19",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:56:33.7591172+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:56:36.3623761+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
