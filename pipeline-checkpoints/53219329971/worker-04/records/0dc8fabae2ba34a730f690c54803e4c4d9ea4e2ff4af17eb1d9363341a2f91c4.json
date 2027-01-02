@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0dc8fabae2ba34a730f690c54803e4c4d9ea4e2ff4af17eb1d9363341a2f91c4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:38:58.2260241+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://54ee32c1-a9bb-4ef3-8173-444458b90f47@51.195.219.173:8080?mode=gun\u0026security=tls\u0026alpn=h2,http/1.1\u0026type=grpc\u0026serviceName=grpc\u0026sni=plan9sim.online# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.195.219.173",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-02T02:38:52.0867677+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:38:58.2261167+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
