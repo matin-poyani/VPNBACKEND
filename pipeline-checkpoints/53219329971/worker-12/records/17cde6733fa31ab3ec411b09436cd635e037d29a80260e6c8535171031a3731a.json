@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "17cde6733fa31ab3ec411b09436cd635e037d29a80260e6c8535171031a3731a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:42:48.3103952+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5acad5f8-9bef-4b89-a102-4c46329a7322@mci.dominogolden.eu.org:2083?mode=multi\u0026security=tls\u0026encryption=none\u0026fp=randomized\u0026type=grpc\u0026serviceName=\u0026sni=osn.dominogolden.eu.org# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mci.dominogolden.eu.org",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T03:42:45.2244039+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:42:48.3104666+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
