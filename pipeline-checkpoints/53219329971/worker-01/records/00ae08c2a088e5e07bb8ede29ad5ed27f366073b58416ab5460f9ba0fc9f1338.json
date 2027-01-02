@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "00ae08c2a088e5e07bb8ede29ad5ed27f366073b58416ab5460f9ba0fc9f1338",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:52.1705121+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://838f5273-5d2d-4630-a0f5-9cc8e4aef4d6@77.91.122.108:2198?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20VLESS-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDF3\uD83C\uDDF1 NL] VLESS-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "77.91.122.108",
+    "port": 2198,
+    "firstSeenAtUtc": "2027-01-02T01:05:52.0689933+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:52.1708026+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
