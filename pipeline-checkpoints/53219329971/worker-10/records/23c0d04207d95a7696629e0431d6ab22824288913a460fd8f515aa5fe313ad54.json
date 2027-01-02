@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "23c0d04207d95a7696629e0431d6ab22824288913a460fd8f515aa5fe313ad54",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:09:32.1467815+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://70e20b2e-3b1f-4c25-9a3d-9240570391bb@185.140.12.160:2083?type=grpc\u0026encryption=none\u0026flow=\u0026serviceName=grpc\u0026security=tls\u0026sni=derman.neobo-tooth.ru\u0026fp=ios#AutoAiVPN5138150",
+    "name": "AutoAiVPN5138150",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.140.12.160",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T05:09:29.8647026+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:09:32.1468776+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
