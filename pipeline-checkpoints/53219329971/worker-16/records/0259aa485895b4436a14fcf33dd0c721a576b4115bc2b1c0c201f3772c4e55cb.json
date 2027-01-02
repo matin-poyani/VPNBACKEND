@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0259aa485895b4436a14fcf33dd0c721a576b4115bc2b1c0c201f3772c4e55cb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:16.312909+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://394f6981-a782-4779-9a85-e6cf22935d93@185.229.191.46:8443?encryption=none\u0026security=tls\u0026sni=ams1.fromblancwithlove.com\u0026type=tcp#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.229.191.46",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T00:58:15.8469504+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:16.3129481+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
