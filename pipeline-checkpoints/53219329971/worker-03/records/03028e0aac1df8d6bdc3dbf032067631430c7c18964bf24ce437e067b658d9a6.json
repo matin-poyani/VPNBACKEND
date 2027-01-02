@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "03028e0aac1df8d6bdc3dbf032067631430c7c18964bf24ce437e067b658d9a6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:59:57.6678448+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3b940e86-7b0d-40da-acf1-12d334e41023@199.232.20.11:80/?type=ws\u0026encryption=none\u0026flow=\u0026host=Fastapi.Org\u0026path=%2F\u0026ed=2560\u0026eh=Sec-WebSocket-Protocol# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.20.11",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T00:59:57.5665949+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:59:57.6679053+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
