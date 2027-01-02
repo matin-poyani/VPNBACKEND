@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1af6de9ad9150629c22e2a95a77e859c73a473907cbc2fcd41f5903c830f5064",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:05:35.2340413+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ba5a9aff-f007-4c36-b4d5-86c80102981c@151.101.193.242:443?security=tls\u0026encryption=none\u0026insecure=0\u0026host=barbered-mattocks.video-streams.org\u0026fp=firefox\u0026type=ws\u0026allowInsecure=0\u0026sni=barbered-mattocks.video-streams.org",
+    "name": "VLESS 151.101.193.242",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.193.242",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:05:32.3873975+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:05:35.2341041+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
