@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "24f9b64b972adbe8229395979c60dd4cd901a01d53c9ba83d89b218f4784c64c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:08:48.2524963+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4fd0c05c-3d20-4512-9628-0eeade38d4c4@all.vpncustomize.cam:2096?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@VPNCUSTOMIZE\u0026sni=CaNNectV2ray-OnlyIRAN-mCi-iraracnzsk-rgt-mkh.varzesh3-CDN.site",
+    "name": "VLESS all.vpncustomize.cam",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "all.vpncustomize.cam",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T05:08:45.7979335+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:08:48.252567+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
