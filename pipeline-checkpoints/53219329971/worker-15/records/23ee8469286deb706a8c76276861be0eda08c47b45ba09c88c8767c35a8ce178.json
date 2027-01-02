@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "23ee8469286deb706a8c76276861be0eda08c47b45ba09c88c8767c35a8ce178",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:04.4301369+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dd3b59f1-1fa8-44f2-b188-45d8929a08ae@104.18.37.228:8443?path=/sg-melbi\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=ch2.talanetwork.eu.org\u0026fp=chrome\u0026ech=cloudflare-ech.com\u002Budp://1.1.1.1\u0026type=ws\u0026allowInsecure=0\u0026sni=ch2.talanetwork.eu.org#CDN%20104.18.37.228",
+    "name": "CDN 104.18.37.228",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.37.228",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:37:02.1310597+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:04.4302162+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
