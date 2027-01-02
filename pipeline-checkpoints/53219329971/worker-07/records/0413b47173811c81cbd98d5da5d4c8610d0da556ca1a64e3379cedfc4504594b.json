@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "0413b47173811c81cbd98d5da5d4c8610d0da556ca1a64e3379cedfc4504594b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:24.5347903+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26524cce-d514-4014-a426-365fb266a14d@135.125.190.13:2053?\u0026security=tls\u0026fp=random\u0026sni=cyuxj212pnq.chinat.indevs.in\u0026type=ws\u0026headerType=none\u0026host=cyuxj212pnq.chinat.indevs.in\u0026path=%2Fdanfeng#vless-25449",
+    "name": "vless-25449",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "135.125.190.13",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:05:09.5119297+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:24.5348597+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
