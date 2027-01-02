@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1854cb5c4fa8082a2a6e31685481f8a0ac6613a86779b96821c90064da8f4cd1",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:52:52.1130799+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://7b12dfabbe374661a12d11d698d86fbd@151.101.56.7:443?mode=packet-up\u0026path=%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026host=networkzvx.global.ssl.fastly.net\u0026fp=firefox\u0026type=xhttp\u0026allowInsecure=0\u0026sni=ssl.fastly.com# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.56.7",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:52:51.7592535+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:52:52.1132054+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
