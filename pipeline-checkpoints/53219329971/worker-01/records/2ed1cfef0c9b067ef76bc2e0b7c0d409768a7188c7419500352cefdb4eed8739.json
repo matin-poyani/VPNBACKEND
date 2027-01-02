@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2ed1cfef0c9b067ef76bc2e0b7c0d409768a7188c7419500352cefdb4eed8739",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:53:14.2244062+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8836eecd-0455-4e2e-8e78-d5938b565029@ch-gt-01.com:8443?security=reality\u0026encryption=none\u0026pbk=8qHRGcCezzSu4S-Cz9l19BNRLWm4MkaSwZV3dNrLEwc\u0026headerType=none\u0026fp=random\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=tradingview.com\u0026sid=d037f6f67cc90016\u0026path=/XIXVPN?ed=2560#vless-67064",
+    "name": "vless-67064",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ch-gt-01.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:53:11.8988474+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:53:14.2244846+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
