@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "005eddcc2b3732fd647af2968d28905cd6c6f56cfe173dc904a6a61df9a2ee2b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:59:04.6766437+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8fa18aa0-d839-4954-b797-c4c73d7a0503@91.242.241.45:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=sin5.vpntype.dev\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026allowInsecure=1\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20VL-TCP-TLS%20%F0%9F%87%B8%F0%9F%87%AC%20SG-91.242.241.45%3A443",
+    "name": "\uD83D\uDD12 VL-TCP-TLS \uD83C\uDDF8\uD83C\uDDEC SG-91.242.241.45:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.242.241.45",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:59:04.575023+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:59:04.6767579+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
