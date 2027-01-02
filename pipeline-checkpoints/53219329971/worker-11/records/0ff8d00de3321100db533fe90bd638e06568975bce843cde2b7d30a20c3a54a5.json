@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0ff8d00de3321100db533fe90bd638e06568975bce843cde2b7d30a20c3a54a5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:47:05.7923731+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9f0d6a8a-4a41-4295-8fa4-32957ccc59fa@vladimirputin.elterido.ir:2083?path=%2Fapi03\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026host=de.elterido.ir\u0026fp=chrome\u0026type=ws\u0026sni=de.elterido.ir#vless-68325",
+    "name": "vless-68325",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vladimirputin.elterido.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T02:47:03.081088+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:47:05.7924441+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
