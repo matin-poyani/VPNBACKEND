@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "06e464f063f360a20d1aaa0b88b1770ed90aed689969fe703b1ee9b3c2cb1ad6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:29:20.176882+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://800a232e-97a0-4025-a3ab-afe7636ccacb@199.232.211.52:443?type=xhttp\u0026security=tls\u0026encryption=none\u0026sni=cdn.steamstatic.com\u0026fp=chrome\u0026alpn=h3\u0026path=%2F\u0026host=rust-ger.global.ssl.fastly.net\u0026mode=packet-up#4Nika-ffe4e21bf4",
+    "name": "4Nika-ffe4e21bf4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.211.52",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:29:19.7054062+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:29:20.1769437+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
