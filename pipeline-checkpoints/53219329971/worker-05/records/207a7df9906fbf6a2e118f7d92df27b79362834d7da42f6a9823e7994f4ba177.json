@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "207a7df9906fbf6a2e118f7d92df27b79362834d7da42f6a9823e7994f4ba177",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:03.1907543+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://354c94a0-465d-4a29-a54d-b2f9c6470618@57.128.251.195:443?type=tcp\u0026sni=www.digikala.com\u0026fp=chrome\u0026pbk=gQ2tcAzqhEURxYqPNxQC6IexJIOycyhqv4uR0My_0wg\u0026sid=93\u0026allowInsecure=1#vless-59778",
+    "name": "vless-59778",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "57.128.251.195",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:35:03.0892893+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:03.1908221+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
