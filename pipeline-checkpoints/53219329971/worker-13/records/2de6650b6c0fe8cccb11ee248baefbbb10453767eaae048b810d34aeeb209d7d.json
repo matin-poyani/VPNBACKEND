@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2de6650b6c0fe8cccb11ee248baefbbb10453767eaae048b810d34aeeb209d7d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:49:03.9509635+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1ca7e43f-a737-4667-948e-67c2059f82e9@104.26.14.16:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026host=falcunargo.f0e7dc3bfe.workers.Dev\u0026type=ws\u0026sni=falcunargo.f0e7dc3bfe.workers.Dev#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.14.16",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:49:03.75099+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:49:03.951061+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
