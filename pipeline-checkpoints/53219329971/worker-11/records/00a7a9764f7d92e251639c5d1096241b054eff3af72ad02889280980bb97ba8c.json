@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "00a7a9764f7d92e251639c5d1096241b054eff3af72ad02889280980bb97ba8c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:00:15.2944852+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://s75Gtmy56sptTA39hmBH965YYx4ZgfQR_I@103.125.216.169:443?type=tcp\u0026headerType=none\u0026security=tls\u0026encryption=none\u0026sni=103.125.216.169\u0026path=%2F\u0026insecure=0# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.125.216.169",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:00:00.2778487+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:00:15.2945661+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
