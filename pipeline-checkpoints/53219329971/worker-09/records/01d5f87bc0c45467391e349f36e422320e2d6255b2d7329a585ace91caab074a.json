@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "01d5f87bc0c45467391e349f36e422320e2d6255b2d7329a585ace91caab074a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:09:32.0667947+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c22d0fb2-155d-4d20-a735-870bb5a9e238@red.nahidapp.com:443?security=tls\u0026type=ws\u0026headerType=\u0026path=%2Fred%2F\u0026host=red.nahidapp.com\u0026sni=red.nahidapp.com\u0026fp=#vless-733",
+    "name": "vless-733",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "red.nahidapp.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:09:29.8826576+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:09:32.0668589+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
