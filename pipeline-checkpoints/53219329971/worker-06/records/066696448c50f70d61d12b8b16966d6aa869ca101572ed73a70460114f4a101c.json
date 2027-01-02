@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "066696448c50f70d61d12b8b16966d6aa869ca101572ed73a70460114f4a101c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:37:44.0795275+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fd2b9390-a192-416b-a5aa-d36032109cb3@cdn.id.supercell.com:443?type=ws\u0026security=tls\u0026fp=hellochrome_120\u0026sni=d2h008me94llq4.cloudfront.net\u0026host=d2h008me94llq4.cloudfront.net#%40happ_tmn",
+    "name": "@happ_tmn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn.id.supercell.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:37:39.5992424+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:37:44.0795923+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
