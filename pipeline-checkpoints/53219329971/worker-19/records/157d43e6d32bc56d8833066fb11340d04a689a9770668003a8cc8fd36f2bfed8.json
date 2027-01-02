@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "157d43e6d32bc56d8833066fb11340d04a689a9770668003a8cc8fd36f2bfed8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:24:40.4804752+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ed96b88e-cc12-4fad-8fcb-c0e3a56fc9d4@FASTLY4.FASTSPEEDS.IR:80?mode=auto\u0026path=/XIXVPN?ed=2560\u0026security=\u0026encryption=none\u0026host=V2hous30.global.ssl.fastly.net\u0026type=xhttp#vless-72771",
+    "name": "vless-72771",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "fastly4.fastspeeds.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T03:24:40.3792771+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:24:40.480539+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
