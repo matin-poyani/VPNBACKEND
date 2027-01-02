@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "07307030b8886da638b6b82c627f0e34d9c5d016abe724b86a980c5ffa3be407",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:30:44.2987981+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://PFmduUyIB3@www.visa.com.sg:2087?security=tls\u0026sni=welfare.yycx.eu.org\u0026type=ws\u0026host=welfare.yycx.eu.org\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.visa.com.sg",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T01:30:42.9002252+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:30:44.2988717+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
