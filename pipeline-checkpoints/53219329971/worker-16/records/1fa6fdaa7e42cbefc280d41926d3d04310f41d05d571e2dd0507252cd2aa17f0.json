@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1fa6fdaa7e42cbefc280d41926d3d04310f41d05d571e2dd0507252cd2aa17f0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:17:12.7194576+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://KVPf1FVunx@[2606:4700:20::ac43:42b1]:2087?security=tls\u0026sni=frab.carfin.tech\u0026alpn=http%2F1.1%2Ch2%2Ch3\u0026allowInsecure=1\u0026fp=chrome\u0026type=grpc\u0026serviceName=Frankfurt#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDF3\uD83C\uDDE6 NA] Trojan-grpc | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:20::ac43:42b1]",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T04:17:12.6175407+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:17:12.7195464+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
