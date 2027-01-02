@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0e69dd4403562376c1beb4d67946a30adac6efd890d9ef5b2aff96cd1e0bb083",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:58.3334522+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d9eb0df3-3190-4447-86b6-656fe5ff1119@172.64.69.44:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026host=mmdv2.pages.dev\u0026type=ws\u0026sni=mmdv2.pages.dev#ID%28%40Outline_Vpn%29\u002B482",
+    "name": "ID(@Outline_Vpn)\u002B482",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.69.44",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:46:58.1749165+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:58.3335563+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
