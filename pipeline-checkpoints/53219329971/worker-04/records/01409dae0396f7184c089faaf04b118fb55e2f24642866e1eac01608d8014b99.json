@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "01409dae0396f7184c089faaf04b118fb55e2f24642866e1eac01608d8014b99",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:06:51.4318722+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a2b5ed44-6d39-4a41-97e1-c643508d73d9@cf.mtpmio.com:2053?encryption=none\u0026security=tls\u0026sni=api.mtpmio.com\u0026fp=firefox\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=api.mtpmio.com\u0026path=%2Fapi%3Fed%3D1024#vless-26578",
+    "name": "vless-26578",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cf.mtpmio.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:06:51.2262118+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:06:51.4319578+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
