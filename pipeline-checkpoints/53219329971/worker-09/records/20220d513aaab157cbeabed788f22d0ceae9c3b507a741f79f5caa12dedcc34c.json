@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "20220d513aaab157cbeabed788f22d0ceae9c3b507a741f79f5caa12dedcc34c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:28:49.5656244+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fac56a32-99c9-4a99-b617-2226513bc733@api.videobereg.cc:443?flow=xtls-rprx-vision\u0026fp=firefox\u0026pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs\u0026security=reality\u0026sid=a8\u0026sni=api.videobereg.cc\u0026type=tcp#US",
+    "name": "US",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.videobereg.cc",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:28:49.1411875+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:28:49.5657064+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
