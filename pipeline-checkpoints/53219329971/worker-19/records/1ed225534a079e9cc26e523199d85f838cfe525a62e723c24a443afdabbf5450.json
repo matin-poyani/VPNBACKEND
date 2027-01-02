@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1ed225534a079e9cc26e523199d85f838cfe525a62e723c24a443afdabbf5450",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:25:55.0007741+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ce8626a6-18cd-4b61-91bf-da9b06e71bc0@206.189.43.44:443?encryption=none\u0026security=tls\u0026sni=video-weaver.mrs02.hls.ttvnw.net\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026fp=chrome\u0026type=tcp\u0026headerType=none#%F0%9F%94%92%20VL-TCP-TLS%20%F0%9F%87%B8%F0%9F%87%AC%20SG-206.189.43.44%3A443",
+    "name": "\uD83D\uDD12 VL-TCP-TLS \uD83C\uDDF8\uD83C\uDDEC SG-206.189.43.44:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "206.189.43.44",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:25:51.0142916+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:25:55.0008502+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
