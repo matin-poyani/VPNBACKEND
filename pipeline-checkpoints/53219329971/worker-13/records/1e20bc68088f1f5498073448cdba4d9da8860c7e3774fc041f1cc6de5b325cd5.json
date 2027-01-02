@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "1e20bc68088f1f5498073448cdba4d9da8860c7e3774fc041f1cc6de5b325cd5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:29:20.4864601+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://921c3e7a-35b5-4499-aef5-363fd050bb29@160.153.0.131:443?security=tls\u0026sni=s1.digikala-iranian.org\u0026type=grpc\u0026alpn=h2#\uD83D\uDD12 VL-GRPC-TLS \uD83C\uDDF3\uD83C\uDDF1 NL-160.153.0.131:443",
+    "name": "\uD83D\uDD12 VL-GRPC-TLS \uD83C\uDDF3\uD83C\uDDF1 NL-160.153.0.131:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "160.153.0.131",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:29:18.3419963+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:29:20.4865145+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
