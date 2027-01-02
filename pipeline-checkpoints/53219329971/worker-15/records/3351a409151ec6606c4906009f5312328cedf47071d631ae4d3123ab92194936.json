@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "3351a409151ec6606c4906009f5312328cedf47071d631ae4d3123ab92194936",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:53:58.541516+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://31bdae38-ab95-499a-8105-2fe7c45a8240@gb1.wiziii.xyz:8085?security=none\u0026encryption=none\u0026host=telewebion.com\u0026headerType=http\u0026type=tcp\u0026path=/XIXVPN?ed=2560#vless-4079",
+    "name": "vless-4079",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gb1.wiziii.xyz",
+    "port": 8085,
+    "firstSeenAtUtc": "2027-01-02T05:53:58.4400952+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:53:58.5415762+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
