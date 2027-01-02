@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "20ed2c7c7c2fc99c6bb9df2bcd8318f32a16829d54108c8a7747025383d5e799",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:44:47.3968956+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d2b0b08f-d7bd-4a08-b41c-8f5b80e0fd17@104.21.9.229:8443?path=/XIXVPN?ed=2560\u0026security=tls\u0026encryption=none\u0026host=de1-p3.hamrahcore.ir\u0026fp=chrome\u0026type=ws\u0026sni=de1-p3.hamrahcore.ir#vless-70882",
+    "name": "vless-70882",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.9.229",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:44:47.2234346+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:44:47.3969594+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
