@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "2f0e413200cb4a55622da0c245644c1c9458445a1b181c21640bb18833118a34",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:46:14.9159239+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://90137e2d-2a00-4acf-8c5d-a75dfb9c922b@172.66.47.155:443?allowInsecure=0\u0026sni=richu.pages.dev\u0026type=ws\u0026host=richu.pages.dev\u0026path=/ProxyIP=ProxyIP.US.fxxk.dedyn.iosecurity=tls#15|US_speednode_0097",
+    "name": "15|US_speednode_0097",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.47.155",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:46:14.8141578+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:46:14.9159803+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
