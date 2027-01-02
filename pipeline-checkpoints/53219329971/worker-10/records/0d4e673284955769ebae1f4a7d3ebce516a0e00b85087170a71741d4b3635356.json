@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0d4e673284955769ebae1f4a7d3ebce516a0e00b85087170a71741d4b3635356",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:40:59.9514264+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://bpb-trojan@bg.madison.eu.org:443?sni=skwygx.top\u0026type=ws\u0026allowInsecure=1\u0026path=/tr\u0026host=skwygx.top#285",
+    "name": "285",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bg.madison.eu.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:40:59.8499981+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:40:59.9515024+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
