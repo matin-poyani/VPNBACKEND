@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "0af31810e16323b3209e1770f52601a02ba77fbf5f318ae01c1cd61996af3f0c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:12:46.8066042+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7f1590b-e16f-45a2-abf4-f976e38aee17@185.146.173.237:2053?security=tls\u0026sni=F3.MON5TER.eu\u0026type=grpc\u0026serviceName=%40VALAROS#AutoAiVPN469222",
+    "name": "AutoAiVPN469222",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.146.173.237",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T02:12:44.659594+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:12:46.8066779+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
