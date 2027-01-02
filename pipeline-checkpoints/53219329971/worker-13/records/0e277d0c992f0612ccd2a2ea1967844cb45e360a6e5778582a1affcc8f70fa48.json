@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0e277d0c992f0612ccd2a2ea1967844cb45e360a6e5778582a1affcc8f70fa48",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:59.6916894+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3933b072-1c4d-407d-b52a-f2ab336ff031@83.98.128.117:15100?security=reality\u0026encryption=none\u0026fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D\u0026pbk=eT2rqg4d6uVTfuvzN229ZaI-naAGO2DqD1lb67jScyE\u0026headerType=none\u0026fp=firefox\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026sni=google.com\u0026sid=ea88f161d8495b08#4Jadi-0199aa87fa",
+    "name": "4Jadi-0199aa87fa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "83.98.128.117",
+    "port": 15100,
+    "firstSeenAtUtc": "2027-01-02T02:46:59.1065512+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:59.691785+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
