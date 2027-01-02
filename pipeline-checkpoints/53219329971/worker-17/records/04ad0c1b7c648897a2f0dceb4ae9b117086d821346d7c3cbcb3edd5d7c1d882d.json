@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "04ad0c1b7c648897a2f0dceb4ae9b117086d821346d7c3cbcb3edd5d7c1d882d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:30:53.4053412+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://382b001a-fc5a-4ed6-8085-15d6f0ca0a2b@OpenAi.com:8443?mode=auto\u0026path=%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D\u0026type=xhttp\u0026sni=rAgEs.tOpMeNuS.iR#vless-31317",
+    "name": "vless-31317",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "openai.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:30:53.2717509+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:30:53.4054177+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
