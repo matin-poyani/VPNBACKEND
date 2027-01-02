@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "21d47e282bab94fb1db66cb94524008be341430002eefef8b8be4623179649a0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:38:07.0625756+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@82.22.2.137:443?mode=auto\u0026amp;path=%2Fapi%2Fv2%2F7d94497a\u0026amp;security=reality\u0026amp;encryption=none\u0026amp;extra=%7B%22noGRPCHeader%22%3Afalse%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A%221-2%22%7D%7D\u0026amp;pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls\u0026amp;type=xhttp\u0026amp;sni=fr2.green-tg.com\u0026amp;sid=0bf13fb706784403#[6231][FR][0][VLESS][None][Outline_Vpn][2026-11-26][2027-01-01 04:23] | 139ms",
+    "name": "[6231][FR][0][VLESS][None][Outline_Vpn][2026-11-26][2027-01-01 04:23] | 139ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "82.22.2.137",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:38:06.9613797+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:38:07.0626555+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
