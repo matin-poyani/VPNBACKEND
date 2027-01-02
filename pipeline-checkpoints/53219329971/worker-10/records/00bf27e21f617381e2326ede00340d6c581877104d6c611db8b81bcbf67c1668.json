@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "00bf27e21f617381e2326ede00340d6c581877104d6c611db8b81bcbf67c1668",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:06.3644198+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://UX82473651@43.207.198.39:443?security=tls\u0026insecure=0\u0026headerType=none\u0026fp=chrome\u0026type=tcp\u0026allowInsecure=0\u0026sni=fancy-javelin.rooster465.autos#Channel%20id%3A%20%40proxy_kafee%20%F0%9F%87%AF%F0%9F%87%B5",
+    "name": "Channel id: @proxy_kafee \uD83C\uDDEF\uD83C\uDDF5",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "43.207.198.39",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:04:51.3285658+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:06.364497+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
