@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "079df06c64e3b6bbcf5edeaaace082a346710c25525ffd54344c7f1703078279",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:52:43.1192293+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://jagoanssh-Aweqdcc@104.21.32.17:443?security=tls\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026allowInsecure=1\u0026type=tcp#trojan-4655",
+    "name": "trojan-4655",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.32.17",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:52:43.0179798+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:52:43.1193035+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
