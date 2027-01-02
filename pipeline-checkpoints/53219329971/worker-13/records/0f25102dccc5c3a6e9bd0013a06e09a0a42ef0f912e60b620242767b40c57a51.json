@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0f25102dccc5c3a6e9bd0013a06e09a0a42ef0f912e60b620242767b40c57a51",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:53:13.5363513+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@[2606:4700:4408::ac40:9bd1]:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=jp3.yohototo.top\u0026path=%2Ftyxyws%23telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI\u0026sni=jp3.yohototo.top\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%2C%20%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%2243%22%5D%2C%20%22delays%22%3A%20%5B%2230%22%5D%2C%20%22maxSplit%22%3A%20%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0\u0026ech=AEX%2BDQBBwQAgACCNkMG5J%2FWvAxuMQWyCaAUz4rsp2upFeHh1PYveqtUtDgAEAAEAAQASY2xvdWRmbGFyZS1lY2guY29tAAA%3D#IPv6%20oob%20%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20VLESS%20%7C%20WS%20%E2%80%A2%20TLS%2016%20%7C%20152591",
+    "name": "IPv6 oob \uD83C\uDDEF\uD83C\uDDF5 Japan | VLESS | WS \u2022 TLS 16 | 152591",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:53:11.3966472+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:53:13.5364542+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
