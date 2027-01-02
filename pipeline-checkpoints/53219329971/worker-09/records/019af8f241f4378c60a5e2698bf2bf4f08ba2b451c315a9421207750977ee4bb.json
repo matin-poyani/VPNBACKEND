@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "019af8f241f4378c60a5e2698bf2bf4f08ba2b451c315a9421207750977ee4bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:04.4510721+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a75cae51-fb36-45f4-95df-0f5ca1c17a1a@172.64.152.23:443?path=%2F5.223.47.32%3D443\u0026security=tls\u0026encryption=none\u0026host=dragonhost9.qzz.io\u0026type=ws\u0026sni=dragonhost9.qzz.io#\u003E\u003E@vmessiran",
+    "name": "\u003E\u003E@vmessiran",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.64.152.23",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:08:02.0600237+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:04.4511444+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
