@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d45df0c14e3aa7e4f969a03e38e640df389860fbbdb41aa4c824c4c6c0b9762",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:38:04.9180357+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26f073a3-9eed-4ab0-9c63-6f426702bc40@166.0.223.107:443?security=tls\u0026sni=dclick.help\u0026alpn=h2\u0026fp=firefox\u0026type=grpc\u0026serviceName=dev.micro.inventory.v1beta2.InventoryService.ReserveStock\u0026allowInsecure=0#4Kian-82157b7e51",
+    "name": "4Kian-82157b7e51",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "166.0.223.107",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:38:04.3023293+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:38:04.9181356+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
