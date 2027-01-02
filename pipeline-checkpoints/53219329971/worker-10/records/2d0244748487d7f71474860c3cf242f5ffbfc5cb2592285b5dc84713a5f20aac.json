@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2d0244748487d7f71474860c3cf242f5ffbfc5cb2592285b5dc84713a5f20aac",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:54:36.4600243+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://mitivpn@188.114.97.6:443?path=%2F720f09dba195249b423f771661162528%2Fworkers%2Fservices%2Fview%2Fmitivpn%2Fproduction%2Fsettings\u0026security=tls\u0026alpn=http%2F1.1\u0026insecure=1\u0026host=s1.linko1.ir\u0026fp=edge\u0026type=ws\u0026allowInsecure=1\u0026sni=s1.linko1.ir#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-ws%20%7C%20src%3Ashabane-merged",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] Trojan-ws | src:shabane-merged",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.114.97.6",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:54:36.3588837+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:54:36.4600875+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
