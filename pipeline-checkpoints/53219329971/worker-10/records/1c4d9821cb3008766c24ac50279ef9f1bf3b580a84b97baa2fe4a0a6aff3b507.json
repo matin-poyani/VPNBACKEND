@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1c4d9821cb3008766c24ac50279ef9f1bf3b580a84b97baa2fe4a0a6aff3b507",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:22:40.6615837+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://116f751f-7c98-4186-a6be-56e78694c5f2@r1.0000888.kdns.fr:443?sni=r1.0000888.kdns.fr\u0026alpn=http/1.1\u0026fp=android\u0026security=tls#%E6%9C%AA%E7%9F%A5_0102052061",
+    "name": "\u672A\u77E5_0102052061",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "r1.0000888.kdns.fr",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:22:39.9988692+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:22:40.6616484+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
