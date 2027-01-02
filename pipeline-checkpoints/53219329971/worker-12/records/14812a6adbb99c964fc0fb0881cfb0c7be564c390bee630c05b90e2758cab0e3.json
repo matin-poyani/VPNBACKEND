@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "14812a6adbb99c964fc0fb0881cfb0c7be564c390bee630c05b90e2758cab0e3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:21:02.8132283+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://FH72359861@13.231.180.231:443?security=tls\u0026sni=set-gazelle.rooster465.autos\u0026type=tcp\u0026headerType=none\u0026path=/\u0026allow_insecure=0#4Sarina-54dd54cc9d",
+    "name": "4Sarina-54dd54cc9d",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.231.180.231",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:20:47.7982209+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:21:02.8133013+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
