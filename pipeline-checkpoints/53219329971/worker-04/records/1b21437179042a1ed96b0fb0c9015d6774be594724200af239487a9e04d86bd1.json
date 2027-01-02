@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1b21437179042a1ed96b0fb0c9015d6774be594724200af239487a9e04d86bd1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:08:25.9922847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d4afb557-d72c-4a9f-9c53-649f6cc7214f@nwa.cryo-networks.com:80?encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmAc\u0026amp%3Bsecurity=none\u0026amp%3Btype=tcp\u0026amp%3BheaderType=http\u0026amp%3Bhost=tgju.org\u0026amp%3Bpath=%2Fapi%2Fv1%2Fstream#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:sub-4dea008b8e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nwa.cryo-networks.com",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T04:08:25.6098762+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:08:25.9923701+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
