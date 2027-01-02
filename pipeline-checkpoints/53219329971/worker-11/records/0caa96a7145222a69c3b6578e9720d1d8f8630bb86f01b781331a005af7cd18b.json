@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0caa96a7145222a69c3b6578e9720d1d8f8630bb86f01b781331a005af7cd18b",
+    "protocol": "hy2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:22:23.5562437+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@45.155.76.197:4380?obfs=salamander\u0026obfs-password=irvless\u0026sni=withoutme.hbmc.net#IRVLESS-FREE-HYSTERIA4",
+    "name": "IRVLESS-FREE-HYSTERIA4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.155.76.197",
+    "port": 4380,
+    "firstSeenAtUtc": "2027-01-02T02:22:08.541278+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:22:23.5563219+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
