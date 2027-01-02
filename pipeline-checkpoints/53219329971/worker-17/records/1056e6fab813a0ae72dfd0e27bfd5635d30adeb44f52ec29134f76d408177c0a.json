@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1056e6fab813a0ae72dfd0e27bfd5635d30adeb44f52ec29134f76d408177c0a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:49:10.6570365+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@151.115.164.129:8880?encryption=none\u0026security=none\u0026type=grpc#VLESS%2028%20t.me%2FiProxyChannel",
+    "name": "VLESS 28 t.me/iProxyChannel",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.115.164.129",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T02:49:10.5556932+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:49:10.6571046+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
