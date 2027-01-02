@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "202ad03e00f30d08a924b132a1aaf621d3ace9bf1fc56e50b3ca5e82270ceaad",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:45.8310117+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9b5ac6e0-f057-400c-bd26-a1224b7b306b@vip.nanaopano.com:42651?security=none\u0026encryption=none\u0026host=speedtest.net\u0026headerType=http\u0026type=tcp#vless-15262",
+    "name": "vless-15262",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vip.nanaopano.com",
+    "port": 42651,
+    "firstSeenAtUtc": "2027-01-02T04:37:45.7294764+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:45.8310929+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
