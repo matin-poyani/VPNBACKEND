@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1b73956bd04ac4c905aaf7523771c4fa5fac3d17ca7da76da2e26ddc4111d253",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:13:28.6961551+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://634e61e8-daf0-9b7c-ef3f-1e8797935502@x4g-production-eaa0.up.railway.app:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=x4g-production-eaa0.up.railway.app\u0026path=/ws/634e61e8-daf0-9b7c-ef3f-1e8797935502\u0026sni=x4g-production-eaa0.up.railway.app\u0026fp=random\u0026alpn=http/1.1#AutoAiVPN133579",
+    "name": "AutoAiVPN133579",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "x4g-production-eaa0.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:13:25.0778556+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:13:28.6962386+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
