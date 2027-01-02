@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1f3e57a8ac91a44ba8dd5ed79a12bb506aed9194bf6eaae6906c04c73d76d35c",
+    "protocol": "hysteria",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:14:37.5386586+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria://137.175.82.43:25672?alpn=h3\u0026auth=dongtaiwang.com\u0026downmbps=55\u0026password=dongtaiwang.com\u0026servername=bing.com\u0026peer=bing.com\u0026sub_tag=R002-260618\u0026upmbps=11\u0026x_toolall-mihomo=true\u0026udp=true#0224",
+    "name": "0224",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "137.175.82.43",
+    "port": 25672,
+    "firstSeenAtUtc": "2027-01-02T04:14:37.2750007+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:14:37.5387353+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
