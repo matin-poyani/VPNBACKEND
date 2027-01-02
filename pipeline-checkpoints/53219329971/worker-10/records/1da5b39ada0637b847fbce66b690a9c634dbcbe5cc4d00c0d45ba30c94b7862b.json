@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1da5b39ada0637b847fbce66b690a9c634dbcbe5cc4d00c0d45ba30c94b7862b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:32:08.6589318+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls\u0026sni=us.node.aleque-cdn.net\u0026alpn=h2%2Chttp%2F1.1\u0026type=ws\u0026host=us.node.aleque-cdn.net\u0026path=%2Fentry%2Faleque%2Fus\u0026fp=qq#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full",
+    "name": "[\uD83C\uDDFA\uD83C\uDDF8 US] VLESS-ws | src:igareck-vless-full",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "37.233.80.106",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:31:53.6257077+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:32:08.6590113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
