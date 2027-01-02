@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "2015d32c1a5c3552d613e2623b4bca887f294b7b6a68baeb940a8ed206ecb00f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:39:54.4118188+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ab3af76c-1f48-43b5-8ed7-c3cf9a1a4f06@178.239.148.83:35846?security=none\u0026encryption=none\u0026host=chess.com\u0026headerType=http\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Ahidashimora-11",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:hidashimora-11",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "178.239.148.83",
+    "port": 35846,
+    "firstSeenAtUtc": "2027-01-02T04:39:54.3098987+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:39:54.4118941+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
