@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0dd8b58ad6103c8af129dfa59ec605d547c3ecedfef183058ea248327fc79f46",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:43:05.4960524+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://47702dbb-6607-4d76-80e9-cd75327be3e7@162.159.39.214:443?allowInsecure=1\u0026encryption=none\u0026host=zrf-623.pages.dev\u0026path=%2Fproxyip%3Dsjc.o00o.ooo%3A443\u0026security=tls\u0026sni=zrf-623.pages.dev\u0026type=ws#\u003E\u003E@oneclickvpnkeys",
+    "name": "\u003E\u003E@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.39.214",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:43:05.3945369+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:43:05.4961645+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
