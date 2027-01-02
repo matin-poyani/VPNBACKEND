@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0efba1b224e1cb75d77dd1d07783d45b7efa09af510b0dfbba42528a6aca4e4c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:20:48.4914087+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@grs2.camellora1.ir:80?security=none\u0026encryption=mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM\u0026host=tgju.org\u0026headerType=http\u0026type=tcp#Telegram",
+    "name": "Telegram",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "grs2.camellora1.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T02:20:47.9873639+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:20:48.4914815+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
