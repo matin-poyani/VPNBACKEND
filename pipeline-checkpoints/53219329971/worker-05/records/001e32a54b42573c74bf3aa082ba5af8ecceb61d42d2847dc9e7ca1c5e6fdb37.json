@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "001e32a54b42573c74bf3aa082ba5af8ecceb61d42d2847dc9e7ca1c5e6fdb37",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:35.710697+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6202b230-417c-4d8e-b624-0f71afa9c75d@southafrica05.connection-checker.com:443?path=%2F%3Fed\u0026security=tls\u0026encryption=none\u0026host=sni.111000.indevs.in\u0026type=ws\u0026sni=sni.111000.indevs.in#STC%E2%9C%85",
+    "name": "STC\u2705",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "southafrica05.connection-checker.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:58:30.3486657+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:35.710874+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
