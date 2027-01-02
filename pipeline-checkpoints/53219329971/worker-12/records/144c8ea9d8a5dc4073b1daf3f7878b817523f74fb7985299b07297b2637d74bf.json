@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "144c8ea9d8a5dc4073b1daf3f7878b817523f74fb7985299b07297b2637d74bf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:19:48.0684873+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://13a45388-0fc5-4e83-a6af-a5a942a25731@151.101.25.242:80?mode=packet-up\u0026path=%2Fdjsksnsjsn%3Fed%3D2048\u0026security=none\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A1000000%2C%22scMaxConcurrentPosts%22%3A100%2C%22scMinPostsIntervalMs%22%3A30%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22noGRPCHeader%22%3Afalse%7D\u0026host=diyc1your-name.global.ssl.fastly.net\u0026type=xhttp#vless-49560",
+    "name": "vless-49560",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.25.242",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T03:19:47.9670553+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:19:48.0685705+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
