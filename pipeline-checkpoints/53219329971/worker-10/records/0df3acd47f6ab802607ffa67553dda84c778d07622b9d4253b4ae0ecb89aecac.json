@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "0df3acd47f6ab802607ffa67553dda84c778d07622b9d4253b4ae0ecb89aecac",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:27.7435311+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://e99789c6898d4203bcd49ffa4f1aa6c4@88.210.10.197:59591?alpn=h3\u0026obfs=salamander\u0026obfs-password=pv89kly46rg8hhfu\u0026security=tls\u0026sni=#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-202",
+    "name": "[OpenRay] \uD83C\uDDF3\uD83C\uDDF1NL-202",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "88.210.10.197",
+    "port": 59591,
+    "firstSeenAtUtc": "2027-01-02T02:46:12.7128923+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:27.7436016+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
