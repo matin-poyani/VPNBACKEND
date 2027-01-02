@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0267ff2938062e7d922d1e9b9979b75a3689ae8a6a67997916c0e9de67f3fe0b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:12:13.8033471+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da4b7a34-2382-4d87-a37c-835fb9e4e3db@3.164.210.133:443?type=ws\u0026security=tls\u0026encryption=none\u0026sni=djb2br1cgydas.cloudfront.net\u0026fp=chrome\u0026alpn=http%2F1.1\u0026path=%2F\u0026host=djb2br1cgydas.cloudfront.net\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#4Nika-31152e7704",
+    "name": "4Nika-31152e7704",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.164.210.133",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:11:58.7871429+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:12:13.8034515+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
