@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "00531d824ca9f6ef5e3349407c18cae3949f461a8da349a09c13b41822287521",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:06:44.5886802+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://076799f8-d922-4bf1-805d-e758e6eb925f@free.server.darknetlk.com:443?encryption=none\u0026security=tls\u0026sni=\u0026type=tcp\u0026fp=chrome\u0026flow=\u0026alpn=\u0026allowInsecure=0\u0026insecure=0#SG",
+    "name": "SG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "free.server.darknetlk.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:06:40.6749785+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:06:44.5887898+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
