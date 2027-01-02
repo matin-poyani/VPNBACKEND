@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "22f56d136c05313d1aa209cd7f95d3c533421ae396d373eec6bda515e695255a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:28.5527462+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@203.210.16.78:8443?type=tcp\u0026security=tls\u0026sni=official.seoulcitygovernment.com.ua\u0026allowInsecure=1\u0026path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "203.210.16.78",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:37:28.4507007+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:28.5528272+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
