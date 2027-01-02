@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1475f3f1bd3b6fb1b1d0ae997d65eebfe919ebaaf3dd654290ee6e83c2b4c2dc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:18:14.3150787+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5a4abb78-ecd7-4d68-ab2a-c11a3842f261@198.62.62.235:443?\u0026security=tls\u0026fp=chrome\u0026sni=bank.alaska-tigr.info\u0026type=ws\u0026headerType=none\u0026host=bank.alaska-tigr.info\u0026path=%2Flove#vless-4388",
+    "name": "vless-4388",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "198.62.62.235",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:18:12.0235551+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:18:14.3151467+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
