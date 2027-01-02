@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0123e787d797bc89e630c9ba23b513464b72b39d7ffb68695dc9a564e2b37f5a",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:09:32.6721807+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://T9BpZIVMNv@v3.dabache.top:8443?security=tls\u0026sni=sweden.vmaxpanel.com\u0026type=ws\u0026host=sweden.vmaxpanel.com\u0026path=%2Famd#trojan-9542",
+    "name": "trojan-9542",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "v3.dabache.top",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:09:31.0992915+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:09:32.6722594+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
