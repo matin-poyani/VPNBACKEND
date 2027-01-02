@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "3326f734e25d9b174b58d17ca79d963a840dea5d7b7091bf51d191a4e9335e95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:54:46.9951635+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cd3bb7d9-7df3-4644-ac05-c260990ac277@pl6.moritech.net:443?type=tcp\u0026headerType=none\u0026security=tls\u0026encryption=none\u0026sni=pl6.moritech.net\u0026alpn=h2\u0026flow=xtls-rprx-vision\u0026fp=safari#\uD83C\uDF10",
+    "name": "\uD83C\uDF10",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pl6.moritech.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:54:31.9678057+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:54:46.9952398+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
