@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "201b113766e42938442776697bb99eca416a8f1031a915811e135d7baa8b9b61",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:30.1454263+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://667016ca-f02e-4b5f-bfc3-3d8ed81e9bec@87.248.149.50:443?security=tls\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026fp=firefox\u0026type=tcp\u0026allowInsecure=0\u0026sni=base.hosamobenl.co.uk#4Nika-487388e341",
+    "name": "4Nika-487388e341",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.248.149.50",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:37:29.5444692+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:30.1455167+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
