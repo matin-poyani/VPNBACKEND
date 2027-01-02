@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "18a5fe59c3849e2d21d428cd59269e4134ffcdeb4ed5f485844057685be01683",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:41:20.2564877+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://e2f5ef3d-acf7-40ab-95d4-9ecf1c7f84c3@network-jp-01.ppldata.xyz:30000?sni=network-lite.oss-cn-hongkong.aliyuncs.com\u0026insecure=0#JP",
+    "name": "JP",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "network-jp-01.ppldata.xyz",
+    "port": 30000,
+    "firstSeenAtUtc": "2027-01-02T03:41:20.1159885+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:41:20.2565557+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
