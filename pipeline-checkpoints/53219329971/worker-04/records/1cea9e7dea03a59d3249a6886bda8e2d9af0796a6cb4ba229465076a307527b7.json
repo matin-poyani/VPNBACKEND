@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1cea9e7dea03a59d3249a6886bda8e2d9af0796a6cb4ba229465076a307527b7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:20:19.5260339+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ec1df061-d747-4624-9bc6-439ddc5fa945@222.167.237.236:443?\u0026security=tls\u0026fp=chrome\u0026sni=tansy-crest.cdn.cachefleet.com\u0026type=grpc\u0026serviceName=\u0026mode=gun#%E9%A6%99%E6%B8%AF_010205011",
+    "name": "\u9999\u6E2F_010205011",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "222.167.237.236",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:20:12.3851077+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:20:19.5261149+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
