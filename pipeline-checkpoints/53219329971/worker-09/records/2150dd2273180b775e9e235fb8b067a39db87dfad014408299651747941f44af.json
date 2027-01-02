@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2150dd2273180b775e9e235fb8b067a39db87dfad014408299651747941f44af",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:08.9768789+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://your_password@aws-fr-paris-1.f1cflineb.com:443/?type=tcp\u0026security=tls\u0026sni=aws-fr-paris-1.f1cflineb.com\u0026allowInsecure=1#%F0%9F%87%BD%F0%9F%87%BDXX%28AzadNet.t.me%29",
+    "name": "\uD83C\uDDFD\uD83C\uDDFDXX(AzadNet.t.me)",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "aws-fr-paris-1.f1cflineb.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:35:08.8752929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:08.9769481+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
