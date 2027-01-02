@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "0a87d775b76286b9f13b6839f16ee111b8c92b62846359cb5d1211b6576da55a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:54:16.1203116+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3364ac60-8851-46df-875e-661191771461@91.215.41.72:443?security=tls\u0026type=xhttp\u0026path=%2Fapi%2Fv1%2F4x3hls9l%2Fsync%2F\u0026host=5k7bjl.edge-assets.ru\u0026packetEncoding=xudp\u0026alpn=h2%2Chttp%2F1.1\u0026sni=5k7bjl.edge-assets.ru\u0026fp=edge\u0026mode=packet-up\u0026extra=%7B%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22scMaxEachPostBytes%22%3A16384%2C%22scMinPostsIntervalMs%22%3A15%2C%22xmux%22%3A%7B%22maxConnections%22%3A%228%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%7D%7D#%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E9%82%A6_010205216",
+    "name": "\u4FC4\u7F57\u65AF\u8054\u90A6_010205216",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.215.41.72",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:54:15.7511478+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:54:16.1204161+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
