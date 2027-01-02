@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1eb62e823a5f2b7814ba3af5c302a8be7c1be4e80e303a29b06678c31970bc33",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:42:14.3150136+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://28fbe754-e821-42e1-897e-f98a85f795be@[::ffff:6811:5d2f]:443?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@foxnim\u0026sni=v.foxnim.cam# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[::ffff:104.17.93.47]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:42:12.164346+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:42:14.3151224+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
