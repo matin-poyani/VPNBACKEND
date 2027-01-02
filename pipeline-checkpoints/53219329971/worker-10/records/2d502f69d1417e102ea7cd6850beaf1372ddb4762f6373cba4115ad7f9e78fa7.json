@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2d502f69d1417e102ea7cd6850beaf1372ddb4762f6373cba4115ad7f9e78fa7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:56:07.1946724+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0cc72cd6-29b2-4dcc-af4d-2907d19a0680@199.232.245.208:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=pan1.global.ssl.fastly.net\u0026type=ws\u0026allowInsecure=0\u0026sni=default.ssl.fastly.net#\u003E\u003E@flyv2ray",
+    "name": "\u003E\u003E@flyv2ray",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "199.232.245.208",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:56:05.0198922+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:56:07.1947322+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
