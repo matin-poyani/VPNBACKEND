@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "12fe1c13edddc936c2d9a6d4a98a8cdaae59062d6af479db814e90ebab3122c5",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:17:42.8969705+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b6256883-ea5f-4a88-b8b2-a9b3903f17d1@sg2vless.ipservers.xyz:443?encryption=none\u0026security=tls\u0026sni=adjprog.ir\u0026type=ws\u0026host=adjprog.ir\u0026path=%2Fjagoanssh#%40wearestand",
+    "name": "@wearestand",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sg2vless.ipservers.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:17:39.892237+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:17:42.8970383+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
