@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0aa8def802f9513443c0da9093b89b57185dbedb0f2221451cb8b23e57d6f99e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:13:29.186749+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3f073591-ad53-4f73-89da-bca5379b9b1b@192.0.63.150:443?\u0026security=tls\u0026fp=chrome\u0026sni=bomb.pasta-makers.online\u0026type=ws\u0026headerType=none\u0026host=bomb.pasta-makers.online\u0026path=%2Fws#%E7%BE%8E%E5%9B%BD_0102051979",
+    "name": "\u7F8E\u56FD_0102051979",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "192.0.63.150",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:13:14.1528222+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:13:29.1868417+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
