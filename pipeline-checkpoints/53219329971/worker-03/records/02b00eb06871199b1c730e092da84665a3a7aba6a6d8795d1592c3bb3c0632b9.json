@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "02b00eb06871199b1c730e092da84665a3a7aba6a6d8795d1592c3bb3c0632b9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:58:25.6400683+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fe15a643-4c5e-e133-f560-3b79074162da@04b51566-9333-492b-b680-8f80752411f9.fly.dev:443?security=tls\u0026type=ws\u0026path=%2Fws%2Ffe15a643-4c5e-e133-f560-3b79074162da\u0026host=04b51566-9333-492b-b680-8f80752411f9.fly.dev\u0026alpn=http%2F1.1\u0026sni=04b51566-9333-492b-b680-8f80752411f9.fly.dev\u0026fp=chrome\u0026encryption=none#%F0%9F%87%BA%F0%9F%87%B8US_12",
+    "name": "\uD83C\uDDFA\uD83C\uDDF8US_12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "04b51566-9333-492b-b680-8f80752411f9.fly.dev",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:58:25.1756501+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:58:25.6401386+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
