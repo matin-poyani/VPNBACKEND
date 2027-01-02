@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "06bf43391a5fe01e2d9648a6c721bb8dd1bd792965bbee91ee03d67dd88a9d84",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:53:06.0879248+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://459b4a80-bd61-4ecd-a26b-e9c1809d9e45@bsuqian01.dynu.net:40581?allowInsecure=0\u0026sni=www.nvidia.com\u0026flow=xtls-rprx-vision-udp443\u0026fp=chrome\u0026security=tls#2%2C14%7CCN_speednode_0030",
+    "name": "2,14|CN_speednode_0030",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bsuqian01.dynu.net",
+    "port": 40581,
+    "firstSeenAtUtc": "2027-01-02T01:52:51.0707017+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:53:06.0879917+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
