@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "32198e78615b8a7dc5627aefbeff6c2ae0198664648ad917d8c0f0d795308013",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:13:22.6010696+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ef5a57c7-84d5-4f86-b99c-875a16da485f@48.102.173.24:444?path=/stream/updates/a66d7902\u0026security=tls\u0026encryption=none\u0026host=neplay603.gangtype.com\u0026type=ws\u0026sni=neplay603.gangtype.com#@v2raying",
+    "name": "@v2raying",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "48.102.173.24",
+    "port": 444,
+    "firstSeenAtUtc": "2027-01-02T06:13:07.5747362+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:13:22.6011405+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
