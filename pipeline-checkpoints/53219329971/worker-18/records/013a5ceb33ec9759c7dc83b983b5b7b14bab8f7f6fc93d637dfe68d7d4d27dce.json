@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "013a5ceb33ec9759c7dc83b983b5b7b14bab8f7f6fc93d637dfe68d7d4d27dce",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:59:02.7483327+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d23a1ce1-b6a6-4a58-b56b-1be6a1cd7d39@89.106.86.101:443?security=tls\u0026alpn=http%2F1.1\u0026encryption=none\u0026insecure=0\u0026headerType=none\u0026fp=firefox\u0026type=tcp\u0026allowInsecure=0\u0026flow=xtls-rprx-vision\u0026sni=nlxeon41x611.potatosubge20.org#[6260][UnResolvedDomains][0][VLESS][None][vmessorg][2026-06-18][2026-07-28 02:00]",
+    "name": "[6260][UnResolvedDomains][0][VLESS][None][vmessorg][2026-06-18][2026-07-28 02:00]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.106.86.101",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T00:58:47.7169761+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:59:02.7484123+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
