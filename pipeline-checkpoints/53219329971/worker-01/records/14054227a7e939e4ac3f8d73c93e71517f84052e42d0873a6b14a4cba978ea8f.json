@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "14054227a7e939e4ac3f8d73c93e71517f84052e42d0873a6b14a4cba978ea8f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:23:25.1693703+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://49d52b58-966f-4873-91da-299f0a527cf7@204.10.192.73:8080?encryption=mlkem768x25519plus.native.0rtt.ZJRQ-ZcYLX3t1OLkarU8iAvgaZByxC-VqcS6DqTvfTs\u0026type=tcp\u0026headerType=http\u0026host=tgju.org\u0026security=none#@VPsave",
+    "name": "@VPsave",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "204.10.192.73",
+    "port": 8080,
+    "firstSeenAtUtc": "2027-01-02T03:23:10.1527973+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:23:25.1694365+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
