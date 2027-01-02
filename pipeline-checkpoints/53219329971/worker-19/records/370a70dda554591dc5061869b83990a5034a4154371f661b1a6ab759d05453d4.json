@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "370a70dda554591dc5061869b83990a5034a4154371f661b1a6ab759d05453d4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:20:27.9165638+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2c7a965b-87a4-448f-af92-170ce3fcbd4c@188.225.62.37:443?alpn=h2\u0026authority=xcterm.com\u0026encryption=none\u0026fp=firefox\u0026mode=gun\u0026security=tls\u0026serviceName=xcterm.se\u0026sni=xcterm.com\u0026type=grpc#4Nika-f94de915ca",
+    "name": "4Nika-f94de915ca",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "188.225.62.37",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:20:27.0465082+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:20:27.9166446+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
