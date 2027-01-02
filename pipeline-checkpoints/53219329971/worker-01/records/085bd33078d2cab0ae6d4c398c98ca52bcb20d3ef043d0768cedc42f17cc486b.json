@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "085bd33078d2cab0ae6d4c398c98ca52bcb20d3ef043d0768cedc42f17cc486b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:04:23.0330649+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0108346a-e5a8-485f-912c-e5b142cf0a80@62.60.188.240:443?encryption=none\u0026security=reality\u0026sni=it.nvidia.com\u0026fp=firefox\u0026pbk=2HZyHolhLXqkOW3A6VGNJeDwC7lStJJmN1GhIVkpYWI\u0026sid=571a5e8791b284e7\u0026spx=%2FMbpn9IVT0dACRul\u0026type=tcp\u0026headerType=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177",
+    "name": "[\uD83C\uDF10 XX] VLESS-Reality | src:sub-82e23da177",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "62.60.188.240",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:04:08.0168893+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:04:23.0331718+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
