@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "183971abbb68568bdb0b2ee19c3887fba013fef3ea971b4d4b57a2fc4355ccaf",
+    "protocol": "hysteria2",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:43:03.1154088+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "hysteria2://4z2oldt85p494bgb@assets.gateway-stream.com:52061?sni=assets.gateway-stream.com\u0026insecure=0\u0026allowInsecure=0\u0026obfs=salamander\u0026obfs-password=fd3olglr2bmimgje#%40Daily_Configs",
+    "name": "@Daily_Configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "assets.gateway-stream.com",
+    "port": 52061,
+    "firstSeenAtUtc": "2027-01-02T03:43:02.7576008+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:43:03.1154935+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
