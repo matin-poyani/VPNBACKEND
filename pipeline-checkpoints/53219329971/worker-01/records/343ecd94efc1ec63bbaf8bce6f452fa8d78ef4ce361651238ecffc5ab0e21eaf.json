@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "343ecd94efc1ec63bbaf8bce6f452fa8d78ef4ce361651238ecffc5ab0e21eaf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:18:18.4727304+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3bc246d9-c340-4e9e-c96f-4efe2669e419@LIGHTNING6-joinbede.ddns.net:2083?mode=gun\u0026security=tls\u0026encryption=none\u0026type=grpc\u0026serviceName=@LIGHTNING6\u0026sni=m.z2-lightning6.sbs#%40vpn_go67",
+    "name": "@vpn_go67",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lightning6-joinbede.ddns.net",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T06:18:16.3231397+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:18:18.4727992+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
