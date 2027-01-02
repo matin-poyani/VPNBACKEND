@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "27468c231675da5c744961be8d290a6b542cab50454e69200b6f5a933d7de1ea",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:10:41.4324068+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b05346a9-4d13-41a4-8d2a-6b7b64e73ffc@dataupdate.auragg.org:443?mode=gun\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026authority=media.session.poll\u0026insecure=0\u0026fp=chrome\u0026type=grpc\u0026serviceName=media.session.poll\u0026allowInsecure=0\u0026sni=dataupdate.auragg.org#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dataupdate.auragg.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:10:39.2849434+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:10:41.4324818+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
