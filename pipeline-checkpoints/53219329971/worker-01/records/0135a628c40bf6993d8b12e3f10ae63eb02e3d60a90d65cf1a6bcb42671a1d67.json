@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0135a628c40bf6993d8b12e3f10ae63eb02e3d60a90d65cf1a6bcb42671a1d67",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:09:55.3464645+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4e45c1b4-9107-45dd-9995-cdf7cbb44d9d@mkii.1x4.indevs.in:443?alpn=http%2F1.1\u0026host=mkii.1x4.indevs.in\u0026path=%2Fy1moM5CyNvYMZlzsYHmsMrnO\u0026security=tls\u0026sni=mkii.1x4.indevs.in\u0026type=ws#trojan-9341",
+    "name": "trojan-9341",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mkii.1x4.indevs.in",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:09:53.0924457+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:09:55.3465314+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
