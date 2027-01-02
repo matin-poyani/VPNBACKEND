@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "2085677c9615944d299a3b7bfa798d4beb4b68cb1b8210fc74767a62b74f20b9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:12.5068303+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@154.211.8.209:8443?security=tls\u0026sni=epgc.aimercc.dpdns.org\u0026alpn=h3\u0026fp=randomized\u0026allowInsecure=1\u0026type=ws\u0026host=epgc.aimercc.dpdns.org\u0026path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "154.211.8.209",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:35:12.4054665+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:12.5069158+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
