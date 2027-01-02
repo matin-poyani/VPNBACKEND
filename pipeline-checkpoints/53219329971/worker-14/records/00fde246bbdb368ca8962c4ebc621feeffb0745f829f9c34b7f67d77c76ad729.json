@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "00fde246bbdb368ca8962c4ebc621feeffb0745f829f9c34b7f67d77c76ad729",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:15:31.4586873+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5a6555ea-a997-4381-aac7-8a53b6d2f5a5@104.25.5.6:2087?mode=gun\u0026security=tls\u0026encryption=none\u0026alpn=http/1.1\u0026fp=chrome\u0026type=grpc\u0026serviceName=@AFC_vpn.@AFC_vpn.@AFC_vpn\u0026sni=suping2.snapppfood.sbs#@IrnHackers",
+    "name": "@IrnHackers",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.5.6",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T01:15:29.310355+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:15:31.4587819+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
