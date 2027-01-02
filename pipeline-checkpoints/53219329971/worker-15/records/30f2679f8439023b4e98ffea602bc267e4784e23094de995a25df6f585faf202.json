@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "30f2679f8439023b4e98ffea602bc267e4784e23094de995a25df6f585faf202",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:43:39.9649759+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4f8c0e41-dbdb-40f1-99cb-2c2a0b909b52@ar.iamnotagoodman.com:443?sni=ar.iamnotagoodman.com\u0026type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDE6\uD83C\uDDFA AU] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ar.iamnotagoodman.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:43:39.1686035+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:43:39.9650447+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
