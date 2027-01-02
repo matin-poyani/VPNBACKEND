@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "2d51393b2da3b79643196587dd615fcbfda977a514744c46681b3a1ec58e3178",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:56:06.8429647+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://59e48e66-89c0-4139-ab2b-f808ec1ef825@zwolf.bkneed.ir:80?encryption=none\u0026type=ws\u0026path=/wp-admin.php?ed=2048\u0026host=apc3enet.global.ssl.fastly.net#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "zwolf.bkneed.ir",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T05:56:06.7417929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:56:06.8430222+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
