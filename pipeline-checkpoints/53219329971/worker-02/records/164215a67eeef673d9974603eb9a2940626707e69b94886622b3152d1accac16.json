@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "164215a67eeef673d9974603eb9a2940626707e69b94886622b3152d1accac16",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:41:52.6569843+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5c05c1e-aa68-443f-8598-09800244bd4b@192.71.82.2:443?path=%2FLiL%3Fed%3D2560\u0026amp;security=tls\u0026amp;alpn=h3\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;fp=firefox\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=kingcloud.biack.ir",
+    "name": "VLESS 192.71.82.2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "192.71.82.2",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:41:52.5553494+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:41:52.6570576+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
