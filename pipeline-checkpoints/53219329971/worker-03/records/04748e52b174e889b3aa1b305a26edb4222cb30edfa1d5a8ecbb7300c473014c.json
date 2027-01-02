@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "04748e52b174e889b3aa1b305a26edb4222cb30edfa1d5a8ecbb7300c473014c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:09:26.6365797+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://019c3410-5bef-4be8-997b-41a80ce2391e@pl-35.cdcult.ru:443?flow=xtls-rprx-vision\u0026fp=firefox\u0026security=tls\u0026sni=pl-35.cdcult.ru\u0026type=tcp#PL",
+    "name": "PL",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pl-35.cdcult.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:09:26.0099411+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:09:26.6366415+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
