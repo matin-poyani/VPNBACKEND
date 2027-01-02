@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "15029c8e43c89df734de62c7d252a9191d6333ab60e9b212d92a44c89f4cb1d7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:39:19.7511888+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://3723507166611775488@18.180.140.208:443?type=tcp\u0026security=tls\u0026sni=fleet-weevil.boa152.lol\u0026path=%2F#%5B%F0%9F%87%AF%F0%9F%87%B5%20JP%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all",
+    "name": "[\uD83C\uDDEF\uD83C\uDDF5 JP] Trojan-tcp | src:coldwater-all",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.180.140.208",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:39:04.7294794+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:39:19.751259+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
