@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "078561e6a969e6e29edcf827336893f76b8a1b9e290d32275ba28359135501b8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:51:52.8071968+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://686c62d9-17a7-43c9-a40a-f6747df60a9f@chatgpt.com:2096?type=ws\u0026path=%2F\u0026host=ca.adobe-connect.top\u0026sni=ca.adobe-connect.top\u0026fp=chrome\u0026alpn=http%2F1.1\u0026allowInsecure=1#vless-65298",
+    "name": "vless-65298",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "chatgpt.com",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T01:51:52.7059818+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:51:52.8072769+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
