@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "17be56c1791efa656f200d6adb18f663a1f9dc01fdec911c6202a8e997e3edc7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:47:18.0807449+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@18.173.205.64:443?security=tls\u0026amp;alpn=http%2F1.1\u0026amp;encryption=none\u0026amp;insecure=0\u0026amp;host=d3hyb2kq2ef9jr.cloudfront.net\u0026amp;fp=chrome\u0026amp;type=ws\u0026amp;allowInsecure=0\u0026amp;sni=d3hyb2kq2ef9jr.cloudfront.net#[10203][US][0][VLESS][None][proxy_mtm][2026-12-11][2026-12-28 03:42]",
+    "name": "[10203][US][0][VLESS][None][proxy_mtm][2026-12-11][2026-12-28 03:42]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "18.173.205.64",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:47:14.4621206+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:47:18.080828+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
