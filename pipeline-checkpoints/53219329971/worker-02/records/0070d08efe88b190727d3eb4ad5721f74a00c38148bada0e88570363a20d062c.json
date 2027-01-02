@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0070d08efe88b190727d3eb4ad5721f74a00c38148bada0e88570363a20d062c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:15.1089094+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://427d85cd-a2a8-4668-8118-0d43d2d57f77@104.17.192.0:443/?type=ws\u0026encryption=none\u0026flow=\u0026host=asmaos.uk\u0026path=%2F%3Fed%3D2560\u0026security=tls\u0026sni=asmaos.uk#",
+    "name": "",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.17.192.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:07:14.9187506+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:15.1090288+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
