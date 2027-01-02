@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "2645c03693dde6cc63e0659153393f365f68cd0a7ca62ab07a160d3ef0f384a9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:13:11.7613084+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d9064589-74af-432a-9390-5d8a9da281bf@ddrr2.tube-cat.com:56165?allowInsecure=1\u0026sni=r.kr1.cat.bilibili.com\u0026type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ddrr2.tube-cat.com",
+    "port": 56165,
+    "firstSeenAtUtc": "2027-01-02T05:13:11.6563036+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:13:11.7613854+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
