@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "20fbc9bbc8631491105e05810ecd39d3581a65d325201383802ae791a769c1b0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:45:06.1518331+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Aimer@103.116.7.189:443?allowInsecure=1\u0026sni=\u00F0\u0178\u201D\u2019 [By EbraSha]\u0026type=ws\u0026host=epgc.aimercc.dpdns.org\u0026path=\u00F0\u0178\u201D\u2019 [By EbraSha]#trojan-2174",
+    "name": "trojan-2174",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.116.7.189",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:45:06.0500172+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:45:06.1519027+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
