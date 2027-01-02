@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "34b107e582535951ebbbdec836988f639ee98106895fd8b054dfe70b5ba2d480",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:20:08.8838527+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://3c26db15-402f-43bf-a3d6-bfff5a7728ca@ger2.md-teach.com:32075?security=\u0026amp;encryption=none\u0026amp;host=parsabr.ir\u0026amp;headerType=http\u0026amp;type=tcp#vless-8408",
+    "name": "vless-8408",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ger2.md-teach.com",
+    "port": 32075,
+    "firstSeenAtUtc": "2027-01-02T06:20:08.7815849+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:20:08.8839222+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
