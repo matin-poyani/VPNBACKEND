@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "11cfcd89343d0cc5a8194625f96e2a7a112b3e26e05cf9c6245f7c4e8d1f3d2d",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:46:01.4408125+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://blue2024@toy-people.com:443?allowInsecure=1\u0026sni=tb.promote.icu\u0026ws=1\u0026wspath=%2F%3Fed%3D2560#[7666][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[7666][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "toy-people.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:46:01.3373518+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:46:01.4408403+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
