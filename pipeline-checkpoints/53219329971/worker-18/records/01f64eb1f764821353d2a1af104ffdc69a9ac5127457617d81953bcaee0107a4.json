@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "01f64eb1f764821353d2a1af104ffdc69a9ac5127457617d81953bcaee0107a4",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:01:38.3782227+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c47eb7ab-2c2d-44e0-80cc-bb104f89a137@172.66.40.161:443?security=tls\u0026sni=www.terence-tunnel.org\u0026type=ws\u0026host=www.terence-tunnel.org\u0026path=%2Ftunnel\u0026fp=chrome#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.40.161",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:01:37.8281672+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:01:38.3783002+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
