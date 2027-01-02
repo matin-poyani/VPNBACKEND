@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0020a50fa238c69c79b0e76c6bc48cc4415f25badae59cc714223e8e74984433",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:04:45.5789476+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://07ee34e6-d847-458e-9cc1-b7a64f4c7600@jak.usertak.com:2053?encryption=none\u0026flow=\u0026host=speedtest.com\u0026path=%2F\u0026type=tcp\u0026headerType=http#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Alalatinahub-mineral",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:lalatinahub-mineral",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "jak.usertak.com",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:04:45.3273515+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:04:45.6258927+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
