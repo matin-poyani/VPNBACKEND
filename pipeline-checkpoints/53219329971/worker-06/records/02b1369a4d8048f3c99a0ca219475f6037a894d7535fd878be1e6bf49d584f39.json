@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "02b1369a4d8048f3c99a0ca219475f6037a894d7535fd878be1e6bf49d584f39",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:02.5722538+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0b6a7fe0-206b-4071-9f96-cd397d1ec01a@folio.basterdym.asia:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026path=%2Fapi%2Flibrary%2F\u0026mode=packet-up\u0026host=folio.basterdym.asia\u0026sni=folio.basterdym.asia\u0026fp=chrome#client_ecf95f703d441633-82",
+    "name": "client_ecf95f703d441633-82",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "folio.basterdym.asia",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:07:01.9820021+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:02.5723184+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
