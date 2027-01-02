@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "2139a5104d38904086179bc1ce93824cf2d68fdf45b170356c4afee75e092fed",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:43:36.9184973+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e4824193-4f54-453b-d037-88368e85ef0e@172.67.249.36:443?mode=gun\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026fp=chrome\u0026type=grpc\u0026sni=pqh30v5.carwashipdir.shop#vless-72181",
+    "name": "vless-72181",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.249.36",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:43:34.784183+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:43:36.9185713+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
