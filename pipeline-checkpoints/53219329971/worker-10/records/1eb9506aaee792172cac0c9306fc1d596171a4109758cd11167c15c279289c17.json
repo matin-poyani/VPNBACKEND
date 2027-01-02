@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1eb9506aaee792172cac0c9306fc1d596171a4109758cd11167c15c279289c17",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:38:46.7003022+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ba9b6cf7-ddcf-41bd-aca6-b76004f1dcc1@msk-de.avara.fit:443?path=/api/v1/stream/telemetry\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=msk-de.avara.fit\u0026type=ws\u0026allowInsecure=0\u0026sni=msk-de.avara.fit#@tootffarangi\uD83C\uDF53-14 #\uD83C\uDF10\u0633\u0631\u0648\u0631 6705 | Meh-08 | MTSRVRS",
+    "name": "@tootffarangi\uD83C\uDF53-14 #\uD83C\uDF10\u0633\u0631\u0648\u0631 6705 | Meh-08 | MTSRVRS",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "msk-de.avara.fit",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:38:45.4161804+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:38:46.7003694+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
