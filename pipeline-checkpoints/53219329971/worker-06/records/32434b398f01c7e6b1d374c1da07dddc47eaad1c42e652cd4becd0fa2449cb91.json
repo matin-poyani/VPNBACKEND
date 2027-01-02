@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "32434b398f01c7e6b1d374c1da07dddc47eaad1c42e652cd4becd0fa2449cb91",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:14:21.9068077+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://37af0181-5598-4aad-a040-d926bcb65757@plaindune.com:8443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=plaindune.com\u0026path=/api/v1/upload\u0026host=plaindune.com\u0026mode=auto\u0026extra=#AutoAiVPN4011912",
+    "name": "AutoAiVPN4011912",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "plaindune.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T06:14:06.8792196+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:14:21.9068715+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
