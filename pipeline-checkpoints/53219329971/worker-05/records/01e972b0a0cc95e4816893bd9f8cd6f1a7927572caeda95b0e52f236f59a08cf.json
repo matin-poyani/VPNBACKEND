@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "01e972b0a0cc95e4816893bd9f8cd6f1a7927572caeda95b0e52f236f59a08cf",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:03.9496677+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://860a363e-2537-4186-b60a-bfe5b6b14ca3@45.133.247.232:2053?security=tls\u0026sni=online.alphav.top\u0026type=grpc\u0026serviceName=@V2ray_Alpha%20@V2ray_Alpha%20@V2ray_Alpha\u0026encryption=none#4Mohsen-8366",
+    "name": "4Mohsen-8366",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.133.247.232",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T01:08:01.6386885+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:03.9497312+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
