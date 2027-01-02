@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "17b92f064ca9397c0edc7c0a6543d27759539fb0fa23ebf1b4b1d65091020092",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:44:13.2217115+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fbef4b23-c2ca-4c9d-abe7-560ece610d7f@api.padcasteriraniok4.ir:2053?path=/\u0026security=tls\u0026encryption=none\u0026host=cdn.mostanadpersian.ir\u0026type=ws\u0026sni=cdn.mostanadpersian.ir#vless-48763",
+    "name": "vless-48763",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "api.padcasteriraniok4.ir",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T03:44:10.2794916+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:44:13.2217798+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
