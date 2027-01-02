@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "26b55d607c6af976d6a7dd6183ec6eef8d451b4be5dc5aea6f280381c05c6bf4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:07:54.6856552+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://zWFjJENcljZm@usa.visa.com:443?path=%2F%3Fed%3D2560\u0026security=tls\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=vahidqaz-7o61u7.vahidqaz.workers.dev#trojan-11072",
+    "name": "trojan-11072",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "usa.visa.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:07:54.50329+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:07:54.6857215+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
