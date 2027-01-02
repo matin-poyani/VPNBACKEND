@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2784db5e28c89cd6c4658f198ee60100f082693be64f36ba8855675e9428a751",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:20:57.4819445+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c752f0bb-93c1-49e6-acab-a4ae083f026d@sev2.musasi.ru:443?alpn=h2%2Chttp%2F1.1\u0026fm=%7B%22quicParams%22%3A%7B%7D%7D\u0026fp=firefox\u0026type=xhttp\u0026sni=sev2.musasi.ru\u0026mode=packet-up\u0026path=%2Fstatic%2Fcontent%2F898310f004cf40d6162f7e4f6a9ec799%2F\u0026security=tls\u0026encryption=none\u0026extra=%7B%22path%22%3A%22%5C%2Fstatic%5C%2Fcontent%5C%2F898310f004cf40d6162f7e4f6a9ec799%5C%2F%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2232-64%22%2C%22maxConcurrency%22%3A%224-8%22%2C%22xudpProxyUDP443%22%3A%22reject%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22600-1200%22%7D%2C%22seqKey%22%3A%22chunk_id%22%2C%22xPaddingKey%22%3A%22hash%22%2C%22seqPlacement%22%3A%22query%22%2C%22xPaddingHeader%22%3A%22X-Client-Version%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D\u0026insecure=0\u0026host=sev2.musasi.ru\u0026allowInsecure=0#4Kian-ba89c78866 | 92ms",
+    "name": "4Kian-ba89c78866 | 92ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sev2.musasi.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:20:56.9105699+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:20:57.4820461+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
