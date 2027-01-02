@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "2579d99032fbd6a77f65d540e464d909cfd0799b9fbb60505464a130c1f6e0ae",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:04:17.0554853+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ff19693c-11f3-4df9-8713-79a85a5ca090@81.19.135.87:443?encryption=none\u0026security=reality\u0026type=tcp\u0026sni=sellflow.org\u0026fp=firefox\u0026pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc\u0026flow=xtls-rprx-vision",
+    "name": "VLESS 81.19.135.87",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "81.19.135.87",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:04:13.1737417+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:04:17.0555525+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
