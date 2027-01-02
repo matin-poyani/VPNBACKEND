@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1f61f9855aac12074c3c12d485a44ad1797af5ed1aa4ee366d5144bb63b04ce7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:32:40.2276012+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://46f765a7-77b4-b040-54ec-2a1900000004@104.21.45.11:443?type=ws\u0026security=tls\u0026host=empty-fire-c174.armin-adeli1388.workers.dev\u0026path=/sync\u0026fp=chrome\u0026sni=empty-fire-c174.armin-adeli1388.workers.dev\u0026alpn=h2,http/1.1#@VPN_VIP_NOR",
+    "name": "@VPN_VIP_NOR",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.45.11",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:32:37.920673+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:32:40.2276868+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
