@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "16d6b0508ab2fd7d66e42ec707fe8716749ec7e0af099c7b1c680542324f13c2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:46:22.5162046+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d0a0701e-9aef-972f-a69a-cad18aeb4426@rvg-production-464c.up.railway.app:443?security=tls\u0026fp=chrome\u0026sni=rvg-production-464c.up.railway.app\u0026type=ws\u0026headerType=none\u0026host=rvg-production-464c.up.railway.app\u0026path=%2Fws%2Fd0a0701e-9aef-972f-a69a-cad18aeb4426#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:collector-ui-configs",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "rvg-production-464c.up.railway.app",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:46:19.8521528+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:46:22.5162829+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
