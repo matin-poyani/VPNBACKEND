@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "34ecbc0828f102d43a330caa41d55932b7c70fc824ef99dade9c013bea2acde6",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:13:00.4714373+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?security=tls\u0026sni=jiangjc.pages.dev\u0026type=ws\u0026path=/\u0026Host=jiangjc.pages.dev#@Alirewa-S1-1",
+    "name": "@Alirewa-S1-1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.wto.org",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T06:12:59.0914904+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:13:00.4714934+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
