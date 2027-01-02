@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-08",
+  "record": {
+    "configHash": "0022e04b0bf457f5fbd962b6c678d995e0dfb5044e8626159054cb50304f9184",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:01:33.7952405+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-08",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://877b5b80-a86c-4699-85b7-2c4ab4a28c7d@bandar.gambron.info:21469/?path=/\u0026security=tls\u0026alpn=h2,http/1.1\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=ahmadi.gambron.info#vless-36785",
+    "name": "vless-36785",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "bandar.gambron.info",
+    "port": 21469,
+    "firstSeenAtUtc": "2027-01-02T01:01:31.4481954+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:01:33.7954553+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
