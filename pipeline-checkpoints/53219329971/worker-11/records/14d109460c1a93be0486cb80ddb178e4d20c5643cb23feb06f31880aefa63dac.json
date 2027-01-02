@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "14d109460c1a93be0486cb80ddb178e4d20c5643cb23feb06f31880aefa63dac",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:17:56.0603436+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7f382331-f6c9-4ebc-9725-308ee1a8f798@G18.PRODNSSPEED10.IR:8443?mode=multi\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=grpc\u0026serviceName=vless\u0026allowInsecure=0\u0026sni=e9.roshdadcollection.ir#vless-36256",
+    "name": "vless-36256",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "g18.prodnsspeed10.ir",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:17:53.7145501+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:17:56.0604208+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
