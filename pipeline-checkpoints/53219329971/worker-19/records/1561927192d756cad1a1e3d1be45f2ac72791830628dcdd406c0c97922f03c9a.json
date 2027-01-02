@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1561927192d756cad1a1e3d1be45f2ac72791830628dcdd406c0c97922f03c9a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:23:51.681775+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://fef4a93d-eb4f-4657-b56b-32a0dc060045@nodejs.org:443?path=%2F\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026host=dev.nestandneighbours.com\u0026fp=chrome\u0026type=ws\u0026allowInsecure=1\u0026sni=dev.nestandneighbours.com#vless-73823",
+    "name": "vless-73823",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nodejs.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:23:51.5813069+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:23:51.6818424+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
