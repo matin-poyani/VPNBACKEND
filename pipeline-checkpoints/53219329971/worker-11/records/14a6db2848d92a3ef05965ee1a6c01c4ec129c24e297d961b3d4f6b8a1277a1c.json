@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "14a6db2848d92a3ef05965ee1a6c01c4ec129c24e297d961b3d4f6b8a1277a1c",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:16:47.871914+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://435fee59-8f88-4b02-8ec3-a186287662b7@cloud.sapienza-ren.ir:2083?mode=auto\u0026path=%2Fpath\u0026security=tls\u0026encryption=none\u0026extra=%7B%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMaxConcurrentPosts%22%3A%20100%2C%20%22scMinPostsIntervalMs%22%3A%2030%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22noGRPCHeader%22%3A%20false%7D\u0026insecure=0\u0026type=xhttp\u0026allowInsecure=0\u0026sni=germany2.phantompanel.shop#vless-61067",
+    "name": "vless-61067",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cloud.sapienza-ren.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T03:16:47.3767837+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:16:47.8719935+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
