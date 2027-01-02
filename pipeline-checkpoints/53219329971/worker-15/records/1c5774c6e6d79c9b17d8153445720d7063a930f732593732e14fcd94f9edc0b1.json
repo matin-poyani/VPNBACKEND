@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1c5774c6e6d79c9b17d8153445720d7063a930f732593732e14fcd94f9edc0b1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:46:26.0848288+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://42755b64-8ac3-4ae8-ab7a-783ad2087a31@151.101.66.219:443?security=tls\u0026sni=speedtest.net\u0026type=ws\u0026host=freexraysw.com\u0026path=/vless\u0026fp=chrome\u0026alpn=h2,http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.66.219",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:46:23.7508909+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:46:26.0848953+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
