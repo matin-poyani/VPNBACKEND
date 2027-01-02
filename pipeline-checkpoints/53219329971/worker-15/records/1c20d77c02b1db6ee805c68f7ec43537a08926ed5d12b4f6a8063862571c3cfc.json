@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "1c20d77c02b1db6ee805c68f7ec43537a08926ed5d12b4f6a8063862571c3cfc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:44:47.3956115+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://995e6b4d-1d71-4542-95c7-dda552b6cd1c@gateway.mediacorphub.org:443?sni=gateway.mediacorphub.org\u0026type=grpc\u0026serviceName=home.v1.ObjectService\u0026fp=chrome\u0026security=tls#%E8%8D%B7%E5%85%B0_010205271",
+    "name": "\u8377\u5170_010205271",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "gateway.mediacorphub.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:44:46.7677703+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:44:47.3956811+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
