@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "1fed9d6aa11ece16c3888d5f054d8ac93ccf3f859548514e13690365714851be",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:32:32.492008+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cabbfe13-038b-4dbb-9c45-5079c829abfa@151.101.2.219:80?path=%2F\u0026amp;security=none\u0026amp;encryption=none\u0026amp;host=max-gb1.global.ssl.fastly.net\u0026amp;type=ws#TEL%3BFather_vpn",
+    "name": "TEL;Father_vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.2.219",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T04:32:32.3908347+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:32:32.4920837+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
