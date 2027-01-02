@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1d0aadbe0bb2134df36247e5a8c849e125580e09fbf46d8174d347c711941b13",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:23:25.4354925+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cf99712b-348d-4748-a75e-bc3bd789c9f9@130.211.9.172:443?encryption=none\u0026security=tls\u0026sni=new.waze.com\u0026alpn=h2%2Chttp%2F1.1\u0026fp=android\u0026type=ws\u0026host=new.waze.com\u0026path=mmml#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "130.211.9.172",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:23:22.6333845+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:23:25.435566+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
