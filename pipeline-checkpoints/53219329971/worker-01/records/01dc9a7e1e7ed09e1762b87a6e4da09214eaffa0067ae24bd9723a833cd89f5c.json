@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "01dc9a7e1e7ed09e1762b87a6e4da09214eaffa0067ae24bd9723a833cd89f5c",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:16:00.0004531+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://vip@104.26.4.57:443/?type=tcp\u0026security=tls\u0026sni=heihu880.pages.dev# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.4.57",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:15:59.8536811+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:16:00.0005211+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
