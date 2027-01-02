@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1378667b935870fce9732c22ecc2b9713b4f859f37e5af957901d702e0dadb60",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:18:34.8196421+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a5922b61-09c2-4f13-87f6-b5c83244c6ee@sc-france2.09vpn.com:8443?encryption=none\u0026security=tls\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026path=%2Fvless%2F#vless-38248",
+    "name": "vless-38248",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sc-france2.09vpn.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:18:32.0312294+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:18:34.8197292+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
