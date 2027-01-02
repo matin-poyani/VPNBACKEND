@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "14fb72b4f9cd2408e7d830c0dce8c89b17c184ecefb3e61c32da1a09977eda32",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:18:58.0546828+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://d70fa186-3ca5-4313-9791-2c2ee5fb8ca6@cfip.1323123.xyz:443?security=tls\u0026sni=little-haze-1c7f.netshop-d58.workers.dev\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0\u0026type=ws\u0026host=little-haze-1c7f.netshop-d58.workers.dev\u0026path=%2F%3Fed%3D2048#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cfip.1323123.xyz",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:18:57.6509073+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:18:58.0547784+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
