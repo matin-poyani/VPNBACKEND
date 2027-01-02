@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "009053e38cd4f3a93e239f988509a1aa3e4f108b3eb6cb13d0be71e013ed9fd8",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T00:50:44.5287838+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@hk.shtora-vpn.com:8443?security=tls\u0026fp=firefox\u0026sni=hk.shtora-vpn.com\u0026type=tcp#4Nika-ba63ffdff1",
+    "name": "4Nika-ba63ffdff1",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "hk.shtora-vpn.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T00:50:43.7962435+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T00:50:44.5288524+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
