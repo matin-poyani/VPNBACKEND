@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "16f1e14d5a9fa8b2b21c57860c19dff364186873a8b06d074214f5b2966118c3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:41:24.0318053+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ce71384b-7966-4139-a2f5-5d2ef263afb3@d5277c80dcfcf123dcb3bc53d1a3f924.v1.cac.node-is.green:45332?sni=dk.cacnord.bilibili.com\u0026allowInsecure=1#165",
+    "name": "165",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "d5277c80dcfcf123dcb3bc53d1a3f924.v1.cac.node-is.green",
+    "port": 45332,
+    "firstSeenAtUtc": "2027-01-02T03:41:23.9302157+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:41:24.0318786+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
