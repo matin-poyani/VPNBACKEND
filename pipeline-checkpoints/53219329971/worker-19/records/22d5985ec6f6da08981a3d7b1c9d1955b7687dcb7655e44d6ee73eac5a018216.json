@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "22d5985ec6f6da08981a3d7b1c9d1955b7687dcb7655e44d6ee73eac5a018216",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:49:02.5644708+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://4aFbwy5BHa@151.101.34.144:443?type=xhttp\u0026security=tls\u0026path=%2Fdb\u0026host=edgezvx.global.ssl.fastly.net\u0026mode=packet-up\u0026sni=global.fastly.com\u0026alpn=h2%2Chttp%2F1.1\u0026fp=chrome\u0026insecure=0\u0026allowInsecure=0",
+    "name": "TROJAN 151.101.34.144",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.34.144",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:49:02.3154915+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:49:02.5645468+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
