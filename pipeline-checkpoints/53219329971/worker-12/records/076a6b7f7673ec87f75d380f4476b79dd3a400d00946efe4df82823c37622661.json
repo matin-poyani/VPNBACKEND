@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "076a6b7f7673ec87f75d380f4476b79dd3a400d00946efe4df82823c37622661",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:51:06.7150089+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-directvpn@34.252.208.246:22222?security=tls\u0026alpn=http/1.1\u0026headerType=none\u0026type=tcp\u0026sni=trojan.burgerip.co.uk#Join\u002BTelegram:@Farah_VPN",
+    "name": "Join\u002BTelegram:@Farah_VPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "34.252.208.246",
+    "port": 22222,
+    "firstSeenAtUtc": "2027-01-02T01:51:05.0038484+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:51:06.7150808+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
