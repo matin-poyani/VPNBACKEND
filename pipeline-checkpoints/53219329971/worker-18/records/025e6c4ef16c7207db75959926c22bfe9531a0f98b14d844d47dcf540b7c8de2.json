@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "025e6c4ef16c7207db75959926c22bfe9531a0f98b14d844d47dcf540b7c8de2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:03:43.6826298+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cbf3b4be-b3a8-4f70-bd28-988e72f7d46d@[2606:4700:4408::ac40:9bd1]:443?encryption=none\u0026security=tls\u0026type=ws\u0026host=x9f2.guiming.net\u0026path=%2Fd8f3k2m9%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET\u0026sni=x9f2.guiming.net\u0026alpn=http%2F1.1\u0026fp=chrome\u0026fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%2C%20%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%2243%22%5D%2C%20%22delays%22%3A%20%5B%2230%22%5D%2C%20%22maxSplit%22%3A%20%222%22%7D%7D%5D%7D\u0026dialMode=oob.0%2C0#%E2%98%81%EF%B8%8F%20CDN/RELAY%20-%20%5Bgithub.com/patterniha%5D",
+    "name": "\u2601\uFE0F CDN/RELAY - [github.com/patterniha]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:4408::ac40:9bd1]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:03:41.5439192+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:03:43.6827975+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
