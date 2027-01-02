@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "1729c254063b3839bb248a3d501490cd7ed20fd9e6a9241a43572d81fd320a00",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:42:28.1780334+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c1e9ef07-430a-4cc2-bb03-5b7dd48102d8@104.21.61.100:443?security=tls\u0026sni=mahdiserver.ilicema.workers.dev\u0026type=ws\u0026host=mahdiserver.ilicema.workers.dev\u0026path=%2F%3Fed%3D2048\u0026fp=randomized#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.61.100",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:42:27.9952911+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:42:28.17813+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
