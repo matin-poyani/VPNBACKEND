@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "18c54c9ffe2cb78b2a599021d6e799a818b44f39fad194ad5bc582f7711e9b9a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:42:23.3298039+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cdb7fa1d-6e7a-467c-da9c-da363c7bf779@panel.apexkey.store:2053?security=reality\u0026type=raw\u0026sni=www.cloudflare.com\u0026fp=chrome\u0026sid=68\u0026pbk=DEFJSLdILrvauMpwtpvFZddadpt3rNtv03Dui2EkmRk\u0026encryption=none#US",
+    "name": "US",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "panel.apexkey.store",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T03:42:08.3136474+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:42:23.329888+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
