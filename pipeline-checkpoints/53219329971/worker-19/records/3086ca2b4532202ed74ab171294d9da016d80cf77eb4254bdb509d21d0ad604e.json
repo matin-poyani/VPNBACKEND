@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "3086ca2b4532202ed74ab171294d9da016d80cf77eb4254bdb509d21d0ad604e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:54:20.9228157+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://YaXyTZUDWK@164.215.59.82:443?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=mail.bki.ir#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDE6\uD83C\uDDFA AU] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "164.215.59.82",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:54:05.9077179+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:54:20.9228915+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
