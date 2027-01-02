@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1dc66d4549f198d63d1ae8389b010f559b94902aa3a0d6c96c2e99b14669c00b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:27:54.1720048+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ed423579-7601-443e-88bb-d1226f1122d8@104.21.60.151:2053?alpn=h2,http/1.1\u0026encryption=mlkem768x25519plus.native.0rtt.2Zw3_ukNCbs9--Q6jbR923O80bG3MawDH0D_RkwhblM\u0026fp=chrome\u0026host=karbaran.bazargani1337.org\u0026path=/\u0026security=tls\u0026sni=\u0026type=ws# CA | 104.21.60.151",
+    "name": " CA | 104.21.60.151",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.60.151",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T04:27:51.9478918+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:27:54.172099+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
