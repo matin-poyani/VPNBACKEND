@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "2023c12206b6c7517bb7e995ad0e5a57c98a15fb31178751873d53c4164f5a83",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:29:12.1101477+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://253bc477d4e43c209f2d427272968280@36.156.102.125:347?security=tls\u0026sni=www.baidu.com#[483][CN][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "name": "[483][CN][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "36.156.102.125",
+    "port": 347,
+    "firstSeenAtUtc": "2027-01-02T04:28:57.0958279+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:29:12.1102267+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
