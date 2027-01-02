@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0ff8eb3174df841b963351de71bd95bea9166c6ecb19f91be2b382fc82cbb8cc",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:47:05.3872139+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ba9ddd0d-5ffd-4d40-b76d-df32ecb092a1@decdn3.suio.me:443/?type=tcp\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=decdn3.suio.me\u0026allowInsecure=1#\u23FA\uFE0F65@proxy_kafee",
+    "name": "\u23FA\uFE0F65@proxy_kafee",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "decdn3.suio.me",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:47:05.2861481+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:47:05.3872891+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
