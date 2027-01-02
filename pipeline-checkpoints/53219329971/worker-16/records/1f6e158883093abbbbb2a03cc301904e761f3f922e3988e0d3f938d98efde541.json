@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1f6e158883093abbbbb2a03cc301904e761f3f922e3988e0d3f938d98efde541",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:15:38.5721847+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://wkmY1R4EcP@45.63.110.20:443?security=tls\u0026encryption=none\u0026type=tcp\u0026sni=z-v2-003281.kailib.com#v2cross.com",
+    "name": "v2cross.com",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.63.110.20",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:15:23.5474336+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:15:38.5722555+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
