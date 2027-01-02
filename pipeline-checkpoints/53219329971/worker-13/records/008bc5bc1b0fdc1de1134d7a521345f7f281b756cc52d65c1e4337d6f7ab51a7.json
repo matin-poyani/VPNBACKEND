@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "008bc5bc1b0fdc1de1134d7a521345f7f281b756cc52d65c1e4337d6f7ab51a7",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:06:35.7114153+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80/?type=tcp\u0026security=tls\u0026sni=namayesh.com",
+    "name": "TROJAN 51.91.11.29",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "51.91.11.29",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:06:33.046759+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:06:35.7114817+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
