@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1466b919356eb1a283030f0f150f9b8fda27aa5330d0a785c3941dceb7ba6b80",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:25:15.4571441+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://08QNE5JBq7kTV6b9Dd6e_w-y4WhjMLS9@ru.federal-usa.com:8443?security=tls\u0026alpn=h3%2Ch2%2Chttp%2F1.1\u0026insecure=0\u0026host=ru.federal-usa.com\u0026headerType=none\u0026fp=randomized\u0026type=tcp\u0026allowInsecure=0\u0026sni=ru.federal-usa.com#[148][US][0][TROJAN][None][FreakConfig][2026-08-11][2026-08-16 00:34]",
+    "name": "[148][US][0][TROJAN][None][FreakConfig][2026-08-11][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru.federal-usa.com",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:25:13.4217731+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:25:15.4572182+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
