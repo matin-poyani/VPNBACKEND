@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "0cd23dbaef23a881da005ecc2e2e37aaf3e2619bb0ba5a5cb2ff045253351e77",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:45:49.3011388+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6e2ca304-f058-4fca-917e-2ee2258299b6@S3.FASTSPEEDS.IR:2083?mode=multi\u0026security=tls\u0026encryption=none\u0026authority=itw.digishopcenter.ir\u0026insecure=0\u0026type=grpc\u0026serviceName=Love\u0026allowInsecure=0\u0026sni=itw.digishopcenter.ir#vless-65666",
+    "name": "vless-65666",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "s3.fastspeeds.ir",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T02:45:47.0316543+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:45:49.301217+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
