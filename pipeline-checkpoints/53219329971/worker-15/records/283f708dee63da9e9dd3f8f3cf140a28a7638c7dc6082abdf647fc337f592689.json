@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "283f708dee63da9e9dd3f8f3cf140a28a7638c7dc6082abdf647fc337f592689",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:03:00.1102773+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ad8a28d6-a327-4ccc-9335-41fdd9738437@ip-data.turkserver.ir:2087?path=%2F\u0026security=tls\u0026alpn=h2%2Chttp%2F1.1\u0026encryption=none\u0026host=all-fm2.netsnap.ir.\u0026fp=firefox\u0026type=ws\u0026sni=all-fm2.netsnap.ir.#vless-27597",
+    "name": "vless-27597",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ip-data.turkserver.ir",
+    "port": 2087,
+    "firstSeenAtUtc": "2027-01-02T05:02:56.9695717+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:03:00.110356+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
