@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "25183e4389220ccc7a6af89275aeba283335e5b98a38eb95245b38fc74cbf5cb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:11:18.6751498+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://454431fc-71e2-42b1-b375-5b55dd06666a@lv.monkora.org:443?encryption=none\u0026security=reality\u0026sni=example.org\u0026fp=firefox\u0026pbk=aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU\u0026type=tcp\u0026headerType=none#4Nika-07786d1158",
+    "name": "4Nika-07786d1158",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "lv.monkora.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:11:18.0377927+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:11:18.675227+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
