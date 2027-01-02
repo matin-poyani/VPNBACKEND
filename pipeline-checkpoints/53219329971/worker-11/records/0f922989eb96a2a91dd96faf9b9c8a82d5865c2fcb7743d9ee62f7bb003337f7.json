@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "0f922989eb96a2a91dd96faf9b9c8a82d5865c2fcb7743d9ee62f7bb003337f7",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:44:14.1945467+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://72e5d1e3-bc83-4db0-9963-b0c6db748b4b@104.25.179.9:443?alpn=h3%2Ch2%2Chttp%2F1.1\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A%226%22%7D%7D\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%221%22%2C%22maxSplit%22%3A%22%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026fp=chrome\u0026host=1.ksaoeoqoeowo929.dpdns.org\u0026mode=auto\u0026path=%2Fapi\u0026security=tls\u0026sni=1.ksaoeoqoeowo929.dpdns.org\u0026type=xhttp\u0026x_padding_bytes=100-1000",
+    "name": "VLESS 104.25.179.9",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.25.179.9",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:44:14.0650006+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:44:14.1946083+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
