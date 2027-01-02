@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "082099603b483fc32f182c06a73a6bba94d16d43ebc04120a1a27e4f56dfcbd2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:53:04.9464815+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://9ec33591-f90d-497b-8a27-70282a5d6c4c@151.101.25.242:80?path=%2Fsite\u0026security=none\u0026encryption=none\u0026host=mouwshali.global.ssl.fastly.net\u0026type=ws#vless-46553",
+    "name": "vless-46553",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.25.242",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:53:04.8449967+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:53:04.9465567+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
