@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1bf93ab9d4dcb18defa3f2c8e214daea39fe5cad77a23c08105838567b1f9ac9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:54:09.9929698+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e6df2095-a73c-4043-8693-8d5a03686870@172.67.155.65:8443?encryption=none\u0026security=tls\u0026sni=lucasjow.us.ci\u0026ech=cloudflare-ech.com\u002Budp://8.8.8.8\u0026type=ws\u0026host=lucasjow.us.ci\u0026path=/cart/docs/www/proxyip#Config",
+    "name": "Config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.155.65",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:54:07.6574399+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:54:09.9930489+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
