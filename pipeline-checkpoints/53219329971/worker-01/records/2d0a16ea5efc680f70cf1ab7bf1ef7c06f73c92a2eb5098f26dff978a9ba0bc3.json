@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2d0a16ea5efc680f70cf1ab7bf1ef7c06f73c92a2eb5098f26dff978a9ba0bc3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:44:57.832495+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eb42c1ce-5ab3-41f0-95ad-80fa467607d9@5.253.41.237:8443?security=tls\u0026sni=pq-japan3.09vpn.com\u0026allowInsecure=1\u0026type=ws\u0026path=/vless/\u0026encryption=none#[47558]",
+    "name": "[47558]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "5.253.41.237",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T05:44:57.7308188+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:44:57.8325612+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
