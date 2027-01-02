@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0d445f804b17a0b06f76c7ef4b362e68f1306642ca4cd5c0eb782557140aa76e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:45:30.8669584+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d6077310-e61d-4f65-9968-3c22ad5e1bd1@195.209.82.151:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026host=s36828.cdn.ngenix.net\u0026path=/api/v4/client/events/stream/\u0026mode=packet-up\u0026extra={\u0022host\u0022:\u0022\u0022,\u0022path\u0022:\u0022/api/v4/client/events/stream/\u0022,\u0022mode\u0022:\u0022\u0022,\u0022headers\u0022:null,\u0022xPaddingBytes\u0022:\u00220\u0022,\u0022xPaddingObfsMode\u0022:true,\u0022xPaddingKey\u0022:\u0022hash\u0022,\u0022xPaddingHeader\u0022:\u0022X-Client-Version\u0022,\u0022xPaddingPlacement\u0022:\u0022queryInHeader\u0022,\u0022xPaddingMethod\u0022:\u0022tokenish\u0022,\u0022uplinkHTTPMethod\u0022:\u0022GET\u0022,\u0022sessionPlacement\u0022:\u0022header\u0022,\u0022sessionKey\u0022:\u0022X-Upload-Token\u0022,\u0022seqPlacement\u0022:\u0022query\u0022,\u0022seqKey\u0022:\u0022chunk_id\u0022,\u0022uplinkDataPlacement\u0022:\u0022\u0022,\u0022uplinkDataKey\u0022:\u0022\u0022,\u0022uplinkChunkSize\u0022:0,\u0022noGRPCHeader\u0022:false,\u0022noSSEHeader\u0022:false,\u0022scMaxEachPostBytes\u0022:\u00220\u0022,\u0022scMinPostsIntervalMs\u0022:\u00220\u0022,\u0022scMaxBufferedPosts\u0022:0,\u0022scStreamUpServerSecs\u0022:\u00220\u0022,\u0022xmux\u0022:{\u0022maxConcurrency\u0022:\u00228-16\u0022,\u0022maxConnections\u0022:\u00220\u0022,\u0022cMaxReuseTimes\u0022:\u00222000\u0022,\u0022hMaxRequestTimes\u0022:\u00220\u0022,\u0022hMaxReusableSecs\u0022:\u00220\u0022,\u0022hKeepAlivePeriod\u0022:0},\u0022downloadSettings\u0022:null,\u0022extra\u0022:null}\u0026fp=edge\u0026sni=s36828.cdn.ngenix.net\u0026alpn=h2,http/1.1# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "195.209.82.151",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:45:30.2803692+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:45:30.8670571+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
