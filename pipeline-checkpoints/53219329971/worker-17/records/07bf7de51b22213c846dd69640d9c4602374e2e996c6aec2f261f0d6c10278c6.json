@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "07bf7de51b22213c846dd69640d9c4602374e2e996c6aec2f261f0d6c10278c6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:51:53.4325144+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ab985007-33ac-4510-9e85-f07701bebf08@91.215.42.63:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=me.nehtar.ru\u0026fp=firefox\u0026alpn=h2%2Chttp%2F1.1\u0026path=%2Fapi%2Fusers%2FloadChunk%2F\u0026host=me.nehtar.ru\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxLifetimeMs%22%3A0%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22maxConcurrency%22%3A%228-32%22%2C%22maxConnections%22%3A0%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%7D%2C%22seqKey%22%3A%22id%22%2C%22headers%22%3A%7B%22X-Whitelist-Header%22%3A%22d1592b00-bf65-11f1-8430-49e5fe8cad53%22%7D%2C%22sessionKey%22%3A%22auth%22%2C%22noSSEHeader%22%3Atrue%2C%22xPaddingKey%22%3A%22xss%22%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22auth%22%2C%22uplinkDataKey%22%3A%22X-Ver%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22sessionIDTable%22%3A%22alphabet%22%2C%22xPaddingHeader%22%3A%22api_v1%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%2220%22%2C%22sessionPlacement%22%3A%22query%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22query%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D\u0026allowInsecure=0#4Nika-1323e2458b | 28ms",
+    "name": "4Nika-1323e2458b | 28ms",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.215.42.63",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:51:52.4495176+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:51:53.4326231+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
