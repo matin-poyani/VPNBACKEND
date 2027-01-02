@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "0f049a95d75534985b7b8cd00b1d4de68801ed6a1229cb386daf02e57db5e085",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:45:18.7862936+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://153fa912-47ce-4e93-9180-65d5cfe71a95@yandexcdn1.ookcdn.ru:443?encryption=none\u0026type=xhttp\u0026mode=auto\u0026extra={\u0022mode\u0022:\u0022stream-up\u0022,\u0022xmux\u0022:{\u0022cMaxReuseTimes\u0022:\u002264-128\u0022,\u0022maxConcurrency\u0022:\u00228-16\u0022,\u0022maxConnections\u0022:0,\u0022hKeepAlivePeriod\u0022:0,\u0022hMaxRequestTimes\u0022:\u0022400-600\u0022,\u0022hMaxReusableSecs\u0022:\u00221800-3600\u0022},\u0022noSSEHeader\u0022:false,\u0022noGRPCHeader\u0022:false,\u0022xPaddingBytes\u0022:\u0022100-1000\u0022,\u0022scMaxBufferedPosts\u0022:30,\u0022scMaxEachPostBytes\u0022:\u0022500000-1000000\u0022,\u0022scMinPostsIntervalMs\u0022:\u002210-50\u0022,\u0022scStreamUpServerSecs\u0022:\u002230-90\u0022}\u0026security=reality\u0026sni=yandexcdn1.ookcdn.ru\u0026fp=ios\u0026pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc#\uD83C\uDDF8\uD83C\uDDEA SE | 147.45.76.134",
+    "name": "\uD83C\uDDF8\uD83C\uDDEA SE | 147.45.76.134",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "yandexcdn1.ookcdn.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:45:18.0492751+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:45:18.7864158+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
