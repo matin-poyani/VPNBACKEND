@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "01f557cc616d848c99fdaa3ef8e16d23da6d52120f11badecea19e360f953c04",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:19.817288+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://da100e36-90d1-4f8a-ad91-dc02a12a85c1@78.110.121.207:2728?security=none\u0026encryption=none\u0026headerType=none\u0026type=tcp#ID%28%40Outline_Vpn%29\u002B777",
+    "name": "ID(@Outline_Vpn)\u002B777",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "78.110.121.207",
+    "port": 2728,
+    "firstSeenAtUtc": "2027-01-02T01:08:19.7159605+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:19.8173493+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
