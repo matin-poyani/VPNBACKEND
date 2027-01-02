@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "01831bf8cf824fc1824dcd5fedac037e20973251ed20d918646939dac35b9f52",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:04:28.4613765+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://440766d1-858f-4719-84f5-c2de6f6227b2@65.108.231.185:443?encryption=none\u0026security=tls\u0026sni=api.avito.ru\u0026insecure=1\u0026allowInsecure=1\u0026type=tcp\u0026headerType=none#TCP,",
+    "name": "TCP,",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "65.108.231.185",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:04:28.360275+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:04:28.4614514+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
