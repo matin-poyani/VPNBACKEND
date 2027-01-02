@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0ece453cd752928f2cf7ba949aaf2e50e6410a89f2a1ab75c1c427a055f60bd2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:24:14.5502742+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://12910384-1ef8-40a3-818a-57277063ea66@144.31.219.238:8443?mode=gun\u0026security=tls\u0026alpn=h2\u0026encryption=none\u0026fp=chrome\u0026type=grpc\u0026serviceName=vlgrpc\u0026sni=kk-331e6a.testkknegr.online#AutoAiVPN4087398",
+    "name": "AutoAiVPN4087398",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "144.31.219.238",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:24:07.4194789+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:24:14.5503333+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
