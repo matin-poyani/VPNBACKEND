@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "232ce0191d6e9cdccd7968deba0bcfa6f29b55f6e86f1c574cf9a6452a4d2490",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:06:07.242429+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://155e8dd4-a559-407a-9ea8-13a5e829f066@89.127.217.210:4100?encryption=none\u0026type=ws\u0026path=/v1\u0026host=live.ok.ru#4Kian-5503",
+    "name": "4Kian-5503",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "89.127.217.210",
+    "port": 4100,
+    "firstSeenAtUtc": "2027-01-02T05:06:07.1404225+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:06:07.2424876+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
