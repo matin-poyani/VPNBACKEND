@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "02e3c49edacd2fa67fe0d2356ac9f4ec48b10fc92f3008cb2a0d009b9a4b0fc1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:54.6271709+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://505997ba-cbdb-466e-a3ad-69c6a4553b38@151.101.25.242:80?path=%2Fcontainers%2Ffi\u0026security=none\u0026encryption=none\u0026host=pizzabama.global.ssl.fastly.net\u0026type=ws#US\uD83C\uDDFA\uD83C\uDDF8",
+    "name": "US\uD83C\uDDFA\uD83C\uDDF8",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.25.242",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:08:54.5256837+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:54.627243+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
