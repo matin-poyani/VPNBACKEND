@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "034ab6fe64d22e36fadf1d103db2ce7c6a4bebcbca9c6c00dfa33a36b01a46d2",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:01:34.2343119+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://95693332-a929-4306-a47a-9b3010bcd39d@172.66.40.183:443?path=%2Fstream%2FDEVCOP%2F9b3010bcd39d%2Floc-1%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=zaked-95e4.wopecuyubak61.workers.dev\u0026fp=unsafe\u0026type=ws\u0026allowInsecure=0\u0026sni=zaked-95e4.wopecuyubak61.workers.dev#%5B%F0%9F%8C%90%20XX%5D%20VLESS-ws%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] VLESS-ws | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.66.40.183",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:01:33.7762853+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:01:34.2343887+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
