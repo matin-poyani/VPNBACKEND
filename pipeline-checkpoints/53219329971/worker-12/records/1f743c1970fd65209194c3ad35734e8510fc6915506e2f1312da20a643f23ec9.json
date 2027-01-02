@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1f743c1970fd65209194c3ad35734e8510fc6915506e2f1312da20a643f23ec9",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:33:15.6610361+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ad9a885d-93bb-48e3-9937-57f1116b64e3@151.101.36.88:443?security=tls\u0026type=xhttp\u0026path=%2F\u0026host=ovd5.global.ssl.fastly.net\u0026packetEncoding=xudp\u0026sni=accounts.fastly.com\u0026fp=chrome\u0026mode=auto\u0026extra=%7B%22noGRPCHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A%2216%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D\u0026encryption=none#%E8%8D%B7%E5%85%B0_010205519",
+    "name": "\u8377\u5170_010205519",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.36.88",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:33:15.4748705+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:33:15.6611189+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
