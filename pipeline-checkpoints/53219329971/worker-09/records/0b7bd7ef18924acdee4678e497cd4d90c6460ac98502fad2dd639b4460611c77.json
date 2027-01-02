@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0b7bd7ef18924acdee4678e497cd4d90c6460ac98502fad2dd639b4460611c77",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:15:04.1684071+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://94d71afc-7407-433d-8a64-508d51d5d78d@[2a04:4e42::645]:443?security=tls\u0026sni=ergwork.web.unc.edu\u0026type=ws\u0026host=snappir.ir\u0026path=ws%2F%3Fed%3D2052#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a04:4e42::645]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:15:04.0508596+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:15:04.1684878+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
