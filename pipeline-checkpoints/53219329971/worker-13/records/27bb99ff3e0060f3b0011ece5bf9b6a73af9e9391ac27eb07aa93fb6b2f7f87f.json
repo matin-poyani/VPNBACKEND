@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "27bb99ff3e0060f3b0011ece5bf9b6a73af9e9391ac27eb07aa93fb6b2f7f87f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:20:39.7780574+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8d562809-fcba-4612-a8bb-e5e008c36112@178.176.128.128:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=edge-3-1.yandex.select\u0026fp=firefox\u0026alpn=h2\u0026path=%2Fstorage%2Fblob%2Fv2%2F\u0026host=edge-3-1.yandex.select\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConnections%22%3A3%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22seqKey%22%3A%22part%22%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22upload_id%22%2C%22xPaddingBytes%22%3A%2224-48%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22xPaddingHeader%22%3A%22X-Request-Id%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%2220-24%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A%22262144-524288%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D\u0026allowInsecure=0#4Mohsen-5b242ed5e4",
+    "name": "4Mohsen-5b242ed5e4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "178.176.128.128",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:20:39.0985039+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:20:39.7781302+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
