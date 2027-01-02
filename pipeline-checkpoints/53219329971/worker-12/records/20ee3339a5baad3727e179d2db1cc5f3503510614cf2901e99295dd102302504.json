@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "20ee3339a5baad3727e179d2db1cc5f3503510614cf2901e99295dd102302504",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:41:40.9903612+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://4dd287f1-961d-4a8e-a9d5-1cf3fa0c9bfb@151.101.2.219:443?security=tls\u0026sni=cdn.speedtest.net\u0026type=ws\u0026host=cdn.coinc.com\u0026path=%2F#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.2.219",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:41:38.6896651+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:41:40.9904461+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
