@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "02c9f4c745d3a75c3392dcb92deaa956f74c3031f2fc72e776bdea6516c803cb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:50.8143623+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51@de.vpnbase.net:80?encryption=none\u0026host=de.vpnbase.net\u0026path=/http\u0026security=none\u0026type=ws#\uD83E\uDEBA32@oneclickvpnkeys",
+    "name": "\uD83E\uDEBA32@oneclickvpnkeys",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "de.vpnbase.net",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:07:50.712938+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:50.8144317+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
