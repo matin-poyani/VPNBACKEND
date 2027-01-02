@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "00d475c7c81d527bb82ff7692085042a93b10344596b382332025bca13f67bf1",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:49.5300782+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://0173d52e-8e1b-4681-831e-11529677b72f@165.231.193.54:8443?flow=xtls-rprx-vision\u0026security=tls\u0026sni=api-6b04608f.adhil.uk\u0026alpn=h2\u0026fp=chrome#AutoAiVPN5663623",
+    "name": "AutoAiVPN5663623",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.231.193.54",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:08:49.4284737+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:49.5304113+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
