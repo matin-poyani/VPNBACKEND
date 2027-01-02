@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "173f1398f9928c7284be593169261fde2775275e888b52de427d28f832b3d272",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:47:49.6254192+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b272ba7b-b1a2-46cf-8db2-a609aee52aa9@tn6.adamlinux.ir:8051?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http#VL-VIP-tn6-452",
+    "name": "VL-VIP-tn6-452",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tn6.adamlinux.ir",
+    "port": 8051,
+    "firstSeenAtUtc": "2027-01-02T03:47:49.5238209+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:47:49.6254953+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
