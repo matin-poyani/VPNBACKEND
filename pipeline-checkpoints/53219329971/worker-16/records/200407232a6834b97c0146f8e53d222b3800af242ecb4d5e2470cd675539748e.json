@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "200407232a6834b97c0146f8e53d222b3800af242ecb4d5e2470cd675539748e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:20:19.9523453+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://0db05419-5dab-4c66-85f6-12be9de74f70@103.253.43.210:8443?security=reality\u0026fp=chrome\u0026type=tcp\u0026flow=xtls-rprx-vision\u0026pbk=5hKDqL2dBu7jbCfC_xW5omNEGUzPme8qF4mJOrXuHGY\u0026sni=google.com#VPNKEY-Hong",
+    "name": "VPNKEY-Hong",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.253.43.210",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:20:04.9294348+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:20:19.9524062+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
