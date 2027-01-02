@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-07",
+  "record": {
+    "configHash": "03ae3aeb83cb5b3648ddcb3b489c1f22d1d44df09c74fb3535256c9d78190dae",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:02:24.3920867+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-07",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://06442da2-c71e-4f5d-b2f3-e327b3f515b5@cdntr202.b2n.ir.nic.stp.debian.org.ubuntu.ir.reservedns.website:1095?security=none\u0026type=tcp\u0026headerType=http\u0026path=%2F%3Fed%3D443\u0026host=soft98.ir#vless-25062",
+    "name": "vless-25062",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdntr202.b2n.ir.nic.stp.debian.org.ubuntu.ir.reservedns.website",
+    "port": 1095,
+    "firstSeenAtUtc": "2027-01-02T01:02:24.2908348+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:02:24.392165+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
