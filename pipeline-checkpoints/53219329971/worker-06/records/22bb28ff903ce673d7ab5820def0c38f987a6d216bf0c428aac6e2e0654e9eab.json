@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "22bb28ff903ce673d7ab5820def0c38f987a6d216bf0c428aac6e2e0654e9eab",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:56:19.4426894+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://741d7d35-e349-4760-9f80-a54de667fe14@nhl.com:443?security=tls\u0026type=ws\u0026path=%2Fed\u0026host=viip.abbaas.net\u0026alpn=http%2F1.1\u0026sni=viip.abbaas.net\u0026fp=chrome\u0026encryption=none#CA  | @Raydikalx | 458773",
+    "name": "CA  | @Raydikalx | 458773",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "nhl.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:56:16.9598105+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:56:19.4427485+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
