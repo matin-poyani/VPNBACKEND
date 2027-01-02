@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1f7635eda6b82035131208bd1987f7bcac14c95ba0c31a7c5a55134a42a2a6ac",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:48.9886571+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://IQ68037294@pet-albacore.rooster465.autos:443?security=tls\u0026sni=pet-albacore.rooster465.autos#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6",
+    "name": "[\uD83C\uDF10 XX] Trojan | src:sub-654534efa6",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "pet-albacore.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:37:46.3695513+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:48.9887295+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
