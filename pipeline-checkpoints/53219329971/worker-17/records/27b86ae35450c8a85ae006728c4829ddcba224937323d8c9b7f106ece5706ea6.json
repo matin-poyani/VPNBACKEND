@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "27b86ae35450c8a85ae006728c4829ddcba224937323d8c9b7f106ece5706ea6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:13:32.051703+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://edc4364d-a7e4-4d40-9aef-dec5faaeba9d@162.159.16.55:443?path=%2F%3Fed%3D2048\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026host=initvpn.alicyberr.workers.dev\u0026fp=randomized\u0026type=ws\u0026allowInsecure=0\u0026sni=initvpn.alicyberr.workers.dev#vless-72781",
+    "name": "vless-72781",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.16.55",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:13:31.8964994+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:13:32.0517708+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
