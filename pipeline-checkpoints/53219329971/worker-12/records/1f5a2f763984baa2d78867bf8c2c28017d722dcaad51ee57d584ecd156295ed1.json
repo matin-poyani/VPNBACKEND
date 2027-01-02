@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1f5a2f763984baa2d78867bf8c2c28017d722dcaad51ee57d584ecd156295ed1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:32:35.2966457+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7ae69885-ef77-4b08-8da3-2333f06c9bf8@178.215.8.107:2096?encryption=none\u0026security=tls\u0026sni=www.ebazar.post.ir\u0026alpn=h2%2Chttp%2F1.1\u0026fp=edge\u0026type=grpc\u0026serviceName=www.ebazar.post.ir\u0026mode=gun#%5B%F0%9F%87%B0%F0%9F%87%B7%20KR%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDF0\uD83C\uDDF7 KR] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "178.215.8.107",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T04:32:28.1729112+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:32:35.296727+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
