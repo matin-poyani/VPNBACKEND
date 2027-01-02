@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "20863fd5b3d5c9058c38897b5957034346b32b29bc7fc978058ae3ff88037cdd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:42:17.0024193+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d1b17390-1ecd-4c10-9d6b-dc6042df5736@151.101.39.60:443?encryption=none\u0026security=tls\u0026type=ws\u0026headerType=none\u0026path=%2F\u0026host=henzoo.global.ssl.fastly.net\u0026sni=default.ssl.fastly.net\u0026fp=chrome\u0026pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e\u0026vcn=default.ssl.fastly.net\u0026alpn=h2#telegram%3A%40pirozi_ArGaP",
+    "name": "telegram:@pirozi_ArGaP",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "151.101.39.60",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:42:14.7600074+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:42:17.0024851+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
