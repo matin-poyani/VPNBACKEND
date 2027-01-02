@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "01c459c06fd5490af78167311bafb3cb47885d091b9fbd7f76c92cd936a951f0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:15:18.8449383+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://49f6fef3-9eaf-4af2-aeec-8acfcbe73032@www.speedtest.net:443?path=%2FVLESS\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=tr-full.privateip.net\u0026fp=random\u0026type=ws\u0026sni=tr-full.privateip.net#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "www.speedtest.net",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:15:16.574345+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:15:18.8450131+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
