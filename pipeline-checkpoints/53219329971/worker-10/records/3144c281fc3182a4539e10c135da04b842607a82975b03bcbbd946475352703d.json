@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "3144c281fc3182a4539e10c135da04b842607a82975b03bcbbd946475352703d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:14:43.9507646+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://5d02517f-63d5-3e9f-b467-1bcf4d4e25d3@[2a13:29c0:2641:a307:2044:17f:7e80:4b]:443?encryption=none\u0026flow=xtls-rprx-vision\u0026security=tls\u0026sni=u695099u775a58bcs124.ccgfw.top\u0026fp=firefox\u0026alpn=h2%2Chttp%2F1.1\u0026insecure=0\u0026allowInsecure=0\u0026type=tcp\u0026headerType=none\u0026host=775a58bcs124.ccgfw.top#4Mohsen-8681",
+    "name": "4Mohsen-8681",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2a13:29c0:2641:a307:2044:17f:7e80:4b]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:14:41.8142907+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:14:43.9510267+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
