@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "183bd22701e51ebdcb75003b9a439bc8594223527efa677d79701e69588e1761",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:48:27.2766167+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://aaaaaabb-4ddd-4eee-9fff-ffffffffffff@udemy.com:443?security=tls\u0026type=ws\u0026path=%2F47.250.59.132%3D443\u0026host=afrcloud22.mmv.kr\u0026sni=afrcloud22.mmv.kr\u0026fp=chrome\u0026encryption=none#vless-38533",
+    "name": "vless-38533",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "udemy.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:48:24.8521754+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:48:27.2766847+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
