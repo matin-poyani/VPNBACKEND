@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "1078d0a1eeb3dc32c58e0909d42c9a6c2d0edeb5c35ab4d0d06edd5c2f9bfdb4",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:49:59.5354398+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://auto@dnschecker.org:443?sni=trojanmz.pages.dev\u0026fp=randomized\u0026type=ws\u0026path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560\u0026host=trojanmz.pages.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-ws | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "dnschecker.org",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:49:59.3256116+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:49:59.535515+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
