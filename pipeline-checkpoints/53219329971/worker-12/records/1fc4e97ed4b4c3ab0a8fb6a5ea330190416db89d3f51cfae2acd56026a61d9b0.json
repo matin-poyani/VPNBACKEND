@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1fc4e97ed4b4c3ab0a8fb6a5ea330190416db89d3f51cfae2acd56026a61d9b0",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:34:54.0191274+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6865584d-f1ed-4791-9f64-f9544bc14391@[2606:4700:3030::6815:3001]:443?security=tls\u0026sni=join.kiava.fun\u0026type=ws\u0026host=join.kiava.fun\u0026fp=chrome\u0026alpn=h2#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "[2606:4700:3030::6815:3001]",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:34:51.8941697+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:34:54.01923+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
