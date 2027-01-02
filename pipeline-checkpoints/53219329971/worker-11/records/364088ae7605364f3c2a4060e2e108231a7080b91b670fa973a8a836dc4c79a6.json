@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "364088ae7605364f3c2a4060e2e108231a7080b91b670fa973a8a836dc4c79a6",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:18:31.1205842+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a75cb418-c1d6-476a-9464-ad1bd5181e3c@104.26.12.54:443?path=/\u0026security=tls\u0026encryption=none\u0026alpn=h2,http/1.1\u0026host=e.vpncustomize.Website\u0026fp=chrome\u0026type=ws\u0026sni=de.vpncustomize.Website#104.26.12.54%20-%20By%20q31r",
+    "name": "104.26.12.54 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.26.12.54",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:18:28.9268495+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:18:31.1206508+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
