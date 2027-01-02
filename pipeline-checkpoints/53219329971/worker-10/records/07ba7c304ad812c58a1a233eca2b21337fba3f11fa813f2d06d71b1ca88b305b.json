@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "07ba7c304ad812c58a1a233eca2b21337fba3f11fa813f2d06d71b1ca88b305b",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:57:51.2850669+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://26734a84-52ad-488b-8451-814c5542e577@212.104.128.88:443?alpn=h3%2Ch2%2Chttp%2F1.1\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%221%22%2C%22maxSplit%22%3A%22%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D\u0026fp=chrome\u0026type=xhttp\u0026sni=mad.sub017.dpdns.org\u0026mode=auto\u0026path=%2Fapi\u0026security=tls\u0026encryption=none\u0026extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A6%7D%7D\u0026insecure=0\u0026host=mad.sub017.dpdns.org\u0026allowInsecure=0#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Unknown%20%7C%20212.104.128.88%3A443",
+    "name": "\uD83C\uDDEB\uD83C\uDDEE Finland - Unknown | 212.104.128.88:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "212.104.128.88",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:57:51.0917495+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:57:51.2851578+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
