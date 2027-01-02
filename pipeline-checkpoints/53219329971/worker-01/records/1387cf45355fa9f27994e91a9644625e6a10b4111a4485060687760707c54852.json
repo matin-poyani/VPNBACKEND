@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1387cf45355fa9f27994e91a9644625e6a10b4111a4485060687760707c54852",
+    "protocol": "ss",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:20:37.3056682+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "ss://df0680ca-e43c-498d-ed86-8e196eedd012@185.231.205.253:8880?mode=gun\u0026security=none\u0026encryption=none\u0026type=grpc#[18371][RU][0][SS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[18371][RU][0][SS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "185.231.205.253",
+    "port": 8880,
+    "firstSeenAtUtc": "2027-01-02T03:20:37.2039032+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:20:37.3057586+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
