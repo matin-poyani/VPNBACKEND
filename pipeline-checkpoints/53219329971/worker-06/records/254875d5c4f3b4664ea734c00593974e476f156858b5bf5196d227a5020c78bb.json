@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "254875d5c4f3b4664ea734c00593974e476f156858b5bf5196d227a5020c78bb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:12:34.7949701+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d9eda159-18d6-4457-8983-55523a21658c@k2.cloud--vpn.site:443?encryption=none\u0026security=tls\u0026type=ws\u0026sni=ssl.fastly.com\u0026fp=firefox#t.me/V2rayNGX",
+    "name": "t.me/V2rayNGX",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "k2.cloud--vpn.site",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:12:31.2221626+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:12:34.7950426+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
