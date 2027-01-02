@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "2063b3a7febe4ef8b916da1a5ae82faf7d61f2d4ca21025dfa05e50c2545ba10",
+    "protocol": "tuic",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:43:29.245261+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "tuic://dfc04908-936e-4525-94a7-bd729d5f7d42:6ikEtHLn\u002BsTihow2a41C@tuic8.iraniancpi.uk:443/?congestion_control=bbr\u0026udp_relay_mode=native\u0026sni=www.google.com\u0026alpn=h3%2Cspdy",
+    "name": "TUIC tuic8.iraniancpi.uk",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tuic8.iraniancpi.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:43:14.228529+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:43:29.2453378+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
