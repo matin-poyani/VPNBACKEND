@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "01327bf5fddc289fa402adc8fac2d997749b46998f79aa75b813a544c4b133af",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:12:16.2700711+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://b2446b80-8e9f-40b6-af95-efe7ec387d47@87.242.94.197:443?encryption=none\u0026type=xhttp\u0026path=%2Fmedia%2Fplayback%2Fv1%2FSessionGateway\u0026mode=packet-up\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConnections%22%3A3%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22seqKey%22%3A%22part%22%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22upload_id%22%2C%22xPaddingBytes%22%3A%2224-48%22%2C%22sessionIDTable%22%3A%22Base62%22%2C%22xPaddingHeader%22%3A%22X-Request-Id%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%2220-24%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxEachPostBytes%22%3A%22262144-524288%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D\u0026security=tls\u0026sni=russ.centermass.net\u0026fp=firefox\u0026alpn=h2#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%2087.242.94.197%3A443",
+    "name": "\uD83C\uDDF7\uD83C\uDDFA Russia - Unknown | 87.242.94.197:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.242.94.197",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:12:15.5671248+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:12:16.2701597+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
