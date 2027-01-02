@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1cf7c09c6b9477070b499e6bca4cbe9b76601de89d42ab3f901001f61698b6b0",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:23:07.2532409+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://AE62539071@wealthy-loon.rooster465.autos:443?security=tls\u0026sni=wealthy-loon.rooster465.autos\u0026type=tcp\u0026path=/\u0026allow_insecure=1#4Nika-00554fe33a",
+    "name": "4Nika-00554fe33a",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "wealthy-loon.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:22:52.2323498+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:23:07.2533188+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
