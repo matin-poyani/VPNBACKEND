@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "017c87650d4b989b129ecf61c60c7755dc454d328ca80182e20b5c7e4f5e0982",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:04:13.6675212+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://aa821fab-db04-43f0-b807-c25541b5e536@162.159.38.119:443?encryption=none\u0026host=telegram.mxgrid.xyz\u0026path=/-----MxGriD-----\u0026security=tls\u0026sni=telegram.mxgrid.xyz\u0026type=ws#4Mohsen-10628",
+    "name": "4Mohsen-10628",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "162.159.38.119",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:04:11.3001916+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:04:13.6675923+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
