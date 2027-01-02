@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "19ef8b4b2f6b81c431be03f2d78ba04a9bf9584d033f8a24d3e8e0e4f2c96028",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:53:18.0724641+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://2f380b9d-36f3-4c71-9150-3b4fe5782136@aafc22.lizardshop.org:2095?encryption=none\u0026security=none\u0026type=httpupgrade\u0026host=fr0.lizardshop.org\u0026path=/XIXVPN?ed=2560#vless-59386",
+    "name": "vless-59386",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "aafc22.lizardshop.org",
+    "port": 2095,
+    "firstSeenAtUtc": "2027-01-02T03:53:17.9710699+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:53:18.0725335+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
