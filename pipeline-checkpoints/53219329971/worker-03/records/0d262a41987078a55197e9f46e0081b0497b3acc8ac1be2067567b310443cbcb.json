@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "0d262a41987078a55197e9f46e0081b0497b3acc8ac1be2067567b310443cbcb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:12:43.8278928+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://29ca503d-e6b8-4509-b666-48133f450857@104.18.42.68:8443?path=%2Ffdip\u0026security=tls\u0026encryption=none\u0026host=learn00.evany.de5.net\u0026fp=random\u0026type=ws\u0026sni=learn00.evany.de5.net#[]t.me/ConfigsHub",
+    "name": "[]t.me/ConfigsHub",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.42.68",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:12:41.4778854+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:12:43.8279842+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
