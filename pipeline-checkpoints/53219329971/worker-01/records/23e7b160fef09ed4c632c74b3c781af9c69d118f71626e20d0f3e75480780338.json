@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "23e7b160fef09ed4c632c74b3c781af9c69d118f71626e20d0f3e75480780338",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:02:51.3162042+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e5f8a9f6-f164-479b-b3b5-b90f213c7145@vip2.kaixincloud.top:2053?path=%2F\u0026security=tls\u0026encryption=none\u0026host=ir1.airpanel.top\u0026fp=chrome\u0026type=ws\u0026sni=ir1.airpanel.top#vless-72331",
+    "name": "vless-72331",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "vip2.kaixincloud.top",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T05:02:48.6275624+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:02:51.3163059+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
