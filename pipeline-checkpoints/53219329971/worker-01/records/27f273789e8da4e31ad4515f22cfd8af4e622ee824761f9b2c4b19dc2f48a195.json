@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "27f273789e8da4e31ad4515f22cfd8af4e622ee824761f9b2c4b19dc2f48a195",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:22:46.4666098+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://30a235a3-17cc-474a-9e8e-9b718ef2ca73@80.71.237.104:458?encryption=none\u0026security=none\u0026type=grpc\u0026serviceName=vless\u0026mode=multi#%F0%9F%87%A9%F0%9F%87%AA%20AetrisVPN",
+    "name": "\uD83C\uDDE9\uD83C\uDDEA AetrisVPN",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "80.71.237.104",
+    "port": 458,
+    "firstSeenAtUtc": "2027-01-02T05:22:46.364965+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:22:46.4666922+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
