@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "0db1599c764022a48e607c8a32a3d4d4b2c69d91d730a9b7ba428084d726b401",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:42:40.7191598+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8d235a6e-1f0a-4960-987f-24c488d39877@204.115.18.151:8443?type=xhttp\u0026security=reality\u0026sni=hk01.static-s3.org\u0026pbk=l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI\u0026sid=2fa9b0474b689aff\u0026fp=firefox\u0026spx=/\u0026path=/api\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22,%22maxConcurrency%22%3A%2216-32%22,%22hKeepAlivePeriod%22%3A0,%22hMaxRequestTimes%22%3A%22600-900%22,%22hMaxReusableSecs%22%3A%221800-3000%22%7D,%22noSSEHeader%22%3Afalse,%22noGRPCHeader%22%3Afalse,%22xPaddingBytes%22%3A%22100-1000%22%7D\u0026mode=auto\u0026allowInsecure=0#4Sarina-bcbf84b200",
+    "name": "4Sarina-bcbf84b200",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "204.115.18.151",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T02:42:40.1295821+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:42:40.7192335+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
