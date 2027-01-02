@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "16ed95e05710aff7a3762771bbc5011f4833da2d3a42266a88ca641d02fe75da",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:41:11.0852684+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e31d5ad8-4288-48e7-98f4-f4fdf4dd8907@172.67.73.238:2096?security=tls\u0026sni=yaemiko.eula.cloudns.org\u0026type=ws\u0026host=yaemiko.eula.cloudns.org\u0026path=%2F\u0026fp=randomized\u0026alpn=http/1.1#\u003E\u003E@hope_net",
+    "name": "\u003E\u003E@hope_net",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.73.238",
+    "port": 2096,
+    "firstSeenAtUtc": "2027-01-02T03:41:08.9005383+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:41:11.0853717+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
