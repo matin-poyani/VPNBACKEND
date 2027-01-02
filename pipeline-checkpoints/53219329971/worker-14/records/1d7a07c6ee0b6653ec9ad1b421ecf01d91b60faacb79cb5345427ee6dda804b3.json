@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "1d7a07c6ee0b6653ec9ad1b421ecf01d91b60faacb79cb5345427ee6dda804b3",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:35:07.684184+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8b2735c4-9d35-4cd8-8ea7-0d06622da453@172.67.196.17:443?security=tls\u0026sni=www.felafel.org\u0026type=grpc\u0026serviceName=%40ConfigTell%2C%40ConfigTell%2C%40ConfigTell\u0026fp=chrome\u0026alpn=h3,h2,http/1.1#\uD83D\uDD12 VL-GRPC-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.196.17:443",
+    "name": "\uD83D\uDD12 VL-GRPC-TLS \uD83C\uDFF4\u200D\u2620\uFE0F NA-172.67.196.17:443",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "172.67.196.17",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:35:05.5333894+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:35:07.6842965+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
