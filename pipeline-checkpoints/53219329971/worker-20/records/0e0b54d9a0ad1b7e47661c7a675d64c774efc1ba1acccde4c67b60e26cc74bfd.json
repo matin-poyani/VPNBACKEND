@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-20",
+  "record": {
+    "configHash": "0e0b54d9a0ad1b7e47661c7a675d64c774efc1ba1acccde4c67b60e26cc74bfd",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:44:11.013633+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-20",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://d42a623b-4dbd-4523-ab4e-adedf7b95a6f@ru.cheburnetnastalgia1998.com:443?allowInsecure=1\u0026encryption=none\u0026security=tls\u0026sni=ru.cheburnetnastalgia1998.com\u0026type=httpupgrade#vless-70960",
+    "name": "vless-70960",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ru.cheburnetnastalgia1998.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:44:10.9111966+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:44:11.0137037+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
