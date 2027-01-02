@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1560401033f0caac784f4dae6455690cf58aee39f89e5e324188010f6cbead88",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:32:03.3506572+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a7eb93fe-4515-4e37-b30a-d78fa5265ecb@sv2.nonpath.ir:42538?encryption=mlkem768x25519plus.native.0rtt.AVXFMcglKPJZWipMVvK2BeYTTGe4QD6Z1Srm7d7Q5Bk\u0026amp%3Btype=tcp\u0026amp%3BheaderType=http\u0026amp%3Bhost=www.tradingview.com\u0026amp%3Bflow=xtls-rprx-vision#%5B%F0%9F%8C%90%20XX%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e",
+    "name": "[\uD83C\uDF10 XX] VLESS | src:sub-4dea008b8e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "sv2.nonpath.ir",
+    "port": 42538,
+    "firstSeenAtUtc": "2027-01-02T03:31:48.3339068+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:32:03.3507409+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
