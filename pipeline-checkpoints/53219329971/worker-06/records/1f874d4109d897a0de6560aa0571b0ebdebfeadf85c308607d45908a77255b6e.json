@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "1f874d4109d897a0de6560aa0571b0ebdebfeadf85c308607d45908a77255b6e",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:37:42.4900741+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://367ff772-a8f4-4895-8e99-3702a868f0c6@31.77.201.77:443?security=tls\u0026type=grpc\u0026mode=gun\u0026serviceName=grpc-api\u0026packetEncoding=xudp\u0026sni=osit1.ghast.sbs\u0026fp=chrome\u0026encryption=none#4Nika-6746",
+    "name": "4Nika-6746",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "31.77.201.77",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:37:40.0514533+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:37:42.4901335+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
