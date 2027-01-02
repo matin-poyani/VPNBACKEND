@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "0d44a9861995398ba4c649e4715060e0306b4fd04c69443c2d34bebd226cdb8d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:38:02.6515401+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?path=%2Fws\u0026security=tls\u0026encryption=none\u0026insecure=0\u0026fp=chrome\u0026type=ws\u0026allowInsecure=0\u0026sni=mirror.plumstatic.com#\u003E\u003E@configV2rayNG",
+    "name": "\u003E\u003E@configV2rayNG",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "mirror.plumstatic.com",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:38:01.8167564+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:38:02.6516374+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
