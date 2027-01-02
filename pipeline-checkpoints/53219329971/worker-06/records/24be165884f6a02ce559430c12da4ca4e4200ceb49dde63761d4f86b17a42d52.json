@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-06",
+  "record": {
+    "configHash": "24be165884f6a02ce559430c12da4ca4e4200ceb49dde63761d4f86b17a42d52",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:09:39.4820914+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-06",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://65e7fa8d-180a-4819-8f77-28e93f58f0ce@tuns.rupfem.ir:9443?security=tls\u0026type=tcp\u0026alpn=h2%2Chttp%2F1.1\u0026sni=tuns.rupfem.ir\u0026fp=chrome\u0026flow=xtls-rprx-vision\u0026encryption=none#DE",
+    "name": "DE",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "tuns.rupfem.ir",
+    "port": 9443,
+    "firstSeenAtUtc": "2027-01-02T05:09:32.2683893+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:09:39.4821542+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
