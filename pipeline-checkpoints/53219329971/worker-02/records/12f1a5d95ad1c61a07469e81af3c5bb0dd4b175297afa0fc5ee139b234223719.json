@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "12f1a5d95ad1c61a07469e81af3c5bb0dd4b175297afa0fc5ee139b234223719",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:21:08.7941449+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6b03ffdd-6646-410b-b575-6c05eafdaf60@165.231.99.52:8443?security=tls\u0026fp=firefox\u0026sni=vusr-6aa2cf2b.adhil.uk\u0026flow=xtls-rprx-vision\u0026type=tcp#Free%20x253%20%40Outline_Vpn",
+    "name": "Free x253 @Outline_Vpn",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.231.99.52",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:20:53.775588+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:21:08.7942154+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
