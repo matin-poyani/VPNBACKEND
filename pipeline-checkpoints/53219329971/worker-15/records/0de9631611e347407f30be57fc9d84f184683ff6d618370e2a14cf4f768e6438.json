@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-15",
+  "record": {
+    "configHash": "0de9631611e347407f30be57fc9d84f184683ff6d618370e2a14cf4f768e6438",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:13:02.8069279+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-15",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://265304c6-9da1-46f6-bcf4-c4729e6c9ca3@167.82.66.22:443?encryption=mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw\u0026security=tls\u0026type=xhttp\u0026headerType=none\u0026path=/\u0026host=gage.global.ssl.fastly.net\u0026mode=auto\u0026sni=cdn.akamai.steamstatic.com\u0026fp=chrome\u0026pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E\u0026pinSHA256=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E\u0026vcn=cdn.akamai.steamstatic.com\u0026alpn=h2#VLESS%20%7C%20%40PulseConfigs%20%7C%20bcc19e",
+    "name": "VLESS | @PulseConfigs | bcc19e",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "167.82.66.22",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:13:02.6595499+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:13:02.8069839+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
