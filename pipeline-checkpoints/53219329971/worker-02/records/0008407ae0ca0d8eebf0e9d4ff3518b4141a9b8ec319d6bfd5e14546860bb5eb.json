@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "0008407ae0ca0d8eebf0e9d4ff3518b4141a9b8ec319d6bfd5e14546860bb5eb",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:05:46.2995459+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://Gj4xjoNduQ@104.16.83.43:8443?security=tls\u0026sni=MIKasA.drAgoNAllEy.iR.\u0026type=ws\u0026host=MIKasA.drAgoNAllEy.iR.\u0026path=%2F\u0026fp=firefox\u0026alpn=h2#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.83.43",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T01:05:44.6576872+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:05:46.2997735+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
