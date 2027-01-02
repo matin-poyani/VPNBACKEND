@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "15239c7edac6e630d67e8610cfbea9d1720d2a0bf62cd559546bf39ab049239e",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:24:50.406275+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://humanity@165.215.250.14:443?type=ws\u0026security=tls\u0026path=/assignment\u0026host=www.creationlong.org\u0026sni=www.creationlong.org\u0026fp=chrome\u0026allowInsecure=1\u0026ech=ip.gs\u002Budp://8.8.8.8# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "165.215.250.14",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:24:50.3049169+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:24:50.4063577+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
