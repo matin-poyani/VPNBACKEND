@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0cbaf598ed8460d89f9a4290419d8dc5617c95d8cf99d7d0df08a174c72c47be",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:24:41.6174611+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://JdfvJqBUOztPo@92.119.57.115:443?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=ib.ghatreh.com#%5B%F0%9F%87%A8%F0%9F%87%A6%20CA%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDE8\uD83C\uDDE6 CA] Trojan-tcp | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "92.119.57.115",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:24:26.6022741+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:24:41.6175403+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
