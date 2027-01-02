@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "02603141b5413de67223059b2bf87602a83e676e7dca9f447abec2b3af2f3085",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:10:01.1463441+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://6f85e158-42e7-493d-a766-1592615d611f@92.119.57.115:80?encryption=none\u0026security=tls\u0026sni=download.ghatreh.com\u0026alpn=h2%2Chttp%2F1.1\u0026fp=edge\u0026type=grpc\u0026serviceName=download.ghatreh.com\u0026mode=gun#%5B%F0%9F%87%B2%F0%9F%87%B9%20MT%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748",
+    "name": "[\uD83C\uDDF2\uD83C\uDDF9 MT] VLESS-grpc | src:sub-f66beda748",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "92.119.57.115",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T01:09:54.0222824+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:10:01.146422+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
