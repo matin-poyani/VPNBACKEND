@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "0085853ce0f2e64bd1295e4809c1c4c044692efe8c71fbb4c9ded2ee37d96fb3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:02:12.2520406+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://af4b064a9c39472fb34ad8b113acdc6b@154.90.55.81:443?sni=154.90.55.81\u0026allowInsecure=1\u0026type=tcp#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDDE6\uD83C\uDDEA AE] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "154.90.55.81",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:02:12.1503564+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:02:12.2521413+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
