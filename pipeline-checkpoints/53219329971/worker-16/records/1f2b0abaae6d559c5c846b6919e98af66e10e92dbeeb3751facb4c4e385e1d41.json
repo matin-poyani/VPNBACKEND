@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-16",
+  "record": {
+    "configHash": "1f2b0abaae6d559c5c846b6919e98af66e10e92dbeeb3751facb4c4e385e1d41",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:13:58.7709202+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-16",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://094e66a9-8d92-41fe-85ad-8e7bf9b5fcaa@195.209.81.182:80?encryption=none\u0026host=nl-78w-c.southnetworks.cloud\u0026path=%2FgetWorkerUpdates\u0026security=none\u0026type=ws#vless-28345",
+    "name": "vless-28345",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "195.209.81.182",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T04:13:58.6686929+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:13:58.7710048+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
