@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "01160c7d2cd851bc236f07362c259a0c49e857f9e19561d2913912f7ffebd80f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:02:46.0448107+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ef27e62d-91bd-4676-b9ce-8743a73eda07@electro.gtboost.uk:443/?type=grpc\u0026encryption=none\u0026flow=\u0026security=tls\u0026sni=NeonDagger-F582.webapi.name\u0026alpn=h2# By EbraSha",
+    "name": " By EbraSha",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "electro.gtboost.uk",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:02:45.7377189+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:02:46.0448725+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
