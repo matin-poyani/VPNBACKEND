@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "147d90ec066d87b954f09739fe982db198d457d9e5955bd1b9440dd5d9f4a9b9",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:31:07.127609+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://b65cbe72-59e2-4011-a22b-760621b5921f@65.109.129.120:80?security=tls\u0026headerType=none\u0026type=tcp\u0026sni=fl.configasli.xyz#ASHKAN-1%20%F0%9F%8C%90%20IPv4",
+    "name": "ASHKAN-1 \uD83C\uDF10 IPv4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "65.109.129.120",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T03:30:52.1108973+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:31:07.1276832+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
