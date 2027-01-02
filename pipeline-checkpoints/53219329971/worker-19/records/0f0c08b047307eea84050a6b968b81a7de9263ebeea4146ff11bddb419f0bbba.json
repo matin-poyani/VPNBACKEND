@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "0f0c08b047307eea84050a6b968b81a7de9263ebeea4146ff11bddb419f0bbba",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:43:12.3392403+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f71e29f8-0608-4705-99b9-33e0e128ca6d@russia3.azmov.ru:443?mode=packet-up\u0026path=%2Fapi%2Fapi_v6%2Fstreampush_ack\u0026security=tls\u0026alpn=h2%2Chttp%2F\u002B1.1\u0026encryption=none\u0026extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C\u002B%22maxConcurrency%22%3A%221-4%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTime\u002Bs%22%3A%225000-10000%22%2C%22hMaxReusableSecs%22%3A%223600-7200%22%7D%2C%22seqKey%22\u002B%3A%22offset%22%2C%22sessionKey%22%3A%22auth%22%2C%22noSSEHeader%22%3Atrue%2C%22noGRPCHeader%22%3Atrue%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22auth%22%2C%22xPaddingBytes%22%3A%2250-150%22%2C%22sessionIDTable%22%3A%22%22%2C%22xPaddingHeader%22%3A%22X-Api-Key%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessio\u002BnIDLength%22%3A%2216-32%22%2C%22uplinkChunkSize%22%3A%22204800-614400%22%2C%22sessionPlacement%22%3A%22query%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxBufferedPostes%22%3A100%2C%22scMaxEachPostBytes%22%3A%22600000%22%2C%22sessionIDPlacement%22%3A%22quer\u002By%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scMinPostsIntervalMs%22%3A%2250-90%22%7D\u0026insecure=0\u0026type=xhttp\u0026allowInsecure=0\u0026sni=russi\u002Ba3.azmov.ru#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20VLESS-xhttp%20%7C%20src%3Afree1zona-keyfreetee",
+    "name": "[\uD83C\uDDF7\uD83C\uDDFA RU] VLESS-xhttp | src:free1zona-keyfreetee",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "russia3.azmov.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T02:43:10.2190188+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:43:12.3393355+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
