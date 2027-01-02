@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "009e021263eeb6e3137ee17eebebd3b07e0770dd61f5befa5cba7ae70237e1ad",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:07:06.1571472+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://97532b08-357e-4140-a6f0-8e07f2ed3327@104.18.21.69:443?path=/proxyip=kr.william.us.ci\u0026security=tls\u0026alpn=http/1.1\u0026encryption=none\u0026fm={\u0022tcp\u0022:[{\u0022type\u0022:\u0022fragment\u0022,\u0022settings\u0022:{\u0022packets\u0022:\u0022tlshello\u0022,\u0022lengths\u0022:[\u00220\u0022,\u0022104\u0022]}}]}\u0026insecure=0\u0026host=yf.962456.xyz\u0026type=ws\u0026allowInsecure=0\u0026sni=yf.962456.xyz#104.18.21.69%20-%20By%20q31r",
+    "name": "104.18.21.69 - By q31r",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.18.21.69",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:07:03.9835419+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:07:06.1572409+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
