@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1fe2fecde1ef2e1ec153d41f7f4f1fb23ac9cc8bc29f34d807e8e48827f056ff",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:36:15.022056+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://dc8e9e55-d033-4026-aff3-954133cf4fa2@cdn.mossvpn.ru:443?security=tls\u0026fp=firefox\u0026sni=cdn.mossvpn.ru\u0026type=tcp#4Sarina-a569ee9a7d",
+    "name": "4Sarina-a569ee9a7d",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "cdn.mossvpn.ru",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:36:00.0074486+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:36:15.0221348+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
