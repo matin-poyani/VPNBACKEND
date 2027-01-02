@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "0c74b6f5df97fdd9171ae85baa9e8e0bb4338764c0b024c3bce24f334a1b44e1",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T02:22:32.8285229+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://ce8a9967-0b9e-4291-8231-56ec18311820@95.38.54.104:2376?mode=gun\u0026security=tls\u0026encryption=none\u0026insecure=1\u0026type=grpc\u0026allowInsecure=1\u0026sni=filimo.com#vless-70723",
+    "name": "vless-70723",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "95.38.54.104",
+    "port": 2376,
+    "firstSeenAtUtc": "2027-01-02T02:22:32.727116+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T02:22:32.8286034+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
