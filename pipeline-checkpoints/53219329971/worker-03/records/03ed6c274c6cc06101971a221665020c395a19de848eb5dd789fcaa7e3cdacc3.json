@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-03",
+  "record": {
+    "configHash": "03ed6c274c6cc06101971a221665020c395a19de848eb5dd789fcaa7e3cdacc3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:04:34.1907602+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-03",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://ND91608427@willing-beagle.rooster465.autos:443?type=tcp\u0026security=tls\u0026sni=willing-beagle.rooster465.autos\u0026allowInsecure=1#[6247][IE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "name": "[6247][IE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16 00:34]",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "willing-beagle.rooster465.autos",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T01:04:34.0895914+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:04:34.1908219+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
