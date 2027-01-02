@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-10",
+  "record": {
+    "configHash": "1ca771e7cab7bebb6f62fc962f5813067e4427b2c590d906c2f773e4e0569373",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:25:03.5110877+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-10",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f5c514d7-8e96-4ba9-8be8-d1a7a84df116@static.29.209.99.91.clients.your-server.de:8443?sni=static.165.37.47.78.clients.your-server.de\u0026type=tcp\u0026fp=chrome\u0026alpn=h2%2Chttp%2F1.1\u0026flow=xtls-rprx-vision\u0026allowInsecure=0\u0026insecure=0\u0026headerType=none\u0026security=tls\u0026encryption=none#%5B%F0%9F%8C%90%20XX%5D%20VLESS-tcp%20%7C%20src%3Apasimand-config",
+    "name": "[\uD83C\uDF10 XX] VLESS-tcp | src:pasimand-config",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "static.29.209.99.91.clients.your-server.de",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T04:24:48.4772192+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:25:03.5111726+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
