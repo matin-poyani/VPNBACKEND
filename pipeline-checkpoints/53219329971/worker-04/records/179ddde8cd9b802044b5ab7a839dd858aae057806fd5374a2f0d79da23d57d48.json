@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-04",
+  "record": {
+    "configHash": "179ddde8cd9b802044b5ab7a839dd858aae057806fd5374a2f0d79da23d57d48",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:45:37.4808149+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-04",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@91.193.58.15:2083?encryption=none\u0026host=vlso.1d.mom\u0026path=%2Fsocks5%3D888%3A888%408.210.127.248%3A1080\u0026security=tls\u0026sni=vlso.1d.mom\u0026type=ws#4Mohsen-9199",
+    "name": "4Mohsen-9199",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.193.58.15",
+    "port": 2083,
+    "firstSeenAtUtc": "2027-01-02T03:45:22.4458703+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:45:37.4808929+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
