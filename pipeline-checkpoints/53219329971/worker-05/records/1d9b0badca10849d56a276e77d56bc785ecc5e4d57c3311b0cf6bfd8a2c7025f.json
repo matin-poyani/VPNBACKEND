@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-05",
+  "record": {
+    "configHash": "1d9b0badca10849d56a276e77d56bc785ecc5e4d57c3311b0cf6bfd8a2c7025f",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:16:40.9170244+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-05",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://8ad6f598-cd8d-4fca-848e-05fc9be15ff3@108.162.194.119:443?security=tls\u0026type=ws\u0026path=/sea\u0026host=cdsor.neocitylab-ili.sbs\u0026sni=cdsor.neocitylab-ili.sbs\u0026fp=chrome\u0026encryption=none#4Kian-8367",
+    "name": "4Kian-8367",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "108.162.194.119",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:16:38.6248162+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:16:40.9170976+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
