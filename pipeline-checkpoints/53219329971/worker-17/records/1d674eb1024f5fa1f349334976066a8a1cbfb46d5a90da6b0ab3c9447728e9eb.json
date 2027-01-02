@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-17",
+  "record": {
+    "configHash": "1d674eb1024f5fa1f349334976066a8a1cbfb46d5a90da6b0ab3c9447728e9eb",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:14:51.4458752+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-17",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://66154bce-a945-4263-ab2f-d68b04ffecd4@87.242.127.0:443?encryption=none\u0026type=xhttp\u0026security=tls\u0026sni=cloud-1.avito.business\u0026fp=firefox\u0026alpn=h2\u0026path=/api/v2/upload/8a3f1c5be24d2854\u0026mode=stream-one\u0026extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D\u0026allowInsecure=0#4FreeIran-6a2bd966ca",
+    "name": "4FreeIran-6a2bd966ca",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "87.242.127.0",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:14:36.4307465+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:14:51.4459501+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
