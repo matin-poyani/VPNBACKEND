@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-01",
+  "record": {
+    "configHash": "1fb89293f6b23dae42d7827a69de750b279cf8a58d06d969198921a2371ab15a",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:39:35.7078062+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-01",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c48ee7af-bd2c-4a0d-b406-dd42d6dc1ac4@104.16.121.147:2052/?mode=auto\u0026path=/v1/api/sync/f47ac10b58cc4372a5670e02b2c3d479\u0026security=\u0026encryption=none\u0026host=nightping2.nightreseller.ir\u0026type=xhttp\u0026sni=api-at.cdnight.ir#vless-39433",
+    "name": "vless-39433",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.16.121.147",
+    "port": 2052,
+    "firstSeenAtUtc": "2027-01-02T04:39:35.603628+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:39:35.7078942+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
