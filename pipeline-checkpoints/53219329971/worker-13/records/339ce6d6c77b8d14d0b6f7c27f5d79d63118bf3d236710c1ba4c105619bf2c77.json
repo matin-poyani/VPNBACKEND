@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-13",
+  "record": {
+    "configHash": "339ce6d6c77b8d14d0b6f7c27f5d79d63118bf3d236710c1ba4c105619bf2c77",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T06:13:56.8712992+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-13",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://q2GRUM1-odJBWq_KV6xv2fuNvu8ed-@8443.golden-cards.me:443?security=tls\u0026insecure=1\u0026headerType=none\u0026type=tcp\u0026allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Av2raycollector-tcp-cloudzy",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:v2raycollector-tcp-cloudzy",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "8443.golden-cards.me",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T06:13:56.76958+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T06:13:56.871376+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
