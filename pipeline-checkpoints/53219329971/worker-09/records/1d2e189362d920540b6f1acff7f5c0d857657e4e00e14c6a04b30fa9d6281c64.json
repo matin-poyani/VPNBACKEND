@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "1d2e189362d920540b6f1acff7f5c0d857657e4e00e14c6a04b30fa9d6281c64",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:10:19.1650067+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://66b72310-563d-4e0a-bafa-53706e1f4161@hc1.site.asan-ps.ir:1067?security=none\u0026allowInsecure=0\u0026encryption=none\u0026type=tcp\u0026host=cloudflare.com\u0026path=/\u0026headerType=http#vless-65188",
+    "name": "vless-65188",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "hc1.site.asan-ps.ir",
+    "port": 1067,
+    "firstSeenAtUtc": "2027-01-02T04:10:19.0637112+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:10:19.1650847+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
