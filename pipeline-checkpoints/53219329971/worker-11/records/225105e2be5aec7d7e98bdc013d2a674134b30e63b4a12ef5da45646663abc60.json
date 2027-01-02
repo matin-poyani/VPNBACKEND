@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "225105e2be5aec7d7e98bdc013d2a674134b30e63b4a12ef5da45646663abc60",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:44:06.8349548+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://7d3b945d-0f23-4719-9fae-50033251e2fd@76.223.54.146:2053?security=tls\u0026sni=dl2.khodavakili.lol\u0026type=grpc\u0026serviceName=kos_madar_publisher\u0026alpn=h2#\uD83D\uDD12",
+    "name": "\uD83D\uDD12",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "76.223.54.146",
+    "port": 2053,
+    "firstSeenAtUtc": "2027-01-02T04:43:59.7107414+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:44:06.8350441+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
