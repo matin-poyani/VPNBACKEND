@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "21971d71791de6e56518af9f976d963af52d93110d134877666d815c290d9bf3",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:45:54.3692941+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://2ee85121-31de-4581-a492-eb00f606e392@103.252.116.138:443?security=tls\u0026sni=hk.freeguard.org\u0026fp=\u0026type=tcp#Notorgames_0",
+    "name": "Notorgames_0",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "103.252.116.138",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:45:53.602298+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:45:54.3693845+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
