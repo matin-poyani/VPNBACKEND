@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-09",
+  "record": {
+    "configHash": "158098739e3d752a9078242261a1e3296cd63d2aa61730c9936b86b225345750",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:21:32.0885042+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-09",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://cff6f361-828a-43c8-a8b5-8d10b32e57fb@45.130.125.69:8443?encryption=none\u0026security=tls\u0026sni=zh.hollowspot.ir\u0026alpn=http/1.1\u0026fp=chrome\u0026type=ws\u0026host=zh.hollowspot.ir\u0026path=/#vless-26023",
+    "name": "vless-26023",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "45.130.125.69",
+    "port": 8443,
+    "firstSeenAtUtc": "2027-01-02T03:21:29.8257559+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:21:32.0885792+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
