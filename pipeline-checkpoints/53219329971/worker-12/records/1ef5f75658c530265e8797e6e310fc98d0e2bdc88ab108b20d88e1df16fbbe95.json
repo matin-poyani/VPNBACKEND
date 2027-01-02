@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-12",
+  "record": {
+    "configHash": "1ef5f75658c530265e8797e6e310fc98d0e2bdc88ab108b20d88e1df16fbbe95",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T04:30:06.9990128+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-12",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://f0604697-d602-11ee-aaa8-00505603e70d@104.21.49.18:443?path=%2Fwebsocket\u0026security=tls\u0026encryption=none\u0026host=st-fr-1.brocdn.com\u0026fp=chrome\u0026type=ws\u0026sni=st-fr-1.brocdn.com#@vpnclashfa",
+    "name": "@vpnclashfa",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.49.18",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T04:30:04.6398773+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T04:30:06.9990864+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
