@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-14",
+  "record": {
+    "configHash": "16dff95433c03b3064667c5d6817939a04dc708226c4f8b11bcb632352486f97",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:51:27.5536905+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-14",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://08fc6597-23e9-4f29-bce2-b3bbc04e8c91@91.107.177.172:443?encryption=none\u0026type=tcp\u0026security=tls\u0026sni=mergo.vpn.iiproxy.com\u0026fp=firefox#@vpnclashfa - 108",
+    "name": "@vpnclashfa - 108",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "91.107.177.172",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:51:12.5323676+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:51:27.5537864+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
