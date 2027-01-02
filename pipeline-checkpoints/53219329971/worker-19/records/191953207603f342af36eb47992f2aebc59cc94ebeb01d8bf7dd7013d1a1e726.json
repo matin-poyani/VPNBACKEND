@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "191953207603f342af36eb47992f2aebc59cc94ebeb01d8bf7dd7013d1a1e726",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:49:11.2502719+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c685435e-2963-b072-6dce-ee095ee6b2f8@104.21.18.41:80?encryption=none\u0026security=none\u0026sni=infinityconfig.infinityconfig1.workers.dev\u0026fp=chrome\u0026type=ws\u0026host=infinityconfig.infinityconfig1.workers.dev\u0026path=%2Fsync#\u003E\u003E@configshub2",
+    "name": "\u003E\u003E@configshub2",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "104.21.18.41",
+    "port": 80,
+    "firstSeenAtUtc": "2027-01-02T03:49:11.148832+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:49:11.2503418+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
