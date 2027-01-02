@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-19",
+  "record": {
+    "configHash": "148e9a2c3d51901b597c516c772336d90a231fccc05abde056b1cec6bc263a6f",
+    "protocol": "trojan",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:19:11.0955371+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-19",
+    "errorCategory": "health-check-failed",
+    "originalLink": "trojan://telegram-id-directvpn@13.36.29.194:22223?security=tls\u0026alpn=http%2F1.1\u0026headerType=none\u0026type=tcp\u0026sni=trojan.burgerip.co.uk#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan",
+    "name": "[\uD83C\uDF10 XX] Trojan-tcp | src:gfpcom-trojan",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "13.36.29.194",
+    "port": 22223,
+    "firstSeenAtUtc": "2027-01-02T03:18:56.0802785+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:19:11.0956112+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
