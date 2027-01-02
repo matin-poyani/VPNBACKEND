@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-02",
+  "record": {
+    "configHash": "1321ef3a9dcac3843d678a0f83c61b517677846e99603b1b6eec560513d3592d",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T03:22:35.4978453+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-02",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://e911c552-3a98-41e0-b5fb-0dd3879887b7@77.247.178.238:443?security=tls\u0026type=ws\u0026path=/api/v1/irc\u0026host=vod.ensf.top\u0026packetEncoding=xudp\u0026sni=vod.ensf.top\u0026fp=chrome#%E8%8D%B7%E5%85%B0_010205281",
+    "name": "\u8377\u5170_010205281",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "77.247.178.238",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T03:22:20.4794274+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T03:22:35.4979541+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
