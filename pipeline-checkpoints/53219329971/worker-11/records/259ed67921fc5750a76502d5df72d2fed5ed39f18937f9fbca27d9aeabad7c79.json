@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-11",
+  "record": {
+    "configHash": "259ed67921fc5750a76502d5df72d2fed5ed39f18937f9fbca27d9aeabad7c79",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T05:02:02.85372+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-11",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://c1ad2dde-a10b-408c-a099-b0d6c4f8e1e2@3.164.159.113:443?type=ws\u0026security=tls\u0026encryption=none\u0026sni=d1m31xp31bswc2.cloudfront.net\u0026fp=chrome\u0026alpn=http%2F1.1\u0026path=%2F\u0026host=d1m31xp31bswc2.cloudfront.net\u0026fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D#4Mohsen-e4ae4373e4",
+    "name": "4Mohsen-e4ae4373e4",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "3.164.159.113",
+    "port": 443,
+    "firstSeenAtUtc": "2027-01-02T05:02:02.1728097+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T05:02:02.853813+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
