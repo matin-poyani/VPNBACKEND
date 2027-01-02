@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pipelineRunId": "53219329971",
+  "workerId": "worker-18",
+  "record": {
+    "configHash": "031a91cf8cda7aa8554d21e0fe347615ec19abad9bfd6348ec7fbc0d66898755",
+    "protocol": "vless",
+    "status": "Unhealthy",
+    "latencyMs": null,
+    "lastTestedAtUtc": "2027-01-02T01:08:57.5964914+00:00",
+    "validationVersion": 1,
+    "failureCount": 1,
+    "processingLeaseUntilUtc": null,
+    "workerId": "worker-18",
+    "errorCategory": "health-check-failed",
+    "originalLink": "vless://aeff0c3d-b613-4cd5-baa2-3939c6a23005@ir.alphanet01.com:12548?encryption=none\u0026security=none\u0026type=tcp\u0026headerType=http\u0026host=nasa.gov#vless-54972",
+    "name": "vless-54972",
+    "country": "Unknown",
+    "countryCode": "",
+    "countryFlag": "\uD83C\uDF0D",
+    "address": "ir.alphanet01.com",
+    "port": 12548,
+    "firstSeenAtUtc": "2027-01-02T01:08:57.495823+00:00",
+    "retryStatus": "RetryPending",
+    "nextRetryAtUtc": "2027-01-02T01:08:57.5965588+00:00",
+    "persistenceStatus": "Persisted"
+  }
+}
